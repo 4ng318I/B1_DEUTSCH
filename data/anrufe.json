@@ -1,1 +1,650 @@
-[]
+[
+ {
+  "id": "a-01",
+  "block": "telefon",
+  "titel": "Frau Schneider ist nicht da: eine Nachricht hinterlassen",
+  "situation_es": "Llamas a la empresa Becker GmbH para hablar con la señora Schneider sobre un pedido. Te atiende la recepción.",
+  "partner": "Herr Yilmaz, Empfang, Becker GmbH",
+  "turns": [
+   {
+    "wer": "p",
+    "de": "Becker GmbH, Yilmaz, guten Tag."
+   },
+   {
+    "wer": "ich",
+    "aufgabe": "Saluda, di tu nombre y tu empresa, y pide hablar con la señora Schneider.",
+    "modelle": [
+     "Guten Tag, hier ist … von der Firma …. Könnte ich bitte mit Frau Schneider sprechen?"
+    ],
+    "hinweis": "Apertura fija: saludo + «hier ist …» + empresa. «Könnte ich bitte mit … sprechen?» es la forma cortés (Konjunktiv II)."
+   },
+   {
+    "wer": "p",
+    "de": "Einen Moment, bitte … Frau Schneider ist leider gerade in einer Besprechung."
+   },
+   {
+    "wer": "ich",
+    "aufgabe": "Pregunta cuándo se la puede volver a localizar.",
+    "modelle": [
+     "Wissen Sie, wann sie wieder erreichbar ist?",
+     "Können Sie mir sagen, wann die Besprechung vorbei ist?"
+    ],
+    "hinweis": "Pregunta indirecta: después de «wann» el verbo va al final (erreichbar ist, vorbei ist)."
+   },
+   {
+    "wer": "p",
+    "de": "Ich denke, gegen elf Uhr. Kann ich ihr etwas ausrichten?"
+   },
+   {
+    "wer": "ich",
+    "aufgabe": "Di que sí: que llamas por el pedido 4711 y que, por favor, te devuelva la llamada.",
+    "modelle": [
+     "Ja, gern. Ich rufe wegen der Bestellung 4711 an. Könnte sie mich bitte zurückrufen?"
+    ],
+    "hinweis": "«wegen» + genitivo para el motivo: wegen der Bestellung. zurückrufen es separable, pero con el modal (könnte) va entero al final."
+   },
+   {
+    "wer": "p",
+    "de": "Natürlich. Unter welcher Nummer kann sie Sie erreichen?"
+   },
+   {
+    "wer": "ich",
+    "aufgabe": "Da tu número: 0711 23 45 67, extensión 12.",
+    "modelle": [
+     "Unter der Nummer 0711 23 45 67, Durchwahl 12."
+    ],
+    "hinweis": "Los números de teléfono se dicen en grupos de dos o cifra a cifra. «Durchwahl» es la extensión."
+   },
+   {
+    "wer": "p",
+    "de": "Danke. Und wie war noch mal Ihr Name?"
+   },
+   {
+    "wer": "ich",
+    "aufgabe": "Repite tu nombre y deletrea tu apellido.",
+    "modelle": [
+     "Mein Name ist …. Ich buchstabiere: …"
+    ],
+    "hinweis": "Por teléfono es normal deletrear el apellido: «Ich buchstabiere» y después las letras."
+   },
+   {
+    "wer": "p",
+    "de": "Danke schön. Ich gebe es weiter. Frau Schneider ruft Sie dann zurück."
+   },
+   {
+    "wer": "ich",
+    "aufgabe": "Da las gracias y despídete.",
+    "modelle": [
+     "Vielen Dank für Ihre Hilfe. Auf Wiederhören!"
+    ],
+    "hinweis": "Al teléfono la despedida es «Auf Wiederhören», no «Auf Wiedersehen»."
+   }
+  ]
+ },
+ {
+  "id": "a-02",
+  "block": "anfrage",
+  "titel": "Ein Angebot für Bürostühle anfragen",
+  "situation_es": "Necesitáis 30 sillas de oficina nuevas. Llamas a un proveedor de mobiliario de oficina para pedir información y un presupuesto.",
+  "partner": "Frau Hartmann, Vertrieb, Möbel Lorenz GmbH",
+  "turns": [
+   {
+    "wer": "p",
+    "de": "Möbel Lorenz, Hartmann am Apparat. Was kann ich für Sie tun?"
+   },
+   {
+    "wer": "ich",
+    "aufgabe": "Preséntate y di que necesitáis sillas de oficina nuevas y que te gustaría recibir un presupuesto.",
+    "modelle": [
+     "Guten Tag, Frau Hartmann. Hier ist … von der Firma …. Wir brauchen neue Bürostühle und hätten gern ein Angebot."
+    ],
+    "hinweis": "«Wir hätten gern …» es la forma cortés de pedir algo (Konjunktiv II de haben)."
+   },
+   {
+    "wer": "p",
+    "de": "Sehr gern. Wie viele Stühle brauchen Sie denn?"
+   },
+   {
+    "wer": "ich",
+    "aufgabe": "Di que unas 30 y pregunta si hay descuento para esa cantidad.",
+    "modelle": [
+     "Ungefähr 30 Stück. Gibt es bei dieser Menge einen Rabatt?",
+     "Etwa 30. Bekommen wir bei 30 Stühlen einen Rabatt?"
+    ],
+    "hinweis": "«Gibt es …?» = ¿Hay …? Va con acusativo: einen Rabatt."
+   },
+   {
+    "wer": "p",
+    "de": "Ja, ab 25 Stück bekommen Sie zehn Prozent Rabatt."
+   },
+   {
+    "wer": "ich",
+    "aufgabe": "Pregunta cuánto tarda la entrega.",
+    "modelle": [
+     "Und wie lange dauert die Lieferung?",
+     "Wie lang ist die Lieferzeit?"
+    ],
+    "hinweis": "Pregunta directa: después del interrogativo, el verbo en posición 2 (Wie lange dauert …?)."
+   },
+   {
+    "wer": "p",
+    "de": "Etwa drei Wochen. Bis wann brauchen Sie die Stühle?"
+   },
+   {
+    "wer": "ich",
+    "aufgabe": "Di que los necesitáis antes de fin de mes, porque llegan compañeros nuevos.",
+    "modelle": [
+     "Wir brauchen sie bis Ende des Monats, weil neue Kollegen kommen."
+    ],
+    "hinweis": "Con weil el verbo va al final: «weil neue Kollegen kommen»."
+   },
+   {
+    "wer": "p",
+    "de": "Das wird knapp, aber ich frage im Lager nach. Soll ich Ihnen das Angebot per E-Mail schicken?"
+   },
+   {
+    "wer": "ich",
+    "aufgabe": "Di que sí y pide que el presupuesto incluya también los gastos de envío.",
+    "modelle": [
+     "Ja, gern. Könnten Sie bitte auch die Versandkosten ins Angebot schreiben?",
+     "Ja, bitte. Und könnten Sie die Versandkosten bitte auch nennen?"
+    ],
+    "hinweis": "«ins Angebot» = in das Angebot: acusativo, porque hay dirección (wohin?)."
+   },
+   {
+    "wer": "p",
+    "de": "Natürlich. Dann bekommen Sie das Angebot morgen."
+   },
+   {
+    "wer": "ich",
+    "aufgabe": "Da las gracias y despídete.",
+    "modelle": [
+     "Vielen Dank, Frau Hartmann. Ich freue mich auf Ihr Angebot. Auf Wiederhören!"
+    ],
+    "hinweis": "«sich freuen auf + Akk» = esperar algo (con ganas). Frase hecha para cerrar."
+   }
+  ]
+ },
+ {
+  "id": "a-03",
+  "block": "termin",
+  "titel": "Einen Termin mit einem Lieferanten vereinbaren",
+  "situation_es": "Quieres reunirte con el señor Neumann, de un proveedor, para hablar del contrato nuevo. Le llamas para acordar una cita.",
+  "partner": "Herr Neumann, Vertrieb, Neumann & Co.",
+  "turns": [
+   {
+    "wer": "p",
+    "de": "Neumann, guten Tag."
+   },
+   {
+    "wer": "ich",
+    "aufgabe": "Saluda, preséntate y di que quieres acordar una cita para hablar del contrato nuevo.",
+    "modelle": [
+     "Guten Tag, Herr Neumann, hier ist … von der Firma …. Ich würde gern einen Termin mit Ihnen vereinbaren. Es geht um den neuen Vertrag."
+    ],
+    "hinweis": "«Es geht um + Akk» presenta el tema («se trata de…»). Muy útil al principio de una llamada."
+   },
+   {
+    "wer": "p",
+    "de": "Gern. Wann hätten Sie denn Zeit?"
+   },
+   {
+    "wer": "ich",
+    "aufgabe": "Propón el martes por la mañana.",
+    "modelle": [
+     "Wie wäre es mit Dienstagvormittag?",
+     "Passt es Ihnen am Dienstagvormittag?"
+    ],
+    "hinweis": "«Wie wäre es mit …?» es la fórmula típica para proponer."
+   },
+   {
+    "wer": "p",
+    "de": "Dienstag geht leider nicht, da bin ich auf Dienstreise. Am Mittwoch hätte ich Zeit."
+   },
+   {
+    "wer": "ich",
+    "aufgabe": "Di que el miércoles te va bien y pregunta a qué hora.",
+    "modelle": [
+     "Mittwoch passt mir gut. Um wie viel Uhr?",
+     "Mittwoch ist gut. Wann passt es Ihnen am besten?"
+    ],
+    "hinweis": "passen + dativo: Mittwoch passt mir («me viene bien»)."
+   },
+   {
+    "wer": "p",
+    "de": "Um zehn Uhr? Ich komme gern zu Ihnen."
+   },
+   {
+    "wer": "ich",
+    "aufgabe": "Acepta y di que os veis a las diez en la sala de reuniones de la planta baja.",
+    "modelle": [
+     "Einverstanden. Wir treffen uns um zehn Uhr im Besprechungsraum im Erdgeschoss."
+    ],
+    "hinweis": "TeKaMoLo: primero la hora (um zehn Uhr) y después el lugar (im Besprechungsraum)."
+   },
+   {
+    "wer": "p",
+    "de": "Sehr gut. Soll ich noch etwas mitbringen?"
+   },
+   {
+    "wer": "ich",
+    "aufgabe": "Pide que traiga los precios actuales.",
+    "modelle": [
+     "Ja, bringen Sie bitte die aktuellen Preise mit.",
+     "Es wäre gut, wenn Sie die aktuellen Preise mitbringen könnten."
+    ],
+    "hinweis": "mitbringen es separable: «bringen … mit». Plural con artículo → -en: die aktuellen Preise."
+   },
+   {
+    "wer": "p",
+    "de": "Mache ich. Dann bis Mittwoch!"
+   },
+   {
+    "wer": "ich",
+    "aufgabe": "Confirma la cita y despídete.",
+    "modelle": [
+     "Gut, dann bis Mittwoch um zehn. Ich schicke Ihnen noch eine kurze Bestätigung per E-Mail. Auf Wiederhören!"
+    ],
+    "hinweis": "Confirmar por escrito lo acordado por teléfono es muy habitual en Alemania."
+   }
+  ]
+ },
+ {
+  "id": "a-04",
+  "block": "termin",
+  "titel": "Einen Termin verschieben",
+  "situation_es": "El jueves tenías una reunión con la señora Berger, pero ese día tienes una formación. La llamas para cambiar la cita.",
+  "partner": "Frau Berger, Einkauf, Kranz AG",
+  "turns": [
+   {
+    "wer": "p",
+    "de": "Kranz AG, Einkauf, Berger."
+   },
+   {
+    "wer": "ich",
+    "aufgabe": "Saluda, preséntate y di que llamas por la cita del jueves.",
+    "modelle": [
+     "Guten Tag, Frau Berger, hier ist … von der Firma …. Ich rufe wegen unseres Termins am Donnerstag an."
+    ],
+    "hinweis": "wegen + genitivo: wegen unseres Termins. El prefijo «an» de anrufen va al final."
+   },
+   {
+    "wer": "p",
+    "de": "Ah ja, Donnerstag um 14 Uhr. Gibt es ein Problem?"
+   },
+   {
+    "wer": "ich",
+    "aufgabe": "Explica que tienes que cancelarla porque ese día tienes una formación.",
+    "modelle": [
+     "Leider muss ich den Termin absagen, weil ich an dem Tag eine Schulung habe.",
+     "Es tut mir leid, aber am Donnerstag habe ich eine Schulung. Deshalb kann ich leider nicht kommen."
+    ],
+    "hinweis": "Dos formas de dar la causa: weil + verbo al final, o deshalb + verbo en posición 2."
+   },
+   {
+    "wer": "p",
+    "de": "Schade. Wollen wir einen neuen Termin finden?"
+   },
+   {
+    "wer": "ich",
+    "aufgabe": "Di que sí y pregunta si le iría bien el viernes o el lunes.",
+    "modelle": [
+     "Ja, gern. Hätten Sie am Freitag oder am Montag Zeit?",
+     "Ja, gern. Würde Ihnen Freitag oder Montag passen?"
+    ],
+    "hinweis": "El Konjunktiv II (hätten, würde) hace la pregunta más cortés."
+   },
+   {
+    "wer": "p",
+    "de": "Am Freitag bin ich nicht im Büro, aber Montag um zehn Uhr wäre möglich."
+   },
+   {
+    "wer": "ich",
+    "aufgabe": "Acepta el lunes a las diez.",
+    "modelle": [
+     "Montag um zehn passt mir sehr gut."
+    ],
+    "hinweis": "Frase corta y clara: «Montag um zehn» en posición 1 y el verbo en posición 2."
+   },
+   {
+    "wer": "p",
+    "de": "Gut, dann trage ich mir das ein."
+   },
+   {
+    "wer": "ich",
+    "aufgabe": "Pide disculpas por el cambio y di que se lo confirmas por correo.",
+    "modelle": [
+     "Entschuldigen Sie bitte die Änderung. Ich bestätige Ihnen den neuen Termin noch per E-Mail."
+    ],
+    "hinweis": "«Entschuldigen Sie bitte …» + acusativo es la disculpa formal."
+   },
+   {
+    "wer": "p",
+    "de": "Kein Problem. Bis Montag dann!"
+   },
+   {
+    "wer": "ich",
+    "aufgabe": "Despídete.",
+    "modelle": [
+     "Vielen Dank für Ihr Verständnis. Bis Montag, auf Wiederhören!"
+    ],
+    "hinweis": "«Vielen Dank für Ihr Verständnis» es una frase hecha muy útil cuando cambias algo."
+   }
+  ]
+ },
+ {
+  "id": "a-05",
+  "block": "email",
+  "titel": "In der E-Mail fehlt der Anhang",
+  "situation_es": "Un proveedor te ha enviado un correo con la factura, pero el archivo adjunto no está. Le llamas.",
+  "partner": "Herr Wagner, Buchhaltung, Druckerei Sommer",
+  "turns": [
+   {
+    "wer": "p",
+    "de": "Druckerei Sommer, Wagner, guten Tag."
+   },
+   {
+    "wer": "ich",
+    "aufgabe": "Preséntate y di que ayer recibiste su correo.",
+    "modelle": [
+     "Guten Tag, Herr Wagner. Hier ist … von der Firma …. Ich habe gestern Ihre E-Mail bekommen."
+    ],
+    "hinweis": "Perfekt: haben en posición 2 y el participio (bekommen, sin ge-) al final."
+   },
+   {
+    "wer": "p",
+    "de": "Ja, genau, mit der Rechnung für die Flyer."
+   },
+   {
+    "wer": "ich",
+    "aufgabe": "Di que, por desgracia, el correo no traía ningún adjunto.",
+    "modelle": [
+     "Leider war in der E-Mail kein Anhang.",
+     "Leider war die Rechnung nicht im Anhang."
+    ],
+    "hinweis": "kein + sustantivo para negar: kein Anhang. Präteritum de sein: war."
+   },
+   {
+    "wer": "p",
+    "de": "Oh, das tut mir leid. Dann habe ich sie wohl vergessen."
+   },
+   {
+    "wer": "ich",
+    "aufgabe": "Pide que te la vuelva a enviar.",
+    "modelle": [
+     "Könnten Sie mir die Rechnung bitte noch einmal schicken?"
+    ],
+    "hinweis": "Petición cortés: Könnten Sie … + infinitivo al final."
+   },
+   {
+    "wer": "p",
+    "de": "Natürlich. An welche Adresse soll ich sie schicken?"
+   },
+   {
+    "wer": "ich",
+    "aufgabe": "Di que mejor directamente a vuestra contabilidad y que te ponga en copia.",
+    "modelle": [
+     "Am besten direkt an unsere Buchhaltung. Und bitte setzen Sie mich in Kopie."
+    ],
+    "hinweis": "an + acusativo para el destino: an unsere Buchhaltung."
+   },
+   {
+    "wer": "p",
+    "de": "Mache ich. Sie bekommen die Rechnung in zehn Minuten."
+   },
+   {
+    "wer": "ich",
+    "aufgabe": "Da las gracias y di que, si tenéis preguntas, te pondrás en contacto con él.",
+    "modelle": [
+     "Vielen Dank. Wenn wir noch Fragen haben, melde ich mich bei Ihnen."
+    ],
+    "hinweis": "La subordinada va delante, así que la principal empieza por el verbo: «Wenn …, melde ich mich …»."
+   },
+   {
+    "wer": "p",
+    "de": "Gern. Und entschuldigen Sie bitte noch einmal."
+   },
+   {
+    "wer": "ich",
+    "aufgabe": "Di que no pasa nada y despídete.",
+    "modelle": [
+     "Kein Problem, das kann passieren. Auf Wiederhören!"
+    ],
+    "hinweis": "«Das kann passieren» («puede pasar») es una frase hecha para quitar importancia."
+   }
+  ]
+ },
+ {
+  "id": "a-06",
+  "block": "abteilung",
+  "titel": "Anruf in der Buchhaltung: Wo ist die Rechnung?",
+  "situation_es": "Llamas a Lena, una compañera de contabilidad, porque un proveedor dice que todavía no ha cobrado una factura. Entre compañeros os tuteáis.",
+  "partner": "Lena Fischer, Buchhaltung (Kollegin)",
+  "turns": [
+   {
+    "wer": "p",
+    "de": "Buchhaltung, Lena Fischer."
+   },
+   {
+    "wer": "ich",
+    "aufgabe": "Saluda a Lena por su nombre y pregúntale si tiene un momento.",
+    "modelle": [
+     "Hallo Lena, hier ist …. Hast du kurz Zeit?"
+    ],
+    "hinweis": "Entre compañeros se usa du. «Hast du kurz Zeit?» = ¿Tienes un momento?"
+   },
+   {
+    "wer": "p",
+    "de": "Ja, klar. Worum geht es?"
+   },
+   {
+    "wer": "ich",
+    "aufgabe": "Explica que la imprenta Sommer dice que todavía no ha recibido el dinero de la factura de octubre.",
+    "modelle": [
+     "Die Druckerei Sommer sagt, dass sie das Geld für die Rechnung vom Oktober noch nicht bekommen hat."
+    ],
+    "hinweis": "dass + verbo al final; en Perfekt el auxiliar va lo último: bekommen hat."
+   },
+   {
+    "wer": "p",
+    "de": "Moment, ich schaue nach … Die Rechnung ist bei uns nicht angekommen."
+   },
+   {
+    "wer": "ich",
+    "aufgabe": "Pregunta si puede ser que la factura siga en el departamento de compras.",
+    "modelle": [
+     "Kann es sein, dass die Rechnung noch im Einkauf liegt?"
+    ],
+    "hinweis": "«Kann es sein, dass …?» = ¿Puede ser que …? Wo? → dativo: im Einkauf."
+   },
+   {
+    "wer": "p",
+    "de": "Möglich. Kannst du dort mal nachfragen?"
+   },
+   {
+    "wer": "ich",
+    "aufgabe": "Di que sí, que preguntas enseguida y que después le reenvías la factura.",
+    "modelle": [
+     "Ja, ich frage gleich nach und leite dir die Rechnung dann weiter."
+    ],
+    "hinweis": "Dos verbos separables: nachfragen y weiterleiten. Cada prefijo va al final de su parte."
+   },
+   {
+    "wer": "p",
+    "de": "Super. Dann kann ich sie heute noch bezahlen."
+   },
+   {
+    "wer": "ich",
+    "aufgabe": "Da las gracias y despídete de manera informal.",
+    "modelle": [
+     "Danke, Lena! Bis später."
+    ],
+    "hinweis": "Despedida informal entre compañeros: «Bis später», «Bis dann»."
+   }
+  ]
+ },
+ {
+  "id": "a-07",
+  "block": "dienstleister",
+  "titel": "Der Drucker ist kaputt: einen Techniker bestellen",
+  "situation_es": "La impresora grande del departamento no funciona desde esta mañana. Llamas al servicio técnico del proveedor.",
+  "partner": "Herr Kowalski, Service, Bürotechnik Krämer",
+  "turns": [
+   {
+    "wer": "p",
+    "de": "Bürotechnik Krämer, Service, Kowalski. Guten Tag."
+   },
+   {
+    "wer": "ich",
+    "aufgabe": "Preséntate y di que vuestra impresora no funciona desde esta mañana.",
+    "modelle": [
+     "Guten Tag, hier ist … von der Firma …. Unser Drucker funktioniert seit heute Morgen nicht mehr."
+    ],
+    "hinweis": "seit + dativo para algo que empezó en el pasado y sigue: seit heute Morgen."
+   },
+   {
+    "wer": "p",
+    "de": "Das tut mir leid. Welches Modell ist es denn?"
+   },
+   {
+    "wer": "ich",
+    "aufgabe": "Di que es el modelo X 500 y que en la pantalla aparece un mensaje de error.",
+    "modelle": [
+     "Es ist das Modell X 500. Auf dem Display steht eine Fehlermeldung."
+    ],
+    "hinweis": "Wo? → dativo: auf dem Display. «Da steht …» = pone…, aparece…"
+   },
+   {
+    "wer": "p",
+    "de": "Haben Sie das Gerät schon aus- und wieder eingeschaltet?"
+   },
+   {
+    "wer": "ich",
+    "aufgabe": "Di que sí, pero que por desgracia no ha servido de nada.",
+    "modelle": [
+     "Ja, das haben wir schon gemacht, aber es hat leider nicht geholfen."
+    ],
+    "hinweis": "aber + frase normal con el verbo en posición 2."
+   },
+   {
+    "wer": "p",
+    "de": "Dann schicke ich Ihnen einen Techniker. Wann passt es Ihnen?"
+   },
+   {
+    "wer": "ich",
+    "aufgabe": "Pregunta si puede venir hoy mismo, porque necesitáis la impresora con urgencia.",
+    "modelle": [
+     "Könnte er heute noch kommen? Wir brauchen den Drucker dringend.",
+     "Wäre es möglich, dass er heute noch kommt? Wir brauchen den Drucker dringend."
+    ],
+    "hinweis": "«heute noch» = hoy mismo. Konjunktiv II para pedir con cortesía."
+   },
+   {
+    "wer": "p",
+    "de": "Heute geht es leider nicht mehr. Morgen um acht Uhr?"
+   },
+   {
+    "wer": "ich",
+    "aufgabe": "Acepta y pregunta cuánto cuesta más o menos la reparación.",
+    "modelle": [
+     "Ja, das geht. Können Sie mir sagen, was die Reparatur ungefähr kostet?"
+    ],
+    "hinweis": "Pregunta indirecta: «was … kostet», con el verbo al final."
+   },
+   {
+    "wer": "p",
+    "de": "Die Anfahrt kostet 40 Euro, dazu kommt der Stundenpreis. Aber Ihr Gerät hat noch Garantie."
+   },
+   {
+    "wer": "ich",
+    "aufgabe": "Di que muy bien, da las gracias y despídete.",
+    "modelle": [
+     "Sehr gut, vielen Dank. Dann bis morgen um acht. Auf Wiederhören!"
+    ],
+    "hinweis": "Repetir la cita acordada al despedirte evita malentendidos."
+   }
+  ]
+ },
+ {
+  "id": "a-08",
+  "block": "dienstleister",
+  "titel": "Die Lieferung ist unvollständig: reklamieren",
+  "situation_es": "Ha llegado el pedido de material de oficina, pero faltan dos cajas de papel y un tóner está dañado. Llamas al proveedor para reclamar.",
+  "partner": "Frau Albrecht, Kundenservice, Bürobedarf Weiß",
+  "turns": [
+   {
+    "wer": "p",
+    "de": "Bürobedarf Weiß, Kundenservice, Albrecht. Was kann ich für Sie tun?"
+   },
+   {
+    "wer": "ich",
+    "aufgabe": "Preséntate y di que llamas por vuestro pedido de la semana pasada.",
+    "modelle": [
+     "Guten Tag, hier ist … von der Firma …. Ich rufe wegen unserer Bestellung von letzter Woche an."
+    ],
+    "hinweis": "wegen + genitivo: wegen unserer Bestellung."
+   },
+   {
+    "wer": "p",
+    "de": "Die Lieferung ist gestern bei Ihnen angekommen, oder? Gibt es ein Problem?"
+   },
+   {
+    "wer": "ich",
+    "aufgabe": "Di que sí, pero que la entrega está incompleta: faltan dos cajas de papel.",
+    "modelle": [
+     "Ja, aber leider ist die Lieferung unvollständig. Es fehlen zwei Kartons Papier."
+    ],
+    "hinweis": "«Es fehlen …»: el verbo concuerda con lo que falta (plural → fehlen)."
+   },
+   {
+    "wer": "p",
+    "de": "Oh, das tut mir leid. Ist sonst alles in Ordnung?"
+   },
+   {
+    "wer": "ich",
+    "aufgabe": "Di que no: además, un tóner está dañado.",
+    "modelle": [
+     "Nein, außerdem ist eine Tonerkartusche beschädigt."
+    ],
+    "hinweis": "außerdem ocupa la posición 1: el verbo (ist) va justo detrás."
+   },
+   {
+    "wer": "p",
+    "de": "Das ist ärgerlich. Wir schicken Ihnen natürlich Ersatz."
+   },
+   {
+    "wer": "ich",
+    "aufgabe": "Pregunta cuándo llegará el envío de sustitución.",
+    "modelle": [
+     "Wann können wir mit dem Ersatz rechnen?",
+     "Wann kommt der Ersatz ungefähr?"
+    ],
+    "hinweis": "«rechnen mit + Dat» = contar con. «Wann können wir mit … rechnen?» suena muy profesional."
+   },
+   {
+    "wer": "p",
+    "de": "Spätestens am Freitag. Sollen wir die beschädigte Kartusche abholen?"
+   },
+   {
+    "wer": "ich",
+    "aufgabe": "Di que sí y que la dejas en la recepción.",
+    "modelle": [
+     "Ja, bitte. Ich gebe sie am Empfang ab."
+    ],
+    "hinweis": "abgeben es separable: «gebe … ab». Wo? → dativo: am Empfang."
+   },
+   {
+    "wer": "p",
+    "de": "Gut, ich notiere das. Entschuldigen Sie bitte noch einmal."
+   },
+   {
+    "wer": "ich",
+    "aufgabe": "Da las gracias y despídete.",
+    "modelle": [
+     "Danke für Ihre Hilfe. Auf Wiederhören!"
+    ],
+    "hinweis": "Despedida al teléfono: «Auf Wiederhören»."
+   }
+  ]
+ }
+]
