@@ -1,0 +1,23 @@
+{
+  "version": "1.0",
+  "bloecke": [
+    { "id": "telefon", "titel": "Telefon", "es": "Llamar, contestar, pasar llamadas, dejar recados", "emoji": "📞" },
+    { "id": "anfrage", "titel": "Anfrage", "es": "Pedir información y presupuestos", "emoji": "📨" },
+    { "id": "termin", "titel": "Termin", "es": "Citas: acordar, cambiar, confirmar, cancelar", "emoji": "📅" },
+    { "id": "email", "titel": "E-Mail", "es": "Escribir y contestar correos", "emoji": "✉️" },
+    { "id": "abteilung", "titel": "Abteilungen", "es": "Compañeros y otros departamentos", "emoji": "🏢" },
+    { "id": "dienstleister", "titel": "Dienstleister", "es": "Proveedores y empresas de servicios", "emoji": "🔧" }
+  ],
+  "funktionen": [
+    { "id": "melden", "titel": "Sich am Telefon melden", "es": "Presentarse al teléfono", "emoji": "📞" },
+    { "id": "bitten", "titel": "Bitten und anfragen", "es": "Pedir", "emoji": "🙏" },
+    { "id": "nachfragen", "titel": "Nachfragen und klären", "es": "Pedir aclaración", "emoji": "❓" },
+    { "id": "termin", "titel": "Termine vereinbaren", "es": "Acordar citas", "emoji": "📅" },
+    { "id": "absagen", "titel": "Absagen und verschieben", "es": "Cancelar y aplazar", "emoji": "↩️" },
+    { "id": "entschuldigen", "titel": "Sich entschuldigen", "es": "Disculparse", "emoji": "🙇" },
+    { "id": "vorschlagen", "titel": "Vorschlagen", "es": "Proponer", "emoji": "💡" },
+    { "id": "bestaetigen", "titel": "Bestätigen und zustimmen", "es": "Confirmar", "emoji": "✅" },
+    { "id": "email", "titel": "E-Mails beginnen und beenden", "es": "Empezar y cerrar correos", "emoji": "✉️" },
+    { "id": "abschliessen", "titel": "Gespräch beenden", "es": "Cerrar la conversación", "emoji": "👋" }
+  ]
+}
