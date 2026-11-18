@@ -1,1 +1,2002 @@
-[]
+[
+ {
+  "id": "w-001",
+  "de": "Anruf",
+  "art": "der",
+  "pl": "Anrufe",
+  "es": "llamada",
+  "abt": "Allgemein",
+  "block": "telefon",
+  "bsp": "Heute Morgen gab es einen Anruf für Sie."
+ },
+ {
+  "id": "w-002",
+  "de": "anrufen",
+  "art": "",
+  "pl": "",
+  "es": "llamar (por teléfono)",
+  "abt": "Allgemein",
+  "block": "telefon",
+  "bsp": "Ich rufe Sie morgen noch einmal an."
+ },
+ {
+  "id": "w-003",
+  "de": "zurückrufen",
+  "art": "",
+  "pl": "",
+  "es": "devolver la llamada",
+  "abt": "Allgemein",
+  "block": "telefon",
+  "bsp": "Frau Klein ruft Sie heute Nachmittag zurück."
+ },
+ {
+  "id": "w-004",
+  "de": "Telefonnummer",
+  "art": "die",
+  "pl": "Telefonnummern",
+  "es": "número de teléfono",
+  "abt": "Allgemein",
+  "block": "telefon",
+  "bsp": "Können Sie mir Ihre Telefonnummer geben?"
+ },
+ {
+  "id": "w-005",
+  "de": "Durchwahl",
+  "art": "die",
+  "pl": "Durchwahlen",
+  "es": "extensión, número directo",
+  "abt": "Allgemein",
+  "block": "telefon",
+  "bsp": "Meine Durchwahl ist die 245."
+ },
+ {
+  "id": "w-006",
+  "de": "Nachricht",
+  "art": "die",
+  "pl": "Nachrichten",
+  "es": "mensaje, recado",
+  "abt": "Allgemein",
+  "block": "telefon",
+  "bsp": "Möchten Sie eine Nachricht hinterlassen?"
+ },
+ {
+  "id": "w-007",
+  "de": "hinterlassen",
+  "art": "",
+  "pl": "",
+  "es": "dejar (un recado)",
+  "abt": "Allgemein",
+  "block": "telefon",
+  "bsp": "Kann ich ihm eine Nachricht hinterlassen?"
+ },
+ {
+  "id": "w-008",
+  "de": "ausrichten",
+  "art": "",
+  "pl": "",
+  "es": "transmitir (un recado)",
+  "abt": "Allgemein",
+  "block": "telefon",
+  "bsp": "Kann ich ihm etwas ausrichten?"
+ },
+ {
+  "id": "w-009",
+  "de": "verbinden",
+  "art": "",
+  "pl": "",
+  "es": "pasar (una llamada)",
+  "abt": "Empfang",
+  "block": "telefon",
+  "bsp": "Einen Moment, ich verbinde Sie."
+ },
+ {
+  "id": "w-010",
+  "de": "Leitung",
+  "art": "die",
+  "pl": "Leitungen",
+  "es": "línea (telefónica)",
+  "abt": "Allgemein",
+  "block": "telefon",
+  "bsp": "Die Leitung ist gerade besetzt."
+ },
+ {
+  "id": "w-011",
+  "de": "besetzt",
+  "art": "",
+  "pl": "",
+  "es": "ocupado (línea, sala)",
+  "abt": "Allgemein",
+  "block": "telefon",
+  "bsp": "Es ist schon wieder besetzt."
+ },
+ {
+  "id": "w-012",
+  "de": "erreichen",
+  "art": "",
+  "pl": "",
+  "es": "localizar, contactar con",
+  "abt": "Allgemein",
+  "block": "telefon",
+  "bsp": "Wann kann ich Sie am besten erreichen?"
+ },
+ {
+  "id": "w-013",
+  "de": "erreichbar",
+  "art": "",
+  "pl": "",
+  "es": "localizable",
+  "abt": "Allgemein",
+  "block": "telefon",
+  "bsp": "Ich bin heute bis 16 Uhr erreichbar."
+ },
+ {
+  "id": "w-014",
+  "de": "sich melden",
+  "art": "",
+  "pl": "",
+  "es": "ponerse en contacto; contestar",
+  "abt": "Allgemein",
+  "block": "telefon",
+  "bsp": "Ich melde mich morgen bei Ihnen."
+ },
+ {
+  "id": "w-015",
+  "de": "Bescheid sagen",
+  "art": "",
+  "pl": "",
+  "es": "avisar",
+  "abt": "Allgemein",
+  "block": "telefon",
+  "bsp": "Sagen Sie mir bitte Bescheid, wenn das Paket da ist."
+ },
+ {
+  "id": "w-016",
+  "de": "Anrufbeantworter",
+  "art": "der",
+  "pl": "Anrufbeantworter",
+  "es": "contestador automático",
+  "abt": "Allgemein",
+  "block": "telefon",
+  "bsp": "Leider ist nur der Anrufbeantworter dran."
+ },
+ {
+  "id": "w-017",
+  "de": "buchstabieren",
+  "art": "",
+  "pl": "",
+  "es": "deletrear",
+  "abt": "Allgemein",
+  "block": "telefon",
+  "bsp": "Können Sie Ihren Namen bitte buchstabieren?"
+ },
+ {
+  "id": "w-018",
+  "de": "wiederholen",
+  "art": "",
+  "pl": "",
+  "es": "repetir",
+  "abt": "Allgemein",
+  "block": "telefon",
+  "bsp": "Können Sie das bitte wiederholen?"
+ },
+ {
+  "id": "w-019",
+  "de": "sich verwählen",
+  "art": "",
+  "pl": "",
+  "es": "equivocarse de número",
+  "abt": "Allgemein",
+  "block": "telefon",
+  "bsp": "Entschuldigung, ich habe mich verwählt."
+ },
+ {
+  "id": "w-020",
+  "de": "Gespräch",
+  "art": "das",
+  "pl": "Gespräche",
+  "es": "conversación, llamada",
+  "abt": "Allgemein",
+  "block": "telefon",
+  "bsp": "Das Gespräch hat nur fünf Minuten gedauert."
+ },
+ {
+  "id": "w-021",
+  "de": "Empfang",
+  "art": "der",
+  "pl": "",
+  "es": "recepción",
+  "abt": "Empfang",
+  "block": "telefon",
+  "bsp": "Bitte melden Sie sich am Empfang."
+ },
+ {
+  "id": "w-022",
+  "de": "Zentrale",
+  "art": "die",
+  "pl": "Zentralen",
+  "es": "centralita",
+  "abt": "Empfang",
+  "block": "telefon",
+  "bsp": "Die Zentrale ist ab acht Uhr besetzt."
+ },
+ {
+  "id": "w-023",
+  "de": "Handy",
+  "art": "das",
+  "pl": "Handys",
+  "es": "móvil",
+  "abt": "Allgemein",
+  "block": "telefon",
+  "bsp": "Sie erreichen mich auch auf dem Handy."
+ },
+ {
+  "id": "w-024",
+  "de": "weiterleiten",
+  "art": "",
+  "pl": "",
+  "es": "pasar, reenviar",
+  "abt": "Empfang",
+  "block": "telefon",
+  "bsp": "Ich leite Ihren Anruf an die Buchhaltung weiter."
+ },
+ {
+  "id": "w-025",
+  "de": "zuständig",
+  "art": "",
+  "pl": "",
+  "es": "responsable, encargado (de algo)",
+  "abt": "Allgemein",
+  "block": "telefon",
+  "bsp": "Wer ist bei Ihnen für Rechnungen zuständig?"
+ },
+ {
+  "id": "w-026",
+  "de": "Ansprechpartner",
+  "art": "der",
+  "pl": "Ansprechpartner",
+  "es": "persona de contacto",
+  "abt": "Allgemein",
+  "block": "telefon",
+  "bsp": "Herr Wolf ist Ihr Ansprechpartner für alle Fragen."
+ },
+ {
+  "id": "w-027",
+  "de": "Rückruf",
+  "art": "der",
+  "pl": "Rückrufe",
+  "es": "devolución de llamada",
+  "abt": "Allgemein",
+  "block": "telefon",
+  "bsp": "Ich warte noch auf seinen Rückruf."
+ },
+ {
+  "id": "w-028",
+  "de": "Verbindung",
+  "art": "die",
+  "pl": "Verbindungen",
+  "es": "conexión (de la llamada)",
+  "abt": "Allgemein",
+  "block": "telefon",
+  "bsp": "Die Verbindung ist sehr schlecht."
+ },
+ {
+  "id": "w-029",
+  "de": "laut",
+  "art": "",
+  "pl": "",
+  "es": "alto (volumen)",
+  "abt": "Allgemein",
+  "block": "telefon",
+  "bsp": "Können Sie bitte etwas lauter sprechen?"
+ },
+ {
+  "id": "w-030",
+  "de": "Moment",
+  "art": "der",
+  "pl": "Momente",
+  "es": "momento",
+  "abt": "Allgemein",
+  "block": "telefon",
+  "bsp": "Einen Moment, bitte."
+ },
+ {
+  "id": "w-031",
+  "de": "auflegen",
+  "art": "",
+  "pl": "",
+  "es": "colgar (el teléfono)",
+  "abt": "Allgemein",
+  "block": "telefon",
+  "bsp": "Bitte legen Sie nicht auf, ich verbinde Sie."
+ },
+ {
+  "id": "w-032",
+  "de": "unterwegs",
+  "art": "",
+  "pl": "",
+  "es": "fuera, de camino",
+  "abt": "Allgemein",
+  "block": "telefon",
+  "bsp": "Herr Lang ist heute den ganzen Tag unterwegs."
+ },
+ {
+  "id": "w-033",
+  "de": "Homeoffice",
+  "art": "das",
+  "pl": "",
+  "es": "teletrabajo",
+  "abt": "Allgemein",
+  "block": "telefon",
+  "bsp": "Frau Schulz ist heute im Homeoffice."
+ },
+ {
+  "id": "w-034",
+  "de": "am Platz sein",
+  "art": "",
+  "pl": "",
+  "es": "estar en su puesto",
+  "abt": "Allgemein",
+  "block": "telefon",
+  "bsp": "Herr Braun ist gerade nicht am Platz."
+ },
+ {
+  "id": "w-035",
+  "de": "Anfrage",
+  "art": "die",
+  "pl": "Anfragen",
+  "es": "solicitud, consulta",
+  "abt": "Einkauf",
+  "block": "anfrage",
+  "bsp": "Vielen Dank für Ihre Anfrage."
+ },
+ {
+  "id": "w-036",
+  "de": "Angebot",
+  "art": "das",
+  "pl": "Angebote",
+  "es": "oferta, presupuesto",
+  "abt": "Einkauf",
+  "block": "anfrage",
+  "bsp": "Bitte schicken Sie uns bis Freitag ein Angebot."
+ },
+ {
+  "id": "w-037",
+  "de": "Preis",
+  "art": "der",
+  "pl": "Preise",
+  "es": "precio",
+  "abt": "Einkauf",
+  "block": "anfrage",
+  "bsp": "Der Preis ist höher als im letzten Jahr."
+ },
+ {
+  "id": "w-038",
+  "de": "Preisliste",
+  "art": "die",
+  "pl": "Preislisten",
+  "es": "lista de precios",
+  "abt": "Vertrieb",
+  "block": "anfrage",
+  "bsp": "Können Sie mir die aktuelle Preisliste schicken?"
+ },
+ {
+  "id": "w-039",
+  "de": "Katalog",
+  "art": "der",
+  "pl": "Kataloge",
+  "es": "catálogo",
+  "abt": "Vertrieb",
+  "block": "anfrage",
+  "bsp": "Im Katalog finden Sie alle Produkte."
+ },
+ {
+  "id": "w-040",
+  "de": "Rabatt",
+  "art": "der",
+  "pl": "Rabatte",
+  "es": "descuento",
+  "abt": "Einkauf",
+  "block": "anfrage",
+  "bsp": "Ab 100 Stück bekommen Sie fünf Prozent Rabatt."
+ },
+ {
+  "id": "w-041",
+  "de": "Lieferung",
+  "art": "die",
+  "pl": "Lieferungen",
+  "es": "entrega, envío",
+  "abt": "Einkauf",
+  "block": "anfrage",
+  "bsp": "Die Lieferung kommt am Montag."
+ },
+ {
+  "id": "w-042",
+  "de": "Lieferzeit",
+  "art": "die",
+  "pl": "Lieferzeiten",
+  "es": "plazo de entrega",
+  "abt": "Einkauf",
+  "block": "anfrage",
+  "bsp": "Wie lang ist die Lieferzeit?"
+ },
+ {
+  "id": "w-043",
+  "de": "Versandkosten",
+  "art": "die",
+  "pl": "",
+  "es": "gastos de envío (plural)",
+  "abt": "Einkauf",
+  "block": "anfrage",
+  "bsp": "Die Versandkosten sind im Preis enthalten."
+ },
+ {
+  "id": "w-044",
+  "de": "Ware",
+  "art": "die",
+  "pl": "Waren",
+  "es": "mercancía",
+  "abt": "Einkauf",
+  "block": "anfrage",
+  "bsp": "Die Ware ist gestern angekommen."
+ },
+ {
+  "id": "w-045",
+  "de": "Muster",
+  "art": "das",
+  "pl": "Muster",
+  "es": "muestra",
+  "abt": "Einkauf",
+  "block": "anfrage",
+  "bsp": "Können Sie uns ein Muster schicken?"
+ },
+ {
+  "id": "w-046",
+  "de": "Menge",
+  "art": "die",
+  "pl": "Mengen",
+  "es": "cantidad",
+  "abt": "Einkauf",
+  "block": "anfrage",
+  "bsp": "Bei größeren Mengen wird der Preis günstiger."
+ },
+ {
+  "id": "w-047",
+  "de": "Stück",
+  "art": "das",
+  "pl": "Stücke",
+  "es": "unidad, pieza",
+  "abt": "Einkauf",
+  "block": "anfrage",
+  "bsp": "Wir brauchen 50 Stück."
+ },
+ {
+  "id": "w-048",
+  "de": "bestellen",
+  "art": "",
+  "pl": "",
+  "es": "pedir, encargar",
+  "abt": "Einkauf",
+  "block": "anfrage",
+  "bsp": "Wir möchten 20 Kartons Papier bestellen."
+ },
+ {
+  "id": "w-049",
+  "de": "Bestellung",
+  "art": "die",
+  "pl": "Bestellungen",
+  "es": "pedido",
+  "abt": "Einkauf",
+  "block": "anfrage",
+  "bsp": "Ihre Bestellung wird heute verschickt."
+ },
+ {
+  "id": "w-050",
+  "de": "anbieten",
+  "art": "",
+  "pl": "",
+  "es": "ofrecer",
+  "abt": "Vertrieb",
+  "block": "anfrage",
+  "bsp": "Bieten Sie auch die Wartung an?"
+ },
+ {
+  "id": "w-051",
+  "de": "Lieferant",
+  "art": "der",
+  "pl": "Lieferanten",
+  "es": "proveedor",
+  "abt": "Einkauf",
+  "block": "anfrage",
+  "bsp": "Wir suchen einen neuen Lieferanten."
+ },
+ {
+  "id": "w-052",
+  "de": "Kunde",
+  "art": "der",
+  "pl": "Kunden",
+  "es": "cliente",
+  "abt": "Vertrieb",
+  "block": "anfrage",
+  "bsp": "Der Kunde wartet noch auf das Angebot."
+ },
+ {
+  "id": "w-053",
+  "de": "Firma",
+  "art": "die",
+  "pl": "Firmen",
+  "es": "empresa",
+  "abt": "Allgemein",
+  "block": "anfrage",
+  "bsp": "Die Firma ist in München."
+ },
+ {
+  "id": "w-054",
+  "de": "Produkt",
+  "art": "das",
+  "pl": "Produkte",
+  "es": "producto",
+  "abt": "Vertrieb",
+  "block": "anfrage",
+  "bsp": "Das Produkt ist leider nicht mehr lieferbar."
+ },
+ {
+  "id": "w-055",
+  "de": "lieferbar",
+  "art": "",
+  "pl": "",
+  "es": "disponible (para entregar)",
+  "abt": "Vertrieb",
+  "block": "anfrage",
+  "bsp": "Der Drucker ist erst ab März wieder lieferbar."
+ },
+ {
+  "id": "w-056",
+  "de": "günstig",
+  "art": "",
+  "pl": "",
+  "es": "barato, económico",
+  "abt": "Einkauf",
+  "block": "anfrage",
+  "bsp": "Das zweite Angebot ist günstiger."
+ },
+ {
+  "id": "w-057",
+  "de": "teuer",
+  "art": "",
+  "pl": "",
+  "es": "caro",
+  "abt": "Einkauf",
+  "block": "anfrage",
+  "bsp": "Der Service ist uns zu teuer."
+ },
+ {
+  "id": "w-058",
+  "de": "vergleichen",
+  "art": "",
+  "pl": "",
+  "es": "comparar",
+  "abt": "Einkauf",
+  "block": "anfrage",
+  "bsp": "Wir möchten zuerst die Preise vergleichen."
+ },
+ {
+  "id": "w-059",
+  "de": "Information",
+  "art": "die",
+  "pl": "Informationen",
+  "es": "información",
+  "abt": "Allgemein",
+  "block": "anfrage",
+  "bsp": "Haben Sie weitere Informationen zu dem Gerät?"
+ },
+ {
+  "id": "w-060",
+  "de": "Unterlagen",
+  "art": "die",
+  "pl": "",
+  "es": "documentación, papeles (plural)",
+  "abt": "Allgemein",
+  "block": "anfrage",
+  "bsp": "Bitte bringen Sie alle Unterlagen mit."
+ },
+ {
+  "id": "w-061",
+  "de": "Frist",
+  "art": "die",
+  "pl": "Fristen",
+  "es": "plazo",
+  "abt": "Einkauf",
+  "block": "anfrage",
+  "bsp": "Die Frist für das Angebot endet am Freitag."
+ },
+ {
+  "id": "w-062",
+  "de": "gültig",
+  "art": "",
+  "pl": "",
+  "es": "válido",
+  "abt": "Vertrieb",
+  "block": "anfrage",
+  "bsp": "Das Angebot ist 30 Tage gültig."
+ },
+ {
+  "id": "w-063",
+  "de": "Mehrwertsteuer",
+  "art": "die",
+  "pl": "",
+  "es": "IVA",
+  "abt": "Buchhaltung",
+  "block": "anfrage",
+  "bsp": "Sind die Preise mit oder ohne Mehrwertsteuer?"
+ },
+ {
+  "id": "w-064",
+  "de": "Rechnung",
+  "art": "die",
+  "pl": "Rechnungen",
+  "es": "factura",
+  "abt": "Buchhaltung",
+  "block": "anfrage",
+  "bsp": "Die Rechnung kommt mit der Lieferung."
+ },
+ {
+  "id": "w-065",
+  "de": "bezahlen",
+  "art": "",
+  "pl": "",
+  "es": "pagar",
+  "abt": "Buchhaltung",
+  "block": "anfrage",
+  "bsp": "Können wir auch auf Rechnung bezahlen?"
+ },
+ {
+  "id": "w-066",
+  "de": "Zahlung",
+  "art": "die",
+  "pl": "Zahlungen",
+  "es": "pago",
+  "abt": "Buchhaltung",
+  "block": "anfrage",
+  "bsp": "Die Zahlung ist noch nicht eingegangen."
+ },
+ {
+  "id": "w-067",
+  "de": "Auftrag",
+  "art": "der",
+  "pl": "Aufträge",
+  "es": "encargo, pedido",
+  "abt": "Vertrieb",
+  "block": "anfrage",
+  "bsp": "Vielen Dank für Ihren Auftrag."
+ },
+ {
+  "id": "w-068",
+  "de": "kostenlos",
+  "art": "",
+  "pl": "",
+  "es": "gratuito",
+  "abt": "Vertrieb",
+  "block": "anfrage",
+  "bsp": "Ab 200 Euro ist die Lieferung kostenlos."
+ },
+ {
+  "id": "w-069",
+  "de": "Termin",
+  "art": "der",
+  "pl": "Termine",
+  "es": "cita",
+  "abt": "Allgemein",
+  "block": "termin",
+  "bsp": "Ich hätte gern einen Termin nächste Woche."
+ },
+ {
+  "id": "w-070",
+  "de": "vereinbaren",
+  "art": "",
+  "pl": "",
+  "es": "acordar, concertar",
+  "abt": "Allgemein",
+  "block": "termin",
+  "bsp": "Wir sollten einen Termin vereinbaren."
+ },
+ {
+  "id": "w-071",
+  "de": "verschieben",
+  "art": "",
+  "pl": "",
+  "es": "aplazar",
+  "abt": "Allgemein",
+  "block": "termin",
+  "bsp": "Können wir den Termin auf Mittwoch verschieben?"
+ },
+ {
+  "id": "w-072",
+  "de": "absagen",
+  "art": "",
+  "pl": "",
+  "es": "cancelar",
+  "abt": "Allgemein",
+  "block": "termin",
+  "bsp": "Ich muss den Termin leider absagen."
+ },
+ {
+  "id": "w-073",
+  "de": "bestätigen",
+  "art": "",
+  "pl": "",
+  "es": "confirmar",
+  "abt": "Allgemein",
+  "block": "termin",
+  "bsp": "Bitte bestätigen Sie den Termin per E-Mail."
+ },
+ {
+  "id": "w-074",
+  "de": "Besprechung",
+  "art": "die",
+  "pl": "Besprechungen",
+  "es": "reunión",
+  "abt": "Allgemein",
+  "block": "termin",
+  "bsp": "Die Besprechung dauert eine Stunde."
+ },
+ {
+  "id": "w-075",
+  "de": "Sitzung",
+  "art": "die",
+  "pl": "Sitzungen",
+  "es": "reunión (formal), sesión",
+  "abt": "Allgemein",
+  "block": "termin",
+  "bsp": "Die Sitzung beginnt um zehn Uhr."
+ },
+ {
+  "id": "w-076",
+  "de": "Besprechungsraum",
+  "art": "der",
+  "pl": "Besprechungsräume",
+  "es": "sala de reuniones",
+  "abt": "Allgemein",
+  "block": "termin",
+  "bsp": "Wir treffen uns im Besprechungsraum."
+ },
+ {
+  "id": "w-077",
+  "de": "Tagesordnung",
+  "art": "die",
+  "pl": "Tagesordnungen",
+  "es": "orden del día",
+  "abt": "Allgemein",
+  "block": "termin",
+  "bsp": "Die Tagesordnung bekommen Sie morgen."
+ },
+ {
+  "id": "w-078",
+  "de": "Einladung",
+  "art": "die",
+  "pl": "Einladungen",
+  "es": "invitación, convocatoria",
+  "abt": "Allgemein",
+  "block": "termin",
+  "bsp": "Haben Sie die Einladung zur Besprechung bekommen?"
+ },
+ {
+  "id": "w-079",
+  "de": "teilnehmen",
+  "art": "",
+  "pl": "",
+  "es": "participar, asistir (an + Dat)",
+  "abt": "Allgemein",
+  "block": "termin",
+  "bsp": "Ich kann leider nicht an der Sitzung teilnehmen."
+ },
+ {
+  "id": "w-080",
+  "de": "passen",
+  "art": "",
+  "pl": "",
+  "es": "venir bien (a alguien)",
+  "abt": "Allgemein",
+  "block": "termin",
+  "bsp": "Passt Ihnen Dienstag um zehn?"
+ },
+ {
+  "id": "w-081",
+  "de": "Kalender",
+  "art": "der",
+  "pl": "Kalender",
+  "es": "agenda, calendario",
+  "abt": "Allgemein",
+  "block": "termin",
+  "bsp": "Ich schaue kurz in meinen Kalender."
+ },
+ {
+  "id": "w-082",
+  "de": "Uhrzeit",
+  "art": "die",
+  "pl": "Uhrzeiten",
+  "es": "hora",
+  "abt": "Allgemein",
+  "block": "termin",
+  "bsp": "Welche Uhrzeit passt Ihnen am besten?"
+ },
+ {
+  "id": "w-083",
+  "de": "Vormittag",
+  "art": "der",
+  "pl": "Vormittage",
+  "es": "mañana (antes de mediodía)",
+  "abt": "Allgemein",
+  "block": "termin",
+  "bsp": "Am Vormittag bin ich im Büro."
+ },
+ {
+  "id": "w-084",
+  "de": "Nachmittag",
+  "art": "der",
+  "pl": "Nachmittage",
+  "es": "tarde",
+  "abt": "Allgemein",
+  "block": "termin",
+  "bsp": "Am Nachmittag habe ich noch Zeit."
+ },
+ {
+  "id": "w-085",
+  "de": "pünktlich",
+  "art": "",
+  "pl": "",
+  "es": "puntual",
+  "abt": "Allgemein",
+  "block": "termin",
+  "bsp": "Bitte seien Sie pünktlich, wir haben nur eine Stunde."
+ },
+ {
+  "id": "w-086",
+  "de": "Verspätung",
+  "art": "die",
+  "pl": "Verspätungen",
+  "es": "retraso",
+  "abt": "Allgemein",
+  "block": "termin",
+  "bsp": "Mein Zug hat leider Verspätung."
+ },
+ {
+  "id": "w-087",
+  "de": "ausfallen",
+  "art": "",
+  "pl": "",
+  "es": "suspenderse, no tener lugar",
+  "abt": "Allgemein",
+  "block": "termin",
+  "bsp": "Die Schulung fällt heute aus."
+ },
+ {
+  "id": "w-088",
+  "de": "stattfinden",
+  "art": "",
+  "pl": "",
+  "es": "tener lugar, celebrarse",
+  "abt": "Allgemein",
+  "block": "termin",
+  "bsp": "Die Besprechung findet im zweiten Stock statt."
+ },
+ {
+  "id": "w-089",
+  "de": "Dienstreise",
+  "art": "die",
+  "pl": "Dienstreisen",
+  "es": "viaje de trabajo",
+  "abt": "Allgemein",
+  "block": "termin",
+  "bsp": "Nächste Woche bin ich auf Dienstreise."
+ },
+ {
+  "id": "w-090",
+  "de": "Urlaub",
+  "art": "der",
+  "pl": "Urlaube",
+  "es": "vacaciones",
+  "abt": "Personal",
+  "block": "termin",
+  "bsp": "Frau Klein ist bis Montag im Urlaub."
+ },
+ {
+  "id": "w-091",
+  "de": "Videokonferenz",
+  "art": "die",
+  "pl": "Videokonferenzen",
+  "es": "videoconferencia",
+  "abt": "IT",
+  "block": "termin",
+  "bsp": "Die Videokonferenz beginnt um 14 Uhr."
+ },
+ {
+  "id": "w-092",
+  "de": "Schulung",
+  "art": "die",
+  "pl": "Schulungen",
+  "es": "formación, curso",
+  "abt": "Personal",
+  "block": "termin",
+  "bsp": "Die Schulung dauert zwei Tage."
+ },
+ {
+  "id": "w-093",
+  "de": "Messe",
+  "art": "die",
+  "pl": "Messen",
+  "es": "feria",
+  "abt": "Vertrieb",
+  "block": "termin",
+  "bsp": "Wir sind nächste Woche auf der Messe in Köln."
+ },
+ {
+  "id": "w-094",
+  "de": "Protokoll",
+  "art": "das",
+  "pl": "Protokolle",
+  "es": "acta",
+  "abt": "Allgemein",
+  "block": "termin",
+  "bsp": "Wer schreibt heute das Protokoll?"
+ },
+ {
+  "id": "w-095",
+  "de": "Datum",
+  "art": "das",
+  "pl": "Daten",
+  "es": "fecha",
+  "abt": "Allgemein",
+  "block": "termin",
+  "bsp": "Das Datum steht in der Einladung."
+ },
+ {
+  "id": "w-096",
+  "de": "erinnern an",
+  "art": "",
+  "pl": "",
+  "es": "recordar algo a alguien",
+  "abt": "Allgemein",
+  "block": "termin",
+  "bsp": "Ich möchte Sie an unseren Termin erinnern."
+ },
+ {
+  "id": "w-097",
+  "de": "früh",
+  "art": "",
+  "pl": "",
+  "es": "temprano, pronto",
+  "abt": "Allgemein",
+  "block": "termin",
+  "bsp": "Ist acht Uhr zu früh für Sie?"
+ },
+ {
+  "id": "w-098",
+  "de": "spät",
+  "art": "",
+  "pl": "",
+  "es": "tarde",
+  "abt": "Allgemein",
+  "block": "termin",
+  "bsp": "18 Uhr ist mir leider zu spät."
+ },
+ {
+  "id": "w-099",
+  "de": "frei",
+  "art": "",
+  "pl": "",
+  "es": "libre",
+  "abt": "Allgemein",
+  "block": "termin",
+  "bsp": "Ist der Besprechungsraum am Freitag frei?"
+ },
+ {
+  "id": "w-100",
+  "de": "Arzttermin",
+  "art": "der",
+  "pl": "Arzttermine",
+  "es": "cita médica",
+  "abt": "Personal",
+  "block": "termin",
+  "bsp": "Ich habe morgen um neun einen Arzttermin."
+ },
+ {
+  "id": "w-101",
+  "de": "dazwischenkommen",
+  "art": "",
+  "pl": "",
+  "es": "surgir (un imprevisto)",
+  "abt": "Allgemein",
+  "block": "termin",
+  "bsp": "Mir ist leider etwas dazwischengekommen."
+ },
+ {
+  "id": "w-102",
+  "de": "E-Mail",
+  "art": "die",
+  "pl": "E-Mails",
+  "es": "correo electrónico",
+  "abt": "Allgemein",
+  "block": "email",
+  "bsp": "Ich schicke Ihnen gleich eine E-Mail."
+ },
+ {
+  "id": "w-103",
+  "de": "Anhang",
+  "art": "der",
+  "pl": "Anhänge",
+  "es": "archivo adjunto",
+  "abt": "Allgemein",
+  "block": "email",
+  "bsp": "Die Rechnung finden Sie im Anhang."
+ },
+ {
+  "id": "w-104",
+  "de": "anbei",
+  "art": "",
+  "pl": "",
+  "es": "adjunto (adverbio)",
+  "abt": "Allgemein",
+  "block": "email",
+  "bsp": "Anbei schicke ich Ihnen das Protokoll."
+ },
+ {
+  "id": "w-105",
+  "de": "Betreff",
+  "art": "der",
+  "pl": "Betreffe",
+  "es": "asunto",
+  "abt": "Allgemein",
+  "block": "email",
+  "bsp": "Bitte schreiben Sie die Bestellnummer in den Betreff."
+ },
+ {
+  "id": "w-106",
+  "de": "Empfänger",
+  "art": "der",
+  "pl": "Empfänger",
+  "es": "destinatario",
+  "abt": "Allgemein",
+  "block": "email",
+  "bsp": "Der Empfänger hat die E-Mail nicht bekommen."
+ },
+ {
+  "id": "w-107",
+  "de": "Absender",
+  "art": "der",
+  "pl": "Absender",
+  "es": "remitente",
+  "abt": "Allgemein",
+  "block": "email",
+  "bsp": "Den Absender kenne ich nicht."
+ },
+ {
+  "id": "w-108",
+  "de": "antworten",
+  "art": "",
+  "pl": "",
+  "es": "contestar (+ Dat)",
+  "abt": "Allgemein",
+  "block": "email",
+  "bsp": "Bitte antworten Sie mir bis Freitag."
+ },
+ {
+  "id": "w-109",
+  "de": "beantworten",
+  "art": "",
+  "pl": "",
+  "es": "contestar (algo, + Akk)",
+  "abt": "Allgemein",
+  "block": "email",
+  "bsp": "Ich beantworte Ihre Frage morgen."
+ },
+ {
+  "id": "w-110",
+  "de": "Antwort",
+  "art": "die",
+  "pl": "Antworten",
+  "es": "respuesta",
+  "abt": "Allgemein",
+  "block": "email",
+  "bsp": "Vielen Dank für Ihre schnelle Antwort."
+ },
+ {
+  "id": "w-111",
+  "de": "Datei",
+  "art": "die",
+  "pl": "Dateien",
+  "es": "archivo",
+  "abt": "IT",
+  "block": "email",
+  "bsp": "Ich kann die Datei nicht öffnen."
+ },
+ {
+  "id": "w-112",
+  "de": "öffnen",
+  "art": "",
+  "pl": "",
+  "es": "abrir",
+  "abt": "IT",
+  "block": "email",
+  "bsp": "Die Datei lässt sich nicht öffnen."
+ },
+ {
+  "id": "w-113",
+  "de": "speichern",
+  "art": "",
+  "pl": "",
+  "es": "guardar",
+  "abt": "IT",
+  "block": "email",
+  "bsp": "Wo hast du die Datei gespeichert?"
+ },
+ {
+  "id": "w-114",
+  "de": "ausdrucken",
+  "art": "",
+  "pl": "",
+  "es": "imprimir",
+  "abt": "Allgemein",
+  "block": "email",
+  "bsp": "Kannst du mir die Liste bitte ausdrucken?"
+ },
+ {
+  "id": "w-115",
+  "de": "Drucker",
+  "art": "der",
+  "pl": "Drucker",
+  "es": "impresora",
+  "abt": "IT",
+  "block": "email",
+  "bsp": "Der Drucker im ersten Stock ist kaputt."
+ },
+ {
+  "id": "w-116",
+  "de": "Adresse",
+  "art": "die",
+  "pl": "Adressen",
+  "es": "dirección",
+  "abt": "Allgemein",
+  "block": "email",
+  "bsp": "Bitte schicken Sie die Rechnung an diese Adresse."
+ },
+ {
+  "id": "w-117",
+  "de": "Verteiler",
+  "art": "der",
+  "pl": "Verteiler",
+  "es": "lista de distribución",
+  "abt": "Allgemein",
+  "block": "email",
+  "bsp": "Ich setze Sie auf den Verteiler."
+ },
+ {
+  "id": "w-118",
+  "de": "erhalten",
+  "art": "",
+  "pl": "",
+  "es": "recibir",
+  "abt": "Allgemein",
+  "block": "email",
+  "bsp": "Wir haben Ihre E-Mail erhalten."
+ },
+ {
+  "id": "w-119",
+  "de": "Erhalt",
+  "art": "der",
+  "pl": "",
+  "es": "recepción (de algo)",
+  "abt": "Allgemein",
+  "block": "email",
+  "bsp": "Bitte bestätigen Sie kurz den Erhalt."
+ },
+ {
+  "id": "w-120",
+  "de": "Abwesenheitsnotiz",
+  "art": "die",
+  "pl": "Abwesenheitsnotizen",
+  "es": "mensaje de ausencia",
+  "abt": "Allgemein",
+  "block": "email",
+  "bsp": "Vor dem Urlaub richte ich eine Abwesenheitsnotiz ein."
+ },
+ {
+  "id": "w-121",
+  "de": "Anrede",
+  "art": "die",
+  "pl": "Anreden",
+  "es": "saludo inicial (de un escrito)",
+  "abt": "Allgemein",
+  "block": "email",
+  "bsp": "In der Anrede schreibt man oft „Sehr geehrte Damen und Herren“."
+ },
+ {
+  "id": "w-122",
+  "de": "Gruß",
+  "art": "der",
+  "pl": "Grüße",
+  "es": "saludo",
+  "abt": "Allgemein",
+  "block": "email",
+  "bsp": "Viele Grüße an Ihre Kollegin!"
+ },
+ {
+  "id": "w-123",
+  "de": "Bitte",
+  "art": "die",
+  "pl": "Bitten",
+  "es": "petición, favor",
+  "abt": "Allgemein",
+  "block": "email",
+  "bsp": "Ich hätte eine Bitte an Sie."
+ },
+ {
+  "id": "w-124",
+  "de": "Frage",
+  "art": "die",
+  "pl": "Fragen",
+  "es": "pregunta",
+  "abt": "Allgemein",
+  "block": "email",
+  "bsp": "Bei Fragen melden Sie sich gern."
+ },
+ {
+  "id": "w-125",
+  "de": "zur Verfügung stehen",
+  "art": "",
+  "pl": "",
+  "es": "estar a disposición",
+  "abt": "Allgemein",
+  "block": "email",
+  "bsp": "Für Fragen stehe ich Ihnen gern zur Verfügung."
+ },
+ {
+  "id": "w-126",
+  "de": "dringend",
+  "art": "",
+  "pl": "",
+  "es": "urgente",
+  "abt": "Allgemein",
+  "block": "email",
+  "bsp": "Die Sache ist leider dringend."
+ },
+ {
+  "id": "w-127",
+  "de": "wichtig",
+  "art": "",
+  "pl": "",
+  "es": "importante",
+  "abt": "Allgemein",
+  "block": "email",
+  "bsp": "Das ist eine wichtige Information für alle."
+ },
+ {
+  "id": "w-128",
+  "de": "Missverständnis",
+  "art": "das",
+  "pl": "Missverständnisse",
+  "es": "malentendido",
+  "abt": "Allgemein",
+  "block": "email",
+  "bsp": "Entschuldigung, das war ein Missverständnis."
+ },
+ {
+  "id": "w-129",
+  "de": "Fehler",
+  "art": "der",
+  "pl": "Fehler",
+  "es": "error",
+  "abt": "Allgemein",
+  "block": "email",
+  "bsp": "In der Rechnung ist ein Fehler."
+ },
+ {
+  "id": "w-130",
+  "de": "korrigieren",
+  "art": "",
+  "pl": "",
+  "es": "corregir",
+  "abt": "Allgemein",
+  "block": "email",
+  "bsp": "Wir korrigieren die Rechnung sofort."
+ },
+ {
+  "id": "w-131",
+  "de": "schicken",
+  "art": "",
+  "pl": "",
+  "es": "enviar",
+  "abt": "Allgemein",
+  "block": "email",
+  "bsp": "Ich schicke Ihnen die Unterlagen per Post."
+ },
+ {
+  "id": "w-132",
+  "de": "Passwort",
+  "art": "das",
+  "pl": "Passwörter",
+  "es": "contraseña",
+  "abt": "IT",
+  "block": "email",
+  "bsp": "Ich habe mein Passwort vergessen."
+ },
+ {
+  "id": "w-133",
+  "de": "Postfach",
+  "art": "das",
+  "pl": "Postfächer",
+  "es": "buzón (de correo)",
+  "abt": "IT",
+  "block": "email",
+  "bsp": "Mein Postfach ist voll."
+ },
+ {
+  "id": "w-134",
+  "de": "Entschuldigung",
+  "art": "die",
+  "pl": "Entschuldigungen",
+  "es": "disculpa",
+  "abt": "Allgemein",
+  "block": "email",
+  "bsp": "Entschuldigung für die späte Antwort!"
+ },
+ {
+  "id": "w-135",
+  "de": "Abteilung",
+  "art": "die",
+  "pl": "Abteilungen",
+  "es": "departamento",
+  "abt": "Allgemein",
+  "block": "abteilung",
+  "bsp": "In welcher Abteilung arbeiten Sie?"
+ },
+ {
+  "id": "w-136",
+  "de": "Einkauf",
+  "art": "der",
+  "pl": "",
+  "es": "(departamento de) compras",
+  "abt": "Einkauf",
+  "block": "abteilung",
+  "bsp": "Der Einkauf bestellt das Material."
+ },
+ {
+  "id": "w-137",
+  "de": "Vertrieb",
+  "art": "der",
+  "pl": "",
+  "es": "(departamento de) ventas",
+  "abt": "Vertrieb",
+  "block": "abteilung",
+  "bsp": "Herr Kaya arbeitet im Vertrieb."
+ },
+ {
+  "id": "w-138",
+  "de": "Buchhaltung",
+  "art": "die",
+  "pl": "",
+  "es": "contabilidad",
+  "abt": "Buchhaltung",
+  "block": "abteilung",
+  "bsp": "Die Buchhaltung prüft alle Rechnungen."
+ },
+ {
+  "id": "w-139",
+  "de": "Personalabteilung",
+  "art": "die",
+  "pl": "Personalabteilungen",
+  "es": "departamento de personal",
+  "abt": "Personal",
+  "block": "abteilung",
+  "bsp": "Den Urlaubsantrag gibst du bei der Personalabteilung ab."
+ },
+ {
+  "id": "w-140",
+  "de": "Produktion",
+  "art": "die",
+  "pl": "",
+  "es": "producción",
+  "abt": "Produktion",
+  "block": "abteilung",
+  "bsp": "In der Produktion arbeiten 80 Leute."
+ },
+ {
+  "id": "w-141",
+  "de": "Lager",
+  "art": "das",
+  "pl": "Lager",
+  "es": "almacén",
+  "abt": "Produktion",
+  "block": "abteilung",
+  "bsp": "Die Teile liegen im Lager."
+ },
+ {
+  "id": "w-142",
+  "de": "IT-Abteilung",
+  "art": "die",
+  "pl": "IT-Abteilungen",
+  "es": "departamento de informática",
+  "abt": "IT",
+  "block": "abteilung",
+  "bsp": "Bei Computerproblemen hilft die IT-Abteilung."
+ },
+ {
+  "id": "w-143",
+  "de": "Marketing",
+  "art": "das",
+  "pl": "",
+  "es": "marketing",
+  "abt": "Vertrieb",
+  "block": "abteilung",
+  "bsp": "Ich würde gern im Marketing arbeiten."
+ },
+ {
+  "id": "w-144",
+  "de": "Geschäftsführung",
+  "art": "die",
+  "pl": "",
+  "es": "dirección (de la empresa)",
+  "abt": "Allgemein",
+  "block": "abteilung",
+  "bsp": "Die Geschäftsführung muss das Angebot genehmigen."
+ },
+ {
+  "id": "w-145",
+  "de": "Chef",
+  "art": "der",
+  "pl": "Chefs",
+  "es": "jefe",
+  "abt": "Allgemein",
+  "block": "abteilung",
+  "bsp": "Ich muss erst mit meinem Chef sprechen."
+ },
+ {
+  "id": "w-146",
+  "de": "Kollege",
+  "art": "der",
+  "pl": "Kollegen",
+  "es": "compañero",
+  "abt": "Allgemein",
+  "block": "abteilung",
+  "bsp": "Mein Kollege kümmert sich darum."
+ },
+ {
+  "id": "w-147",
+  "de": "Kollegin",
+  "art": "die",
+  "pl": "Kolleginnen",
+  "es": "compañera",
+  "abt": "Allgemein",
+  "block": "abteilung",
+  "bsp": "Meine Kollegin ist heute krank."
+ },
+ {
+  "id": "w-148",
+  "de": "Mitarbeiter",
+  "art": "der",
+  "pl": "Mitarbeiter",
+  "es": "empleado, trabajador",
+  "abt": "Personal",
+  "block": "abteilung",
+  "bsp": "Die Firma hat 120 Mitarbeiter."
+ },
+ {
+  "id": "w-149",
+  "de": "Team",
+  "art": "das",
+  "pl": "Teams",
+  "es": "equipo",
+  "abt": "Allgemein",
+  "block": "abteilung",
+  "bsp": "Unser Team ist sehr klein."
+ },
+ {
+  "id": "w-150",
+  "de": "Projekt",
+  "art": "das",
+  "pl": "Projekte",
+  "es": "proyecto",
+  "abt": "Allgemein",
+  "block": "abteilung",
+  "bsp": "Das Projekt muss bis Juni fertig sein."
+ },
+ {
+  "id": "w-151",
+  "de": "Bericht",
+  "art": "der",
+  "pl": "Berichte",
+  "es": "informe",
+  "abt": "Allgemein",
+  "block": "abteilung",
+  "bsp": "Der Bericht muss bis Freitag fertig sein."
+ },
+ {
+  "id": "w-152",
+  "de": "Formular",
+  "art": "das",
+  "pl": "Formulare",
+  "es": "formulario",
+  "abt": "Personal",
+  "block": "abteilung",
+  "bsp": "Bitte füllen Sie das Formular aus."
+ },
+ {
+  "id": "w-153",
+  "de": "ausfüllen",
+  "art": "",
+  "pl": "",
+  "es": "rellenar",
+  "abt": "Personal",
+  "block": "abteilung",
+  "bsp": "Ich habe das Formular schon ausgefüllt."
+ },
+ {
+  "id": "w-154",
+  "de": "unterschreiben",
+  "art": "",
+  "pl": "",
+  "es": "firmar",
+  "abt": "Allgemein",
+  "block": "abteilung",
+  "bsp": "Können Sie hier bitte unterschreiben?"
+ },
+ {
+  "id": "w-155",
+  "de": "Urlaubsantrag",
+  "art": "der",
+  "pl": "Urlaubsanträge",
+  "es": "solicitud de vacaciones",
+  "abt": "Personal",
+  "block": "abteilung",
+  "bsp": "Mein Urlaubsantrag ist genehmigt."
+ },
+ {
+  "id": "w-156",
+  "de": "genehmigen",
+  "art": "",
+  "pl": "",
+  "es": "aprobar, autorizar",
+  "abt": "Allgemein",
+  "block": "abteilung",
+  "bsp": "Der Chef hat den Urlaub genehmigt."
+ },
+ {
+  "id": "w-157",
+  "de": "krank",
+  "art": "",
+  "pl": "",
+  "es": "enfermo",
+  "abt": "Personal",
+  "block": "abteilung",
+  "bsp": "Herr Braun ist heute krank."
+ },
+ {
+  "id": "w-158",
+  "de": "Krankmeldung",
+  "art": "die",
+  "pl": "Krankmeldungen",
+  "es": "baja médica",
+  "abt": "Personal",
+  "block": "abteilung",
+  "bsp": "Bitte schicken Sie die Krankmeldung an die Personalabteilung."
+ },
+ {
+  "id": "w-159",
+  "de": "Überstunden",
+  "art": "die",
+  "pl": "",
+  "es": "horas extra (plural)",
+  "abt": "Personal",
+  "block": "abteilung",
+  "bsp": "Diese Woche habe ich viele Überstunden gemacht."
+ },
+ {
+  "id": "w-160",
+  "de": "Arbeitszeit",
+  "art": "die",
+  "pl": "Arbeitszeiten",
+  "es": "horario de trabajo",
+  "abt": "Personal",
+  "block": "abteilung",
+  "bsp": "Meine Arbeitszeit ist von acht bis 16 Uhr."
+ },
+ {
+  "id": "w-161",
+  "de": "Pause",
+  "art": "die",
+  "pl": "Pausen",
+  "es": "pausa, descanso",
+  "abt": "Allgemein",
+  "block": "abteilung",
+  "bsp": "Um zwölf machen wir Pause."
+ },
+ {
+  "id": "w-162",
+  "de": "Kantine",
+  "art": "die",
+  "pl": "Kantinen",
+  "es": "comedor de empresa",
+  "abt": "Allgemein",
+  "block": "abteilung",
+  "bsp": "Gehen wir zusammen in die Kantine?"
+ },
+ {
+  "id": "w-163",
+  "de": "Schreibtisch",
+  "art": "der",
+  "pl": "Schreibtische",
+  "es": "escritorio",
+  "abt": "Allgemein",
+  "block": "abteilung",
+  "bsp": "Die Unterlagen liegen auf Ihrem Schreibtisch."
+ },
+ {
+  "id": "w-164",
+  "de": "Etage",
+  "art": "die",
+  "pl": "Etagen",
+  "es": "planta, piso",
+  "abt": "Allgemein",
+  "block": "abteilung",
+  "bsp": "Die Buchhaltung ist in der dritten Etage."
+ },
+ {
+  "id": "w-165",
+  "de": "sich kümmern um",
+  "art": "",
+  "pl": "",
+  "es": "ocuparse de",
+  "abt": "Allgemein",
+  "block": "abteilung",
+  "bsp": "Ich kümmere mich sofort darum."
+ },
+ {
+  "id": "w-166",
+  "de": "helfen",
+  "art": "",
+  "pl": "",
+  "es": "ayudar (+ Dat)",
+  "abt": "Allgemein",
+  "block": "abteilung",
+  "bsp": "Kannst du mir kurz helfen?"
+ },
+ {
+  "id": "w-167",
+  "de": "Aufgabe",
+  "art": "die",
+  "pl": "Aufgaben",
+  "es": "tarea",
+  "abt": "Allgemein",
+  "block": "abteilung",
+  "bsp": "Welche Aufgaben hat der neue Kollege?"
+ },
+ {
+  "id": "w-168",
+  "de": "Dienstleister",
+  "art": "der",
+  "pl": "Dienstleister",
+  "es": "proveedor de servicios",
+  "abt": "Dienstleister",
+  "block": "dienstleister",
+  "bsp": "Wir suchen einen neuen Dienstleister für die Reinigung."
+ },
+ {
+  "id": "w-169",
+  "de": "Techniker",
+  "art": "der",
+  "pl": "Techniker",
+  "es": "técnico",
+  "abt": "Technik",
+  "block": "dienstleister",
+  "bsp": "Der Techniker kommt morgen um acht."
+ },
+ {
+  "id": "w-170",
+  "de": "Reparatur",
+  "art": "die",
+  "pl": "Reparaturen",
+  "es": "reparación",
+  "abt": "Technik",
+  "block": "dienstleister",
+  "bsp": "Die Reparatur dauert zwei Tage."
+ },
+ {
+  "id": "w-171",
+  "de": "reparieren",
+  "art": "",
+  "pl": "",
+  "es": "reparar",
+  "abt": "Technik",
+  "block": "dienstleister",
+  "bsp": "Können Sie den Drucker heute noch reparieren?"
+ },
+ {
+  "id": "w-172",
+  "de": "Wartung",
+  "art": "die",
+  "pl": "Wartungen",
+  "es": "mantenimiento",
+  "abt": "Technik",
+  "block": "dienstleister",
+  "bsp": "Die Wartung machen wir einmal im Jahr."
+ },
+ {
+  "id": "w-173",
+  "de": "Wartungsvertrag",
+  "art": "der",
+  "pl": "Wartungsverträge",
+  "es": "contrato de mantenimiento",
+  "abt": "Technik",
+  "block": "dienstleister",
+  "bsp": "Der Wartungsvertrag läuft Ende des Jahres aus."
+ },
+ {
+  "id": "w-174",
+  "de": "kaputt",
+  "art": "",
+  "pl": "",
+  "es": "roto, estropeado",
+  "abt": "Technik",
+  "block": "dienstleister",
+  "bsp": "Die Kaffeemaschine ist schon wieder kaputt."
+ },
+ {
+  "id": "w-175",
+  "de": "funktionieren",
+  "art": "",
+  "pl": "",
+  "es": "funcionar",
+  "abt": "Technik",
+  "block": "dienstleister",
+  "bsp": "Das Internet funktioniert seit heute Morgen nicht."
+ },
+ {
+  "id": "w-176",
+  "de": "Störung",
+  "art": "die",
+  "pl": "Störungen",
+  "es": "avería, fallo",
+  "abt": "Technik",
+  "block": "dienstleister",
+  "bsp": "Im Moment gibt es eine Störung beim Internet."
+ },
+ {
+  "id": "w-177",
+  "de": "Ersatzteil",
+  "art": "das",
+  "pl": "Ersatzteile",
+  "es": "pieza de repuesto",
+  "abt": "Technik",
+  "block": "dienstleister",
+  "bsp": "Das Ersatzteil kommt morgen."
+ },
+ {
+  "id": "w-178",
+  "de": "Gerät",
+  "art": "das",
+  "pl": "Geräte",
+  "es": "aparato",
+  "abt": "Technik",
+  "block": "dienstleister",
+  "bsp": "Das Gerät ist noch ganz neu."
+ },
+ {
+  "id": "w-179",
+  "de": "Garantie",
+  "art": "die",
+  "pl": "Garantien",
+  "es": "garantía",
+  "abt": "Technik",
+  "block": "dienstleister",
+  "bsp": "Das Gerät hat noch zwei Jahre Garantie."
+ },
+ {
+  "id": "w-180",
+  "de": "Heizung",
+  "art": "die",
+  "pl": "Heizungen",
+  "es": "calefacción",
+  "abt": "Technik",
+  "block": "dienstleister",
+  "bsp": "Die Heizung in meinem Büro funktioniert nicht."
+ },
+ {
+  "id": "w-181",
+  "de": "Reinigung",
+  "art": "die",
+  "pl": "",
+  "es": "limpieza",
+  "abt": "Dienstleister",
+  "block": "dienstleister",
+  "bsp": "Die Reinigung kommt jeden Abend um 18 Uhr."
+ },
+ {
+  "id": "w-182",
+  "de": "Reinigungsfirma",
+  "art": "die",
+  "pl": "Reinigungsfirmen",
+  "es": "empresa de limpieza",
+  "abt": "Dienstleister",
+  "block": "dienstleister",
+  "bsp": "Die Reinigungsfirma hat unser Büro vergessen."
+ },
+ {
+  "id": "w-183",
+  "de": "Hausmeister",
+  "art": "der",
+  "pl": "Hausmeister",
+  "es": "conserje",
+  "abt": "Technik",
+  "block": "dienstleister",
+  "bsp": "Der Hausmeister repariert die Tür."
+ },
+ {
+  "id": "w-184",
+  "de": "Vertrag",
+  "art": "der",
+  "pl": "Verträge",
+  "es": "contrato",
+  "abt": "Einkauf",
+  "block": "dienstleister",
+  "bsp": "Der Vertrag läuft zwei Jahre."
+ },
+ {
+  "id": "w-185",
+  "de": "kündigen",
+  "art": "",
+  "pl": "",
+  "es": "rescindir, dar de baja",
+  "abt": "Einkauf",
+  "block": "dienstleister",
+  "bsp": "Wir möchten den Vertrag zum Jahresende kündigen."
+ },
+ {
+  "id": "w-186",
+  "de": "Reklamation",
+  "art": "die",
+  "pl": "Reklamationen",
+  "es": "reclamación",
+  "abt": "Einkauf",
+  "block": "dienstleister",
+  "bsp": "Wir haben eine Reklamation wegen der Lieferung."
+ },
+ {
+  "id": "w-187",
+  "de": "sich beschweren über",
+  "art": "",
+  "pl": "",
+  "es": "quejarse de",
+  "abt": "Allgemein",
+  "block": "dienstleister",
+  "bsp": "Wir möchten uns über die Lieferung beschweren."
+ },
+ {
+  "id": "w-188",
+  "de": "beschädigt",
+  "art": "",
+  "pl": "",
+  "es": "dañado",
+  "abt": "Einkauf",
+  "block": "dienstleister",
+  "bsp": "Zwei Kartons sind beschädigt angekommen."
+ },
+ {
+  "id": "w-189",
+  "de": "unvollständig",
+  "art": "",
+  "pl": "",
+  "es": "incompleto",
+  "abt": "Einkauf",
+  "block": "dienstleister",
+  "bsp": "Die Lieferung ist leider unvollständig."
+ },
+ {
+  "id": "w-190",
+  "de": "Ersatz",
+  "art": "der",
+  "pl": "",
+  "es": "sustitución, recambio",
+  "abt": "Einkauf",
+  "block": "dienstleister",
+  "bsp": "Bitte schicken Sie uns schnell Ersatz."
+ },
+ {
+  "id": "w-191",
+  "de": "Kostenvoranschlag",
+  "art": "der",
+  "pl": "Kostenvoranschläge",
+  "es": "presupuesto (de una reparación)",
+  "abt": "Technik",
+  "block": "dienstleister",
+  "bsp": "Können Sie uns vorher einen Kostenvoranschlag schicken?"
+ },
+ {
+  "id": "w-192",
+  "de": "Stundenpreis",
+  "art": "der",
+  "pl": "Stundenpreise",
+  "es": "precio por hora",
+  "abt": "Dienstleister",
+  "block": "dienstleister",
+  "bsp": "Der Stundenpreis ist am Wochenende höher."
+ },
+ {
+  "id": "w-193",
+  "de": "Anfahrt",
+  "art": "die",
+  "pl": "Anfahrten",
+  "es": "desplazamiento",
+  "abt": "Dienstleister",
+  "block": "dienstleister",
+  "bsp": "Die Anfahrt kostet 40 Euro extra."
+ },
+ {
+  "id": "w-194",
+  "de": "vorbeikommen",
+  "art": "",
+  "pl": "",
+  "es": "pasarse (por un sitio)",
+  "abt": "Dienstleister",
+  "block": "dienstleister",
+  "bsp": "Der Techniker kommt morgen früh vorbei."
+ },
+ {
+  "id": "w-195",
+  "de": "prüfen",
+  "art": "",
+  "pl": "",
+  "es": "revisar, comprobar",
+  "abt": "Allgemein",
+  "block": "dienstleister",
+  "bsp": "Wir prüfen das und melden uns."
+ },
+ {
+  "id": "w-196",
+  "de": "Prüfung",
+  "art": "die",
+  "pl": "Prüfungen",
+  "es": "revisión, inspección",
+  "abt": "Technik",
+  "block": "dienstleister",
+  "bsp": "Die Prüfung wird einmal im Jahr durchgeführt."
+ },
+ {
+  "id": "w-197",
+  "de": "zufrieden",
+  "art": "",
+  "pl": "",
+  "es": "satisfecho (mit + Dat)",
+  "abt": "Allgemein",
+  "block": "dienstleister",
+  "bsp": "Wir sind mit Ihrem Service sehr zufrieden."
+ },
+ {
+  "id": "w-198",
+  "de": "Service",
+  "art": "der",
+  "pl": "",
+  "es": "servicio (técnico)",
+  "abt": "Dienstleister",
+  "block": "dienstleister",
+  "bsp": "Der Service ist von Montag bis Freitag erreichbar."
+ },
+ {
+  "id": "w-199",
+  "de": "Notfall",
+  "art": "der",
+  "pl": "Notfälle",
+  "es": "emergencia",
+  "abt": "Allgemein",
+  "block": "dienstleister",
+  "bsp": "Im Notfall rufen Sie bitte diese Nummer an."
+ },
+ {
+  "id": "w-200",
+  "de": "stornieren",
+  "art": "",
+  "pl": "",
+  "es": "anular (un pedido)",
+  "abt": "Einkauf",
+  "block": "dienstleister",
+  "bsp": "Wir müssen die Bestellung leider stornieren."
+ }
+]

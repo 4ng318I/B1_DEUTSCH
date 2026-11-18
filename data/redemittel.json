@@ -1,1 +1,802 @@
-[]
+[
+ {
+  "id": "r-001",
+  "f": "melden",
+  "kanal": "telefon",
+  "reg": "neutral",
+  "de": "Firma Weber, Sie sprechen mit Anna Müller. Was kann ich für Sie tun?",
+  "es": "Empresa Weber, le atiende Anna Müller. ¿En qué puedo ayudarle?"
+ },
+ {
+  "id": "r-002",
+  "f": "melden",
+  "kanal": "telefon",
+  "reg": "neutral",
+  "de": "Guten Tag, hier ist … von der Firma …",
+  "es": "Buenos días, soy … de la empresa …"
+ },
+ {
+  "id": "r-003",
+  "f": "melden",
+  "kanal": "telefon",
+  "reg": "neutral",
+  "de": "Guten Tag, mein Name ist … Ich rufe wegen … an.",
+  "es": "Buenos días, me llamo … Le llamo por …"
+ },
+ {
+  "id": "r-004",
+  "f": "melden",
+  "kanal": "telefon",
+  "reg": "formell",
+  "de": "Könnte ich bitte mit Frau … sprechen?",
+  "es": "¿Podría hablar con la señora …, por favor?"
+ },
+ {
+  "id": "r-005",
+  "f": "melden",
+  "kanal": "telefon",
+  "reg": "neutral",
+  "de": "Ich würde gern mit Herrn … sprechen.",
+  "es": "Quería hablar con el señor …"
+ },
+ {
+  "id": "r-006",
+  "f": "melden",
+  "kanal": "telefon",
+  "reg": "neutral",
+  "de": "Einen Moment bitte, ich verbinde Sie.",
+  "es": "Un momento, por favor, le paso."
+ },
+ {
+  "id": "r-007",
+  "f": "melden",
+  "kanal": "telefon",
+  "reg": "neutral",
+  "de": "Herr … ist gerade nicht am Platz.",
+  "es": "El señor … no está en su puesto ahora mismo."
+ },
+ {
+  "id": "r-008",
+  "f": "melden",
+  "kanal": "telefon",
+  "reg": "neutral",
+  "de": "Kann ich ihm etwas ausrichten?",
+  "es": "¿Quiere que le deje algún recado?"
+ },
+ {
+  "id": "r-009",
+  "f": "melden",
+  "kanal": "telefon",
+  "reg": "neutral",
+  "de": "Soll er Sie zurückrufen?",
+  "es": "¿Quiere que le devuelva la llamada?"
+ },
+ {
+  "id": "r-010",
+  "f": "melden",
+  "kanal": "telefon",
+  "reg": "neutral",
+  "de": "Unter welcher Nummer kann er Sie erreichen?",
+  "es": "¿En qué número puede localizarle?"
+ },
+ {
+  "id": "r-011",
+  "f": "bitten",
+  "kanal": "beide",
+  "reg": "formell",
+  "de": "Könnten Sie mir bitte … schicken?",
+  "es": "¿Podría enviarme …, por favor?"
+ },
+ {
+  "id": "r-012",
+  "f": "bitten",
+  "kanal": "beide",
+  "reg": "formell",
+  "de": "Wäre es möglich, … zu …?",
+  "es": "¿Sería posible …?"
+ },
+ {
+  "id": "r-013",
+  "f": "bitten",
+  "kanal": "beide",
+  "reg": "neutral",
+  "de": "Ich hätte gern …",
+  "es": "Querría …, me gustaría tener …"
+ },
+ {
+  "id": "r-014",
+  "f": "bitten",
+  "kanal": "beide",
+  "reg": "neutral",
+  "de": "Ich hätte eine Bitte: …",
+  "es": "Tengo un favor que pedirle: …"
+ },
+ {
+  "id": "r-015",
+  "f": "bitten",
+  "kanal": "beide",
+  "reg": "neutral",
+  "de": "Könnten Sie mir sagen, …?",
+  "es": "¿Podría decirme …?"
+ },
+ {
+  "id": "r-016",
+  "f": "bitten",
+  "kanal": "beide",
+  "reg": "neutral",
+  "de": "Ich brauche … bis spätestens …",
+  "es": "Necesito … como muy tarde para el …"
+ },
+ {
+  "id": "r-017",
+  "f": "bitten",
+  "kanal": "beide",
+  "reg": "neutral",
+  "de": "Es wäre gut, wenn Sie … könnten.",
+  "es": "Estaría bien que pudiera …"
+ },
+ {
+  "id": "r-018",
+  "f": "bitten",
+  "kanal": "beide",
+  "reg": "formell",
+  "de": "Darf ich Sie um … bitten?",
+  "es": "¿Puedo pedirle …?"
+ },
+ {
+  "id": "r-019",
+  "f": "bitten",
+  "kanal": "email",
+  "reg": "formell",
+  "de": "Wir wären Ihnen dankbar, wenn …",
+  "es": "Le agradeceríamos que …"
+ },
+ {
+  "id": "r-020",
+  "f": "bitten",
+  "kanal": "beide",
+  "reg": "neutral",
+  "de": "Würden Sie mir bitte helfen?",
+  "es": "¿Me ayudaría, por favor?"
+ },
+ {
+  "id": "r-021",
+  "f": "nachfragen",
+  "kanal": "telefon",
+  "reg": "neutral",
+  "de": "Wie bitte?",
+  "es": "¿Cómo dice?"
+ },
+ {
+  "id": "r-022",
+  "f": "nachfragen",
+  "kanal": "telefon",
+  "reg": "neutral",
+  "de": "Können Sie das bitte wiederholen?",
+  "es": "¿Puede repetirlo, por favor?"
+ },
+ {
+  "id": "r-023",
+  "f": "nachfragen",
+  "kanal": "telefon",
+  "reg": "neutral",
+  "de": "Können Sie bitte etwas langsamer sprechen?",
+  "es": "¿Puede hablar un poco más despacio, por favor?"
+ },
+ {
+  "id": "r-024",
+  "f": "nachfragen",
+  "kanal": "telefon",
+  "reg": "neutral",
+  "de": "Wie schreibt man das?",
+  "es": "¿Cómo se escribe?"
+ },
+ {
+  "id": "r-025",
+  "f": "nachfragen",
+  "kanal": "telefon",
+  "reg": "neutral",
+  "de": "Können Sie das bitte buchstabieren?",
+  "es": "¿Puede deletrearlo, por favor?"
+ },
+ {
+  "id": "r-026",
+  "f": "nachfragen",
+  "kanal": "beide",
+  "reg": "neutral",
+  "de": "Habe ich Sie richtig verstanden: …?",
+  "es": "¿Le he entendido bien: …?"
+ },
+ {
+  "id": "r-027",
+  "f": "nachfragen",
+  "kanal": "beide",
+  "reg": "neutral",
+  "de": "Was meinen Sie mit …?",
+  "es": "¿Qué quiere decir con …?"
+ },
+ {
+  "id": "r-028",
+  "f": "nachfragen",
+  "kanal": "telefon",
+  "reg": "neutral",
+  "de": "Entschuldigung, das habe ich nicht verstanden.",
+  "es": "Perdone, no lo he entendido."
+ },
+ {
+  "id": "r-029",
+  "f": "nachfragen",
+  "kanal": "beide",
+  "reg": "neutral",
+  "de": "Nur zur Sicherheit: …",
+  "es": "Solo para asegurarme: …"
+ },
+ {
+  "id": "r-030",
+  "f": "nachfragen",
+  "kanal": "telefon",
+  "reg": "neutral",
+  "de": "Wie war noch mal Ihr Name?",
+  "es": "Perdone, ¿cómo era su nombre?"
+ },
+ {
+  "id": "r-031",
+  "f": "termin",
+  "kanal": "beide",
+  "reg": "neutral",
+  "de": "Können wir einen Termin vereinbaren?",
+  "es": "¿Podemos concertar una cita?"
+ },
+ {
+  "id": "r-032",
+  "f": "termin",
+  "kanal": "beide",
+  "reg": "neutral",
+  "de": "Wann hätten Sie Zeit?",
+  "es": "¿Cuándo tendría tiempo?"
+ },
+ {
+  "id": "r-033",
+  "f": "termin",
+  "kanal": "beide",
+  "reg": "neutral",
+  "de": "Passt es Ihnen am … um …?",
+  "es": "¿Le va bien el … a las …?"
+ },
+ {
+  "id": "r-034",
+  "f": "termin",
+  "kanal": "beide",
+  "reg": "neutral",
+  "de": "Wie wäre es mit …?",
+  "es": "¿Qué tal el …?"
+ },
+ {
+  "id": "r-035",
+  "f": "termin",
+  "kanal": "beide",
+  "reg": "neutral",
+  "de": "Am … hätte ich Zeit.",
+  "es": "El … tendría tiempo."
+ },
+ {
+  "id": "r-036",
+  "f": "termin",
+  "kanal": "beide",
+  "reg": "neutral",
+  "de": "Der … passt mir gut.",
+  "es": "El … me viene bien."
+ },
+ {
+  "id": "r-037",
+  "f": "termin",
+  "kanal": "beide",
+  "reg": "neutral",
+  "de": "Wie lange wird das ungefähr dauern?",
+  "es": "¿Cuánto durará más o menos?"
+ },
+ {
+  "id": "r-038",
+  "f": "termin",
+  "kanal": "telefon",
+  "reg": "neutral",
+  "de": "Wo treffen wir uns?",
+  "es": "¿Dónde quedamos?"
+ },
+ {
+  "id": "r-039",
+  "f": "termin",
+  "kanal": "beide",
+  "reg": "neutral",
+  "de": "Dann sehen wir uns am … um …",
+  "es": "Entonces nos vemos el … a las …"
+ },
+ {
+  "id": "r-040",
+  "f": "termin",
+  "kanal": "telefon",
+  "reg": "neutral",
+  "de": "Ich trage mir den Termin ein.",
+  "es": "Me apunto la cita."
+ },
+ {
+  "id": "r-041",
+  "f": "absagen",
+  "kanal": "beide",
+  "reg": "neutral",
+  "de": "Leider muss ich den Termin absagen.",
+  "es": "Por desgracia, tengo que cancelar la cita."
+ },
+ {
+  "id": "r-042",
+  "f": "absagen",
+  "kanal": "beide",
+  "reg": "neutral",
+  "de": "Am … kann ich leider nicht.",
+  "es": "El … no puedo, lo siento."
+ },
+ {
+  "id": "r-043",
+  "f": "absagen",
+  "kanal": "beide",
+  "reg": "neutral",
+  "de": "Können wir den Termin verschieben?",
+  "es": "¿Podemos aplazar la cita?"
+ },
+ {
+  "id": "r-044",
+  "f": "absagen",
+  "kanal": "beide",
+  "reg": "neutral",
+  "de": "Mir ist leider etwas dazwischengekommen.",
+  "es": "Por desgracia, me ha surgido un imprevisto."
+ },
+ {
+  "id": "r-045",
+  "f": "absagen",
+  "kanal": "beide",
+  "reg": "neutral",
+  "de": "Hätten Sie stattdessen am … Zeit?",
+  "es": "¿Tendría tiempo el … en su lugar?"
+ },
+ {
+  "id": "r-046",
+  "f": "absagen",
+  "kanal": "beide",
+  "reg": "neutral",
+  "de": "Da habe ich leider schon einen Termin.",
+  "es": "Ese día ya tengo otra cita, lo siento."
+ },
+ {
+  "id": "r-047",
+  "f": "absagen",
+  "kanal": "beide",
+  "reg": "neutral",
+  "de": "Bis … schaffe ich das leider nicht.",
+  "es": "Para el … no me da tiempo, lo siento."
+ },
+ {
+  "id": "r-048",
+  "f": "absagen",
+  "kanal": "email",
+  "reg": "formell",
+  "de": "Leider müssen wir die Besprechung absagen.",
+  "es": "Por desgracia, tenemos que cancelar la reunión."
+ },
+ {
+  "id": "r-049",
+  "f": "absagen",
+  "kanal": "beide",
+  "reg": "neutral",
+  "de": "Ich melde mich wegen eines neuen Termins bei Ihnen.",
+  "es": "Me pondré en contacto con usted para buscar una nueva fecha."
+ },
+ {
+  "id": "r-050",
+  "f": "absagen",
+  "kanal": "beide",
+  "reg": "neutral",
+  "de": "Könnten wir das auf nächste Woche verschieben?",
+  "es": "¿Podríamos dejarlo para la semana que viene?"
+ },
+ {
+  "id": "r-051",
+  "f": "entschuldigen",
+  "kanal": "beide",
+  "reg": "formell",
+  "de": "Entschuldigen Sie bitte die Verspätung.",
+  "es": "Disculpe el retraso."
+ },
+ {
+  "id": "r-052",
+  "f": "entschuldigen",
+  "kanal": "beide",
+  "reg": "neutral",
+  "de": "Tut mir leid, das war mein Fehler.",
+  "es": "Lo siento, ha sido culpa mía."
+ },
+ {
+  "id": "r-053",
+  "f": "entschuldigen",
+  "kanal": "beide",
+  "reg": "neutral",
+  "de": "Entschuldigung, dass ich mich erst jetzt melde.",
+  "es": "Perdone que no le haya contestado antes."
+ },
+ {
+  "id": "r-054",
+  "f": "entschuldigen",
+  "kanal": "beide",
+  "reg": "neutral",
+  "de": "Es tut mir leid, dass Sie warten mussten.",
+  "es": "Siento que haya tenido que esperar."
+ },
+ {
+  "id": "r-055",
+  "f": "entschuldigen",
+  "kanal": "beide",
+  "reg": "formell",
+  "de": "Bitte entschuldigen Sie das Missverständnis.",
+  "es": "Disculpe el malentendido."
+ },
+ {
+  "id": "r-056",
+  "f": "entschuldigen",
+  "kanal": "beide",
+  "reg": "neutral",
+  "de": "Das tut mir wirklich leid.",
+  "es": "Lo siento de verdad."
+ },
+ {
+  "id": "r-057",
+  "f": "entschuldigen",
+  "kanal": "beide",
+  "reg": "neutral",
+  "de": "Wir kümmern uns sofort darum.",
+  "es": "Nos ocupamos de ello enseguida."
+ },
+ {
+  "id": "r-058",
+  "f": "entschuldigen",
+  "kanal": "beide",
+  "reg": "neutral",
+  "de": "Das kommt nicht wieder vor.",
+  "es": "No volverá a pasar."
+ },
+ {
+  "id": "r-059",
+  "f": "entschuldigen",
+  "kanal": "telefon",
+  "reg": "formell",
+  "de": "Entschuldigen Sie die Störung.",
+  "es": "Perdone que le moleste."
+ },
+ {
+  "id": "r-060",
+  "f": "entschuldigen",
+  "kanal": "beide",
+  "reg": "formell",
+  "de": "Leider ist uns ein Fehler passiert.",
+  "es": "Por desgracia, hemos cometido un error."
+ },
+ {
+  "id": "r-061",
+  "f": "vorschlagen",
+  "kanal": "beide",
+  "reg": "neutral",
+  "de": "Ich schlage vor, dass wir …",
+  "es": "Propongo que …"
+ },
+ {
+  "id": "r-062",
+  "f": "vorschlagen",
+  "kanal": "beide",
+  "reg": "neutral",
+  "de": "Wie wäre es, wenn wir …?",
+  "es": "¿Qué tal si …?"
+ },
+ {
+  "id": "r-063",
+  "f": "vorschlagen",
+  "kanal": "beide",
+  "reg": "neutral",
+  "de": "Wir könnten auch …",
+  "es": "También podríamos …"
+ },
+ {
+  "id": "r-064",
+  "f": "vorschlagen",
+  "kanal": "beide",
+  "reg": "neutral",
+  "de": "Was halten Sie davon, wenn …?",
+  "es": "¿Qué le parece si …?"
+ },
+ {
+  "id": "r-065",
+  "f": "vorschlagen",
+  "kanal": "beide",
+  "reg": "formell",
+  "de": "Mein Vorschlag wäre: …",
+  "es": "Mi propuesta sería: …"
+ },
+ {
+  "id": "r-066",
+  "f": "vorschlagen",
+  "kanal": "telefon",
+  "reg": "neutral",
+  "de": "Sollen wir das am Telefon besprechen?",
+  "es": "¿Lo hablamos por teléfono?"
+ },
+ {
+  "id": "r-067",
+  "f": "vorschlagen",
+  "kanal": "beide",
+  "reg": "neutral",
+  "de": "Es wäre vielleicht besser, wenn …",
+  "es": "Quizá sería mejor que …"
+ },
+ {
+  "id": "r-068",
+  "f": "vorschlagen",
+  "kanal": "beide",
+  "reg": "neutral",
+  "de": "Ich hätte eine Idee: …",
+  "es": "Tengo una idea: …"
+ },
+ {
+  "id": "r-069",
+  "f": "vorschlagen",
+  "kanal": "beide",
+  "reg": "neutral",
+  "de": "Wir könnten uns doch nächste Woche treffen.",
+  "es": "Podríamos vernos la semana que viene, ¿no?"
+ },
+ {
+  "id": "r-070",
+  "f": "vorschlagen",
+  "kanal": "beide",
+  "reg": "neutral",
+  "de": "Was meinen Sie?",
+  "es": "¿Qué opina?"
+ },
+ {
+  "id": "r-071",
+  "f": "bestaetigen",
+  "kanal": "telefon",
+  "reg": "neutral",
+  "de": "Ja, das passt mir gut.",
+  "es": "Sí, me viene bien."
+ },
+ {
+  "id": "r-072",
+  "f": "bestaetigen",
+  "kanal": "beide",
+  "reg": "neutral",
+  "de": "Einverstanden.",
+  "es": "De acuerdo."
+ },
+ {
+  "id": "r-073",
+  "f": "bestaetigen",
+  "kanal": "beide",
+  "reg": "neutral",
+  "de": "Das ist in Ordnung.",
+  "es": "Está bien."
+ },
+ {
+  "id": "r-074",
+  "f": "bestaetigen",
+  "kanal": "email",
+  "reg": "formell",
+  "de": "Hiermit bestätige ich den Termin am …",
+  "es": "Por la presente confirmo la cita del …"
+ },
+ {
+  "id": "r-075",
+  "f": "bestaetigen",
+  "kanal": "beide",
+  "reg": "neutral",
+  "de": "Ich bestätige Ihnen gern den Termin am …",
+  "es": "Le confirmo con gusto la cita del …"
+ },
+ {
+  "id": "r-076",
+  "f": "bestaetigen",
+  "kanal": "telefon",
+  "reg": "neutral",
+  "de": "Das klingt gut.",
+  "es": "Suena bien."
+ },
+ {
+  "id": "r-077",
+  "f": "bestaetigen",
+  "kanal": "beide",
+  "reg": "neutral",
+  "de": "Gern, das mache ich.",
+  "es": "Con gusto, me encargo yo."
+ },
+ {
+  "id": "r-078",
+  "f": "bestaetigen",
+  "kanal": "email",
+  "reg": "neutral",
+  "de": "Ich habe Ihre E-Mail erhalten, vielen Dank.",
+  "es": "He recibido su correo, muchas gracias."
+ },
+ {
+  "id": "r-079",
+  "f": "bestaetigen",
+  "kanal": "telefon",
+  "reg": "neutral",
+  "de": "Genau, so machen wir es.",
+  "es": "Exacto, lo hacemos así."
+ },
+ {
+  "id": "r-080",
+  "f": "bestaetigen",
+  "kanal": "beide",
+  "reg": "neutral",
+  "de": "Da haben Sie recht.",
+  "es": "Tiene razón."
+ },
+ {
+  "id": "r-081",
+  "f": "email",
+  "kanal": "email",
+  "reg": "formell",
+  "de": "Sehr geehrte Damen und Herren,",
+  "es": "Estimados señores:"
+ },
+ {
+  "id": "r-082",
+  "f": "email",
+  "kanal": "email",
+  "reg": "formell",
+  "de": "Sehr geehrte Frau …, / Sehr geehrter Herr …,",
+  "es": "Estimada señora …: / Estimado señor …:"
+ },
+ {
+  "id": "r-083",
+  "f": "email",
+  "kanal": "email",
+  "reg": "neutral",
+  "de": "Hallo Frau …,",
+  "es": "Hola, señora …:"
+ },
+ {
+  "id": "r-084",
+  "f": "email",
+  "kanal": "email",
+  "reg": "neutral",
+  "de": "vielen Dank für Ihre E-Mail.",
+  "es": "Muchas gracias por su correo."
+ },
+ {
+  "id": "r-085",
+  "f": "email",
+  "kanal": "email",
+  "reg": "neutral",
+  "de": "ich schreibe Ihnen, weil …",
+  "es": "Le escribo porque …"
+ },
+ {
+  "id": "r-086",
+  "f": "email",
+  "kanal": "email",
+  "reg": "neutral",
+  "de": "Im Anhang finden Sie …",
+  "es": "En el adjunto encontrará …"
+ },
+ {
+  "id": "r-087",
+  "f": "email",
+  "kanal": "email",
+  "reg": "formell",
+  "de": "Bei Fragen stehe ich Ihnen gern zur Verfügung.",
+  "es": "Si tiene alguna pregunta, quedo a su disposición."
+ },
+ {
+  "id": "r-088",
+  "f": "email",
+  "kanal": "email",
+  "reg": "neutral",
+  "de": "Ich freue mich auf Ihre Antwort.",
+  "es": "Quedo a la espera de su respuesta."
+ },
+ {
+  "id": "r-089",
+  "f": "email",
+  "kanal": "email",
+  "reg": "formell",
+  "de": "Mit freundlichen Grüßen",
+  "es": "Saludos cordiales / Atentamente"
+ },
+ {
+  "id": "r-090",
+  "f": "email",
+  "kanal": "email",
+  "reg": "neutral",
+  "de": "Viele Grüße",
+  "es": "Un saludo"
+ },
+ {
+  "id": "r-091",
+  "f": "abschliessen",
+  "kanal": "telefon",
+  "reg": "neutral",
+  "de": "Vielen Dank für Ihren Anruf.",
+  "es": "Muchas gracias por su llamada."
+ },
+ {
+  "id": "r-092",
+  "f": "abschliessen",
+  "kanal": "telefon",
+  "reg": "neutral",
+  "de": "Dann machen wir das so.",
+  "es": "Pues lo hacemos así."
+ },
+ {
+  "id": "r-093",
+  "f": "abschliessen",
+  "kanal": "beide",
+  "reg": "neutral",
+  "de": "Ich melde mich dann wieder bei Ihnen.",
+  "es": "Ya me pondré en contacto con usted."
+ },
+ {
+  "id": "r-094",
+  "f": "abschliessen",
+  "kanal": "beide",
+  "reg": "neutral",
+  "de": "Vielen Dank für Ihre Hilfe.",
+  "es": "Muchas gracias por su ayuda."
+ },
+ {
+  "id": "r-095",
+  "f": "abschliessen",
+  "kanal": "telefon",
+  "reg": "neutral",
+  "de": "Auf Wiederhören!",
+  "es": "¡Adiós! (al teléfono)"
+ },
+ {
+  "id": "r-096",
+  "f": "abschliessen",
+  "kanal": "telefon",
+  "reg": "neutral",
+  "de": "Schönen Tag noch!",
+  "es": "¡Que tenga un buen día!"
+ },
+ {
+  "id": "r-097",
+  "f": "abschliessen",
+  "kanal": "beide",
+  "reg": "neutral",
+  "de": "Ein schönes Wochenende!",
+  "es": "¡Buen fin de semana!"
+ },
+ {
+  "id": "r-098",
+  "f": "abschliessen",
+  "kanal": "telefon",
+  "reg": "neutral",
+  "de": "Gut, dann bis Montag.",
+  "es": "Bien, pues hasta el lunes."
+ },
+ {
+  "id": "r-099",
+  "f": "abschliessen",
+  "kanal": "telefon",
+  "reg": "neutral",
+  "de": "Danke, das war sehr hilfreich.",
+  "es": "Gracias, me ha ayudado mucho."
+ },
+ {
+  "id": "r-100",
+  "f": "abschliessen",
+  "kanal": "telefon",
+  "reg": "neutral",
+  "de": "Kann ich sonst noch etwas für Sie tun?",
+  "es": "¿Puedo ayudarle en algo más?"
+ }
+]
