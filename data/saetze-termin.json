@@ -1,1 +1,1119 @@
-[]
+[
+ {
+  "id": "ter-01",
+  "es": "¿Le va bien el martes a las diez?",
+  "chunks": [
+   "passt",
+   "es",
+   "Ihnen",
+   "am Dienstag",
+   "um zehn Uhr"
+  ],
+  "ende": "?",
+  "loesungen": [
+   "01234"
+  ],
+  "luecke": {
+   "i": 3,
+   "wort": "am",
+   "falsch": [
+    "im",
+    "um",
+    "an"
+   ],
+   "hinweis": "Días de la semana: am (an dem) Dienstag; horas: um."
+  },
+  "gram": [
+   "g-verb2"
+  ]
+ },
+ {
+  "id": "ter-02",
+  "es": "El lunes, por desgracia, no puedo.",
+  "chunks": [
+   "am Montag",
+   "kann",
+   "ich",
+   "leider nicht"
+  ],
+  "loesungen": [
+   "0123",
+   "2103"
+  ],
+  "gram": [
+   "g-verb2"
+  ]
+ },
+ {
+  "id": "ter-03",
+  "es": "¿Podemos aplazar la cita a la semana que viene?",
+  "chunks": [
+   "können",
+   "wir",
+   "den Termin",
+   "auf nächste Woche",
+   "verschieben"
+  ],
+  "ende": "?",
+  "loesungen": [
+   "01234"
+  ],
+  "luecke": {
+   "i": 3,
+   "wort": "auf",
+   "falsch": [
+    "für",
+    "zu",
+    "an"
+   ],
+   "lemma": "verschieben auf + Akk"
+  },
+  "gram": [
+   "g-rektion",
+   "g-klammer"
+  ]
+ },
+ {
+  "id": "ter-04",
+  "es": "Por desgracia, tengo que cancelar la cita.",
+  "chunks": [
+   "ich",
+   "muss",
+   "den Termin",
+   "leider",
+   "absagen"
+  ],
+  "loesungen": [
+   "01234",
+   "31024",
+   "01324"
+  ],
+  "luecke": {
+   "i": 4,
+   "wort": "absagen",
+   "falsch": [
+    "abzusagen",
+    "abgesagt",
+    "sagen ab"
+   ],
+   "hinweis": "Con modal: infinitivo sin zu al final (absagen)."
+  },
+  "gram": [
+   "g-klammer"
+  ]
+ },
+ {
+  "id": "ter-05",
+  "es": "¿Qué tal el jueves por la tarde?",
+  "chunks": [
+   "wie",
+   "wäre",
+   "es",
+   "mit Donnerstagnachmittag"
+  ],
+  "ende": "?",
+  "loesungen": [
+   "0123"
+  ],
+  "luecke": {
+   "i": 1,
+   "wort": "wäre",
+   "falsch": [
+    "wird",
+    "würde",
+    "hätte"
+   ],
+   "hinweis": "Frase hecha para proponer: Wie wäre es mit …? (Konjunktiv II de sein)."
+  },
+  "gram": [
+   "g-konj2"
+  ]
+ },
+ {
+  "id": "ter-06",
+  "es": "Por la presente confirmo la cita del 12 de mayo.",
+  "chunks": [
+   "hiermit",
+   "bestätige",
+   "ich",
+   "den Termin",
+   "am 12. Mai"
+  ],
+  "loesungen": [
+   "01234",
+   "21034"
+  ],
+  "gram": [
+   "g-verb2"
+  ]
+ },
+ {
+  "id": "ter-07",
+  "es": "Ese día, por desgracia, estoy de viaje de trabajo.",
+  "chunks": [
+   "an dem Tag",
+   "bin",
+   "ich",
+   "leider",
+   "auf Dienstreise"
+  ],
+  "loesungen": [
+   "01234",
+   "21034",
+   "31204"
+  ],
+  "gram": [
+   "g-verb2",
+   "g-tekamolo"
+  ]
+ },
+ {
+  "id": "ter-08",
+  "es": "Nos vemos a las nueve en la sala de reuniones.",
+  "chunks": [
+   "wir",
+   "treffen",
+   "uns",
+   "um neun Uhr",
+   "im Besprechungsraum"
+  ],
+  "loesungen": [
+   "01234",
+   "31024"
+  ],
+  "luecke": {
+   "i": 4,
+   "wort": "im",
+   "falsch": [
+    "in",
+    "ins",
+    "am"
+   ],
+   "hinweis": "Wo? → Dativ: in dem = im Besprechungsraum."
+  },
+  "gram": [
+   "g-tekamolo",
+   "g-verb2",
+   "g-wechsel"
+  ]
+ },
+ {
+  "id": "ter-09",
+  "es": "¿Le iría mejor el miércoles?",
+  "chunks": [
+   "wäre",
+   "Ihnen",
+   "Mittwoch",
+   "lieber"
+  ],
+  "ende": "?",
+  "loesungen": [
+   "0123"
+  ],
+  "luecke": {
+   "i": 3,
+   "wort": "lieber",
+   "falsch": [
+    "gerner",
+    "mehr gern",
+    "liebster"
+   ],
+   "hinweis": "gern → lieber → am liebsten."
+  },
+  "gram": [
+   "g-komparativ",
+   "g-konj2"
+  ]
+ },
+ {
+  "id": "ter-10",
+  "es": "Llego unos diez minutos más tarde porque mi tren va con retraso.",
+  "chunks": [
+   "ich komme",
+   "etwa zehn Minuten später,",
+   "weil",
+   "mein Zug",
+   "Verspätung",
+   "hat"
+  ],
+  "loesungen": [
+   "012345"
+  ],
+  "konnektor": {
+   "i": 2,
+   "falsch": [
+    "denn",
+    "deshalb",
+    "obwohl"
+   ],
+   "warum": "Causa + verbo al final → weil. denn también da la causa, pero deja el verbo en posición 2; deshalb exigiría el verbo justo detrás."
+  },
+  "gram": [
+   "g-nebensatz",
+   "g-komparativ"
+  ]
+ },
+ {
+  "id": "ter-11",
+  "es": "Llego más tarde, porque hay un atasco en la autopista.",
+  "chunks": [
+   "ich komme später,",
+   "denn",
+   "auf der Autobahn",
+   "ist",
+   "Stau"
+  ],
+  "loesungen": [
+   "01234"
+  ],
+  "konnektor": {
+   "i": 1,
+   "falsch": [
+    "weil",
+    "deshalb",
+    "trotzdem"
+   ],
+   "warum": "Causa con orden normal (verbo en posición 2) → denn. weil mandaría el verbo al final y deshalb pondría el verbo justo detrás."
+  },
+  "gram": [
+   "g-konn0"
+  ]
+ },
+ {
+  "id": "ter-12",
+  "es": "Cuando sepa la fecha, le aviso.",
+  "chunks": [
+   "wenn",
+   "ich",
+   "das Datum",
+   "weiß,",
+   "sage",
+   "ich Ihnen Bescheid"
+  ],
+  "loesungen": [
+   "012345"
+  ],
+  "konnektor": {
+   "i": 0,
+   "falsch": [
+    "als",
+    "ob",
+    "denn"
+   ],
+   "warum": "Condición o momento en presente/futuro → wenn. als solo para un hecho único en el pasado; ob es el «si» de las preguntas indirectas."
+  },
+  "gram": [
+   "g-wennals",
+   "g-verb2"
+  ]
+ },
+ {
+  "id": "ter-13",
+  "es": "¿Tiene tiempo la semana que viene?",
+  "chunks": [
+   "haben",
+   "Sie",
+   "nächste Woche",
+   "Zeit"
+  ],
+  "ende": "?",
+  "loesungen": [
+   "0123"
+  ],
+  "gram": [
+   "g-verb2"
+  ]
+ },
+ {
+  "id": "ter-14",
+  "es": "La reunión empieza a las dos y dura una hora.",
+  "chunks": [
+   "die Besprechung",
+   "beginnt",
+   "um zwei Uhr",
+   "und",
+   "dauert",
+   "eine Stunde"
+  ],
+  "loesungen": [
+   "012345"
+  ],
+  "konnektor": {
+   "i": 3,
+   "falsch": [
+    "sondern",
+    "denn",
+    "weil"
+   ],
+   "warum": "und une dos acciones; si el sujeto es el mismo, no se repite. Va en posición 0."
+  },
+  "gram": [
+   "g-konn0"
+  ]
+ },
+ {
+  "id": "ter-15",
+  "es": "Le envío una invitación para la reunión.",
+  "chunks": [
+   "ich",
+   "schicke",
+   "Ihnen",
+   "eine Einladung",
+   "zur Besprechung"
+  ],
+  "loesungen": [
+   "01234"
+  ],
+  "luecke": {
+   "i": 4,
+   "wort": "zur",
+   "falsch": [
+    "zum",
+    "bei",
+    "an"
+   ],
+   "hinweis": "Einladung zu + Dativ. Besprechung es femenino: zu der = zur."
+  },
+  "gram": [
+   "g-verb2"
+  ]
+ },
+ {
+  "id": "ter-16",
+  "es": "Por desgracia, la cita no tiene lugar.",
+  "chunks": [
+   "der Termin",
+   "fällt",
+   "leider",
+   "aus"
+  ],
+  "loesungen": [
+   "0123",
+   "2103"
+  ],
+  "luecke": {
+   "i": 3,
+   "wort": "aus",
+   "falsch": [
+    "ab",
+    "an",
+    "um"
+   ],
+   "hinweis": "ausfallen (separable): cancelarse, no tener lugar."
+  },
+  "gram": [
+   "g-klammer"
+  ]
+ },
+ {
+  "id": "ter-17",
+  "es": "¿Podríamos empezar media hora antes?",
+  "chunks": [
+   "könnten",
+   "wir",
+   "eine halbe Stunde",
+   "früher",
+   "anfangen"
+  ],
+  "ende": "?",
+  "loesungen": [
+   "01234"
+  ],
+  "luecke": {
+   "i": 3,
+   "wort": "früher",
+   "falsch": [
+    "früh",
+    "früherer",
+    "am frühesten"
+   ],
+   "hinweis": "Comparativo como adverbio: früh → früher («antes»)."
+  },
+  "gram": [
+   "g-konj2",
+   "g-komparativ"
+  ]
+ },
+ {
+  "id": "ter-18",
+  "es": "No olvide traer los documentos, por favor.",
+  "chunks": [
+   "vergessen Sie",
+   "bitte nicht,",
+   "die Unterlagen",
+   "mitzubringen"
+  ],
+  "loesungen": [
+   "0123"
+  ],
+  "luecke": {
+   "i": 3,
+   "wort": "mitzubringen",
+   "falsch": [
+    "mit zubringen",
+    "zu mitbringen",
+    "mitbringen"
+   ],
+   "hinweis": "zu + infinitivo con verbo separable: mit-zu-bringen, en una palabra."
+  },
+  "gram": [
+   "g-zuinf"
+  ]
+ },
+ {
+  "id": "ter-19",
+  "es": "Ya he reservado la sala.",
+  "chunks": [
+   "ich",
+   "habe",
+   "den Raum",
+   "schon",
+   "reserviert"
+  ],
+  "loesungen": [
+   "01234",
+   "01324"
+  ],
+  "luecke": {
+   "i": 4,
+   "wort": "reserviert",
+   "falsch": [
+    "gereserviert",
+    "reservieren",
+    "reservierte"
+   ],
+   "hinweis": "Los verbos en -ieren no llevan ge-: reserviert."
+  },
+  "gram": [
+   "g-perfekt"
+  ]
+ },
+ {
+  "id": "ter-20",
+  "es": "Cuando llegué, la reunión ya había terminado.",
+  "chunks": [
+   "als",
+   "ich",
+   "ankam,",
+   "war",
+   "die Besprechung",
+   "schon vorbei"
+  ],
+  "loesungen": [
+   "012345"
+  ],
+  "konnektor": {
+   "i": 0,
+   "falsch": [
+    "wenn",
+    "ob",
+    "dass"
+   ],
+   "warum": "Un hecho único en el pasado → als. wenn es para presente, futuro o cosas que se repiten."
+  },
+  "gram": [
+   "g-wennals",
+   "g-praeteritum"
+  ]
+ },
+ {
+  "id": "ter-21",
+  "es": "La sala en la que nos reunimos está en la segunda planta.",
+  "chunks": [
+   "der Raum,",
+   "in",
+   "dem",
+   "wir uns treffen,",
+   "ist im zweiten Stock"
+  ],
+  "loesungen": [
+   "01234"
+  ],
+  "luecke": {
+   "i": 2,
+   "wort": "dem",
+   "falsch": [
+    "den",
+    "der",
+    "das"
+   ],
+   "hinweis": "Wo? → in + Dativ. Raum es masculino: in dem."
+  },
+  "gram": [
+   "g-relativ",
+   "g-wechsel"
+  ]
+ },
+ {
+  "id": "ter-22",
+  "es": "¿Le confirmo la cita por correo electrónico?",
+  "chunks": [
+   "soll",
+   "ich",
+   "Ihnen",
+   "den Termin",
+   "per E-Mail",
+   "bestätigen"
+  ],
+  "ende": "?",
+  "loesungen": [
+   "012345"
+  ],
+  "gram": [
+   "g-klammer"
+  ]
+ },
+ {
+  "id": "ter-23",
+  "es": "El señor Wagner está enfermo, por eso la reunión no tiene lugar.",
+  "chunks": [
+   "Herr Wagner ist krank,",
+   "deshalb",
+   "findet",
+   "die Besprechung",
+   "nicht statt"
+  ],
+  "loesungen": [
+   "01234"
+  ],
+  "konnektor": {
+   "i": 1,
+   "falsch": [
+    "denn",
+    "obwohl",
+    "trotzdem"
+   ],
+   "warum": "Consecuencia («por eso») → deshalb. Ocupa la posición 1: después viene el verbo y luego el sujeto."
+  },
+  "gram": [
+   "g-konn1",
+   "g-klammer"
+  ]
+ },
+ {
+  "id": "ter-24",
+  "es": "Aunque estoy de vacaciones, puedo participar en la videoconferencia.",
+  "chunks": [
+   "obwohl",
+   "ich",
+   "im Urlaub bin,",
+   "kann ich",
+   "an der Videokonferenz",
+   "teilnehmen"
+  ],
+  "loesungen": [
+   "012345"
+  ],
+  "konnektor": {
+   "i": 0,
+   "falsch": [
+    "trotzdem",
+    "weil",
+    "denn"
+   ],
+   "warum": "«aunque» + verbo al final → obwohl. trotzdem y deshalb irían seguidos directamente del verbo."
+  },
+  "luecke": {
+   "i": 4,
+   "wort": "an",
+   "falsch": [
+    "bei",
+    "in",
+    "auf"
+   ],
+   "lemma": "teilnehmen an + Dat"
+  },
+  "gram": [
+   "g-obwohl",
+   "g-rektion"
+  ]
+ },
+ {
+  "id": "ter-25",
+  "es": "Si no puede venir, avíseme, por favor.",
+  "chunks": [
+   "falls",
+   "Sie",
+   "nicht kommen können,",
+   "geben Sie",
+   "mir",
+   "bitte Bescheid"
+  ],
+  "loesungen": [
+   "012345"
+  ],
+  "konnektor": {
+   "i": 0,
+   "falsch": [
+    "ob",
+    "als",
+    "dass"
+   ],
+   "warum": "Condición → falls (= wenn condicional). ob es el «si» de las preguntas indirectas; als, solo para el pasado."
+  },
+  "gram": [
+   "g-wennals",
+   "g-verb2"
+  ]
+ },
+ {
+  "id": "ter-26",
+  "es": "La cita no es el martes, sino el lunes.",
+  "chunks": [
+   "der Termin",
+   "ist",
+   "nicht am Dienstag,",
+   "sondern",
+   "am Montag"
+  ],
+  "loesungen": [
+   "01234"
+  ],
+  "konnektor": {
+   "i": 3,
+   "falsch": [
+    "aber",
+    "oder",
+    "denn"
+   ],
+   "warum": "Tras una negación (nicht / kein) se corrige con sondern («sino»). aber solo contrasta, no corrige."
+  },
+  "gram": [
+   "g-konn0"
+  ]
+ },
+ {
+  "id": "ter-27",
+  "es": "Propongo que hablemos por teléfono el viernes.",
+  "chunks": [
+   "ich schlage vor,",
+   "dass",
+   "wir",
+   "am Freitag",
+   "telefonieren"
+  ],
+  "loesungen": [
+   "01234"
+  ],
+  "konnektor": {
+   "i": 1,
+   "falsch": [
+    "ob",
+    "wenn",
+    "weil"
+   ],
+   "warum": "Contenido de lo que se dice, se piensa o se propone → dass, con el verbo al final."
+  },
+  "gram": [
+   "g-nebensatz"
+  ]
+ },
+ {
+  "id": "ter-28",
+  "es": "¿A qué hora empieza la formación?",
+  "chunks": [
+   "um wie viel Uhr",
+   "fängt",
+   "die Schulung",
+   "an"
+  ],
+  "ende": "?",
+  "loesungen": [
+   "0123"
+  ],
+  "luecke": {
+   "i": 3,
+   "wort": "an",
+   "falsch": [
+    "auf",
+    "ab",
+    "um"
+   ],
+   "hinweis": "anfangen (separable): el prefijo an va al final."
+  },
+  "gram": [
+   "g-klammer"
+  ]
+ },
+ {
+  "id": "ter-29",
+  "es": "¿Puede venir también un compañero de producción?",
+  "chunks": [
+   "kann",
+   "auch",
+   "ein Kollege aus der Produktion",
+   "kommen"
+  ],
+  "ende": "?",
+  "loesungen": [
+   "0123",
+   "0213"
+  ],
+  "gram": [
+   "g-klammer"
+  ]
+ },
+ {
+  "id": "ter-30",
+  "es": "Le envié la invitación hace una hora.",
+  "chunks": [
+   "ich",
+   "habe",
+   "Ihnen",
+   "die Einladung",
+   "vor einer Stunde",
+   "geschickt"
+  ],
+  "loesungen": [
+   "012345",
+   "410235",
+   "012435"
+  ],
+  "luecke": {
+   "i": 4,
+   "wort": "einer",
+   "falsch": [
+    "eine",
+    "einem",
+    "einen"
+   ],
+   "hinweis": "vor (temporal) + Dativ. Stunde es femenino: vor einer Stunde."
+  },
+  "gram": [
+   "g-perfekt"
+  ]
+ },
+ {
+  "id": "ter-31",
+  "es": "Para la reunión necesitamos una sala más grande.",
+  "chunks": [
+   "wir",
+   "brauchen",
+   "für die Besprechung",
+   "einen größeren Raum"
+  ],
+  "loesungen": [
+   "0123",
+   "0132",
+   "2103"
+  ],
+  "luecke": {
+   "i": 3,
+   "wort": "größeren",
+   "falsch": [
+    "größer",
+    "größere",
+    "größerer"
+   ],
+   "hinweis": "Acusativo masculino con einen: einen größeren Raum."
+  },
+  "gram": [
+   "g-komparativ",
+   "g-adjektiv"
+  ]
+ },
+ {
+  "id": "ter-32",
+  "es": "Quería recordarle nuestra cita de mañana.",
+  "chunks": [
+   "ich",
+   "möchte",
+   "Sie",
+   "an unseren Termin morgen",
+   "erinnern"
+  ],
+  "loesungen": [
+   "01234"
+  ],
+  "luecke": {
+   "i": 3,
+   "wort": "an",
+   "falsch": [
+    "auf",
+    "über",
+    "von"
+   ],
+   "lemma": "jdn. erinnern an + Akk"
+  },
+  "gram": [
+   "g-rektion",
+   "g-klammer"
+  ]
+ },
+ {
+  "id": "ter-33",
+  "es": "El orden del día se envía mañana a todos.",
+  "chunks": [
+   "die Tagesordnung",
+   "wird",
+   "morgen",
+   "an alle",
+   "verschickt"
+  ],
+  "loesungen": [
+   "01234",
+   "21034"
+  ],
+  "luecke": {
+   "i": 1,
+   "wort": "wird",
+   "falsch": [
+    "werden",
+    "hat",
+    "wurden"
+   ],
+   "hinweis": "Pasiva presente: sujeto singular → wird + participio."
+  },
+  "gram": [
+   "g-passiv"
+  ]
+ },
+ {
+  "id": "ter-34",
+  "es": "Quería preguntar si la cita sigue en pie.",
+  "chunks": [
+   "ich wollte fragen,",
+   "ob",
+   "der Termin",
+   "noch",
+   "steht"
+  ],
+  "loesungen": [
+   "01234"
+  ],
+  "konnektor": {
+   "i": 1,
+   "falsch": [
+    "wenn",
+    "dass",
+    "als"
+   ],
+   "warum": "Pregunta indirecta de sí o no → ob («si»). wenn es condición o tiempo, nunca el «si» de duda."
+  },
+  "gram": [
+   "g-ob",
+   "g-praeteritum"
+  ]
+ },
+ {
+  "id": "ter-35",
+  "es": "Mañana tengo médico, por eso no vengo a la oficina.",
+  "chunks": [
+   "ich habe morgen einen Arzttermin,",
+   "deshalb",
+   "komme",
+   "ich",
+   "nicht",
+   "ins Büro"
+  ],
+  "loesungen": [
+   "012345"
+  ],
+  "konnektor": {
+   "i": 1,
+   "falsch": [
+    "weil",
+    "obwohl",
+    "denn"
+   ],
+   "warum": "Consecuencia («por eso») → deshalb. Ocupa la posición 1: después viene el verbo y luego el sujeto."
+  },
+  "luecke": {
+   "i": 5,
+   "wort": "ins",
+   "falsch": [
+    "im",
+    "in",
+    "am"
+   ],
+   "hinweis": "Wohin? → Akkusativ: in das = ins Büro."
+  },
+  "gram": [
+   "g-konn1",
+   "g-wechsel"
+  ]
+ },
+ {
+  "id": "ter-36",
+  "es": "¿Quedamos en su oficina o viene usted a la nuestra?",
+  "chunks": [
+   "treffen wir uns",
+   "bei Ihnen",
+   "oder",
+   "kommen Sie",
+   "zu uns"
+  ],
+  "ende": "?",
+  "loesungen": [
+   "01234"
+  ],
+  "konnektor": {
+   "i": 2,
+   "falsch": [
+    "aber",
+    "sondern",
+    "denn"
+   ],
+   "warum": "Alternativa («o») → oder, en posición 0."
+  },
+  "gram": [
+   "g-konn0"
+  ]
+ },
+ {
+  "id": "ter-37",
+  "es": "Antes de la reunión le envío el orden del día.",
+  "chunks": [
+   "vor der Besprechung",
+   "schicke",
+   "ich",
+   "Ihnen",
+   "die Tagesordnung"
+  ],
+  "loesungen": [
+   "01234",
+   "21304",
+   "21340"
+  ],
+  "luecke": {
+   "i": 0,
+   "wort": "der",
+   "falsch": [
+    "die",
+    "den",
+    "dem"
+   ],
+   "hinweis": "vor (temporal) + Dativ. Besprechung es femenino: vor der."
+  },
+  "gram": [
+   "g-verb2"
+  ]
+ },
+ {
+  "id": "ter-38",
+  "es": "En la reunión hablamos del proyecto.",
+  "chunks": [
+   "in der Besprechung",
+   "sprechen",
+   "wir",
+   "über das Projekt"
+  ],
+  "loesungen": [
+   "0123",
+   "2103"
+  ],
+  "luecke": {
+   "i": 3,
+   "wort": "über",
+   "falsch": [
+    "für",
+    "an",
+    "auf"
+   ],
+   "lemma": "sprechen über + Akk"
+  },
+  "gram": [
+   "g-rektion",
+   "g-verb2"
+  ]
+ },
+ {
+  "id": "ter-39",
+  "es": "Le llamo cuando termine la reunión.",
+  "chunks": [
+   "ich rufe Sie an,",
+   "wenn",
+   "die Besprechung",
+   "vorbei ist"
+  ],
+  "loesungen": [
+   "0123"
+  ],
+  "konnektor": {
+   "i": 1,
+   "falsch": [
+    "als",
+    "ob",
+    "denn"
+   ],
+   "warum": "Condición o momento en presente/futuro → wenn. als solo para un hecho único en el pasado; ob es el «si» de las preguntas indirectas."
+  },
+  "gram": [
+   "g-wennals"
+  ]
+ },
+ {
+  "id": "ter-40",
+  "es": "¿Me puede decir si la sala está libre?",
+  "chunks": [
+   "können Sie mir sagen,",
+   "ob",
+   "der Raum",
+   "frei ist"
+  ],
+  "ende": "?",
+  "loesungen": [
+   "0123"
+  ],
+  "konnektor": {
+   "i": 1,
+   "falsch": [
+    "wenn",
+    "als",
+    "weil"
+   ],
+   "warum": "Pregunta indirecta de sí o no → ob («si»). wenn es condición o tiempo, nunca el «si» de duda."
+  },
+  "gram": [
+   "g-ob"
+  ]
+ },
+ {
+  "id": "ter-41",
+  "es": "Mañana voy en tren a Berlín.",
+  "chunks": [
+   "ich",
+   "fahre",
+   "morgen",
+   "mit dem Zug",
+   "nach Berlin"
+  ],
+  "loesungen": [
+   "01234",
+   "21034"
+  ],
+  "luecke": {
+   "i": 3,
+   "wort": "dem",
+   "falsch": [
+    "den",
+    "die",
+    "das"
+   ],
+   "hinweis": "mit + Dativ. Zug es masculino: mit dem Zug."
+  },
+  "gram": [
+   "g-tekamolo",
+   "g-verb2"
+  ]
+ },
+ {
+  "id": "ter-42",
+  "es": "El miércoles no estamos en la oficina por la feria.",
+  "chunks": [
+   "wir",
+   "sind",
+   "am Mittwoch",
+   "wegen der Messe",
+   "nicht im Büro"
+  ],
+  "loesungen": [
+   "01234",
+   "21034"
+  ],
+  "gram": [
+   "g-tekamolo",
+   "g-verb2"
+  ]
+ }
+]

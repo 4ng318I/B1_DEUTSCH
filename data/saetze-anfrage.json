@@ -1,1 +1,1052 @@
-[]
+[
+ {
+  "id": "anf-01",
+  "es": "Nos gustaría recibir una oferta para 50 sillas de oficina.",
+  "chunks": [
+   "wir",
+   "hätten",
+   "gern",
+   "ein Angebot",
+   "für 50 Bürostühle"
+  ],
+  "loesungen": [
+   "01234"
+  ],
+  "luecke": {
+   "i": 1,
+   "wort": "hätten",
+   "falsch": [
+    "hatten",
+    "würden",
+    "wären"
+   ],
+   "hinweis": "Konjunktiv II de haben para pedir con cortesía: Wir hätten gern …"
+  },
+  "gram": [
+   "g-konj2"
+  ]
+ },
+ {
+  "id": "anf-02",
+  "es": "¿Podría enviarme el catálogo actual?",
+  "chunks": [
+   "könnten Sie",
+   "mir",
+   "bitte",
+   "den aktuellen Katalog",
+   "schicken"
+  ],
+  "ende": "?",
+  "loesungen": [
+   "01234",
+   "01324"
+  ],
+  "luecke": {
+   "i": 3,
+   "wort": "aktuellen",
+   "falsch": [
+    "aktuelle",
+    "aktueller",
+    "aktuelles"
+   ],
+   "hinweis": "Acusativo masculino con den: den aktuellen Katalog."
+  },
+  "gram": [
+   "g-adjektiv",
+   "g-konj2"
+  ]
+ },
+ {
+  "id": "anf-03",
+  "es": "Me interesa su nueva impresora.",
+  "chunks": [
+   "ich",
+   "interessiere",
+   "mich",
+   "für Ihren neuen Drucker"
+  ],
+  "loesungen": [
+   "0123"
+  ],
+  "luecke": {
+   "i": 3,
+   "wort": "für",
+   "falsch": [
+    "an",
+    "über",
+    "auf"
+   ],
+   "lemma": "sich interessieren für + Akk"
+  },
+  "gram": [
+   "g-rektion",
+   "g-adjektiv"
+  ]
+ },
+ {
+  "id": "anf-04",
+  "es": "¿Cuánto cuesta el envío a España?",
+  "chunks": [
+   "was",
+   "kostet",
+   "die Lieferung",
+   "nach Spanien"
+  ],
+  "ende": "?",
+  "loesungen": [
+   "0123"
+  ],
+  "luecke": {
+   "i": 3,
+   "wort": "nach",
+   "falsch": [
+    "zu",
+    "bei",
+    "auf"
+   ],
+   "hinweis": "Países sin artículo, dirección: nach Spanien."
+  },
+  "gram": [
+   "g-verb2"
+  ]
+ },
+ {
+  "id": "anf-05",
+  "es": "Le escribo porque necesitamos material de oficina nuevo.",
+  "chunks": [
+   "ich schreibe Ihnen,",
+   "weil",
+   "wir",
+   "neues Büromaterial",
+   "brauchen"
+  ],
+  "loesungen": [
+   "01234"
+  ],
+  "konnektor": {
+   "i": 1,
+   "falsch": [
+    "denn",
+    "deshalb",
+    "sondern"
+   ],
+   "warum": "Causa + verbo al final → weil. denn también da la causa, pero deja el verbo en posición 2; deshalb exigiría el verbo justo detrás."
+  },
+  "luecke": {
+   "i": 3,
+   "wort": "neues",
+   "falsch": [
+    "neue",
+    "neuen",
+    "neuer"
+   ],
+   "hinweis": "Sin artículo, neutro, acusativo: neues Büromaterial."
+  },
+  "gram": [
+   "g-nebensatz",
+   "g-adjektiv"
+  ]
+ },
+ {
+  "id": "anf-06",
+  "es": "¿Sería posible recibir la mercancía para el viernes?",
+  "chunks": [
+   "wäre es möglich,",
+   "die Ware",
+   "bis Freitag",
+   "zu bekommen"
+  ],
+  "ende": "?",
+  "loesungen": [
+   "0123",
+   "0213"
+  ],
+  "luecke": {
+   "i": 0,
+   "wort": "wäre",
+   "falsch": [
+    "wird",
+    "würde",
+    "hätte"
+   ],
+   "hinweis": "Konjunktiv II de sein: Wäre es möglich, …? (¿Sería posible…?)"
+  },
+  "gram": [
+   "g-konj2",
+   "g-zuinf"
+  ]
+ },
+ {
+  "id": "anf-07",
+  "es": "Queremos saber si también ofrecen el mantenimiento.",
+  "chunks": [
+   "wir möchten wissen,",
+   "ob",
+   "Sie",
+   "auch",
+   "die Wartung",
+   "anbieten"
+  ],
+  "loesungen": [
+   "012345",
+   "012435"
+  ],
+  "konnektor": {
+   "i": 1,
+   "falsch": [
+    "wenn",
+    "dass",
+    "als"
+   ],
+   "warum": "Pregunta indirecta de sí o no → ob («si»). wenn es condición o tiempo, nunca el «si» de duda."
+  },
+  "gram": [
+   "g-ob"
+  ]
+ },
+ {
+  "id": "anf-08",
+  "es": "Necesitamos la oferta por escrito.",
+  "chunks": [
+   "wir",
+   "brauchen",
+   "das Angebot",
+   "schriftlich"
+  ],
+  "loesungen": [
+   "0123",
+   "2103"
+  ],
+  "gram": [
+   "g-verb2"
+  ]
+ },
+ {
+  "id": "anf-09",
+  "es": "¿El envío está incluido en el precio?",
+  "chunks": [
+   "ist",
+   "der Versand",
+   "im Preis",
+   "enthalten"
+  ],
+  "ende": "?",
+  "loesungen": [
+   "0123"
+  ],
+  "luecke": {
+   "i": 2,
+   "wort": "im",
+   "falsch": [
+    "in",
+    "ins",
+    "am"
+   ],
+   "hinweis": "Wo? → Dativ: in dem = im Preis."
+  },
+  "gram": [
+   "g-klammer",
+   "g-wechsel"
+  ]
+ },
+ {
+  "id": "anf-10",
+  "es": "Hemos visto su anuncio en internet.",
+  "chunks": [
+   "wir",
+   "haben",
+   "Ihre Anzeige",
+   "im Internet",
+   "gesehen"
+  ],
+  "loesungen": [
+   "01234",
+   "31024"
+  ],
+  "luecke": {
+   "i": 4,
+   "wort": "gesehen",
+   "falsch": [
+    "gesieht",
+    "gesaht",
+    "sehen"
+   ],
+   "hinweis": "sehen → gesehen (irregular)."
+  },
+  "gram": [
+   "g-perfekt"
+  ]
+ },
+ {
+  "id": "anf-11",
+  "es": "El precio es más alto que el año pasado.",
+  "chunks": [
+   "der Preis",
+   "ist",
+   "höher",
+   "als im letzten Jahr"
+  ],
+  "loesungen": [
+   "0123"
+  ],
+  "luecke": {
+   "i": 2,
+   "wort": "höher",
+   "falsch": [
+    "hocher",
+    "höhere",
+    "mehr hoch"
+   ],
+   "hinweis": "hoch → höher: pierde la c y lleva diéresis."
+  },
+  "gram": [
+   "g-komparativ"
+  ]
+ },
+ {
+  "id": "anf-12",
+  "es": "¿Tienen también un modelo más barato?",
+  "chunks": [
+   "haben",
+   "Sie",
+   "auch",
+   "ein günstigeres Modell"
+  ],
+  "ende": "?",
+  "loesungen": [
+   "0123"
+  ],
+  "luecke": {
+   "i": 3,
+   "wort": "günstigeres",
+   "falsch": [
+    "günstiger",
+    "günstigere",
+    "günstigeren"
+   ],
+   "hinweis": "Comparativo delante de sustantivo neutro con ein: günstig + er + es."
+  },
+  "gram": [
+   "g-komparativ",
+   "g-adjektiv"
+  ]
+ },
+ {
+  "id": "anf-13",
+  "es": "¿Hasta cuándo es válida la oferta?",
+  "chunks": [
+   "wie lange",
+   "ist",
+   "das Angebot",
+   "gültig"
+  ],
+  "ende": "?",
+  "loesungen": [
+   "0123"
+  ],
+  "gram": [
+   "g-verb2"
+  ]
+ },
+ {
+  "id": "anf-14",
+  "es": "Le agradecería una respuesta rápida.",
+  "chunks": [
+   "ich",
+   "wäre",
+   "Ihnen",
+   "für eine schnelle Antwort",
+   "dankbar"
+  ],
+  "loesungen": [
+   "01234"
+  ],
+  "luecke": {
+   "i": 3,
+   "wort": "schnelle",
+   "falsch": [
+    "schneller",
+    "schnellen",
+    "schnelles"
+   ],
+   "hinweis": "Acusativo femenino con eine: eine schnelle Antwort."
+  },
+  "gram": [
+   "g-konj2",
+   "g-adjektiv"
+  ]
+ },
+ {
+  "id": "anf-15",
+  "es": "Hemos recibido su solicitud y mañana le enviamos la oferta.",
+  "chunks": [
+   "wir haben Ihre Anfrage erhalten",
+   "und",
+   "schicken",
+   "Ihnen",
+   "morgen",
+   "das Angebot"
+  ],
+  "loesungen": [
+   "012345",
+   "012354"
+  ],
+  "konnektor": {
+   "i": 1,
+   "falsch": [
+    "sondern",
+    "denn",
+    "weil"
+   ],
+   "warum": "und une dos acciones; si el sujeto es el mismo, no se repite. Va en posición 0."
+  },
+  "gram": [
+   "g-konn0"
+  ]
+ },
+ {
+  "id": "anf-16",
+  "es": "La empresa con la que trabajamos está en Múnich.",
+  "chunks": [
+   "die Firma,",
+   "mit",
+   "der",
+   "wir",
+   "zusammenarbeiten,",
+   "ist in München"
+  ],
+  "loesungen": [
+   "012345"
+  ],
+  "luecke": {
+   "i": 2,
+   "wort": "der",
+   "falsch": [
+    "die",
+    "dem",
+    "denen"
+   ],
+   "hinweis": "mit + Dativ. Firma es femenino: mit der."
+  },
+  "gram": [
+   "g-relativ"
+  ]
+ },
+ {
+  "id": "anf-17",
+  "es": "Necesitamos la mercancía con urgencia; por eso le pido una respuesta antes de esta tarde.",
+  "chunks": [
+   "wir brauchen die Ware dringend,",
+   "deshalb",
+   "bitte",
+   "ich",
+   "Sie",
+   "um eine Antwort",
+   "bis heute Nachmittag"
+  ],
+  "loesungen": [
+   "0123456",
+   "0123465"
+  ],
+  "konnektor": {
+   "i": 1,
+   "falsch": [
+    "weil",
+    "trotzdem",
+    "denn"
+   ],
+   "warum": "Consecuencia («por eso») → deshalb. Ocupa la posición 1: después viene el verbo y luego el sujeto."
+  },
+  "luecke": {
+   "i": 5,
+   "wort": "um",
+   "falsch": [
+    "für",
+    "nach",
+    "auf"
+   ],
+   "lemma": "jdn. bitten um + Akk"
+  },
+  "gram": [
+   "g-konn1",
+   "g-rektion"
+  ]
+ },
+ {
+  "id": "anf-18",
+  "es": "Además, necesitamos 20 cajas de papel.",
+  "chunks": [
+   "außerdem",
+   "brauchen",
+   "wir",
+   "20 Kartons Papier"
+  ],
+  "loesungen": [
+   "0123",
+   "2103"
+  ],
+  "konnektor": {
+   "i": 0,
+   "falsch": [
+    "und",
+    "denn",
+    "weil"
+   ],
+   "warum": "«además» → außerdem. Ocupa la posición 1: el verbo va justo detrás. und, denn y aber no ocupan posición y exigirían el sujeto antes del verbo."
+  },
+  "gram": [
+   "g-konn1"
+  ]
+ },
+ {
+  "id": "anf-19",
+  "es": "No queremos la versión estándar, sino la versión profesional.",
+  "chunks": [
+   "wir",
+   "möchten",
+   "nicht die Standardversion,",
+   "sondern",
+   "die Profiversion"
+  ],
+  "loesungen": [
+   "01234"
+  ],
+  "konnektor": {
+   "i": 3,
+   "falsch": [
+    "aber",
+    "oder",
+    "denn"
+   ],
+   "warum": "Tras una negación (nicht / kein) se corrige con sondern («sino»). aber solo contrasta, no corrige."
+  },
+  "gram": [
+   "g-konn0"
+  ]
+ },
+ {
+  "id": "anf-20",
+  "es": "¿Cuándo podrían enviarnos las muestras?",
+  "chunks": [
+   "wann",
+   "könnten",
+   "Sie",
+   "uns",
+   "die Muster",
+   "schicken"
+  ],
+  "ende": "?",
+  "loesungen": [
+   "012345"
+  ],
+  "gram": [
+   "g-konj2",
+   "g-klammer"
+  ]
+ },
+ {
+  "id": "anf-21",
+  "es": "Primero queremos comparar los precios.",
+  "chunks": [
+   "wir",
+   "möchten",
+   "zuerst",
+   "die Preise",
+   "vergleichen"
+  ],
+  "loesungen": [
+   "01234",
+   "21034"
+  ],
+  "gram": [
+   "g-klammer",
+   "g-verb2"
+  ]
+ },
+ {
+  "id": "anf-22",
+  "es": "Le envío la lista con los artículos que necesitamos.",
+  "chunks": [
+   "ich schicke Ihnen",
+   "die Liste",
+   "mit den Artikeln,",
+   "die",
+   "wir",
+   "brauchen"
+  ],
+  "loesungen": [
+   "012345"
+  ],
+  "luecke": {
+   "i": 3,
+   "wort": "die",
+   "falsch": [
+    "der",
+    "den",
+    "denen"
+   ],
+   "hinweis": "Plural y objeto directo (brauchen + Akk) → die."
+  },
+  "gram": [
+   "g-relativ"
+  ]
+ },
+ {
+  "id": "anf-23",
+  "es": "Un compañero nos ha recomendado su empresa.",
+  "chunks": [
+   "ein Kollege",
+   "hat",
+   "uns",
+   "Ihre Firma",
+   "empfohlen"
+  ],
+  "loesungen": [
+   "01234"
+  ],
+  "luecke": {
+   "i": 4,
+   "wort": "empfohlen",
+   "falsch": [
+    "empfehlt",
+    "geempfohlen",
+    "empfahlen"
+   ],
+   "hinweis": "empfehlen → empfohlen: sin ge-, porque empieza por emp-."
+  },
+  "gram": [
+   "g-perfekt"
+  ]
+ },
+ {
+  "id": "anf-24",
+  "es": "Si el precio es correcto, hacemos el pedido.",
+  "chunks": [
+   "wenn",
+   "der Preis",
+   "stimmt,",
+   "bestellen",
+   "wir"
+  ],
+  "loesungen": [
+   "01234"
+  ],
+  "konnektor": {
+   "i": 0,
+   "falsch": [
+    "als",
+    "ob",
+    "denn"
+   ],
+   "warum": "Condición o momento en presente/futuro → wenn. als solo para un hecho único en el pasado; ob es el «si» de las preguntas indirectas."
+  },
+  "gram": [
+   "g-wennals",
+   "g-verb2"
+  ]
+ },
+ {
+  "id": "anf-25",
+  "es": "Aunque el precio es alto, la calidad nos convence.",
+  "chunks": [
+   "obwohl",
+   "der Preis",
+   "hoch ist,",
+   "überzeugt",
+   "uns",
+   "die Qualität"
+  ],
+  "loesungen": [
+   "012345"
+  ],
+  "konnektor": {
+   "i": 0,
+   "falsch": [
+    "trotzdem",
+    "weil",
+    "deshalb"
+   ],
+   "warum": "«aunque» + verbo al final → obwohl. trotzdem y deshalb irían seguidos directamente del verbo."
+  },
+  "gram": [
+   "g-obwohl",
+   "g-verb2"
+  ]
+ },
+ {
+  "id": "anf-26",
+  "es": "La oferta es buena, pero el plazo de entrega es demasiado largo.",
+  "chunks": [
+   "das Angebot ist gut,",
+   "aber",
+   "die Lieferzeit",
+   "ist",
+   "zu lang"
+  ],
+  "loesungen": [
+   "01234"
+  ],
+  "konnektor": {
+   "i": 1,
+   "falsch": [
+    "sondern",
+    "deshalb",
+    "obwohl"
+   ],
+   "warum": "Contraste («pero») → aber, en posición 0: después va una frase normal con el verbo en posición 2."
+  },
+  "gram": [
+   "g-konn0"
+  ]
+ },
+ {
+  "id": "anf-27",
+  "es": "¿Podemos pagar también contra factura?",
+  "chunks": [
+   "können",
+   "wir",
+   "auch",
+   "auf Rechnung",
+   "bezahlen"
+  ],
+  "ende": "?",
+  "loesungen": [
+   "01234"
+  ],
+  "gram": [
+   "g-klammer"
+  ]
+ },
+ {
+  "id": "anf-28",
+  "es": "Necesitamos las piezas para la semana que viene.",
+  "chunks": [
+   "wir",
+   "brauchen",
+   "die Teile",
+   "bis nächste Woche"
+  ],
+  "loesungen": [
+   "0123",
+   "2103",
+   "3102"
+  ],
+  "gram": [
+   "g-verb2"
+  ]
+ },
+ {
+  "id": "anf-29",
+  "es": "El modelo nuevo es igual de caro que el antiguo.",
+  "chunks": [
+   "das neue Modell",
+   "ist",
+   "genauso teuer",
+   "wie das alte"
+  ],
+  "loesungen": [
+   "0123"
+  ],
+  "luecke": {
+   "i": 3,
+   "wort": "wie",
+   "falsch": [
+    "als",
+    "dann",
+    "so"
+   ],
+   "hinweis": "Igualdad: (genau)so … wie. El comparativo (teurer) iría con als."
+  },
+  "gram": [
+   "g-komparativ"
+  ]
+ },
+ {
+  "id": "anf-30",
+  "es": "Por favor, envíenos los precios actuales.",
+  "chunks": [
+   "bitte",
+   "schicken Sie",
+   "uns",
+   "die aktuellen Preise"
+  ],
+  "loesungen": [
+   "0123",
+   "1203"
+  ],
+  "luecke": {
+   "i": 3,
+   "wort": "aktuellen",
+   "falsch": [
+    "aktuelle",
+    "aktueller",
+    "aktuelles"
+   ],
+   "hinweis": "Plural con artículo (die): el adjetivo termina en -en."
+  },
+  "gram": [
+   "g-adjektiv"
+  ]
+ },
+ {
+  "id": "anf-31",
+  "es": "Pedimos una cantidad mayor para que el precio sea más bajo.",
+  "chunks": [
+   "wir bestellen eine größere Menge,",
+   "damit",
+   "der Preis",
+   "niedriger",
+   "ist"
+  ],
+  "loesungen": [
+   "01234"
+  ],
+  "konnektor": {
+   "i": 1,
+   "falsch": [
+    "um",
+    "denn",
+    "sondern"
+   ],
+   "warum": "Finalidad con otro sujeto → damit + verbo al final. um iría con zu + infinitivo y sin sujeto."
+  },
+  "luecke": {
+   "i": 0,
+   "wort": "größere",
+   "falsch": [
+    "großere",
+    "größer",
+    "größeren"
+   ],
+   "hinweis": "groß → größer + terminación: eine größere Menge (acusativo femenino)."
+  },
+  "gram": [
+   "g-damit",
+   "g-komparativ",
+   "g-adjektiv"
+  ]
+ },
+ {
+  "id": "anf-32",
+  "es": "Es importante recibir la mercancía a tiempo.",
+  "chunks": [
+   "es ist wichtig,",
+   "die Ware",
+   "pünktlich",
+   "zu bekommen"
+  ],
+  "loesungen": [
+   "0123"
+  ],
+  "gram": [
+   "g-zuinf"
+  ]
+ },
+ {
+  "id": "anf-33",
+  "es": "¿Me puede decir cuánto cuesta la instalación?",
+  "chunks": [
+   "können Sie mir sagen,",
+   "was",
+   "die Installation",
+   "kostet"
+  ],
+  "ende": "?",
+  "loesungen": [
+   "0123"
+  ],
+  "gram": [
+   "g-ob"
+  ]
+ },
+ {
+  "id": "anf-34",
+  "es": "Quedamos a la espera de su oferta.",
+  "chunks": [
+   "wir",
+   "freuen",
+   "uns",
+   "auf Ihr Angebot"
+  ],
+  "loesungen": [
+   "0123"
+  ],
+  "luecke": {
+   "i": 3,
+   "wort": "auf",
+   "falsch": [
+    "für",
+    "an",
+    "um"
+   ],
+   "lemma": "sich freuen auf + Akk"
+  },
+  "gram": [
+   "g-rektion"
+  ]
+ },
+ {
+  "id": "anf-35",
+  "es": "¿Ya ha recibido nuestra solicitud?",
+  "chunks": [
+   "haben",
+   "Sie",
+   "unsere Anfrage",
+   "schon",
+   "bekommen"
+  ],
+  "ende": "?",
+  "loesungen": [
+   "01234",
+   "01324"
+  ],
+  "luecke": {
+   "i": 4,
+   "wort": "bekommen",
+   "falsch": [
+    "gebekommen",
+    "bekommt",
+    "bekamen"
+   ],
+   "hinweis": "be- no lleva ge-: bekommen."
+  },
+  "gram": [
+   "g-perfekt"
+  ]
+ },
+ {
+  "id": "anf-36",
+  "es": "Le envío las medidas para que pueda calcular el precio.",
+  "chunks": [
+   "ich schicke Ihnen die Maße,",
+   "damit",
+   "Sie",
+   "den Preis",
+   "berechnen können"
+  ],
+  "loesungen": [
+   "01234"
+  ],
+  "konnektor": {
+   "i": 1,
+   "falsch": [
+    "um",
+    "denn",
+    "oder"
+   ],
+   "warum": "Finalidad con otro sujeto → damit + verbo al final. um iría con zu + infinitivo y sin sujeto."
+  },
+  "gram": [
+   "g-damit"
+  ]
+ },
+ {
+  "id": "anf-37",
+  "es": "El envío es gratuito a partir de 200 euros.",
+  "chunks": [
+   "ab 200 Euro",
+   "ist",
+   "die Lieferung",
+   "kostenlos"
+  ],
+  "loesungen": [
+   "0123",
+   "2103"
+  ],
+  "gram": [
+   "g-verb2"
+  ]
+ },
+ {
+  "id": "anf-38",
+  "es": "El precio se calcula según la cantidad.",
+  "chunks": [
+   "der Preis",
+   "wird",
+   "je nach Menge",
+   "berechnet"
+  ],
+  "loesungen": [
+   "0123"
+  ],
+  "luecke": {
+   "i": 1,
+   "wort": "wird",
+   "falsch": [
+    "hat",
+    "werden",
+    "wurden"
+   ],
+   "hinweis": "Pasiva presente: werden + participio. Sujeto singular → wird."
+  },
+  "gram": [
+   "g-passiv"
+  ]
+ },
+ {
+  "id": "anf-39",
+  "es": "La mercancía se envía en un plazo de dos días.",
+  "chunks": [
+   "die Ware",
+   "wird",
+   "innerhalb von zwei Tagen",
+   "verschickt"
+  ],
+  "loesungen": [
+   "0123",
+   "2103"
+  ],
+  "luecke": {
+   "i": 3,
+   "wort": "verschickt",
+   "falsch": [
+    "geverschickt",
+    "verschicken",
+    "verschickte"
+   ],
+   "hinweis": "ver- no lleva ge-: verschickt."
+  },
+  "gram": [
+   "g-passiv"
+  ]
+ },
+ {
+  "id": "anf-40",
+  "es": "Me gustaría saber si hay descuento para pedidos grandes.",
+  "chunks": [
+   "ich würde gern wissen,",
+   "ob",
+   "es",
+   "einen Rabatt",
+   "für große Bestellungen",
+   "gibt"
+  ],
+  "loesungen": [
+   "012345",
+   "012435"
+  ],
+  "konnektor": {
+   "i": 1,
+   "falsch": [
+    "wenn",
+    "dass",
+    "weil"
+   ],
+   "warum": "Pregunta indirecta de sí o no → ob («si»). wenn es condición o tiempo, nunca el «si» de duda."
+  },
+  "luecke": {
+   "i": 0,
+   "wort": "würde",
+   "falsch": [
+    "wurde",
+    "werde",
+    "wäre"
+   ],
+   "hinweis": "Deseo cortés: ich würde gern + infinitivo."
+  },
+  "gram": [
+   "g-ob",
+   "g-konj2"
+  ]
+ }
+]

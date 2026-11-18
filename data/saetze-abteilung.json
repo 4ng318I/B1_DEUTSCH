@@ -1,1 +1,1055 @@
-[]
+[
+ {
+  "id": "abt-01",
+  "es": "Mi compañero se ocupa de su pedido.",
+  "chunks": [
+   "mein Kollege",
+   "kümmert",
+   "sich",
+   "um Ihre Bestellung"
+  ],
+  "loesungen": [
+   "0123"
+  ],
+  "luecke": {
+   "i": 3,
+   "wort": "um",
+   "falsch": [
+    "für",
+    "über",
+    "an"
+   ],
+   "lemma": "sich kümmern um + Akk"
+  },
+  "gram": [
+   "g-rektion"
+  ]
+ },
+ {
+  "id": "abt-02",
+  "es": "¿Quién es el responsable de los pedidos en compras?",
+  "chunks": [
+   "wer",
+   "ist",
+   "im Einkauf",
+   "für Bestellungen",
+   "zuständig"
+  ],
+  "ende": "?",
+  "loesungen": [
+   "01234"
+  ],
+  "luecke": {
+   "i": 3,
+   "wort": "für",
+   "falsch": [
+    "von",
+    "an",
+    "über"
+   ],
+   "lemma": "zuständig sein für + Akk"
+  },
+  "gram": [
+   "g-rektion"
+  ]
+ },
+ {
+  "id": "abt-03",
+  "es": "La señora Klein trabaja en contabilidad.",
+  "chunks": [
+   "Frau Klein arbeitet",
+   "in der Buchhaltung"
+  ],
+  "luecke": {
+   "i": 1,
+   "wort": "der",
+   "falsch": [
+    "die",
+    "den",
+    "dem"
+   ],
+   "hinweis": "Wo? → Dativ. Buchhaltung es femenino: in der Buchhaltung."
+  },
+  "gram": [
+   "g-wechsel"
+  ]
+ },
+ {
+  "id": "abt-04",
+  "es": "Voy un momento a producción.",
+  "chunks": [
+   "ich",
+   "gehe",
+   "kurz",
+   "in die Produktion"
+  ],
+  "loesungen": [
+   "0123"
+  ],
+  "luecke": {
+   "i": 3,
+   "wort": "die",
+   "falsch": [
+    "der",
+    "den",
+    "dem"
+   ],
+   "hinweis": "Wohin? → Akkusativ. Produktion es femenino: in die Produktion."
+  },
+  "gram": [
+   "g-wechsel"
+  ]
+ },
+ {
+  "id": "abt-05",
+  "es": "Los documentos están sobre su escritorio.",
+  "chunks": [
+   "die Unterlagen",
+   "liegen",
+   "auf Ihrem Schreibtisch"
+  ],
+  "loesungen": [
+   "012",
+   "210"
+  ],
+  "luecke": {
+   "i": 2,
+   "wort": "Ihrem",
+   "falsch": [
+    "Ihren",
+    "Ihre",
+    "Ihrer"
+   ],
+   "hinweis": "liegen = posición → wo? → Dativ masculino: auf Ihrem Schreibtisch."
+  },
+  "gram": [
+   "g-wechsel",
+   "g-verb2"
+  ]
+ },
+ {
+  "id": "abt-06",
+  "es": "Le he dejado los documentos sobre el escritorio.",
+  "chunks": [
+   "ich",
+   "habe",
+   "Ihnen",
+   "die Unterlagen",
+   "auf den Schreibtisch",
+   "gelegt"
+  ],
+  "loesungen": [
+   "012345"
+  ],
+  "luecke": {
+   "i": 4,
+   "wort": "den",
+   "falsch": [
+    "dem",
+    "der",
+    "die"
+   ],
+   "hinweis": "legen = movimiento → wohin? → Akkusativ masculino: auf den Schreibtisch."
+  },
+  "gram": [
+   "g-wechsel",
+   "g-perfekt"
+  ]
+ },
+ {
+  "id": "abt-07",
+  "es": "¿Me puedes ayudar un momento?",
+  "chunks": [
+   "kannst",
+   "du",
+   "mir",
+   "kurz",
+   "helfen"
+  ],
+  "ende": "?",
+  "loesungen": [
+   "01234"
+  ],
+  "gram": [
+   "g-klammer"
+  ]
+ },
+ {
+  "id": "abt-08",
+  "es": "Informática dice que el problema se resuelve hoy.",
+  "chunks": [
+   "die IT sagt,",
+   "dass",
+   "das Problem",
+   "heute",
+   "gelöst wird"
+  ],
+  "loesungen": [
+   "01234",
+   "01324"
+  ],
+  "konnektor": {
+   "i": 1,
+   "falsch": [
+    "ob",
+    "wenn",
+    "weil"
+   ],
+   "warum": "Contenido de lo que se dice, se piensa o se propone → dass, con el verbo al final."
+  },
+  "luecke": {
+   "i": 4,
+   "wort": "wird",
+   "falsch": [
+    "werden",
+    "hat",
+    "wurden"
+   ],
+   "hinweis": "Pasiva presente, sujeto singular → wird; en la subordinada va al final."
+  },
+  "gram": [
+   "g-passiv",
+   "g-nebensatz"
+  ]
+ },
+ {
+  "id": "abt-09",
+  "es": "El jefe quiere que terminemos hoy el informe.",
+  "chunks": [
+   "der Chef möchte,",
+   "dass",
+   "wir",
+   "den Bericht",
+   "heute",
+   "abschließen"
+  ],
+  "loesungen": [
+   "012345",
+   "012435"
+  ],
+  "konnektor": {
+   "i": 1,
+   "falsch": [
+    "ob",
+    "damit",
+    "weil"
+   ],
+   "warum": "Contenido de lo que se dice, se piensa o se propone → dass, con el verbo al final."
+  },
+  "gram": [
+   "g-nebensatz"
+  ]
+ },
+ {
+  "id": "abt-10",
+  "es": "No puedo ir a la reunión, porque todavía tengo que escribir el informe.",
+  "chunks": [
+   "ich kann nicht zur Besprechung kommen,",
+   "denn",
+   "ich",
+   "muss",
+   "noch den Bericht",
+   "schreiben"
+  ],
+  "loesungen": [
+   "012345"
+  ],
+  "konnektor": {
+   "i": 1,
+   "falsch": [
+    "weil",
+    "deshalb",
+    "trotzdem"
+   ],
+   "warum": "Causa con orden normal (verbo en posición 2) → denn. weil mandaría el verbo al final y deshalb pondría el verbo justo detrás."
+  },
+  "gram": [
+   "g-konn0",
+   "g-klammer"
+  ]
+ },
+ {
+  "id": "abt-11",
+  "es": "El compañero que se encarga de eso está de vacaciones.",
+  "chunks": [
+   "der Kollege,",
+   "der",
+   "dafür zuständig ist,",
+   "ist im Urlaub"
+  ],
+  "loesungen": [
+   "0123"
+  ],
+  "luecke": {
+   "i": 1,
+   "wort": "der",
+   "falsch": [
+    "den",
+    "dem",
+    "die"
+   ],
+   "hinweis": "El compañero es el sujeto de la relativa → Nominativ masculino: der."
+  },
+  "gram": [
+   "g-relativ"
+  ]
+ },
+ {
+  "id": "abt-12",
+  "es": "¿Me puedes enviar otra vez la lista?",
+  "chunks": [
+   "kannst",
+   "du",
+   "mir",
+   "die Liste",
+   "noch mal",
+   "schicken"
+  ],
+  "ende": "?",
+  "loesungen": [
+   "012345",
+   "012435"
+  ],
+  "gram": [
+   "g-klammer"
+  ]
+ },
+ {
+  "id": "abt-13",
+  "es": "La reunión de equipo es todos los lunes.",
+  "chunks": [
+   "die Teambesprechung",
+   "ist",
+   "jeden Montag"
+  ],
+  "loesungen": [
+   "012",
+   "210"
+  ],
+  "luecke": {
+   "i": 2,
+   "wort": "jeden",
+   "falsch": [
+    "jede",
+    "jedem",
+    "jeder"
+   ],
+   "hinweis": "Expresión de tiempo en acusativo: jeden Montag."
+  },
+  "gram": [
+   "g-verb2"
+  ]
+ },
+ {
+  "id": "abt-14",
+  "es": "El departamento de ventas es más grande que el nuestro.",
+  "chunks": [
+   "der Vertrieb",
+   "ist",
+   "größer",
+   "als unsere Abteilung"
+  ],
+  "loesungen": [
+   "0123"
+  ],
+  "luecke": {
+   "i": 3,
+   "wort": "als",
+   "falsch": [
+    "wie",
+    "dann",
+    "wenn"
+   ],
+   "hinweis": "Comparativo + als («que»)."
+  },
+  "gram": [
+   "g-komparativ"
+  ]
+ },
+ {
+  "id": "abt-15",
+  "es": "¿Qué departamento es el más grande?",
+  "chunks": [
+   "welche Abteilung ist",
+   "am größten"
+  ],
+  "ende": "?",
+  "luecke": {
+   "i": 1,
+   "wort": "größten",
+   "falsch": [
+    "größte",
+    "großesten",
+    "größer"
+   ],
+   "hinweis": "Superlativo como predicado: am größten."
+  },
+  "gram": [
+   "g-komparativ"
+  ]
+ },
+ {
+  "id": "abt-16",
+  "es": "Contabilidad necesita todas las facturas antes de fin de mes.",
+  "chunks": [
+   "die Buchhaltung",
+   "braucht",
+   "alle Rechnungen",
+   "bis Ende des Monats"
+  ],
+  "loesungen": [
+   "0123",
+   "0132",
+   "3102"
+  ],
+  "gram": [
+   "g-verb2"
+  ]
+ },
+ {
+  "id": "abt-17",
+  "es": "¿Dónde has guardado el archivo?",
+  "chunks": [
+   "wo",
+   "hast",
+   "du",
+   "die Datei",
+   "gespeichert"
+  ],
+  "ende": "?",
+  "loesungen": [
+   "01234"
+  ],
+  "luecke": {
+   "i": 4,
+   "wort": "gespeichert",
+   "falsch": [
+    "gespeichern",
+    "speichert",
+    "speichern"
+   ],
+   "hinweis": "Verbo regular: ge-speicher-t."
+  },
+  "gram": [
+   "g-perfekt"
+  ]
+ },
+ {
+  "id": "abt-18",
+  "es": "El compañero nuevo empieza el lunes.",
+  "chunks": [
+   "der neue Kollege",
+   "fängt",
+   "am Montag",
+   "an"
+  ],
+  "loesungen": [
+   "0123",
+   "2103"
+  ],
+  "luecke": {
+   "i": 0,
+   "wort": "neue",
+   "falsch": [
+    "neuen",
+    "neuer",
+    "neues"
+   ],
+   "hinweis": "Nominativo masculino con der: der neue Kollege."
+  },
+  "gram": [
+   "g-adjektiv",
+   "g-klammer"
+  ]
+ },
+ {
+  "id": "abt-19",
+  "es": "Tenemos que terminar el proyecto, aunque faltan dos compañeros.",
+  "chunks": [
+   "wir müssen das Projekt abschließen,",
+   "obwohl",
+   "zwei Kollegen",
+   "fehlen"
+  ],
+  "loesungen": [
+   "0123"
+  ],
+  "konnektor": {
+   "i": 1,
+   "falsch": [
+    "trotzdem",
+    "denn",
+    "deshalb"
+   ],
+   "warum": "«aunque» + verbo al final → obwohl. trotzdem y deshalb irían seguidos directamente del verbo."
+  },
+  "gram": [
+   "g-obwohl"
+  ]
+ },
+ {
+  "id": "abt-20",
+  "es": "Dos compañeros están enfermos; aun así, terminamos el proyecto a tiempo.",
+  "chunks": [
+   "zwei Kollegen sind krank,",
+   "trotzdem",
+   "schließen",
+   "wir",
+   "das Projekt",
+   "pünktlich ab"
+  ],
+  "loesungen": [
+   "012345"
+  ],
+  "konnektor": {
+   "i": 1,
+   "falsch": [
+    "obwohl",
+    "weil",
+    "denn"
+   ],
+   "warum": "Contraste con lo esperado («aun así») → trotzdem. Ocupa la posición 1: el verbo va justo detrás. obwohl mandaría el verbo al final."
+  },
+  "gram": [
+   "g-konn1",
+   "g-klammer",
+   "g-obwohl"
+  ]
+ },
+ {
+  "id": "abt-21",
+  "es": "Si me envías los números, preparo yo la presentación.",
+  "chunks": [
+   "wenn",
+   "du",
+   "mir die Zahlen",
+   "schickst,",
+   "mache",
+   "ich",
+   "die Präsentation"
+  ],
+  "loesungen": [
+   "0123456"
+  ],
+  "konnektor": {
+   "i": 0,
+   "falsch": [
+    "als",
+    "ob",
+    "dass"
+   ],
+   "warum": "Condición o momento en presente/futuro → wenn. als solo para un hecho único en el pasado; ob es el «si» de las preguntas indirectas."
+  },
+  "gram": [
+   "g-wennals",
+   "g-verb2"
+  ]
+ },
+ {
+  "id": "abt-22",
+  "es": "Primero hablo con mi jefa y luego te llamo.",
+  "chunks": [
+   "ich spreche zuerst mit meiner Chefin,",
+   "dann",
+   "rufe",
+   "ich",
+   "dich",
+   "an"
+  ],
+  "loesungen": [
+   "012345"
+  ],
+  "konnektor": {
+   "i": 1,
+   "falsch": [
+    "weil",
+    "denn",
+    "sondern"
+   ],
+   "warum": "«luego, entonces» → dann. Ocupa la posición 1: el verbo va justo detrás."
+  },
+  "gram": [
+   "g-konn1",
+   "g-klammer"
+  ]
+ },
+ {
+  "id": "abt-23",
+  "es": "Los ordenadores nuevos se instalan la semana que viene.",
+  "chunks": [
+   "die neuen Computer",
+   "werden",
+   "nächste Woche",
+   "installiert"
+  ],
+  "loesungen": [
+   "0123",
+   "2103"
+  ],
+  "luecke": {
+   "i": 3,
+   "wort": "installiert",
+   "falsch": [
+    "geinstalliert",
+    "installieren",
+    "installierte"
+   ],
+   "hinweis": "Los verbos en -ieren no llevan ge-: installiert."
+  },
+  "gram": [
+   "g-passiv"
+  ]
+ },
+ {
+  "id": "abt-24",
+  "es": "¿Sabes si la señora Braun está hoy?",
+  "chunks": [
+   "weißt du,",
+   "ob",
+   "Frau Braun",
+   "heute",
+   "da ist"
+  ],
+  "ende": "?",
+  "loesungen": [
+   "01234"
+  ],
+  "konnektor": {
+   "i": 1,
+   "falsch": [
+    "wenn",
+    "als",
+    "weil"
+   ],
+   "warum": "Pregunta indirecta de sí o no → ob («si»). wenn es condición o tiempo, nunca el «si» de duda."
+  },
+  "gram": [
+   "g-ob"
+  ]
+ },
+ {
+  "id": "abt-25",
+  "es": "Me gustaría trabajar en marketing.",
+  "chunks": [
+   "ich",
+   "würde",
+   "gern",
+   "im Marketing",
+   "arbeiten"
+  ],
+  "loesungen": [
+   "01234"
+  ],
+  "luecke": {
+   "i": 1,
+   "wort": "würde",
+   "falsch": [
+    "wurde",
+    "werde",
+    "wäre"
+   ],
+   "hinweis": "Deseo: ich würde gern + infinitivo (Konjunktiv II)."
+  },
+  "gram": [
+   "g-konj2"
+  ]
+ },
+ {
+  "id": "abt-26",
+  "es": "Si tuviera más tiempo, te ayudaría.",
+  "chunks": [
+   "wenn",
+   "ich",
+   "mehr Zeit",
+   "hätte,",
+   "würde",
+   "ich dir",
+   "helfen"
+  ],
+  "loesungen": [
+   "0123456"
+  ],
+  "luecke": {
+   "i": 3,
+   "wort": "hätte",
+   "falsch": [
+    "hatte",
+    "habe",
+    "würde"
+   ],
+   "hinweis": "Condición irreal: wenn … hätte, … würde."
+  },
+  "gram": [
+   "g-konj2",
+   "g-wennals"
+  ]
+ },
+ {
+  "id": "abt-27",
+  "es": "La sala que reservaste ya está ocupada.",
+  "chunks": [
+   "der Raum,",
+   "den",
+   "du",
+   "reserviert hast,",
+   "ist schon belegt"
+  ],
+  "loesungen": [
+   "01234"
+  ],
+  "luecke": {
+   "i": 1,
+   "wort": "den",
+   "falsch": [
+    "der",
+    "dem",
+    "die"
+   ],
+   "hinweis": "Objeto directo (reservieren + Akk), masculino → den."
+  },
+  "gram": [
+   "g-relativ"
+  ]
+ },
+ {
+  "id": "abt-28",
+  "es": "Los compañeros a los que envié el correo todavía no han contestado.",
+  "chunks": [
+   "die Kollegen,",
+   "denen",
+   "ich",
+   "die E-Mail",
+   "geschickt habe,",
+   "haben noch nicht geantwortet"
+  ],
+  "loesungen": [
+   "012345"
+  ],
+  "luecke": {
+   "i": 1,
+   "wort": "denen",
+   "falsch": [
+    "die",
+    "den",
+    "dem"
+   ],
+   "hinweis": "schicken + Dativ (a quién) y plural → denen."
+  },
+  "gram": [
+   "g-relativ"
+  ]
+ },
+ {
+  "id": "abt-29",
+  "es": "Tengo que hablar con personal sobre mis vacaciones.",
+  "chunks": [
+   "ich",
+   "muss",
+   "mit der Personalabteilung",
+   "über meinen Urlaub",
+   "sprechen"
+  ],
+  "loesungen": [
+   "01234"
+  ],
+  "luecke": {
+   "i": 3,
+   "wort": "über",
+   "falsch": [
+    "für",
+    "an",
+    "um"
+   ],
+   "lemma": "sprechen über + Akk"
+  },
+  "gram": [
+   "g-rektion",
+   "g-klammer"
+  ]
+ },
+ {
+  "id": "abt-30",
+  "es": "¿Ya has hablado con el jefe?",
+  "chunks": [
+   "hast",
+   "du",
+   "schon",
+   "mit dem Chef",
+   "gesprochen"
+  ],
+  "ende": "?",
+  "loesungen": [
+   "01234"
+  ],
+  "luecke": {
+   "i": 4,
+   "wort": "gesprochen",
+   "falsch": [
+    "gesprecht",
+    "gesprichen",
+    "sprach"
+   ],
+   "hinweis": "sprechen → gesprochen (irregular)."
+  },
+  "gram": [
+   "g-perfekt"
+  ]
+ },
+ {
+  "id": "abt-31",
+  "es": "Cuando empecé aquí, solo había diez empleados.",
+  "chunks": [
+   "als",
+   "ich",
+   "hier",
+   "angefangen habe,",
+   "gab es",
+   "nur zehn Mitarbeiter"
+  ],
+  "loesungen": [
+   "012345"
+  ],
+  "konnektor": {
+   "i": 0,
+   "falsch": [
+    "wenn",
+    "ob",
+    "dass"
+   ],
+   "warum": "Un hecho único en el pasado → als. wenn es para presente, futuro o cosas que se repiten."
+  },
+  "gram": [
+   "g-wennals",
+   "g-verb2"
+  ]
+ },
+ {
+  "id": "abt-32",
+  "es": "Ayer tuvimos muchísimo trabajo.",
+  "chunks": [
+   "wir",
+   "hatten",
+   "gestern",
+   "sehr viel zu tun"
+  ],
+  "loesungen": [
+   "0123",
+   "2103"
+  ],
+  "luecke": {
+   "i": 1,
+   "wort": "hatten",
+   "falsch": [
+    "hätten",
+    "haben",
+    "hattet"
+   ],
+   "hinweis": "Pasado de haben: wir hatten (sin diéresis)."
+  },
+  "gram": [
+   "g-praeteritum"
+  ]
+ },
+ {
+  "id": "abt-33",
+  "es": "Ayer tuve que quedarme más tiempo.",
+  "chunks": [
+   "ich",
+   "musste",
+   "gestern",
+   "länger bleiben"
+  ],
+  "loesungen": [
+   "0123",
+   "2103"
+  ],
+  "luecke": {
+   "i": 1,
+   "wort": "musste",
+   "falsch": [
+    "müsste",
+    "muss",
+    "mussten"
+   ],
+   "hinweis": "Pasado de müssen: musste (sin diéresis)."
+  },
+  "gram": [
+   "g-praeteritum",
+   "g-klammer"
+  ]
+ },
+ {
+  "id": "abt-34",
+  "es": "El señor Kaya es quien más experiencia tiene en el equipo.",
+  "chunks": [
+   "Herr Kaya",
+   "hat",
+   "die meiste Erfahrung",
+   "im Team"
+  ],
+  "loesungen": [
+   "0123",
+   "3102"
+  ],
+  "luecke": {
+   "i": 2,
+   "wort": "meiste",
+   "falsch": [
+    "mehrste",
+    "vielste",
+    "meisten"
+   ],
+   "hinweis": "viel → mehr → die meiste (singular femenino)."
+  },
+  "gram": [
+   "g-komparativ"
+  ]
+ },
+ {
+  "id": "abt-35",
+  "es": "¿Tienes tiempo para ayudarme con la presentación?",
+  "chunks": [
+   "hast du Zeit,",
+   "mir",
+   "bei der Präsentation",
+   "zu helfen"
+  ],
+  "ende": "?",
+  "loesungen": [
+   "0123"
+  ],
+  "gram": [
+   "g-zuinf"
+  ]
+ },
+ {
+  "id": "abt-36",
+  "es": "Tienes que firmar el formulario y luego entregarlo en personal.",
+  "chunks": [
+   "du musst das Formular unterschreiben",
+   "und",
+   "dann",
+   "bei der Personalabteilung",
+   "abgeben"
+  ],
+  "loesungen": [
+   "01234"
+  ],
+  "konnektor": {
+   "i": 1,
+   "falsch": [
+    "sondern",
+    "denn",
+    "weil"
+   ],
+   "warum": "und une dos acciones; si el sujeto es el mismo, no se repite. Va en posición 0."
+  },
+  "gram": [
+   "g-konn0",
+   "g-klammer"
+  ]
+ },
+ {
+  "id": "abt-37",
+  "es": "No trabajo en ventas, sino en compras.",
+  "chunks": [
+   "ich arbeite nicht im Vertrieb,",
+   "sondern",
+   "im Einkauf"
+  ],
+  "konnektor": {
+   "i": 1,
+   "falsch": [
+    "aber",
+    "oder",
+    "denn"
+   ],
+   "warum": "Tras una negación (nicht / kein) se corrige con sondern («sino»). aber solo contrasta, no corrige."
+  },
+  "gram": [
+   "g-konn0"
+  ]
+ },
+ {
+  "id": "abt-38",
+  "es": "¿Puedes decirle a Tim que me llame?",
+  "chunks": [
+   "kannst du Tim sagen,",
+   "dass",
+   "er",
+   "mich",
+   "anrufen soll"
+  ],
+  "ende": "?",
+  "loesungen": [
+   "01234"
+  ],
+  "konnektor": {
+   "i": 1,
+   "falsch": [
+    "ob",
+    "wenn",
+    "damit"
+   ],
+   "warum": "Contenido de lo que se dice, se piensa o se propone → dass, con el verbo al final."
+  },
+  "gram": [
+   "g-nebensatz"
+  ]
+ },
+ {
+  "id": "abt-39",
+  "es": "El informe tiene que estar escrito el viernes.",
+  "chunks": [
+   "der Bericht",
+   "muss",
+   "bis Freitag",
+   "geschrieben werden"
+  ],
+  "loesungen": [
+   "0123",
+   "2103"
+  ],
+  "luecke": {
+   "i": 3,
+   "wort": "werden",
+   "falsch": [
+    "wird",
+    "haben",
+    "worden"
+   ],
+   "hinweis": "Pasiva con modal: participio + werden al final."
+  },
+  "gram": [
+   "g-passiv",
+   "g-klammer"
+  ]
+ },
+ {
+  "id": "abt-40",
+  "es": "Además, el lunes llega una compañera nueva de Polonia.",
+  "chunks": [
+   "außerdem",
+   "kommt",
+   "am Montag",
+   "eine neue Kollegin",
+   "aus Polen"
+  ],
+  "loesungen": [
+   "01234",
+   "21034"
+  ],
+  "konnektor": {
+   "i": 0,
+   "falsch": [
+    "und",
+    "denn",
+    "aber"
+   ],
+   "warum": "«además» → außerdem. Ocupa la posición 1: el verbo va justo detrás. und, denn y aber no ocupan posición y exigirían el sujeto antes del verbo."
+  },
+  "gram": [
+   "g-konn1"
+  ]
+ }
+]

@@ -1,1 +1,1028 @@
-[]
+[
+ {
+  "id": "tel-01",
+  "es": "Le paso con el señor Weber.",
+  "chunks": [
+   "ich",
+   "verbinde",
+   "Sie",
+   "mit Herrn Weber"
+  ],
+  "loesungen": [
+   "0123"
+  ],
+  "luecke": {
+   "i": 3,
+   "wort": "mit",
+   "falsch": [
+    "zu",
+    "an",
+    "bei"
+   ],
+   "lemma": "jdn. verbinden mit + Dat"
+  },
+  "gram": [
+   "g-verb2"
+  ]
+ },
+ {
+  "id": "tel-02",
+  "es": "El señor Weber no está en la oficina en este momento.",
+  "chunks": [
+   "Herr Weber",
+   "ist",
+   "im Moment",
+   "nicht im Büro"
+  ],
+  "loesungen": [
+   "0123",
+   "2103"
+  ],
+  "luecke": {
+   "i": 3,
+   "wort": "im",
+   "falsch": [
+    "ins",
+    "am",
+    "in"
+   ],
+   "hinweis": "Wo? → Dativ: in dem = im Büro."
+  },
+  "gram": [
+   "g-verb2",
+   "g-wechsel"
+  ]
+ },
+ {
+  "id": "tel-03",
+  "es": "¿Puedo dejarle un recado?",
+  "chunks": [
+   "kann",
+   "ich",
+   "ihm",
+   "eine Nachricht",
+   "hinterlassen"
+  ],
+  "ende": "?",
+  "loesungen": [
+   "01234"
+  ],
+  "gram": [
+   "g-klammer"
+  ]
+ },
+ {
+  "id": "tel-04",
+  "es": "¿Podría pedirle que me devuelva la llamada?",
+  "chunks": [
+   "könnten Sie",
+   "ihn",
+   "bitten,",
+   "mich",
+   "zurückzurufen"
+  ],
+  "ende": "?",
+  "loesungen": [
+   "01234"
+  ],
+  "luecke": {
+   "i": 4,
+   "wort": "zurückzurufen",
+   "falsch": [
+    "zu zurückrufen",
+    "zurückrufen",
+    "zurückgerufen"
+   ],
+   "hinweis": "zu + infinitivo con verbo separable: zurück-zu-rufen, en una sola palabra."
+  },
+  "gram": [
+   "g-konj2",
+   "g-zuinf"
+  ]
+ },
+ {
+  "id": "tel-05",
+  "es": "Llamo porque tengo una pregunta sobre su oferta.",
+  "chunks": [
+   "ich rufe an,",
+   "weil",
+   "ich",
+   "eine Frage",
+   "zu Ihrem Angebot",
+   "habe"
+  ],
+  "loesungen": [
+   "012345",
+   "012435"
+  ],
+  "konnektor": {
+   "i": 1,
+   "falsch": [
+    "denn",
+    "deshalb",
+    "obwohl"
+   ],
+   "warum": "Causa + verbo al final → weil. denn también da la causa, pero deja el verbo en posición 2; deshalb exigiría el verbo justo detrás."
+  },
+  "gram": [
+   "g-nebensatz"
+  ]
+ },
+ {
+  "id": "tel-06",
+  "es": "Lo siento, se ha equivocado de número.",
+  "chunks": [
+   "Sie",
+   "haben",
+   "sich",
+   "leider",
+   "verwählt"
+  ],
+  "loesungen": [
+   "01234",
+   "31024"
+  ],
+  "luecke": {
+   "i": 1,
+   "wort": "haben",
+   "falsch": [
+    "sind",
+    "werden",
+    "wären"
+   ],
+   "hinweis": "Los verbos reflexivos forman el Perfekt con haben: sich verwählen → Sie haben sich verwählt."
+  },
+  "gram": [
+   "g-perfekt",
+   "g-verb2"
+  ]
+ },
+ {
+  "id": "tel-07",
+  "es": "La línea está ocupada, así que lo intento otra vez más tarde.",
+  "chunks": [
+   "die Leitung ist besetzt,",
+   "deshalb",
+   "versuche",
+   "ich",
+   "es",
+   "später noch einmal"
+  ],
+  "loesungen": [
+   "012345"
+  ],
+  "konnektor": {
+   "i": 1,
+   "falsch": [
+    "weil",
+    "denn",
+    "trotzdem"
+   ],
+   "warum": "Consecuencia («por eso») → deshalb. Ocupa la posición 1: después viene el verbo y luego el sujeto."
+  },
+  "gram": [
+   "g-konn1"
+  ]
+ },
+ {
+  "id": "tel-08",
+  "es": "¿Me puede dar su número de teléfono, por favor?",
+  "chunks": [
+   "können Sie",
+   "mir",
+   "bitte",
+   "Ihre Telefonnummer",
+   "geben"
+  ],
+  "ende": "?",
+  "loesungen": [
+   "01234",
+   "01324"
+  ],
+  "gram": [
+   "g-klammer"
+  ]
+ },
+ {
+  "id": "tel-09",
+  "es": "¿Puede repetirlo, por favor?",
+  "chunks": [
+   "können Sie",
+   "das",
+   "bitte",
+   "wiederholen"
+  ],
+  "ende": "?",
+  "loesungen": [
+   "0123"
+  ],
+  "gram": [
+   "g-klammer"
+  ]
+ },
+ {
+  "id": "tel-10",
+  "es": "Perdone, no le he entendido bien.",
+  "chunks": [
+   "Entschuldigung,",
+   "ich",
+   "habe",
+   "Sie",
+   "nicht richtig",
+   "verstanden"
+  ],
+  "loesungen": [
+   "012345"
+  ],
+  "luecke": {
+   "i": 5,
+   "wort": "verstanden",
+   "falsch": [
+    "verstehen",
+    "geverstanden",
+    "verstandet"
+   ],
+   "hinweis": "Partizip II de verstehen: verstanden (sin ge-, porque empieza por ver-)."
+  },
+  "gram": [
+   "g-perfekt",
+   "g-klammer"
+  ]
+ },
+ {
+  "id": "tel-11",
+  "es": "Le llamo por la factura de marzo.",
+  "chunks": [
+   "ich",
+   "rufe",
+   "wegen der Rechnung vom März",
+   "an"
+  ],
+  "loesungen": [
+   "0123",
+   "2103"
+  ],
+  "gram": [
+   "g-klammer",
+   "g-verb2"
+  ]
+ },
+ {
+  "id": "tel-12",
+  "es": "Cuando llamé ayer, no había nadie en la oficina.",
+  "chunks": [
+   "als",
+   "ich",
+   "gestern",
+   "angerufen habe,",
+   "war",
+   "niemand",
+   "im Büro"
+  ],
+  "loesungen": [
+   "0123456",
+   "0123465"
+  ],
+  "konnektor": {
+   "i": 0,
+   "falsch": [
+    "wenn",
+    "ob",
+    "dass"
+   ],
+   "warum": "Un hecho único en el pasado → als. wenn es para presente, futuro o cosas que se repiten."
+  },
+  "gram": [
+   "g-wennals",
+   "g-verb2"
+  ]
+ },
+ {
+  "id": "tel-13",
+  "es": "Si tiene preguntas, llámeme sin problema.",
+  "chunks": [
+   "wenn",
+   "Sie",
+   "Fragen haben,",
+   "rufen Sie mich",
+   "einfach an"
+  ],
+  "loesungen": [
+   "01234"
+  ],
+  "konnektor": {
+   "i": 0,
+   "falsch": [
+    "als",
+    "ob",
+    "dass"
+   ],
+   "warum": "Condición o momento en presente/futuro → wenn. als solo para un hecho único en el pasado; ob es el «si» de las preguntas indirectas."
+  },
+  "gram": [
+   "g-wennals",
+   "g-verb2"
+  ]
+ },
+ {
+  "id": "tel-14",
+  "es": "No sé si la señora Klein está hoy en la oficina.",
+  "chunks": [
+   "ich weiß nicht,",
+   "ob",
+   "Frau Klein",
+   "heute",
+   "im Büro",
+   "ist"
+  ],
+  "loesungen": [
+   "012345"
+  ],
+  "konnektor": {
+   "i": 1,
+   "falsch": [
+    "wenn",
+    "dass",
+    "als"
+   ],
+   "warum": "Pregunta indirecta de sí o no → ob («si»). wenn es condición o tiempo, nunca el «si» de duda."
+  },
+  "gram": [
+   "g-ob"
+  ]
+ },
+ {
+  "id": "tel-15",
+  "es": "¿Podría decirme cuándo vuelve a estar en la oficina el señor Braun?",
+  "chunks": [
+   "können Sie mir sagen,",
+   "wann",
+   "Herr Braun",
+   "wieder",
+   "im Büro",
+   "ist"
+  ],
+  "ende": "?",
+  "loesungen": [
+   "012345"
+  ],
+  "gram": [
+   "g-ob"
+  ]
+ },
+ {
+  "id": "tel-16",
+  "es": "Le llamo para pedir una cita.",
+  "chunks": [
+   "ich rufe an,",
+   "um",
+   "einen Termin",
+   "zu vereinbaren"
+  ],
+  "loesungen": [
+   "0123"
+  ],
+  "konnektor": {
+   "i": 1,
+   "falsch": [
+    "damit",
+    "weil",
+    "dass"
+   ],
+   "warum": "Mismo sujeto + zu + infinitivo → um … zu. damit, weil y dass necesitan sujeto y verbo conjugado."
+  },
+  "gram": [
+   "g-damit",
+   "g-zuinf"
+  ]
+ },
+ {
+  "id": "tel-17",
+  "es": "Ahora mismo está en una reunión.",
+  "chunks": [
+   "er",
+   "ist",
+   "gerade",
+   "in einer Besprechung"
+  ],
+  "loesungen": [
+   "0123",
+   "2103"
+  ],
+  "luecke": {
+   "i": 3,
+   "wort": "einer",
+   "falsch": [
+    "eine",
+    "einen",
+    "einem"
+   ],
+   "hinweis": "Wo? → Dativ. Besprechung es femenino: in einer Besprechung."
+  },
+  "gram": [
+   "g-wechsel",
+   "g-verb2"
+  ]
+ },
+ {
+  "id": "tel-18",
+  "es": "Perdone, ¿cómo era su nombre?",
+  "chunks": [
+   "wie",
+   "war",
+   "noch mal",
+   "Ihr Name"
+  ],
+  "ende": "?",
+  "loesungen": [
+   "0123"
+  ],
+  "luecke": {
+   "i": 1,
+   "wort": "war",
+   "falsch": [
+    "hatte",
+    "wurde",
+    "wäre"
+   ],
+   "hinweis": "Frase hecha: «Wie war noch mal Ihr Name?». Präteritum de sein para preguntar algo que ya te han dicho."
+  },
+  "gram": [
+   "g-praeteritum",
+   "g-verb2"
+  ]
+ },
+ {
+  "id": "tel-19",
+  "es": "Le vuelvo a llamar mañana.",
+  "chunks": [
+   "ich",
+   "rufe",
+   "Sie",
+   "morgen",
+   "noch einmal",
+   "an"
+  ],
+  "loesungen": [
+   "012345",
+   "310245"
+  ],
+  "gram": [
+   "g-klammer",
+   "g-verb2"
+  ]
+ },
+ {
+  "id": "tel-20",
+  "es": "La señora Schulz está de vacaciones hasta el lunes.",
+  "chunks": [
+   "Frau Schulz",
+   "ist",
+   "bis Montag",
+   "im Urlaub"
+  ],
+  "loesungen": [
+   "0123",
+   "2103"
+  ],
+  "gram": [
+   "g-verb2",
+   "g-tekamolo"
+  ]
+ },
+ {
+  "id": "tel-21",
+  "es": "Ayer no pude localizarle.",
+  "chunks": [
+   "ich",
+   "konnte",
+   "Sie",
+   "gestern",
+   "nicht erreichen"
+  ],
+  "loesungen": [
+   "01234",
+   "31024"
+  ],
+  "luecke": {
+   "i": 1,
+   "wort": "konnte",
+   "falsch": [
+    "könnte",
+    "kann",
+    "konnten"
+   ],
+   "hinweis": "Pasado de können: konnte (sin diéresis). könnte significa «podría»."
+  },
+  "gram": [
+   "g-praeteritum",
+   "g-klammer"
+  ]
+ },
+ {
+  "id": "tel-22",
+  "es": "Le devuelvo la llamada cuando tenga la información.",
+  "chunks": [
+   "ich rufe Sie zurück,",
+   "wenn",
+   "ich",
+   "die Informationen",
+   "habe"
+  ],
+  "loesungen": [
+   "01234"
+  ],
+  "konnektor": {
+   "i": 1,
+   "falsch": [
+    "als",
+    "ob",
+    "denn"
+   ],
+   "warum": "Condición o momento en presente/futuro → wenn. als solo para un hecho único en el pasado; ob es el «si» de las preguntas indirectas."
+  },
+  "gram": [
+   "g-wennals",
+   "g-nebensatz"
+  ]
+ },
+ {
+  "id": "tel-23",
+  "es": "El señor Lang trabaja hoy desde casa.",
+  "chunks": [
+   "Herr Lang",
+   "arbeitet",
+   "heute",
+   "im Homeoffice"
+  ],
+  "loesungen": [
+   "0123",
+   "2103"
+  ],
+  "gram": [
+   "g-verb2",
+   "g-tekamolo"
+  ]
+ },
+ {
+  "id": "tel-24",
+  "es": "Perdone, ¿con quién hablo?",
+  "chunks": [
+   "Entschuldigung,",
+   "mit wem",
+   "spreche",
+   "ich"
+  ],
+  "ende": "?",
+  "loesungen": [
+   "0123"
+  ],
+  "luecke": {
+   "i": 1,
+   "wort": "mit",
+   "falsch": [
+    "für",
+    "an",
+    "nach"
+   ],
+   "lemma": "sprechen mit + Dat"
+  },
+  "gram": [
+   "g-verb2"
+  ]
+ },
+ {
+  "id": "tel-25",
+  "es": "¿Puede hablar un poco más alto, por favor?",
+  "chunks": [
+   "können Sie",
+   "bitte",
+   "etwas lauter",
+   "sprechen"
+  ],
+  "ende": "?",
+  "loesungen": [
+   "0123"
+  ],
+  "luecke": {
+   "i": 2,
+   "wort": "lauter",
+   "falsch": [
+    "lauteste",
+    "lautere",
+    "mehr laut"
+   ],
+   "hinweis": "Comparativo como adverbio: laut → lauter, sin terminación."
+  },
+  "gram": [
+   "g-komparativ",
+   "g-klammer"
+  ]
+ },
+ {
+  "id": "tel-26",
+  "es": "También puede llamarme al móvil.",
+  "chunks": [
+   "Sie",
+   "können",
+   "mich",
+   "auch",
+   "auf dem Handy",
+   "anrufen"
+  ],
+  "loesungen": [
+   "012345",
+   "410235"
+  ],
+  "gram": [
+   "g-klammer"
+  ]
+ },
+ {
+  "id": "tel-27",
+  "es": "Si no estoy, hable por favor con mi compañera.",
+  "chunks": [
+   "wenn",
+   "ich",
+   "nicht da bin,",
+   "sprechen Sie",
+   "bitte",
+   "mit meiner Kollegin"
+  ],
+  "loesungen": [
+   "012345"
+  ],
+  "konnektor": {
+   "i": 0,
+   "falsch": [
+    "als",
+    "ob",
+    "dass"
+   ],
+   "warum": "Condición o momento en presente/futuro → wenn. als solo para un hecho único en el pasado; ob es el «si» de las preguntas indirectas."
+  },
+  "luecke": {
+   "i": 5,
+   "wort": "meiner",
+   "falsch": [
+    "meine",
+    "meinen",
+    "meinem"
+   ],
+   "hinweis": "mit + Dativ. Kollegin es femenino: mit meiner Kollegin."
+  },
+  "gram": [
+   "g-wennals",
+   "g-verb2"
+  ]
+ },
+ {
+  "id": "tel-28",
+  "es": "He llamado dos veces; aun así, nadie me ha contestado.",
+  "chunks": [
+   "ich habe zweimal angerufen,",
+   "trotzdem",
+   "hat",
+   "sich",
+   "niemand",
+   "gemeldet"
+  ],
+  "loesungen": [
+   "012345"
+  ],
+  "konnektor": {
+   "i": 1,
+   "falsch": [
+    "obwohl",
+    "deshalb",
+    "denn"
+   ],
+   "warum": "Contraste con lo esperado («aun así») → trotzdem. Ocupa la posición 1: el verbo va justo detrás. obwohl mandaría el verbo al final."
+  },
+  "gram": [
+   "g-konn1",
+   "g-perfekt"
+  ]
+ },
+ {
+  "id": "tel-29",
+  "es": "No llamo por el pedido, sino por la factura.",
+  "chunks": [
+   "ich rufe nicht wegen der Bestellung an,",
+   "sondern",
+   "wegen der Rechnung"
+  ],
+  "konnektor": {
+   "i": 1,
+   "falsch": [
+    "aber",
+    "oder",
+    "denn"
+   ],
+   "warum": "Tras una negación (nicht / kein) se corrige con sondern («sino»). aber solo contrasta, no corrige."
+  },
+  "gram": [
+   "g-konn0"
+  ]
+ },
+ {
+  "id": "tel-30",
+  "es": "Le paso con la señora Wolf, que es la responsable.",
+  "chunks": [
+   "ich verbinde Sie",
+   "mit Frau Wolf,",
+   "die",
+   "dafür",
+   "zuständig ist"
+  ],
+  "loesungen": [
+   "01234"
+  ],
+  "luecke": {
+   "i": 2,
+   "wort": "die",
+   "falsch": [
+    "der",
+    "den",
+    "denen"
+   ],
+   "hinweis": "Frau Wolf es el sujeto de la relativa → Nominativ femenino: die."
+  },
+  "gram": [
+   "g-relativ"
+  ]
+ },
+ {
+  "id": "tel-31",
+  "es": "¿Cómo se llama el compañero con el que hablé?",
+  "chunks": [
+   "wie heißt der Kollege,",
+   "mit",
+   "dem",
+   "ich",
+   "gesprochen habe"
+  ],
+  "ende": "?",
+  "loesungen": [
+   "01234"
+  ],
+  "luecke": {
+   "i": 2,
+   "wort": "dem",
+   "falsch": [
+    "den",
+    "der",
+    "denen"
+   ],
+   "hinweis": "mit + Dativ. Kollege es masculino: mit dem."
+  },
+  "gram": [
+   "g-relativ"
+  ]
+ },
+ {
+  "id": "tel-32",
+  "es": "¿Puedo devolverle la llamada más tarde?",
+  "chunks": [
+   "kann",
+   "ich",
+   "Sie",
+   "später",
+   "zurückrufen"
+  ],
+  "ende": "?",
+  "loesungen": [
+   "01234"
+  ],
+  "gram": [
+   "g-klammer"
+  ]
+ },
+ {
+  "id": "tel-33",
+  "es": "Por desgracia, el señor Koch ya no trabaja en nuestra empresa.",
+  "chunks": [
+   "Herr Koch",
+   "arbeitet",
+   "leider",
+   "nicht mehr",
+   "bei uns"
+  ],
+  "loesungen": [
+   "01234",
+   "21034"
+  ],
+  "luecke": {
+   "i": 4,
+   "wort": "bei",
+   "falsch": [
+    "zu",
+    "an",
+    "von"
+   ],
+   "hinweis": "Trabajar en una empresa: bei + Dativ (bei uns, bei Siemens)."
+  },
+  "gram": [
+   "g-verb2"
+  ]
+ },
+ {
+  "id": "tel-34",
+  "es": "¿Cuándo es el mejor momento para localizarle?",
+  "chunks": [
+   "wann",
+   "kann",
+   "ich",
+   "Sie",
+   "am besten",
+   "erreichen"
+  ],
+  "ende": "?",
+  "loesungen": [
+   "012345"
+  ],
+  "luecke": {
+   "i": 4,
+   "wort": "besten",
+   "falsch": [
+    "beste",
+    "bester",
+    "gutesten"
+   ],
+   "hinweis": "Superlativo de gut: am besten."
+  },
+  "gram": [
+   "g-komparativ",
+   "g-klammer"
+  ]
+ },
+ {
+  "id": "tel-35",
+  "es": "He intentado varias veces llamarle.",
+  "chunks": [
+   "ich",
+   "habe",
+   "mehrmals",
+   "versucht,",
+   "Sie",
+   "anzurufen"
+  ],
+  "loesungen": [
+   "012345",
+   "210345"
+  ],
+  "luecke": {
+   "i": 5,
+   "wort": "anzurufen",
+   "falsch": [
+    "zu anrufen",
+    "anrufen",
+    "angerufen"
+   ],
+   "hinweis": "zu + infinitivo con verbo separable: an-zu-rufen."
+  },
+  "gram": [
+   "g-zuinf",
+   "g-perfekt"
+  ]
+ },
+ {
+  "id": "tel-36",
+  "es": "Un momento, voy a buscar al señor Berg para que se ponga.",
+  "chunks": [
+   "einen Moment,",
+   "ich",
+   "hole",
+   "Herrn Berg",
+   "ans Telefon"
+  ],
+  "loesungen": [
+   "01234"
+  ],
+  "luecke": {
+   "i": 4,
+   "wort": "ans",
+   "falsch": [
+    "am",
+    "im",
+    "an"
+   ],
+   "hinweis": "Wohin? → Akkusativ: an das = ans Telefon."
+  },
+  "gram": [
+   "g-wechsel"
+  ]
+ },
+ {
+  "id": "tel-37",
+  "es": "¿Quiere que le pase con su compañero?",
+  "chunks": [
+   "soll",
+   "ich",
+   "Sie",
+   "mit seinem Kollegen",
+   "verbinden"
+  ],
+  "ende": "?",
+  "loesungen": [
+   "01234"
+  ],
+  "luecke": {
+   "i": 3,
+   "wort": "seinem",
+   "falsch": [
+    "seinen",
+    "seine",
+    "seiner"
+   ],
+   "hinweis": "mit + Dativ masculino: mit seinem Kollegen."
+  },
+  "gram": [
+   "g-klammer"
+  ]
+ },
+ {
+  "id": "tel-38",
+  "es": "El número que me dio no funciona.",
+  "chunks": [
+   "die Nummer,",
+   "die",
+   "Sie",
+   "mir",
+   "gegeben haben,",
+   "funktioniert nicht"
+  ],
+  "loesungen": [
+   "012345"
+  ],
+  "luecke": {
+   "i": 1,
+   "wort": "die",
+   "falsch": [
+    "der",
+    "den",
+    "denen"
+   ],
+   "hinweis": "Objeto directo (geben + Akk), femenino → die."
+  },
+  "gram": [
+   "g-relativ"
+  ]
+ },
+ {
+  "id": "tel-39",
+  "es": "Por favor, hable más despacio para que pueda entenderle.",
+  "chunks": [
+   "bitte sprechen Sie langsamer,",
+   "damit",
+   "ich",
+   "Sie",
+   "verstehen kann"
+  ],
+  "loesungen": [
+   "01234"
+  ],
+  "konnektor": {
+   "i": 1,
+   "falsch": [
+    "um",
+    "denn",
+    "sondern"
+   ],
+   "warum": "Finalidad con otro sujeto → damit + verbo al final. um iría con zu + infinitivo y sin sujeto."
+  },
+  "gram": [
+   "g-damit",
+   "g-komparativ"
+  ]
+ },
+ {
+  "id": "tel-40",
+  "es": "La señora Roth me ha pedido que le llame.",
+  "chunks": [
+   "Frau Roth",
+   "hat",
+   "mich",
+   "gebeten,",
+   "Sie",
+   "anzurufen"
+  ],
+  "loesungen": [
+   "012345"
+  ],
+  "luecke": {
+   "i": 3,
+   "wort": "gebeten",
+   "falsch": [
+    "gebittet",
+    "gebitten",
+    "bittet"
+   ],
+   "hinweis": "Partizip II de bitten: gebeten (irregular)."
+  },
+  "gram": [
+   "g-perfekt",
+   "g-zuinf"
+  ]
+ }
+]

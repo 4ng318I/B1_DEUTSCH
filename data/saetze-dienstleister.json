@@ -1,1 +1,1067 @@
-[]
+[
+ {
+  "id": "dl-01",
+  "es": "Nuestra impresora está estropeada, por eso necesitamos un técnico.",
+  "chunks": [
+   "unser Drucker ist kaputt,",
+   "deshalb",
+   "brauchen",
+   "wir",
+   "einen Techniker"
+  ],
+  "loesungen": [
+   "01234"
+  ],
+  "konnektor": {
+   "i": 1,
+   "falsch": [
+    "denn",
+    "obwohl",
+    "weil"
+   ],
+   "warum": "Consecuencia («por eso») → deshalb. Ocupa la posición 1: después viene el verbo y luego el sujeto."
+  },
+  "gram": [
+   "g-konn1"
+  ]
+ },
+ {
+  "id": "dl-02",
+  "es": "¿Cuándo puede venir el técnico?",
+  "chunks": [
+   "wann",
+   "kann",
+   "der Techniker",
+   "kommen"
+  ],
+  "ende": "?",
+  "loesungen": [
+   "0123"
+  ],
+  "gram": [
+   "g-klammer"
+  ]
+ },
+ {
+  "id": "dl-03",
+  "es": "El técnico estuvo aquí ayer, pero el problema sigue sin resolverse.",
+  "chunks": [
+   "der Techniker war gestern da,",
+   "aber",
+   "das Problem",
+   "ist",
+   "immer noch nicht gelöst"
+  ],
+  "loesungen": [
+   "01234"
+  ],
+  "konnektor": {
+   "i": 1,
+   "falsch": [
+    "sondern",
+    "deshalb",
+    "obwohl"
+   ],
+   "warum": "Contraste («pero») → aber, en posición 0: después va una frase normal con el verbo en posición 2."
+  },
+  "gram": [
+   "g-konn0",
+   "g-praeteritum"
+  ]
+ },
+ {
+  "id": "dl-04",
+  "es": "La máquina se repara mañana.",
+  "chunks": [
+   "die Maschine",
+   "wird",
+   "morgen",
+   "repariert"
+  ],
+  "loesungen": [
+   "0123",
+   "2103"
+  ],
+  "luecke": {
+   "i": 3,
+   "wort": "repariert",
+   "falsch": [
+    "gerepariert",
+    "reparieren",
+    "reparierte"
+   ],
+   "hinweis": "Los verbos en -ieren no llevan ge-: repariert."
+  },
+  "gram": [
+   "g-passiv"
+  ]
+ },
+ {
+  "id": "dl-05",
+  "es": "La calefacción tiene que revisarse urgentemente.",
+  "chunks": [
+   "die Heizung",
+   "muss",
+   "dringend",
+   "überprüft werden"
+  ],
+  "loesungen": [
+   "0123"
+  ],
+  "luecke": {
+   "i": 3,
+   "wort": "überprüft",
+   "falsch": [
+    "übergeprüft",
+    "geüberprüft",
+    "überprüfen"
+   ],
+   "hinweis": "über- inseparable: sin ge- (überprüft)."
+  },
+  "gram": [
+   "g-passiv",
+   "g-klammer"
+  ]
+ },
+ {
+  "id": "dl-06",
+  "es": "Le llamo porque nuestro internet no funciona desde esta mañana.",
+  "chunks": [
+   "ich rufe an,",
+   "weil",
+   "unser Internet",
+   "seit heute Morgen",
+   "nicht funktioniert"
+  ],
+  "loesungen": [
+   "01234"
+  ],
+  "konnektor": {
+   "i": 1,
+   "falsch": [
+    "denn",
+    "deshalb",
+    "sondern"
+   ],
+   "warum": "Causa + verbo al final → weil. denn también da la causa, pero deja el verbo en posición 2; deshalb exigiría el verbo justo detrás."
+  },
+  "gram": [
+   "g-nebensatz"
+  ]
+ },
+ {
+  "id": "dl-07",
+  "es": "¿Sabe ya cuánto va a durar la reparación?",
+  "chunks": [
+   "wissen Sie schon,",
+   "wie lange",
+   "die Reparatur",
+   "dauert"
+  ],
+  "ende": "?",
+  "loesungen": [
+   "0123"
+  ],
+  "gram": [
+   "g-ob"
+  ]
+ },
+ {
+  "id": "dl-08",
+  "es": "Estamos muy contentos con su servicio.",
+  "chunks": [
+   "wir",
+   "sind",
+   "mit Ihrem Service",
+   "sehr zufrieden"
+  ],
+  "loesungen": [
+   "0123",
+   "0132"
+  ],
+  "luecke": {
+   "i": 2,
+   "wort": "mit",
+   "falsch": [
+    "über",
+    "von",
+    "für"
+   ],
+   "lemma": "zufrieden sein mit + Dat"
+  },
+  "gram": [
+   "g-rektion"
+  ]
+ },
+ {
+  "id": "dl-09",
+  "es": "Queremos quejarnos del retraso en la entrega.",
+  "chunks": [
+   "wir",
+   "möchten",
+   "uns",
+   "über die späte Lieferung",
+   "beschweren"
+  ],
+  "loesungen": [
+   "01234"
+  ],
+  "luecke": {
+   "i": 3,
+   "wort": "über",
+   "falsch": [
+    "für",
+    "von",
+    "an"
+   ],
+   "lemma": "sich beschweren über + Akk"
+  },
+  "gram": [
+   "g-rektion",
+   "g-klammer"
+  ]
+ },
+ {
+  "id": "dl-10",
+  "es": "El técnico que nos envió la última vez fue muy bueno.",
+  "chunks": [
+   "der Techniker,",
+   "den",
+   "Sie uns",
+   "letztes Mal",
+   "geschickt haben,",
+   "war sehr gut"
+  ],
+  "loesungen": [
+   "012345"
+  ],
+  "luecke": {
+   "i": 1,
+   "wort": "den",
+   "falsch": [
+    "der",
+    "dem",
+    "denen"
+   ],
+   "hinweis": "Objeto directo (schicken + Akk), masculino → den."
+  },
+  "gram": [
+   "g-relativ"
+  ]
+ },
+ {
+  "id": "dl-11",
+  "es": "¿Puede venir antes de las ocho para que la producción no se pare?",
+  "chunks": [
+   "können Sie vor acht Uhr kommen,",
+   "damit",
+   "die Produktion",
+   "nicht stillsteht"
+  ],
+  "ende": "?",
+  "loesungen": [
+   "0123"
+  ],
+  "konnektor": {
+   "i": 1,
+   "falsch": [
+    "um",
+    "denn",
+    "weil"
+   ],
+   "warum": "Finalidad con otro sujeto → damit + verbo al final. um iría con zu + infinitivo y sin sujeto."
+  },
+  "gram": [
+   "g-damit"
+  ]
+ },
+ {
+  "id": "dl-12",
+  "es": "Por desgracia, tenemos que anular el pedido.",
+  "chunks": [
+   "wir",
+   "müssen",
+   "die Bestellung",
+   "leider",
+   "stornieren"
+  ],
+  "loesungen": [
+   "01234",
+   "01324",
+   "31024"
+  ],
+  "gram": [
+   "g-klammer"
+  ]
+ },
+ {
+  "id": "dl-13",
+  "es": "El envío ha llegado incompleto.",
+  "chunks": [
+   "die Lieferung",
+   "ist",
+   "unvollständig",
+   "angekommen"
+  ],
+  "loesungen": [
+   "0123"
+  ],
+  "luecke": {
+   "i": 1,
+   "wort": "ist",
+   "falsch": [
+    "hat",
+    "wird",
+    "habe"
+   ],
+   "hinweis": "ankommen (movimiento) → Perfekt con sein: ist angekommen."
+  },
+  "gram": [
+   "g-perfekt"
+  ]
+ },
+ {
+  "id": "dl-14",
+  "es": "Le envío fotos de las piezas dañadas.",
+  "chunks": [
+   "ich",
+   "schicke",
+   "Ihnen",
+   "Fotos",
+   "von den beschädigten Teilen"
+  ],
+  "loesungen": [
+   "01234"
+  ],
+  "luecke": {
+   "i": 4,
+   "wort": "beschädigten",
+   "falsch": [
+    "beschädigte",
+    "beschädigter",
+    "beschädigtes"
+   ],
+   "hinweis": "von + dativo plural con den: den beschädigten Teilen."
+  },
+  "gram": [
+   "g-adjektiv"
+  ]
+ },
+ {
+  "id": "dl-15",
+  "es": "Si la pieza de repuesto no llega mañana, tenemos un problema.",
+  "chunks": [
+   "wenn",
+   "das Ersatzteil",
+   "morgen",
+   "nicht kommt,",
+   "haben",
+   "wir",
+   "ein Problem"
+  ],
+  "loesungen": [
+   "0123456"
+  ],
+  "konnektor": {
+   "i": 0,
+   "falsch": [
+    "als",
+    "ob",
+    "dass"
+   ],
+   "warum": "Condición o momento en presente/futuro → wenn. als solo para un hecho único en el pasado; ob es el «si» de las preguntas indirectas."
+  },
+  "gram": [
+   "g-wennals",
+   "g-verb2"
+  ]
+ },
+ {
+  "id": "dl-16",
+  "es": "El contrato de mantenimiento termina a final de año.",
+  "chunks": [
+   "der Wartungsvertrag",
+   "läuft",
+   "Ende des Jahres",
+   "aus"
+  ],
+  "loesungen": [
+   "0123",
+   "2103"
+  ],
+  "gram": [
+   "g-klammer",
+   "g-verb2"
+  ]
+ },
+ {
+  "id": "dl-17",
+  "es": "¿Podría enviarnos una oferta nueva para el mantenimiento?",
+  "chunks": [
+   "könnten Sie",
+   "uns",
+   "ein neues Angebot",
+   "für die Wartung",
+   "schicken"
+  ],
+  "ende": "?",
+  "loesungen": [
+   "01234"
+  ],
+  "luecke": {
+   "i": 2,
+   "wort": "neues",
+   "falsch": [
+    "neue",
+    "neuen",
+    "neuer"
+   ],
+   "hinweis": "Acusativo neutro con ein: ein neues Angebot."
+  },
+  "gram": [
+   "g-konj2",
+   "g-adjektiv"
+  ]
+ },
+ {
+  "id": "dl-18",
+  "es": "La empresa de limpieza se ha olvidado de nuestra oficina.",
+  "chunks": [
+   "die Reinigungsfirma",
+   "hat",
+   "unser Büro",
+   "vergessen"
+  ],
+  "loesungen": [
+   "0123"
+  ],
+  "luecke": {
+   "i": 3,
+   "wort": "vergessen",
+   "falsch": [
+    "gevergessen",
+    "vergesst",
+    "vergaß"
+   ],
+   "hinweis": "ver- no lleva ge-: vergessen."
+  },
+  "gram": [
+   "g-perfekt"
+  ]
+ },
+ {
+  "id": "dl-19",
+  "es": "Aunque hemos llamado tres veces, todavía no ha venido nadie.",
+  "chunks": [
+   "obwohl",
+   "wir",
+   "dreimal",
+   "angerufen haben,",
+   "ist",
+   "noch niemand",
+   "gekommen"
+  ],
+  "loesungen": [
+   "0123456"
+  ],
+  "konnektor": {
+   "i": 0,
+   "falsch": [
+    "trotzdem",
+    "weil",
+    "denn"
+   ],
+   "warum": "«aunque» + verbo al final → obwohl. trotzdem y deshalb irían seguidos directamente del verbo."
+  },
+  "luecke": {
+   "i": 4,
+   "wort": "ist",
+   "falsch": [
+    "hat",
+    "wird",
+    "habe"
+   ],
+   "hinweis": "kommen (movimiento) → Perfekt con sein: ist gekommen."
+  },
+  "gram": [
+   "g-obwohl",
+   "g-perfekt"
+  ]
+ },
+ {
+  "id": "dl-20",
+  "es": "El técnico dice que necesita una pieza de repuesto.",
+  "chunks": [
+   "der Techniker sagt,",
+   "dass",
+   "er",
+   "ein Ersatzteil",
+   "braucht"
+  ],
+  "loesungen": [
+   "01234"
+  ],
+  "konnektor": {
+   "i": 1,
+   "falsch": [
+    "ob",
+    "wenn",
+    "weil"
+   ],
+   "warum": "Contenido de lo que se dice, se piensa o se propone → dass, con el verbo al final."
+  },
+  "gram": [
+   "g-nebensatz"
+  ]
+ },
+ {
+  "id": "dl-21",
+  "es": "¿Podría venir el técnico mañana por la mañana?",
+  "chunks": [
+   "könnte",
+   "der Techniker",
+   "morgen früh",
+   "kommen"
+  ],
+  "ende": "?",
+  "loesungen": [
+   "0123"
+  ],
+  "luecke": {
+   "i": 0,
+   "wort": "könnte",
+   "falsch": [
+    "konnte",
+    "könnten",
+    "könntet"
+   ],
+   "hinweis": "Petición cortés: könnte (Konjunktiv II, con diéresis). konnte es pasado."
+  },
+  "gram": [
+   "g-konj2"
+  ]
+ },
+ {
+  "id": "dl-22",
+  "es": "Por favor, envíe la factura directamente a nuestra contabilidad.",
+  "chunks": [
+   "bitte",
+   "schicken Sie",
+   "die Rechnung",
+   "direkt an unsere Buchhaltung"
+  ],
+  "loesungen": [
+   "0123",
+   "1203"
+  ],
+  "luecke": {
+   "i": 3,
+   "wort": "unsere",
+   "falsch": [
+    "unserer",
+    "unseren",
+    "unserem"
+   ],
+   "hinweis": "an + Akkusativ (wohin?). Buchhaltung es femenino: an unsere."
+  },
+  "gram": [
+   "g-wechsel"
+  ]
+ },
+ {
+  "id": "dl-23",
+  "es": "Hemos cambiado de proveedor porque el antiguo era demasiado caro.",
+  "chunks": [
+   "wir haben den Lieferanten gewechselt,",
+   "weil",
+   "der alte",
+   "zu teuer",
+   "war"
+  ],
+  "loesungen": [
+   "01234"
+  ],
+  "konnektor": {
+   "i": 1,
+   "falsch": [
+    "denn",
+    "deshalb",
+    "trotzdem"
+   ],
+   "warum": "Causa + verbo al final → weil. denn también da la causa, pero deja el verbo en posición 2; deshalb exigiría el verbo justo detrás."
+  },
+  "gram": [
+   "g-nebensatz",
+   "g-praeteritum"
+  ]
+ },
+ {
+  "id": "dl-24",
+  "es": "El proveedor nuevo es más barato y más rápido.",
+  "chunks": [
+   "der neue Lieferant",
+   "ist",
+   "günstiger",
+   "und",
+   "schneller"
+  ],
+  "loesungen": [
+   "01234",
+   "01432"
+  ],
+  "luecke": {
+   "i": 2,
+   "wort": "günstiger",
+   "falsch": [
+    "günstig",
+    "günstigste",
+    "mehr günstig"
+   ],
+   "hinweis": "Comparativo: günstig → günstiger."
+  },
+  "gram": [
+   "g-komparativ"
+  ]
+ },
+ {
+  "id": "dl-25",
+  "es": "Le confirmo que el pedido se entrega el lunes.",
+  "chunks": [
+   "ich bestätige Ihnen,",
+   "dass",
+   "die Bestellung",
+   "am Montag",
+   "geliefert wird"
+  ],
+  "loesungen": [
+   "01234"
+  ],
+  "konnektor": {
+   "i": 1,
+   "falsch": [
+    "ob",
+    "wenn",
+    "weil"
+   ],
+   "warum": "Contenido de lo que se dice, se piensa o se propone → dass, con el verbo al final."
+  },
+  "luecke": {
+   "i": 4,
+   "wort": "geliefert",
+   "falsch": [
+    "gelieft",
+    "liefern",
+    "lieferte"
+   ],
+   "hinweis": "Verbo regular: ge-liefer-t."
+  },
+  "gram": [
+   "g-nebensatz",
+   "g-passiv"
+  ]
+ },
+ {
+  "id": "dl-26",
+  "es": "Esperamos al técnico desde las nueve.",
+  "chunks": [
+   "wir",
+   "warten",
+   "seit neun Uhr",
+   "auf den Techniker"
+  ],
+  "loesungen": [
+   "0123",
+   "2103"
+  ],
+  "luecke": {
+   "i": 3,
+   "wort": "auf",
+   "falsch": [
+    "für",
+    "an",
+    "nach"
+   ],
+   "lemma": "warten auf + Akk"
+  },
+  "gram": [
+   "g-rektion",
+   "g-tekamolo"
+  ]
+ },
+ {
+  "id": "dl-27",
+  "es": "¿Puedo hablar con la persona responsable?",
+  "chunks": [
+   "kann",
+   "ich",
+   "bitte",
+   "mit der zuständigen Person",
+   "sprechen"
+  ],
+  "ende": "?",
+  "loesungen": [
+   "01234"
+  ],
+  "luecke": {
+   "i": 3,
+   "wort": "zuständigen",
+   "falsch": [
+    "zuständige",
+    "zuständiger",
+    "zuständiges"
+   ],
+   "hinweis": "mit + dativo femenino con der: der zuständigen Person."
+  },
+  "gram": [
+   "g-adjektiv"
+  ]
+ },
+ {
+  "id": "dl-28",
+  "es": "El técnico no ha traído la pieza, así que tiene que volver.",
+  "chunks": [
+   "der Techniker hat das Teil nicht dabei,",
+   "deshalb",
+   "muss",
+   "er",
+   "noch einmal kommen"
+  ],
+  "loesungen": [
+   "01234"
+  ],
+  "konnektor": {
+   "i": 1,
+   "falsch": [
+    "trotzdem",
+    "denn",
+    "weil"
+   ],
+   "warum": "Consecuencia («por eso») → deshalb. Ocupa la posición 1: después viene el verbo y luego el sujeto."
+  },
+  "gram": [
+   "g-konn1"
+  ]
+ },
+ {
+  "id": "dl-29",
+  "es": "No queremos una reparación, sino un aparato nuevo.",
+  "chunks": [
+   "wir möchten keine Reparatur,",
+   "sondern",
+   "ein neues Gerät"
+  ],
+  "konnektor": {
+   "i": 1,
+   "falsch": [
+    "aber",
+    "oder",
+    "denn"
+   ],
+   "warum": "Tras una negación (nicht / kein) se corrige con sondern («sino»). aber solo contrasta, no corrige."
+  },
+  "luecke": {
+   "i": 2,
+   "wort": "neues",
+   "falsch": [
+    "neue",
+    "neuen",
+    "neuer"
+   ],
+   "hinweis": "Acusativo neutro con ein: ein neues Gerät."
+  },
+  "gram": [
+   "g-konn0",
+   "g-adjektiv"
+  ]
+ },
+ {
+  "id": "dl-30",
+  "es": "El filtro tiene que cambiarse cada seis meses.",
+  "chunks": [
+   "der Filter",
+   "muss",
+   "alle sechs Monate",
+   "gewechselt werden"
+  ],
+  "loesungen": [
+   "0123",
+   "2103"
+  ],
+  "luecke": {
+   "i": 3,
+   "wort": "gewechselt",
+   "falsch": [
+    "gewechseln",
+    "wechselt",
+    "gewechselte"
+   ],
+   "hinweis": "Verbo regular: ge-wechsel-t."
+  },
+  "gram": [
+   "g-passiv"
+  ]
+ },
+ {
+  "id": "dl-31",
+  "es": "¿Podría enviarme el informe de la revisión, por favor?",
+  "chunks": [
+   "könnten Sie",
+   "mir",
+   "bitte",
+   "den Prüfbericht",
+   "zuschicken"
+  ],
+  "ende": "?",
+  "loesungen": [
+   "01234",
+   "01324"
+  ],
+  "gram": [
+   "g-konj2",
+   "g-klammer"
+  ]
+ },
+ {
+  "id": "dl-32",
+  "es": "Le agradezco su ayuda.",
+  "chunks": [
+   "ich",
+   "bedanke",
+   "mich",
+   "für Ihre Hilfe"
+  ],
+  "loesungen": [
+   "0123"
+  ],
+  "luecke": {
+   "i": 3,
+   "wort": "für",
+   "falsch": [
+    "über",
+    "um",
+    "an"
+   ],
+   "lemma": "sich bedanken für + Akk"
+  },
+  "gram": [
+   "g-rektion"
+  ]
+ },
+ {
+  "id": "dl-33",
+  "es": "Sería mejor que el técnico viniera por la tarde.",
+  "chunks": [
+   "es wäre besser,",
+   "wenn",
+   "der Techniker",
+   "am Nachmittag",
+   "kommen würde"
+  ],
+  "loesungen": [
+   "01234"
+  ],
+  "luecke": {
+   "i": 0,
+   "wort": "besser",
+   "falsch": [
+    "guter",
+    "mehr gut",
+    "bester"
+   ],
+   "hinweis": "gut → besser → am besten."
+  },
+  "gram": [
+   "g-konj2",
+   "g-komparativ"
+  ]
+ },
+ {
+  "id": "dl-34",
+  "es": "Por favor, llame un momento antes de venir.",
+  "chunks": [
+   "bitte",
+   "rufen Sie",
+   "vorher",
+   "kurz an"
+  ],
+  "loesungen": [
+   "0123",
+   "1023"
+  ],
+  "gram": [
+   "g-klammer"
+  ]
+ },
+ {
+  "id": "dl-35",
+  "es": "Necesitamos a alguien que repare la puerta.",
+  "chunks": [
+   "wir brauchen jemanden,",
+   "der",
+   "die Tür",
+   "repariert"
+  ],
+  "loesungen": [
+   "0123"
+  ],
+  "luecke": {
+   "i": 1,
+   "wort": "der",
+   "falsch": [
+    "den",
+    "dem",
+    "die"
+   ],
+   "hinweis": "Sujeto de la relativa → Nominativ: der."
+  },
+  "gram": [
+   "g-relativ"
+  ]
+ },
+ {
+  "id": "dl-36",
+  "es": "¿Puede decirme si el técnico ya está en camino?",
+  "chunks": [
+   "können Sie mir sagen,",
+   "ob",
+   "der Techniker",
+   "schon",
+   "unterwegs ist"
+  ],
+  "ende": "?",
+  "loesungen": [
+   "01234"
+  ],
+  "konnektor": {
+   "i": 1,
+   "falsch": [
+    "wenn",
+    "als",
+    "weil"
+   ],
+   "warum": "Pregunta indirecta de sí o no → ob («si»). wenn es condición o tiempo, nunca el «si» de duda."
+  },
+  "gram": [
+   "g-ob"
+  ]
+ },
+ {
+  "id": "dl-37",
+  "es": "La revisión se realiza una vez al año.",
+  "chunks": [
+   "die Prüfung",
+   "wird",
+   "einmal im Jahr",
+   "durchgeführt"
+  ],
+  "loesungen": [
+   "0123",
+   "2103"
+  ],
+  "luecke": {
+   "i": 3,
+   "wort": "durchgeführt",
+   "falsch": [
+    "gedurchführt",
+    "durchgeführen",
+    "durchführt"
+   ],
+   "hinweis": "Verbo separable: durch-ge-führt."
+  },
+  "gram": [
+   "g-passiv"
+  ]
+ },
+ {
+  "id": "dl-38",
+  "es": "Ayer hablé con su compañero sobre el problema.",
+  "chunks": [
+   "ich",
+   "habe",
+   "gestern",
+   "mit Ihrem Kollegen",
+   "über das Problem",
+   "gesprochen"
+  ],
+  "loesungen": [
+   "012345",
+   "210345"
+  ],
+  "luecke": {
+   "i": 3,
+   "wort": "Ihrem",
+   "falsch": [
+    "Ihren",
+    "Ihre",
+    "Ihrer"
+   ],
+   "hinweis": "mit + dativo masculino: mit Ihrem Kollegen."
+  },
+  "gram": [
+   "g-tekamolo",
+   "g-perfekt"
+  ]
+ },
+ {
+  "id": "dl-39",
+  "es": "El fin de semana el precio por hora es más alto.",
+  "chunks": [
+   "am Wochenende",
+   "ist",
+   "der Stundenpreis",
+   "höher"
+  ],
+  "loesungen": [
+   "0123",
+   "2103"
+  ],
+  "gram": [
+   "g-komparativ",
+   "g-verb2"
+  ]
+ },
+ {
+  "id": "dl-40",
+  "es": "Primero necesitamos su oferta; después podemos hacer el pedido.",
+  "chunks": [
+   "zuerst brauchen wir Ihr Angebot,",
+   "dann",
+   "können",
+   "wir",
+   "bestellen"
+  ],
+  "loesungen": [
+   "01234"
+  ],
+  "konnektor": {
+   "i": 1,
+   "falsch": [
+    "weil",
+    "denn",
+    "sondern"
+   ],
+   "warum": "«luego, entonces» → dann. Ocupa la posición 1: el verbo va justo detrás."
+  },
+  "gram": [
+   "g-konn1"
+  ]
+ },
+ {
+  "id": "dl-41",
+  "es": "El técnico viene el jueves a las ocho a nuestra oficina.",
+  "chunks": [
+   "der Techniker",
+   "kommt",
+   "am Donnerstag um acht Uhr",
+   "zu uns ins Büro"
+  ],
+  "loesungen": [
+   "0123",
+   "2103"
+  ],
+  "gram": [
+   "g-tekamolo",
+   "g-verb2"
+  ]
+ }
+]

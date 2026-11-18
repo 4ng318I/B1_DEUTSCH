@@ -1,1 +1,1045 @@
-[]
+[
+ {
+  "id": "mail-01",
+  "es": "Muchas gracias por su rápida respuesta.",
+  "chunks": [
+   "vielen Dank",
+   "für Ihre schnelle Antwort"
+  ],
+  "luecke": {
+   "i": 1,
+   "wort": "schnelle",
+   "falsch": [
+    "schnellen",
+    "schneller",
+    "schnelles"
+   ],
+   "hinweis": "Acusativo femenino con Ihre: Ihre schnelle Antwort."
+  },
+  "gram": [
+   "g-adjektiv"
+  ]
+ },
+ {
+  "id": "mail-02",
+  "es": "En el adjunto encontrará la factura.",
+  "chunks": [
+   "im Anhang",
+   "finden",
+   "Sie",
+   "die Rechnung"
+  ],
+  "loesungen": [
+   "0123",
+   "3120"
+  ],
+  "luecke": {
+   "i": 0,
+   "wort": "im",
+   "falsch": [
+    "in",
+    "am",
+    "ins"
+   ],
+   "hinweis": "Wo? → Dativ: in dem = im Anhang."
+  },
+  "gram": [
+   "g-verb2",
+   "g-wechsel"
+  ]
+ },
+ {
+  "id": "mail-03",
+  "es": "Si tiene alguna pregunta, quedo a su disposición.",
+  "chunks": [
+   "bei Fragen",
+   "stehe",
+   "ich",
+   "Ihnen",
+   "gern",
+   "zur Verfügung"
+  ],
+  "loesungen": [
+   "012345",
+   "213045"
+  ],
+  "luecke": {
+   "i": 5,
+   "wort": "zur",
+   "falsch": [
+    "zum",
+    "zu",
+    "bei"
+   ],
+   "hinweis": "Frase hecha: zur (zu der) Verfügung stehen."
+  },
+  "gram": [
+   "g-verb2"
+  ]
+ },
+ {
+  "id": "mail-04",
+  "es": "Por desgracia, todavía no he recibido respuesta.",
+  "chunks": [
+   "leider",
+   "habe",
+   "ich",
+   "noch keine Antwort",
+   "erhalten"
+  ],
+  "loesungen": [
+   "01234",
+   "21034"
+  ],
+  "luecke": {
+   "i": 4,
+   "wort": "erhalten",
+   "falsch": [
+    "geerhalten",
+    "erhaltet",
+    "erhielten"
+   ],
+   "hinweis": "er- no lleva ge-: erhalten."
+  },
+  "gram": [
+   "g-perfekt",
+   "g-verb2"
+  ]
+ },
+ {
+  "id": "mail-05",
+  "es": "Le escribo porque quería preguntar por mi pedido.",
+  "chunks": [
+   "ich schreibe Ihnen,",
+   "weil",
+   "ich",
+   "nach meiner Bestellung",
+   "fragen möchte"
+  ],
+  "loesungen": [
+   "01234"
+  ],
+  "konnektor": {
+   "i": 1,
+   "falsch": [
+    "denn",
+    "deshalb",
+    "trotzdem"
+   ],
+   "warum": "Causa + verbo al final → weil. denn también da la causa, pero deja el verbo en posición 2; deshalb exigiría el verbo justo detrás."
+  },
+  "luecke": {
+   "i": 3,
+   "wort": "nach",
+   "falsch": [
+    "für",
+    "über",
+    "um"
+   ],
+   "lemma": "fragen nach + Dat"
+  },
+  "gram": [
+   "g-nebensatz",
+   "g-rektion"
+  ]
+ },
+ {
+  "id": "mail-06",
+  "es": "Le reenvío el correo de la señora Peters.",
+  "chunks": [
+   "ich",
+   "leite",
+   "Ihnen",
+   "die E-Mail von Frau Peters",
+   "weiter"
+  ],
+  "loesungen": [
+   "01234"
+  ],
+  "luecke": {
+   "i": 4,
+   "wort": "weiter",
+   "falsch": [
+    "vor",
+    "zurück",
+    "an"
+   ],
+   "hinweis": "weiterleiten (separable) = reenviar. El prefijo va al final."
+  },
+  "gram": [
+   "g-klammer"
+  ]
+ },
+ {
+  "id": "mail-07",
+  "es": "Por favor, confírmeme brevemente que lo ha recibido.",
+  "chunks": [
+   "bitte",
+   "bestätigen Sie",
+   "mir",
+   "kurz",
+   "den Erhalt"
+  ],
+  "loesungen": [
+   "01234",
+   "12034"
+  ],
+  "gram": [
+   "g-verb2"
+  ]
+ },
+ {
+  "id": "mail-08",
+  "es": "Saludos cordiales",
+  "chunks": [
+   "mit",
+   "freundlichen Grüßen"
+  ],
+  "ende": " ",
+  "luecke": {
+   "i": 1,
+   "wort": "freundlichen",
+   "falsch": [
+    "freundliche",
+    "freundlicher",
+    "freundliches"
+   ],
+   "hinweis": "Sin artículo, dativo plural (mit): freundlichen Grüßen."
+  },
+  "gram": [
+   "g-adjektiv"
+  ]
+ },
+ {
+  "id": "mail-09",
+  "es": "Disculpe que le conteste tan tarde.",
+  "chunks": [
+   "entschuldigen Sie bitte,",
+   "dass",
+   "ich",
+   "mich",
+   "erst jetzt",
+   "melde"
+  ],
+  "loesungen": [
+   "012345"
+  ],
+  "konnektor": {
+   "i": 1,
+   "falsch": [
+    "ob",
+    "wenn",
+    "weil"
+   ],
+   "warum": "Contenido de lo que se dice, se piensa o se propone → dass, con el verbo al final."
+  },
+  "gram": [
+   "g-nebensatz"
+  ]
+ },
+ {
+  "id": "mail-10",
+  "es": "Le adjunto el documento que me pidió.",
+  "chunks": [
+   "anbei schicke ich Ihnen das Dokument,",
+   "um",
+   "das",
+   "Sie mich",
+   "gebeten haben"
+  ],
+  "loesungen": [
+   "01234"
+  ],
+  "luecke": {
+   "i": 2,
+   "wort": "das",
+   "falsch": [
+    "den",
+    "dem",
+    "der"
+   ],
+   "hinweis": "bitten um + Akk. Dokument es neutro: um das."
+  },
+  "gram": [
+   "g-relativ",
+   "g-rektion"
+  ]
+ },
+ {
+  "id": "mail-11",
+  "es": "He reenviado su correo a contabilidad.",
+  "chunks": [
+   "ich",
+   "habe",
+   "Ihre E-Mail",
+   "an die Buchhaltung",
+   "weitergeleitet"
+  ],
+  "loesungen": [
+   "01234"
+  ],
+  "luecke": {
+   "i": 4,
+   "wort": "weitergeleitet",
+   "falsch": [
+    "geweiterleitet",
+    "weiterzuleiten",
+    "weitergeleiten"
+   ],
+   "hinweis": "Verbo separable: weiter-ge-leitet."
+  },
+  "gram": [
+   "g-perfekt"
+  ]
+ },
+ {
+  "id": "mail-12",
+  "es": "Por desgracia, no puedo abrir el archivo.",
+  "chunks": [
+   "ich",
+   "kann",
+   "die Datei",
+   "leider",
+   "nicht öffnen"
+  ],
+  "loesungen": [
+   "01234",
+   "31024",
+   "01324"
+  ],
+  "gram": [
+   "g-klammer"
+  ]
+ },
+ {
+  "id": "mail-13",
+  "es": "La respuesta tarda un poco más porque el señor Hahn está de vacaciones.",
+  "chunks": [
+   "die Antwort dauert etwas länger,",
+   "weil",
+   "Herr Hahn",
+   "im Urlaub ist"
+  ],
+  "loesungen": [
+   "0123"
+  ],
+  "konnektor": {
+   "i": 1,
+   "falsch": [
+    "denn",
+    "deshalb",
+    "sondern"
+   ],
+   "warum": "Causa + verbo al final → weil. denn también da la causa, pero deja el verbo en posición 2; deshalb exigiría el verbo justo detrás."
+  },
+  "gram": [
+   "g-nebensatz",
+   "g-komparativ"
+  ]
+ },
+ {
+  "id": "mail-14",
+  "es": "Le envío la información lo antes posible.",
+  "chunks": [
+   "ich",
+   "schicke",
+   "Ihnen",
+   "die Informationen",
+   "so schnell wie möglich"
+  ],
+  "loesungen": [
+   "01234",
+   "01243"
+  ],
+  "luecke": {
+   "i": 4,
+   "wort": "wie",
+   "falsch": [
+    "dann",
+    "so",
+    "wenn"
+   ],
+   "hinweis": "Frase hecha: so schnell wie möglich («lo antes posible»)."
+  },
+  "gram": [
+   "g-komparativ"
+  ]
+ },
+ {
+  "id": "mail-15",
+  "es": "Solo quería avisarle de que mañana no estoy en la oficina.",
+  "chunks": [
+   "ich wollte Ihnen nur kurz Bescheid sagen,",
+   "dass",
+   "ich",
+   "morgen",
+   "nicht im Büro bin"
+  ],
+  "loesungen": [
+   "01234"
+  ],
+  "konnektor": {
+   "i": 1,
+   "falsch": [
+    "ob",
+    "wenn",
+    "weil"
+   ],
+   "warum": "Contenido de lo que se dice, se piensa o se propone → dass, con el verbo al final."
+  },
+  "gram": [
+   "g-nebensatz",
+   "g-praeteritum"
+  ]
+ },
+ {
+  "id": "mail-16",
+  "es": "Le agradecería que me contestara antes del viernes.",
+  "chunks": [
+   "es wäre schön,",
+   "wenn",
+   "Sie",
+   "mir",
+   "bis Freitag",
+   "antworten könnten"
+  ],
+  "loesungen": [
+   "012345"
+  ],
+  "konnektor": {
+   "i": 1,
+   "falsch": [
+    "ob",
+    "als",
+    "denn"
+   ],
+   "warum": "Condición hipotética con Konjunktiv II → wenn. ob es el «si» de las preguntas indirectas."
+  },
+  "gram": [
+   "g-konj2",
+   "g-wennals"
+  ]
+ },
+ {
+  "id": "mail-17",
+  "es": "Por desgracia, he enviado el archivo adjunto equivocado.",
+  "chunks": [
+   "leider",
+   "habe",
+   "ich",
+   "den falschen Anhang",
+   "geschickt"
+  ],
+  "loesungen": [
+   "01234",
+   "21034"
+  ],
+  "luecke": {
+   "i": 3,
+   "wort": "falschen",
+   "falsch": [
+    "falsche",
+    "falscher",
+    "falsches"
+   ],
+   "hinweis": "Acusativo masculino con den: den falschen Anhang."
+  },
+  "gram": [
+   "g-adjektiv",
+   "g-perfekt"
+  ]
+ },
+ {
+  "id": "mail-18",
+  "es": "Aquí está el archivo correcto.",
+  "chunks": [
+   "hier ist",
+   "die richtige Datei"
+  ],
+  "luecke": {
+   "i": 1,
+   "wort": "richtige",
+   "falsch": [
+    "richtigen",
+    "richtiger",
+    "richtiges"
+   ],
+   "hinweis": "Nominativo femenino con die: die richtige Datei."
+  },
+  "gram": [
+   "g-adjektiv"
+  ]
+ },
+ {
+  "id": "mail-19",
+  "es": "Le escribo en nombre de la señora Roth, que hoy está enferma.",
+  "chunks": [
+   "ich schreibe Ihnen",
+   "im Namen von Frau Roth,",
+   "die",
+   "heute",
+   "krank ist"
+  ],
+  "loesungen": [
+   "01234"
+  ],
+  "luecke": {
+   "i": 2,
+   "wort": "die",
+   "falsch": [
+    "der",
+    "den",
+    "denen"
+   ],
+   "hinweis": "Frau Roth es el sujeto de la relativa → Nominativ femenino: die."
+  },
+  "gram": [
+   "g-relativ"
+  ]
+ },
+ {
+  "id": "mail-20",
+  "es": "Necesito los datos para preparar el informe.",
+  "chunks": [
+   "ich brauche die Zahlen,",
+   "um",
+   "den Bericht",
+   "vorzubereiten"
+  ],
+  "loesungen": [
+   "0123"
+  ],
+  "konnektor": {
+   "i": 1,
+   "falsch": [
+    "damit",
+    "weil",
+    "dass"
+   ],
+   "warum": "Mismo sujeto + zu + infinitivo → um … zu. damit, weil y dass necesitan sujeto y verbo conjugado."
+  },
+  "luecke": {
+   "i": 3,
+   "wort": "vorzubereiten",
+   "falsch": [
+    "zu vorbereiten",
+    "vorbereiten",
+    "vorbereitet"
+   ],
+   "hinweis": "zu + infinitivo con verbo separable: vor-zu-bereiten."
+  },
+  "gram": [
+   "g-damit",
+   "g-zuinf"
+  ]
+ },
+ {
+  "id": "mail-21",
+  "es": "Su solicitud se tramita lo antes posible.",
+  "chunks": [
+   "Ihre Anfrage",
+   "wird",
+   "so schnell wie möglich",
+   "bearbeitet"
+  ],
+  "loesungen": [
+   "0123"
+  ],
+  "luecke": {
+   "i": 3,
+   "wort": "bearbeitet",
+   "falsch": [
+    "gebearbeitet",
+    "bearbeiten",
+    "bearbeitete"
+   ],
+   "hinweis": "be- no lleva ge-: bearbeitet."
+  },
+  "gram": [
+   "g-passiv"
+  ]
+ },
+ {
+  "id": "mail-22",
+  "es": "Todos los pedidos se revisan antes del envío.",
+  "chunks": [
+   "alle Bestellungen",
+   "werden",
+   "vor dem Versand",
+   "geprüft"
+  ],
+  "loesungen": [
+   "0123",
+   "2103"
+  ],
+  "luecke": {
+   "i": 1,
+   "wort": "werden",
+   "falsch": [
+    "wird",
+    "haben",
+    "worden"
+   ],
+   "hinweis": "Pasiva presente con sujeto plural → werden + participio."
+  },
+  "gram": [
+   "g-passiv"
+  ]
+ },
+ {
+  "id": "mail-23",
+  "es": "Vuelvo a escribirle, porque todavía no he recibido respuesta.",
+  "chunks": [
+   "ich melde mich noch einmal,",
+   "denn",
+   "ich",
+   "habe",
+   "noch keine Antwort",
+   "bekommen"
+  ],
+  "loesungen": [
+   "012345"
+  ],
+  "konnektor": {
+   "i": 1,
+   "falsch": [
+    "weil",
+    "deshalb",
+    "obwohl"
+   ],
+   "warum": "Causa con orden normal (verbo en posición 2) → denn. weil mandaría el verbo al final y deshalb pondría el verbo justo detrás."
+  },
+  "gram": [
+   "g-konn0",
+   "g-perfekt"
+  ]
+ },
+ {
+  "id": "mail-24",
+  "es": "Tengo una pregunta sobre su correo de ayer.",
+  "chunks": [
+   "ich",
+   "habe",
+   "eine Frage",
+   "zu Ihrer E-Mail von gestern"
+  ],
+  "loesungen": [
+   "0123",
+   "3102"
+  ],
+  "luecke": {
+   "i": 3,
+   "wort": "Ihrer",
+   "falsch": [
+    "Ihre",
+    "Ihren",
+    "Ihrem"
+   ],
+   "hinweis": "zu + Dativ. E-Mail es femenino: zu Ihrer E-Mail."
+  },
+  "gram": [
+   "g-verb2"
+  ]
+ },
+ {
+  "id": "mail-25",
+  "es": "¿Ha recibido mi último correo?",
+  "chunks": [
+   "haben",
+   "Sie",
+   "meine letzte E-Mail",
+   "bekommen"
+  ],
+  "ende": "?",
+  "loesungen": [
+   "0123"
+  ],
+  "luecke": {
+   "i": 2,
+   "wort": "letzte",
+   "falsch": [
+    "letzten",
+    "letzter",
+    "letztes"
+   ],
+   "hinweis": "Acusativo femenino con meine: meine letzte E-Mail."
+  },
+  "gram": [
+   "g-adjektiv",
+   "g-perfekt"
+  ]
+ },
+ {
+  "id": "mail-26",
+  "es": "Adjunto la presentación; además, le envío la lista de precios.",
+  "chunks": [
+   "anbei finden Sie die Präsentation,",
+   "außerdem",
+   "schicke",
+   "ich",
+   "Ihnen",
+   "die Preisliste"
+  ],
+  "loesungen": [
+   "012345"
+  ],
+  "konnektor": {
+   "i": 1,
+   "falsch": [
+    "und",
+    "denn",
+    "aber"
+   ],
+   "warum": "«además» → außerdem. Ocupa la posición 1: el verbo va justo detrás. und, denn y aber no ocupan posición y exigirían el sujeto antes del verbo."
+  },
+  "gram": [
+   "g-konn1"
+  ]
+ },
+ {
+  "id": "mail-27",
+  "es": "El señor Berg me ha dicho que usted es el responsable del proyecto.",
+  "chunks": [
+   "Herr Berg hat mir gesagt,",
+   "dass",
+   "Sie",
+   "für das Projekt",
+   "zuständig sind"
+  ],
+  "loesungen": [
+   "01234"
+  ],
+  "konnektor": {
+   "i": 1,
+   "falsch": [
+    "ob",
+    "wenn",
+    "als"
+   ],
+   "warum": "Contenido de lo que se dice, se piensa o se propone → dass, con el verbo al final."
+  },
+  "gram": [
+   "g-nebensatz"
+  ]
+ },
+ {
+  "id": "mail-28",
+  "es": "Le pido disculpas por el retraso.",
+  "chunks": [
+   "ich",
+   "entschuldige",
+   "mich",
+   "für die Verspätung"
+  ],
+  "loesungen": [
+   "0123"
+  ],
+  "luecke": {
+   "i": 3,
+   "wort": "für",
+   "falsch": [
+    "über",
+    "um",
+    "an"
+   ],
+   "lemma": "sich entschuldigen für + Akk"
+  },
+  "gram": [
+   "g-rektion"
+  ]
+ },
+ {
+  "id": "mail-29",
+  "es": "Tal como hablamos por teléfono, le envío la oferta.",
+  "chunks": [
+   "wie am Telefon besprochen,",
+   "schicke",
+   "ich",
+   "Ihnen",
+   "das Angebot"
+  ],
+  "loesungen": [
+   "01234"
+  ],
+  "gram": [
+   "g-verb2"
+  ]
+ },
+ {
+  "id": "mail-30",
+  "es": "Espero que ahora todo esté claro.",
+  "chunks": [
+   "ich hoffe,",
+   "dass",
+   "jetzt",
+   "alles",
+   "klar ist"
+  ],
+  "loesungen": [
+   "01234",
+   "01324"
+  ],
+  "konnektor": {
+   "i": 1,
+   "falsch": [
+    "ob",
+    "wenn",
+    "weil"
+   ],
+   "warum": "Contenido de lo que se dice, se piensa o se propone → dass, con el verbo al final."
+  },
+  "gram": [
+   "g-nebensatz"
+  ]
+ },
+ {
+  "id": "mail-31",
+  "es": "Si tiene preguntas, no dude en escribirme.",
+  "chunks": [
+   "melden Sie sich gern,",
+   "wenn",
+   "Sie",
+   "Fragen haben"
+  ],
+  "loesungen": [
+   "0123"
+  ],
+  "konnektor": {
+   "i": 1,
+   "falsch": [
+    "als",
+    "ob",
+    "dass"
+   ],
+   "warum": "Condición o momento en presente/futuro → wenn. als solo para un hecho único en el pasado; ob es el «si» de las preguntas indirectas."
+  },
+  "gram": [
+   "g-wennals"
+  ]
+ },
+ {
+  "id": "mail-32",
+  "es": "Nuestra dirección de correo electrónico ha cambiado.",
+  "chunks": [
+   "unsere E-Mail-Adresse",
+   "hat",
+   "sich",
+   "geändert"
+  ],
+  "loesungen": [
+   "0123"
+  ],
+  "luecke": {
+   "i": 1,
+   "wort": "hat",
+   "falsch": [
+    "ist",
+    "wird",
+    "wäre"
+   ],
+   "hinweis": "sich ändern es reflexivo: Perfekt con haben (hat sich geändert)."
+  },
+  "gram": [
+   "g-perfekt"
+  ]
+ },
+ {
+  "id": "mail-33",
+  "es": "Por favor, envíe las facturas solo a esta dirección.",
+  "chunks": [
+   "bitte",
+   "schicken Sie",
+   "Rechnungen",
+   "nur an diese Adresse"
+  ],
+  "loesungen": [
+   "0123",
+   "1203",
+   "1023"
+  ],
+  "luecke": {
+   "i": 3,
+   "wort": "diese",
+   "falsch": [
+    "dieser",
+    "diesen",
+    "diesem"
+   ],
+   "hinweis": "an + Akkusativ (wohin?). Adresse es femenino: an diese Adresse."
+  },
+  "gram": [
+   "g-wechsel"
+  ]
+ },
+ {
+  "id": "mail-34",
+  "es": "Desde el 1 de diciembre trabajo en otro departamento.",
+  "chunks": [
+   "seit dem 1. Dezember",
+   "arbeite",
+   "ich",
+   "in einer anderen Abteilung"
+  ],
+  "loesungen": [
+   "0123",
+   "2103"
+  ],
+  "luecke": {
+   "i": 3,
+   "wort": "anderen",
+   "falsch": [
+    "andere",
+    "anderer",
+    "anderes"
+   ],
+   "hinweis": "Dativo femenino con einer: in einer anderen Abteilung."
+  },
+  "gram": [
+   "g-adjektiv",
+   "g-verb2"
+  ]
+ },
+ {
+  "id": "mail-35",
+  "es": "He leído su correo, pero todavía tengo una pregunta.",
+  "chunks": [
+   "ich habe Ihre E-Mail gelesen,",
+   "aber",
+   "ich",
+   "habe",
+   "noch eine Frage"
+  ],
+  "loesungen": [
+   "01234"
+  ],
+  "konnektor": {
+   "i": 1,
+   "falsch": [
+    "sondern",
+    "deshalb",
+    "obwohl"
+   ],
+   "warum": "Contraste («pero») → aber, en posición 0: después va una frase normal con el verbo en posición 2."
+  },
+  "gram": [
+   "g-konn0",
+   "g-perfekt"
+  ]
+ },
+ {
+  "id": "mail-36",
+  "es": "Le envío mañana la factura corregida.",
+  "chunks": [
+   "ich",
+   "schicke",
+   "Ihnen",
+   "morgen",
+   "die korrigierte Rechnung"
+  ],
+  "loesungen": [
+   "01234",
+   "31024",
+   "01243"
+  ],
+  "luecke": {
+   "i": 4,
+   "wort": "korrigierte",
+   "falsch": [
+    "korrigierten",
+    "korrigierter",
+    "korrigiertes"
+   ],
+   "hinweis": "Acusativo femenino con die: die korrigierte Rechnung."
+  },
+  "gram": [
+   "g-adjektiv"
+  ]
+ },
+ {
+  "id": "mail-37",
+  "es": "A partir del lunes vuelvo a estar en la oficina.",
+  "chunks": [
+   "ab Montag",
+   "bin",
+   "ich",
+   "wieder",
+   "im Büro"
+  ],
+  "loesungen": [
+   "01234",
+   "21034"
+  ],
+  "gram": [
+   "g-verb2",
+   "g-tekamolo"
+  ]
+ },
+ {
+  "id": "mail-38",
+  "es": "En casos urgentes, diríjase por favor a mi compañero.",
+  "chunks": [
+   "in dringenden Fällen",
+   "wenden Sie sich",
+   "bitte",
+   "an meinen Kollegen"
+  ],
+  "loesungen": [
+   "0123"
+  ],
+  "luecke": {
+   "i": 3,
+   "wort": "an",
+   "falsch": [
+    "zu",
+    "bei",
+    "für"
+   ],
+   "lemma": "sich wenden an + Akk"
+  },
+  "gram": [
+   "g-rektion"
+  ]
+ },
+ {
+  "id": "mail-39",
+  "es": "Le escribo porque hay un error en la factura.",
+  "chunks": [
+   "ich schreibe Ihnen,",
+   "weil",
+   "in der Rechnung",
+   "ein Fehler",
+   "ist"
+  ],
+  "loesungen": [
+   "01234",
+   "01324"
+  ],
+  "konnektor": {
+   "i": 1,
+   "falsch": [
+    "denn",
+    "deshalb",
+    "ob"
+   ],
+   "warum": "Causa + verbo al final → weil. denn también da la causa, pero deja el verbo en posición 2; deshalb exigiría el verbo justo detrás."
+  },
+  "gram": [
+   "g-nebensatz"
+  ]
+ },
+ {
+  "id": "mail-40",
+  "es": "Gracias de antemano por su ayuda.",
+  "chunks": [
+   "vielen Dank",
+   "im Voraus",
+   "für Ihre Hilfe"
+  ],
+  "ende": "!",
+  "loesungen": [
+   "012",
+   "021"
+  ],
+  "gram": []
+ }
+]
