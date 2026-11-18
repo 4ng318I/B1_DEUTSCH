@@ -1,1 +1,492 @@
-[]
+[
+ {
+  "id": "g-verb2",
+  "titel": "Hauptsatz: das Verb auf Position 2",
+  "muster": "Position 1 (Subjekt / Zeit / Ort / Objekt / Nebensatz) + VERB + Subjekt + …\nJa/Nein-Frage: VERB + Subjekt + …?",
+  "erklaerung_es": "En la oración principal el verbo conjugado ocupa siempre la segunda posición. La primera la puede ocupar el sujeto, pero también un complemento de tiempo (Morgen), de lugar (Im Büro), un objeto o incluso una subordinada entera. Si la posición 1 no es el sujeto, el sujeto pasa justo detrás del verbo (inversión). Error típico del hispanohablante: «Morgen ich rufe an». En alemán nunca hay dos elementos delante del verbo.",
+  "beispiele": [
+   "Morgen rufe ich Herrn Weber an.",
+   "Im Moment ist Frau Schulz nicht im Büro.",
+   "Wenn Sie Fragen haben, rufen Sie mich einfach an."
+  ],
+  "fehler": [
+   {
+    "falsch": "Morgen ich rufe Sie an.",
+    "richtig": "Morgen rufe ich Sie an.",
+    "warum": "Si la frase empieza por «Morgen», el verbo va segundo y el sujeto detrás."
+   },
+   {
+    "falsch": "Wenn Sie Zeit haben, Sie können mich anrufen.",
+    "richtig": "Wenn Sie Zeit haben, können Sie mich anrufen.",
+    "warum": "La subordinada ocupa la posición 1: justo después viene el verbo."
+   }
+  ]
+ },
+ {
+  "id": "g-klammer",
+  "titel": "Satzklammer: der zweite Verbteil steht am Ende",
+  "muster": "Modalverb: Ich KANN Ihnen das Angebot morgen SCHICKEN.\nPerfekt: Ich HABE die E-Mail schon GELESEN.\nTrennbares Verb: Ich RUFE Sie später AN.",
+  "erklaerung_es": "Cuando el verbo tiene dos partes, la parte conjugada va en posición 2 y la otra (infinitivo, participio o prefijo separable) va al final de la frase. Todo lo demás queda dentro de ese «paréntesis». En español ponemos los dos verbos juntos («puedo enviarle»); en alemán se separan.",
+  "beispiele": [
+   "Ich kann Ihnen das Angebot morgen schicken.",
+   "Wir haben die Bestellung gestern bestätigt.",
+   "Frau Klein ruft Sie heute Nachmittag zurück."
+  ],
+  "fehler": [
+   {
+    "falsch": "Ich kann schicken Ihnen das Angebot morgen.",
+    "richtig": "Ich kann Ihnen das Angebot morgen schicken.",
+    "warum": "El infinitivo va al final."
+   },
+   {
+    "falsch": "Ich rufe an Sie morgen.",
+    "richtig": "Ich rufe Sie morgen an.",
+    "warum": "El prefijo separable (an) cierra la frase."
+   }
+  ]
+ },
+ {
+  "id": "g-tekamolo",
+  "titel": "Mittelfeld: Te – Ka – Mo – Lo",
+  "muster": "VERB + Subjekt + Pronomen + TEmporal (wann?) + KAusal (warum?) + MOdal (wie?) + LOkal (wo? wohin?) + Verbende\nIch fahre morgen wegen der Messe mit dem Zug nach Köln.",
+  "erklaerung_es": "En el centro de la frase los complementos siguen normalmente este orden: tiempo – causa – modo – lugar. No es una ley rígida, pero es el orden neutro y nunca suena mal. Truco: el «cuándo» va pronto y el «dónde/adónde» va tarde, cerca del final. Los pronombres (mir, Ihnen, es) van antes que todo eso, justo después del verbo y el sujeto.",
+  "beispiele": [
+   "Ich fahre morgen mit dem Zug nach Berlin.",
+   "Wir treffen uns um neun Uhr im Besprechungsraum.",
+   "Wir sind am Mittwoch wegen der Messe nicht im Büro."
+  ],
+  "fehler": [
+   {
+    "falsch": "Wir treffen uns im Besprechungsraum um neun Uhr.",
+    "richtig": "Wir treffen uns um neun Uhr im Besprechungsraum.",
+    "warum": "Primero cuándo, luego dónde."
+   },
+   {
+    "falsch": "Ich fahre nach Berlin morgen.",
+    "richtig": "Ich fahre morgen nach Berlin.",
+    "warum": "El tiempo va antes que el lugar."
+   }
+  ]
+ },
+ {
+  "id": "g-konn0",
+  "titel": "und, aber, oder, denn, sondern: Position 0",
+  "muster": "Hauptsatz, + und / aber / oder / denn / sondern + Subjekt + VERB + …\n(Merkwort: ADUSO = aber, denn, und, sondern, oder)",
+  "erklaerung_es": "Estos cinco conectores unen dos oraciones principales sin ocupar ninguna posición (posición 0): después de ellos viene una frase normal, con el verbo en posición 2. denn da la causa como weil, pero sin mandar el verbo al final. sondern corrige una negación anterior («no …, sino …»); aber solo contrasta («pero»). Si las dos partes tienen el mismo sujeto, con und se puede omitir el segundo.",
+  "beispiele": [
+   "Ich komme später, denn auf der Autobahn ist Stau.",
+   "Der Termin ist nicht am Dienstag, sondern am Montag.",
+   "Das Angebot ist gut, aber die Lieferzeit ist zu lang."
+  ],
+  "fehler": [
+   {
+    "falsch": "…, denn ich einen Arzttermin habe.",
+    "richtig": "…, denn ich habe einen Arzttermin.",
+    "warum": "Después de denn el orden es normal: verbo en posición 2."
+   },
+   {
+    "falsch": "Der Termin ist nicht am Montag, aber am Dienstag.",
+    "richtig": "Der Termin ist nicht am Montag, sondern am Dienstag.",
+    "warum": "Tras una negación, «sino» es sondern."
+   },
+   {
+    "falsch": "…, und dann ich schicke die E-Mail.",
+    "richtig": "…, und dann schicke ich die E-Mail.",
+    "warum": "und no cuenta, pero dann sí ocupa la posición 1: el verbo va detrás."
+   }
+  ]
+ },
+ {
+  "id": "g-konn1",
+  "titel": "deshalb, trotzdem, außerdem, dann: Position 1 + Verb",
+  "muster": "…, + deshalb / trotzdem / außerdem / dann + VERB + Subjekt + …",
+  "erklaerung_es": "Estos conectores son adverbios: ocupan ellos mismos la posición 1, así que el verbo va justo detrás y el sujeto después (inversión). deshalb = por eso; trotzdem = aun así; außerdem = además; dann = luego, entonces. También pueden ir dentro de la frase («Ich komme deshalb später»), pero al principio es donde más se equivoca uno.",
+  "beispiele": [
+   "Der Drucker ist kaputt, deshalb brauchen wir einen Techniker.",
+   "Ich habe zweimal angerufen, trotzdem hat sich niemand gemeldet.",
+   "Außerdem brauchen wir 20 Kartons Papier."
+  ],
+  "fehler": [
+   {
+    "falsch": "Deshalb ich rufe den Service an.",
+    "richtig": "Deshalb rufe ich den Service an.",
+    "warum": "deshalb ocupa la posición 1: el verbo va segundo."
+   },
+   {
+    "falsch": "Der Termin ist knapp, trotzdem wir schaffen das.",
+    "richtig": "Der Termin ist knapp, trotzdem schaffen wir das.",
+    "warum": "Después de trotzdem va el verbo y luego el sujeto."
+   }
+  ]
+ },
+ {
+  "id": "g-nebensatz",
+  "titel": "Nebensatz mit weil und dass: Verb ans Ende",
+  "muster": "Hauptsatz, + weil / dass + Subjekt + … + VERB.\nMit Modalverb oder Perfekt: …, weil ich arbeiten MUSS. / …, dass er angerufen HAT.",
+  "erklaerung_es": "En la subordinada el verbo conjugado va al final. Si hay infinitivo o participio, va justo antes y el conjugado es lo último. Los verbos separables se vuelven a unir (anruft, zurückruft). Si la subordinada va delante, ocupa la posición 1 de toda la frase y la principal empieza por el verbo: «Weil ich krank bin, komme ich nicht».",
+  "beispiele": [
+   "Ich rufe an, weil ich eine Frage zu Ihrem Angebot habe.",
+   "Ich hoffe, dass jetzt alles klar ist.",
+   "Der Techniker sagt, dass er ein Ersatzteil braucht."
+  ],
+  "fehler": [
+   {
+    "falsch": "…, weil ich habe eine Frage.",
+    "richtig": "…, weil ich eine Frage habe.",
+    "warum": "Con weil el verbo conjugado va al final."
+   },
+   {
+    "falsch": "…, dass er ruft morgen zurück.",
+    "richtig": "…, dass er morgen zurückruft.",
+    "warum": "El verbo separable se une y va al final."
+   }
+  ]
+ },
+ {
+  "id": "g-ob",
+  "titel": "Indirekte Fragen: ob und W-Wörter",
+  "muster": "Können Sie mir sagen, + ob / wann / wo / wie lange … + Subjekt + … + VERB?\nIch weiß nicht, ob …",
+  "erklaerung_es": "Una pregunta indirecta es una subordinada: el verbo va al final. Si la pregunta directa es de sí o no, se introduce con ob («si»), nunca con wenn. Si tiene interrogativo (wann, wo, wie viel, wer…), ese interrogativo hace de conector. Por teléfono suena más cortés que la pregunta directa.",
+  "beispiele": [
+   "Können Sie mir sagen, wann Herr Braun wieder im Büro ist?",
+   "Ich weiß nicht, ob Frau Klein heute im Büro ist.",
+   "Wissen Sie schon, wie lange die Reparatur dauert?"
+  ],
+  "fehler": [
+   {
+    "falsch": "Ich weiß nicht, wenn er heute kommt.",
+    "richtig": "Ich weiß nicht, ob er heute kommt.",
+    "warum": "El «si» de duda es ob."
+   },
+   {
+    "falsch": "Können Sie mir sagen, wann kommt der Techniker?",
+    "richtig": "Können Sie mir sagen, wann der Techniker kommt?",
+    "warum": "No hay inversión: el verbo va al final."
+   }
+  ]
+ },
+ {
+  "id": "g-wennals",
+  "titel": "wenn oder als?",
+  "muster": "als + ein Mal in der Vergangenheit: Als ich gestern angerufen habe, war niemand da.\nwenn + Gegenwart / Zukunft / Bedingung / immer wieder: Wenn Sie Fragen haben, rufen Sie an.",
+  "erklaerung_es": "Los dos significan «cuando» y mandan el verbo al final. als: un hecho único en el pasado (ayer, la semana pasada, cuando empecé en la empresa). wenn: presente o futuro, algo que se repite, y también la condición («si»: Wenn der Preis stimmt, …). falls equivale al wenn condicional.",
+  "beispiele": [
+   "Als ich gestern angerufen habe, war niemand im Büro.",
+   "Wenn Sie Fragen haben, rufen Sie mich einfach an.",
+   "Wenn das Ersatzteil morgen nicht kommt, haben wir ein Problem."
+  ],
+  "fehler": [
+   {
+    "falsch": "Wenn ich gestern im Büro war, …",
+    "richtig": "Als ich gestern im Büro war, …",
+    "warum": "Un momento concreto del pasado → als."
+   },
+   {
+    "falsch": "Als ich morgen Zeit habe, rufe ich an.",
+    "richtig": "Wenn ich morgen Zeit habe, rufe ich an.",
+    "warum": "Futuro → wenn."
+   }
+  ]
+ },
+ {
+  "id": "g-obwohl",
+  "titel": "Gegensatz: obwohl ↔ trotzdem",
+  "muster": "…, obwohl + Subjekt + … + VERB.\n…, trotzdem + VERB + Subjekt + …",
+  "erklaerung_es": "Los dos expresan una contradicción («aunque» / «aun así»). obwohl abre una subordinada: verbo al final. trotzdem es un adverbio de la otra frase: ocupa la posición 1 y el verbo va detrás. Es la misma idea con dos construcciones: «Obwohl der Preis hoch ist, kaufen wir» = «Der Preis ist hoch, trotzdem kaufen wir».",
+  "beispiele": [
+   "Obwohl der Preis hoch ist, überzeugt uns die Qualität.",
+   "Wir müssen das Projekt abschließen, obwohl zwei Kollegen fehlen.",
+   "Zwei Kollegen sind krank, trotzdem schließen wir das Projekt pünktlich ab."
+  ],
+  "fehler": [
+   {
+    "falsch": "Obwohl ich habe angerufen, …",
+    "richtig": "Obwohl ich angerufen habe, …",
+    "warum": "obwohl manda el verbo conjugado al final."
+   },
+   {
+    "falsch": "Der Preis ist hoch, obwohl kaufen wir.",
+    "richtig": "Der Preis ist hoch, trotzdem kaufen wir.",
+    "warum": "Si el verbo va justo detrás del conector, el conector es trotzdem."
+   }
+  ]
+ },
+ {
+  "id": "g-damit",
+  "titel": "Ziel: um … zu ↔ damit",
+  "muster": "…, um + … + zu + INFINITIV. (dasselbe Subjekt)\n…, damit + Subjekt + … + VERB. (anderes Subjekt)",
+  "erklaerung_es": "Ambos expresan finalidad («para»). Si el sujeto de las dos partes es el mismo, se usa um … zu + infinitivo, sin sujeto. Si el sujeto cambia, hay que usar damit con el verbo conjugado al final. Con verbos separables el zu va en medio: um anzurufen, um vorzubereiten.",
+  "beispiele": [
+   "Ich rufe an, um einen Termin zu vereinbaren.",
+   "Ich schicke Ihnen die Maße, damit Sie den Preis berechnen können.",
+   "Ich brauche die Zahlen, um den Bericht vorzubereiten."
+  ],
+  "fehler": [
+   {
+    "falsch": "Ich rufe an, um ich einen Termin vereinbare.",
+    "richtig": "Ich rufe an, um einen Termin zu vereinbaren.",
+    "warum": "um … zu va sin sujeto y con infinitivo."
+   },
+   {
+    "falsch": "Ich schicke die Datei, um Sie sie prüfen.",
+    "richtig": "Ich schicke die Datei, damit Sie sie prüfen.",
+    "warum": "Sujeto distinto (ich / Sie) → damit."
+   }
+  ]
+ },
+ {
+  "id": "g-perfekt",
+  "titel": "Perfekt: haben oder sein + Partizip II",
+  "muster": "Subjekt + HABEN / SEIN + … + PARTIZIP II.\nregelmäßig: ge…t (geschickt) · unregelmäßig: ge…en (geschrieben)\ntrennbar: an·ge·rufen · ohne ge-: be-, ver-, er-, ent-, emp-, über-, -ieren (bekommen, verstanden, erhalten, repariert)",
+  "erklaerung_es": "El Perfekt es el pasado normal al hablar y en correos. La mayoría de verbos usan haben, también los reflexivos (hat sich gemeldet). Usan sein los verbos de movimiento o cambio de lugar sin complemento directo (kommen, gehen, fahren, ankommen) y sein, bleiben, passieren. El participio va al final. Los verbos que empiezan por be-, ver-, er-, ent-, emp-, über- o terminan en -ieren no llevan ge-.",
+  "beispiele": [
+   "Ich habe Ihnen gestern eine E-Mail geschickt.",
+   "Die Lieferung ist unvollständig angekommen.",
+   "Unsere E-Mail-Adresse hat sich geändert."
+  ],
+  "fehler": [
+   {
+    "falsch": "Ich bin Ihnen eine E-Mail geschickt.",
+    "richtig": "Ich habe Ihnen eine E-Mail geschickt.",
+    "warum": "schicken tiene complemento directo → haben."
+   },
+   {
+    "falsch": "Der Techniker hat gestern gekommen.",
+    "richtig": "Der Techniker ist gestern gekommen.",
+    "warum": "kommen (movimiento) → sein."
+   },
+   {
+    "falsch": "Ich habe das Teil gebestellt.",
+    "richtig": "Ich habe das Teil bestellt.",
+    "warum": "Los verbos con be- no llevan ge-."
+   }
+  ]
+ },
+ {
+  "id": "g-praeteritum",
+  "titel": "Präteritum: war, hatte und die Modalverben",
+  "muster": "sein: ich war, Sie waren, er war, wir waren\nhaben: ich hatte, Sie hatten, er hatte, wir hatten\nModalverben ohne Umlaut: konnte, musste, wollte, sollte, durfte",
+  "erklaerung_es": "Al hablar se usa el Perfekt para casi todo, pero con sein, haben y los modales lo normal es el Präteritum: «Ich war krank», «Ich konnte nicht kommen». Los modales pierden la diéresis en Präteritum (können → konnte, müssen → musste). La 1.ª y la 3.ª persona del singular son iguales: ich war / er war, ich konnte / er konnte. «Ich wollte fragen, …» es una forma muy cortés de empezar una pregunta.",
+  "beispiele": [
+   "Ich konnte Sie gestern nicht erreichen.",
+   "Wir hatten gestern sehr viel zu tun.",
+   "Ich wollte fragen, ob der Termin noch steht."
+  ],
+  "fehler": [
+   {
+    "falsch": "Ich könnte gestern nicht kommen.",
+    "richtig": "Ich konnte gestern nicht kommen.",
+    "warum": "Pasado = konnte (sin diéresis). könnte es Konjunktiv II («podría»)."
+   },
+   {
+    "falsch": "Er muss gestern länger arbeiten.",
+    "richtig": "Er musste gestern länger arbeiten.",
+    "warum": "Pasado de müssen: musste."
+   }
+  ]
+ },
+ {
+  "id": "g-relativ",
+  "titel": "Relativsätze: der, den, dem, denen …",
+  "muster": "Nomen, + (Präposition +) RELATIVPRONOMEN + … + VERB, …\nNom: der / die / das / die · Akk: den / die / das / die · Dat: dem / der / dem / denen",
+  "erklaerung_es": "El pronombre relativo (que, al que, con el que…) toma el género y el número del sustantivo al que se refiere, pero el caso depende de su función dentro de la relativa: sujeto → Nominativ; objeto directo → Akkusativ; con verbos o preposiciones de dativo → Dativ. Las formas coinciden con el artículo determinado, salvo el dativo plural: denen. La preposición va delante del pronombre (mit der, in dem). La relativa es una subordinada: verbo al final y entre comas.",
+  "beispiele": [
+   "Ich verbinde Sie mit Frau Wolf, die dafür zuständig ist.",
+   "Der Raum, den du reserviert hast, ist schon belegt.",
+   "Die Firma, mit der wir zusammenarbeiten, ist in München."
+  ],
+  "fehler": [
+   {
+    "falsch": "Der Kollege, der ich gestern getroffen habe, …",
+    "richtig": "Der Kollege, den ich gestern getroffen habe, …",
+    "warum": "Objeto directo (treffen + Akk) → den."
+   },
+   {
+    "falsch": "Die Kunden, die wir geholfen haben, …",
+    "richtig": "Die Kunden, denen wir geholfen haben, …",
+    "warum": "helfen rige dativo; dativo plural = denen."
+   },
+   {
+    "falsch": "Die Firma, die wir arbeiten mit, …",
+    "richtig": "Die Firma, mit der wir arbeiten, …",
+    "warum": "La preposición va delante del pronombre."
+   }
+  ]
+ },
+ {
+  "id": "g-konj2",
+  "titel": "Konjunktiv II: würde, hätte, wäre, könnte",
+  "muster": "Höflich bitten: Könnten Sie …? · Würden Sie …? · Ich hätte gern …\nVorschlag / Wunsch: Wie wäre es mit …? · Ich würde gern … · Es wäre gut, wenn …\nIrreal: Wenn ich mehr Zeit hätte, würde ich Ihnen helfen.",
+  "erklaerung_es": "El Konjunktiv II sirve sobre todo para pedir con cortesía en el trabajo («¿podría…?», «quisiera…») y para hablar de algo hipotético. sein, haben y los modales tienen forma propia: wäre, hätte, könnte, müsste, dürfte. Con los demás verbos se usa würde + infinitivo al final. Ojo: könnte (podría) ≠ konnte (pude), würde (haría) ≠ wurde (fue).",
+  "beispiele": [
+   "Könnten Sie mir bitte den aktuellen Katalog schicken?",
+   "Wir hätten gern ein Angebot für 50 Bürostühle.",
+   "Wenn ich mehr Zeit hätte, würde ich dir helfen."
+  ],
+  "fehler": [
+   {
+    "falsch": "Konnten Sie mir bitte helfen?",
+    "richtig": "Könnten Sie mir bitte helfen?",
+    "warum": "Para pedir con cortesía: könnten (con diéresis). konnten es pasado."
+   },
+   {
+    "falsch": "Wenn ich Zeit würde haben, …",
+    "richtig": "Wenn ich Zeit hätte, …",
+    "warum": "Con haben se usa hätte, y en la subordinada el verbo va al final."
+   }
+  ]
+ },
+ {
+  "id": "g-passiv",
+  "titel": "Passiv Präsens: wird + Partizip II",
+  "muster": "Subjekt + WIRD / WERDEN + … + PARTIZIP II.\nMit Modalverb: … MUSS / KANN + … + PARTIZIP II + werden.",
+  "erklaerung_es": "La pasiva pone el foco en la acción, no en quién la hace. En el trabajo es muy típica para describir procesos («la factura se envía», «el pedido se revisa»). Se forma con werden conjugado (wird en singular, werden en plural) y el participio al final. Con modal: «muss repariert werden». Muchas veces equivale a la pasiva refleja española con «se».",
+  "beispiele": [
+   "Die Maschine wird morgen repariert.",
+   "Alle Bestellungen werden vor dem Versand geprüft.",
+   "Die Heizung muss dringend überprüft werden."
+  ],
+  "fehler": [
+   {
+    "falsch": "Die Pakete wird heute verschickt.",
+    "richtig": "Die Pakete werden heute verschickt.",
+    "warum": "Sujeto plural → werden."
+   },
+   {
+    "falsch": "Der Drucker wird repariert morgen.",
+    "richtig": "Der Drucker wird morgen repariert.",
+    "warum": "El participio cierra la frase."
+   },
+   {
+    "falsch": "Der Drucker muss werden repariert.",
+    "richtig": "Der Drucker muss repariert werden.",
+    "warum": "Con modal: participio + werden al final."
+   }
+  ]
+ },
+ {
+  "id": "g-rektion",
+  "titel": "Verben mit Präposition",
+  "muster": "warten auf + A · sich freuen auf + A · sich kümmern um + A · bitten um + A · sprechen mit + D / über + A · fragen nach + D · teilnehmen an + D · sich interessieren für + A · sich beschweren über + A · sich bedanken / entschuldigen für + A · sich wenden an + A · erinnern an + A · zufrieden sein mit + D · zuständig sein für + A",
+  "erklaerung_es": "Muchos verbos llevan una preposición fija que no se puede traducir palabra por palabra del español (esperar algo → warten auf). Apréndelos siempre como bloque: verbo + preposición + caso. Para preguntar por cosas se usa wo(r) + preposición (Worauf warten Sie?) y para referirse a algo ya dicho, da(r) + preposición (Ich kümmere mich darum).",
+  "beispiele": [
+   "Wir warten seit neun Uhr auf den Techniker.",
+   "Mein Kollege kümmert sich um Ihre Bestellung.",
+   "Wir freuen uns auf Ihr Angebot."
+  ],
+  "fehler": [
+   {
+    "falsch": "Ich warte für Ihre Antwort.",
+    "richtig": "Ich warte auf Ihre Antwort.",
+    "warum": "warten auf + Akk."
+   },
+   {
+    "falsch": "Ich kümmere mich für das Problem.",
+    "richtig": "Ich kümmere mich um das Problem.",
+    "warum": "sich kümmern um + Akk."
+   },
+   {
+    "falsch": "Ich interessiere mich über das Angebot.",
+    "richtig": "Ich interessiere mich für das Angebot.",
+    "warum": "sich interessieren für + Akk."
+   }
+  ]
+ },
+ {
+  "id": "g-wechsel",
+  "titel": "Wechselpräpositionen: wo? (Dativ) – wohin? (Akkusativ)",
+  "muster": "in, an, auf, über, unter, vor, hinter, neben, zwischen\nWo? → Dativ: Die Unterlagen liegen auf dem Tisch.\nWohin? → Akkusativ: Ich lege die Unterlagen auf den Tisch.",
+  "erklaerung_es": "Estas nueve preposiciones llevan dativo si dicen dónde está algo (posición) y acusativo si dicen hacia dónde va (movimiento con destino). Parejas típicas: liegen / legen, stehen / stellen, sein / gehen. Contracciones: in dem → im, an dem → am, in das → ins, an das → ans.",
+  "beispiele": [
+   "Er ist gerade in einer Besprechung.",
+   "Ich gehe kurz in die Produktion.",
+   "Die Unterlagen liegen auf Ihrem Schreibtisch."
+  ],
+  "fehler": [
+   {
+    "falsch": "Ich gehe in der Kantine.",
+    "richtig": "Ich gehe in die Kantine.",
+    "warum": "Movimiento con destino (wohin?) → Akkusativ."
+   },
+   {
+    "falsch": "Er ist in die Besprechung.",
+    "richtig": "Er ist in der Besprechung.",
+    "warum": "Posición (wo?) → Dativ."
+   }
+  ]
+ },
+ {
+  "id": "g-adjektiv",
+  "titel": "Adjektivdeklination: die Endungen",
+  "muster": "Nach der / die / das: -e im Nominativ Singular (und Akk. die/das), sonst -en\nNach ein / kein / mein: Das Adjektiv zeigt das Genus, wenn der Artikel es nicht zeigt: ein neuer Kollege, ein neues Angebot\nOhne Artikel: Endung wie der Artikel: neues Büromaterial, mit freundlichen Grüßen",
+  "erklaerung_es": "El adjetivo delante del sustantivo lleva terminación. Regla práctica: si el artículo ya muestra género y caso (der, den, dem…), al adjetivo le basta -e o -en. Si el artículo no lo muestra (ein, kein, mein sin terminación) o no hay artículo, el adjetivo lleva la marca: ein neuer Kollege, ein neues Projekt. En dativo y en plural con artículo casi siempre es -en. Para memorizar: «Mit freundlichen Grüßen», «Vielen Dank für Ihre schnelle Antwort».",
+  "beispiele": [
+   "Könnten Sie mir bitte den aktuellen Katalog schicken?",
+   "Der neue Kollege fängt am Montag an.",
+   "Vielen Dank für Ihre schnelle Antwort."
+  ],
+  "fehler": [
+   {
+    "falsch": "Wir haben einen neue Kunden.",
+    "richtig": "Wir haben einen neuen Kunden.",
+    "warum": "Acusativo masculino: einen + -en."
+   },
+   {
+    "falsch": "Das ist ein wichtige Termin.",
+    "richtig": "Das ist ein wichtiger Termin.",
+    "warum": "ein no muestra el masculino: lo marca el adjetivo con -er."
+   },
+   {
+    "falsch": "Mit freundliche Grüße",
+    "richtig": "Mit freundlichen Grüßen",
+    "warum": "mit + dativo plural: -en, y Grüßen con -n."
+   }
+  ]
+ },
+ {
+  "id": "g-zuinf",
+  "titel": "zu + Infinitiv",
+  "muster": "versuchen / vergessen / vorhaben / bitten / Zeit haben / es ist wichtig, + … + zu + INFINITIV.\nTrennbare Verben: an·zu·rufen, mit·zu·bringen, vor·zu·bereiten",
+  "erklaerung_es": "Después de ciertos verbos (versuchen, vergessen, vorhaben, anfangen, bitten), de expresiones como «Zeit haben» o «es ist wichtig / möglich», el segundo verbo va al final en infinitivo con zu. En los verbos separables, zu va entre el prefijo y el verbo y se escribe junto: anzurufen. Con los modales (können, müssen, wollen…) NO se usa zu.",
+  "beispiele": [
+   "Ich habe mehrmals versucht, Sie anzurufen.",
+   "Vergessen Sie bitte nicht, die Unterlagen mitzubringen.",
+   "Wäre es möglich, die Ware bis Freitag zu bekommen?"
+  ],
+  "fehler": [
+   {
+    "falsch": "Ich muss heute noch zu anrufen.",
+    "richtig": "Ich muss heute noch anrufen.",
+    "warum": "Con modales no hay zu."
+   },
+   {
+    "falsch": "Ich versuche, ihn zu zurückrufen.",
+    "richtig": "Ich versuche, ihn zurückzurufen.",
+    "warum": "En los separables, zu va dentro: zurückzurufen."
+   }
+  ]
+ },
+ {
+  "id": "g-komparativ",
+  "titel": "Komparativ und Superlativ",
+  "muster": "Komparativ: Adjektiv + -er + als: günstiger als, schneller als\nGleich: (genau)so + Adjektiv + wie\nSuperlativ: am + Adjektiv + -sten: am schnellsten\nUnregelmäßig: gut – besser – am besten · viel – mehr – am meisten · gern – lieber – am liebsten · hoch – höher – am höchsten",
+  "erklaerung_es": "Para comparar: adjetivo + -er y als («que»). Para la igualdad: so … wie. El superlativo como predicado o adverbio: am …sten. Muchos adjetivos cortos toman diéresis (groß → größer, lang → länger). Delante del sustantivo, el comparativo y el superlativo llevan además la terminación del adjetivo: ein günstigeres Modell, die meiste Erfahrung.",
+  "beispiele": [
+   "Der Preis ist höher als im letzten Jahr.",
+   "Das neue Modell ist genauso teuer wie das alte.",
+   "Wann kann ich Sie am besten erreichen?"
+  ],
+  "fehler": [
+   {
+    "falsch": "Das Angebot ist günstiger wie das andere.",
+    "richtig": "Das Angebot ist günstiger als das andere.",
+    "warum": "Comparativo + als; wie solo para la igualdad (so günstig wie)."
+   },
+   {
+    "falsch": "Am Dienstag passt es mir mehr gut.",
+    "richtig": "Am Dienstag passt es mir besser.",
+    "warum": "gut → besser."
+   }
+  ]
+ }
+]
