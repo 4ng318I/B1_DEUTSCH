@@ -33,11 +33,11 @@ base = f"http://127.0.0.1:{srv.server_address[1]}/"
 
 def demo_progress():
     """Zwei Wochen plausibler Übung: steigende Quoten, typische Schwachstellen."""
-    blocks = ["anfrage", "termin", "reklamation", "stoerung", "rechnung"]
+    blocks = ["telefon", "anfrage", "termin", "email", "abteilung", "dienstleister"]
     sentences = []
     for b in blocks:
         sentences += json.loads((ROOT / "data" / f"saetze-{b}.json").read_text(encoding="utf-8"))
-    weak = {"g-konzessiv", "g-passiv", "g-rektion"}
+    weak = {"g-konn0", "g-relativ", "g-adjektiv"}
     items, tage = {}, {}
     today = datetime.date.today()
     for s in random.sample(sentences, 140):
@@ -90,10 +90,10 @@ with sync_playwright() as p:
     page.wait_for_selector(".bank button")
     sol = page.evaluate(SOLUTION, page.locator(".cue").inner_text())
     for c in sol[:3]:
-        page.locator(".bank button", has_text=c).first.click()
+        page.locator(".bank").get_by_role("button", name=c, exact=True).first.click()
     shot("satzbau.png")
     for c in sol[3:]:
-        page.locator(".bank button").filter(has_text=c).first.click()
+        page.locator(".bank").get_by_role("button", name=c, exact=True).first.click()
     page.locator(".ex .btn.primary").click()
     shot("satzbau-richtig.png")
 
@@ -109,7 +109,7 @@ with sync_playwright() as p:
     # Anruf: eigene Antwort und Modell
     page.goto(base + "#/anruf/a-04")
     page.wait_for_selector("textarea")
-    page.locator("textarea").fill("Guten Tag, Herr Vogt, hier ist Martínez von der Firma Kessler. Ich rufe wegen unserer Bestellung 4500123 an.")
+    page.locator("textarea").fill("Guten Tag, Frau Berger, hier ist García von der Firma Kessler. Ich rufe wegen unseres Termins am Donnerstag an.")
     page.locator("button", has_text="Mit Modell vergleichen").click()
     shot("anruf.png")
 
