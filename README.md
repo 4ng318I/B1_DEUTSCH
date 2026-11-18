@@ -4,7 +4,7 @@
 básica y llamadas telefónicas con otros departamentos y proveedores. Es el gemelo del panel
 [Satzbau B2](https://github.com/4ng318I/Deutsch_B2): mismas funciones, contenido de nivel B1.
 
-👉 **Abrir la app: https://4ng318I.github.io/Deutsch_B1/**
+👉 **Abrir la app: https://4ng318I.github.io/B1_DEUTSCH/**
 
 Funciona en el ordenador y en la tablet, se instala como una app, va sin conexión y no necesita
 cuenta. Rondas cortas de 5, 10 o 20 ejercicios: sin rachas, sin objetivos diarios y sin límites.
@@ -49,7 +49,7 @@ después funciona también sin internet.
 
 ### 📱 Tablet o móvil Android (Chrome)
 
-1. Abre **https://4ng318I.github.io/Deutsch_B1/** en Chrome.
+1. Abre **https://4ng318I.github.io/B1_DEUTSCH/** en Chrome.
 2. Pulsa el menú **⋮** (arriba a la derecha) y luego **Instalar aplicación**. En algunas versiones
    pone **Añadir a pantalla de inicio → Instalar**.
 3. Aparece el icono **Satzbau B1** en la pantalla de inicio. Se abre a pantalla completa, como
@@ -66,7 +66,7 @@ suena nada o suena con acento español:
 
 ### 💻 Ordenador (Chrome o Edge)
 
-1. Abre **https://4ng318I.github.io/Deutsch_B1/**.
+1. Abre **https://4ng318I.github.io/B1_DEUTSCH/**.
 2. **Chrome**: pulsa el icono de instalar en la barra de direcciones (una pantalla con una flecha),
    o ve a menú **⋮ → Enviar, guardar y compartir → Instalar página como aplicación**.
    **Edge**: ve a menú **… → Aplicaciones → Instalar este sitio como aplicación**.
@@ -263,7 +263,7 @@ Todas las apps de GitHub Pages de la cuenta comparten el origen `4ng318i.github.
   - `deutschb1:backup-gesperrt`: copia de un progreso que no se pudo leer.
 - La caché del service worker se llama `deutschb1-vN`. Al actualizarse, el service worker borra
   **solo** sus propias cachés.
-- El service worker solo controla `/Deutsch_B1/`.
+- El service worker solo controla `/B1_DEUTSCH/`.
 
 ### Versión de esquema y migraciones
 
