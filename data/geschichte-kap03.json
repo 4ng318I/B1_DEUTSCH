@@ -17,15 +17,17 @@
   {
    "id": "k-futur",
    "titel": "Futur I: werden + Infinitiv",
-   "muster": "Posición 2: werden … final: infinitivo\nDas System WIRD uns HELFEN.\nich werde · du wirst · er/sie/es wird · wir werden · ihr werdet · sie/Sie werden\nPregunta:     WERDEN Sie in fünf Jahren hier ARBEITEN?\nSubordinada:  …, dass niemand seinen Arbeitsplatz VERLIEREN WIRD.",
-   "erklaerung_es": "El Futur I se forma con werden conjugado en posición 2 y el infinitivo al final, igual que un verbo modal. Se usa para planes, previsiones y promesas: «Niemand wird seinen Arbeitsplatz verlieren». Ojo: cuando ya hay una expresión de tiempo (morgen, ab November), el alemán usa a menudo el presente («Morgen kommt Lena»); el Futur da un tono más seguro u oficial. En una subordinada, werden va al final, detrás del infinitivo. No lo confundas con werden + sustantivo/adjetivo, que significa «hacerse, ponerse»: «Er wird rot» (se pone rojo).",
+   "muster": "Posición 2: werden … final: infinitivo\nDas System WIRD uns HELFEN.\nich werde · du wirst · er/sie/es wird · wir werden · ihr werdet · sie/Sie werden\nPregunta:     WERDEN Sie in fünf Jahren hier ARBEITEN?\nSubordinada:  …, dass niemand seinen Arbeitsplatz VERLIEREN WIRD.\nHablado, con expresión de tiempo:  Nächste Woche SCHREIBEN wir einen Test.   (Präsens)\nPredicción / promesa / suposición: Sie WERDEN ihn bestimmt SCHAFFEN.        (Futur I)",
+   "erklaerung_es": "El Futur I se forma con werden conjugado en posición 2 y el infinitivo al final, igual que un verbo modal. Importante: en el alemán hablado, el futuro se dice casi siempre en presente + una expresión de tiempo (morgen, nächste Woche, ab November): «Nächste Woche schreiben wir einen Test». El Futur I se usa sobre todo para predicciones («In zehn Jahren wird sie uns ganz ersetzen»), promesas («Niemand wird seinen Arbeitsplatz verlieren») y suposiciones, a menudo con bestimmt o wohl («Sie werden ihn bestimmt schaffen»). Por eso suena más seguro, más serio u oficial, como en el discurso de Herr Brenner. En una subordinada, werden va al final, detrás del infinitivo. No lo confundas con werden + sustantivo/adjetivo, que significa «hacerse, ponerse»: «Er wird rot» (se pone rojo).",
    "beispiele": [
     "Ab November wird ein neues System in der Produktion arbeiten.",
     "Niemand wird seinen Arbeitsplatz verlieren.",
     "Sie wird das Projekt leiten.",
     "Wir werden Probleme früher erkennen.",
     "Aber Herr Brenner hat gesagt, dass niemand seinen Arbeitsplatz verlieren wird.",
-    "In fünf Jahren werde ich besser Deutsch sprechen."
+    "In fünf Jahren werde ich besser Deutsch sprechen.",
+    "Nächste Woche schreiben wir einen Test.",
+    "Sie werden ihn bestimmt schaffen."
    ],
    "fehler": [
     {
@@ -90,8 +92,8 @@
      "es": "El señor Brenner, el director, es un hombre alto con barba gris. Habla despacio y claro. —Queridas compañeras y compañeros: este invierno la empresa va a dar un gran paso. A partir de noviembre trabajará en la producción un sistema nuevo: una inteligencia artificial."
     },
     {
-     "de": "Im Raum beginnen leise Gespräche. Herr Brenner hebt die Hand. „Keine Sorge. Niemand wird seinen Arbeitsplatz verlieren. Das System wird uns helfen, nicht ersetzen.“",
-     "es": "En la sala empiezan conversaciones en voz baja. El señor Brenner levanta la mano. —No se preocupen. Nadie va a perder su puesto de trabajo. El sistema nos ayudará, no nos sustituirá."
+     "de": "Im Raum beginnen leise Gespräche. Herr Brenner hebt die Hand. „Keine Sorge. Niemand wird seinen Arbeitsplatz verlieren. Das System wird uns helfen. Es wird uns nicht ersetzen.“",
+     "es": "En la sala empiezan conversaciones en voz baja. El señor Brenner levanta la mano. —No se preocupen. Nadie va a perder su puesto de trabajo. El sistema nos ayudará. No nos sustituirá."
     },
     {
      "de": "Dann stellt er eine junge Frau mit kurzen schwarzen Haaren vor. „Das ist Frau Vogt aus der IT. Sie wird das Projekt leiten.“ Lena Vogt lächelt. „Das System heißt KIRA. Ich werde es Ihnen in den nächsten Tagen an den Maschinen zeigen.“",
@@ -579,8 +581,8 @@
      "es": "En la pausa, Olena pregunta: —¿Quién es Lena? Carlos le habla de KIRA. —¿Una inteligencia artificial en la fábrica? Seguro que pronto también habrá algo así en nuestro hospital —dice ella—. Todavía no sé si alegrarme."
     },
     {
-     "de": "Frau Petersen nickt zufrieden. „Sehr gut, Herr García. Das sind große Pläne.“ Auf dem Heimweg denkt Carlos an Mehmet. Obwohl Mehmet so viel Erfahrung hat, spricht er nie über seine Pläne. Vielleicht hat er keine mehr.",
-     "es": "La señora Petersen asiente satisfecha. —Muy bien, señor García. Son grandes planes. De camino a casa, Carlos piensa en Mehmet. Aunque Mehmet tiene tanta experiencia, nunca habla de sus planes. Quizá ya no tiene ninguno."
+     "de": "Frau Petersen nickt zufrieden. „Sehr gut, Herr García. Das sind große Pläne.“ Am Ende der Stunde sagt sie: „Nächste Woche schreiben wir einen Test. Keine Angst, Sie werden ihn bestimmt schaffen.“ Auf dem Heimweg denkt Carlos an Mehmet. Obwohl Mehmet so viel Erfahrung hat, spricht er nie über seine Pläne. Vielleicht hat er keine mehr.",
+     "es": "La señora Petersen asiente satisfecha. —Muy bien, señor García. Son grandes planes. Al final de la clase dice: —La semana que viene hacemos un examen. No se preocupen, seguro que lo aprobarán. De camino a casa, Carlos piensa en Mehmet. Aunque Mehmet tiene tanta experiencia, nunca habla de sus planes. Quizá ya no tiene ninguno."
     }
    ],
    "saetze": [
@@ -876,6 +878,50 @@
     "k-deshalb-da"
    ],
    "neu": false
+  },
+  {
+   "id": "k03-33",
+   "es": "La semana que viene hacemos un examen.",
+   "chunks": [
+    "Nächste Woche",
+    "schreiben wir einen Test"
+   ],
+   "luecke": {
+    "i": 1,
+    "wort": "schreiben",
+    "falsch": [
+     "werden",
+     "schreibt",
+     "geschrieben"
+    ],
+    "hinweis": "Plan con fecha (nächste Woche) → al hablar basta el presente. «Nächste Woche werden wir einen Test» no está completo: al Futur le faltaría el infinitivo al final."
+   },
+   "gram": [
+    "k-futur"
+   ],
+   "neu": true
+  },
+  {
+   "id": "k03-34",
+   "es": "No se preocupen, seguro que aprobarán el examen.",
+   "chunks": [
+    "Keine Angst, Sie",
+    "werden den Test bestimmt schaffen"
+   ],
+   "luecke": {
+    "i": 1,
+    "wort": "werden",
+    "falsch": [
+     "wird",
+     "haben",
+     "sind"
+    ],
+    "hinweis": "Ánimo y suposición sobre el futuro → Futur I (Sie werden … schaffen); bestimmt lo refuerza. Compara: un plan con fecha va en presente (Nächste Woche schreiben wir einen Test)."
+   },
+   "gram": [
+    "k-futur"
+   ],
+   "neu": true
   }
  ],
  "wortschatz": [
@@ -925,7 +971,7 @@
    "de": "ersetzen",
    "pl": "",
    "es": "sustituir",
-   "bsp": "Das System wird uns helfen, nicht ersetzen."
+   "bsp": "Das System wird uns helfen. Es wird uns nicht ersetzen."
   },
   {
    "id": "k03-w07",

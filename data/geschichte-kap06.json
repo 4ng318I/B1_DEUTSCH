@@ -1,0 +1,985 @@
+{
+ "id": "kap06",
+ "nr": 6,
+ "titel": "Die Dienstreise",
+ "es": "El viaje de trabajo",
+ "zeit": "Januar",
+ "emoji": "🚄",
+ "neu": [
+  "k-plusquam",
+  "k-bevor-nachdem"
+ ],
+ "wiederholung": [
+  "k-passiv",
+  "k-adjektiv"
+ ],
+ "regeln": [
+  {
+   "id": "k-plusquam",
+   "titel": "Plusquamperfekt: hatte / war + Partizip II",
+   "muster": "Lo que pasó ANTES de otro momento del pasado:\n   Herr Brenner HATTE einen Vortrag GEHÖRT. Am nächsten Tag hat er Lena gerufen.\nhatte / war en posición 2 · Partizip II al final\nich hatte · du hattest · er/sie hatte · wir hatten · ihr hattet · sie/Sie hatten\nich war · du warst · er/sie war · wir waren · ihr wart · sie/Sie waren\nhaben o sein: igual que en el Perfekt   gehört → hatte gehört · angekommen → war angekommen",
+   "erklaerung_es": "El Plusquamperfekt cuenta algo que pasó antes de otro momento del pasado, como el pluscuamperfecto español («había oído»). Se forma igual que el Perfekt, pero con haben o sein en pasado: hatte gehört, war angekommen. Los verbos que hacen el Perfekt con sein (kommen, fahren, gehen, bleiben…) llevan war. Se usa sobre todo al contar una historia en pasado: lo que ocurrió primero va en Plusquamperfekt y lo de después, en Perfekt o Präteritum («Herr Brenner hatte einen Vortrag gehört. Am nächsten Tag hat er mich gerufen»). Si cuentas en presente, no hace falta: basta el Perfekt.",
+   "beispiele": [
+    "Herr Brenner hatte auf einer Messe einen Vortrag über KI gehört.",
+    "Er hatte uns versprochen",
+    "Niemand hatte die Stecker vor dem Einbau geprüft.",
+    "Man hatte ihm leider eine alte Anleitung gegeben.",
+    "Nachdem wir in München angekommen waren, sind wir direkt zum Hersteller gegangen."
+   ],
+   "fehler": [
+    {
+     "falsch": "Er hatte einen Vortrag hören.",
+     "richtig": "Er hatte einen Vortrag gehört.",
+     "warum": "Con hatte/war, el segundo verbo va en Partizip II."
+    },
+    {
+     "falsch": "Wir hatten in München angekommen.",
+     "richtig": "Wir waren in München angekommen.",
+     "warum": "ankommen hace el Perfekt con sein (ist angekommen) → Plusquamperfekt con war."
+    },
+    {
+     "falsch": "Niemand hat die Stecker geprüft hatte.",
+     "richtig": "Niemand hatte die Stecker geprüft.",
+     "warum": "Solo un verbo auxiliar: hatte en posición 2 y el Partizip II al final."
+    }
+   ],
+   "kap": "kap06"
+  },
+  {
+   "id": "k-bevor-nachdem",
+   "titel": "bevor und nachdem: zuerst, dann",
+   "muster": "NACHDEM = después de (que): lo de la subordinada pasa PRIMERO\n   Nachdem Carlos den Fehler erklärt HAT, IST es still.          Perfekt → principal en presente\n   Nachdem ich den Fehler erklärt HATTE, WAR es ganz still.       Plusquamperfekt → principal en pasado\nBEVOR = antes de (que): lo de la subordinada pasa DESPUÉS\n   Bevor sie zurückFAHREN, ESSEN sie zusammen.                    mismo tiempo en las dos partes\nVerbo al final; si la subordinada va primero, la principal empieza por el verbo.",
+   "erklaerung_es": "bevor y nachdem son conjunciones subordinantes, como weil: el verbo conjugado va al final. bevor = antes de (que); nachdem = después de (que). Con nachdem, la subordinada va un paso atrás en el tiempo: si la principal está en presente, nachdem va con Perfekt («Nachdem Carlos den Fehler erklärt hat, ist es still»); si la principal está en pasado, nachdem va con Plusquamperfekt («Nachdem ich den Fehler erklärt hatte, war es ganz still»). Con bevor no hace falta cambiar de tiempo: las dos partes van en el mismo. Ojo: «antes de comer» no se dice con bevor + infinitivo, sino «bevor wir essen» o «vor dem Essen»; y «después de comer», «nachdem wir gegessen haben» o «nach dem Essen».",
+   "beispiele": [
+    "Nachdem Carlos den Fehler erklärt hat, ist es ganz still im Raum.",
+    "Nachdem Herr Wagner ihnen die Halle gezeigt hat, sitzen sie noch eine Stunde zusammen.",
+    "Bevor sie zurückfahren, essen sie zusammen",
+    "Nachdem ich den Fehler erklärt hatte, war es ganz still."
+   ],
+   "fehler": [
+    {
+     "falsch": "Nachdem er den Vortrag gehört hat, rief er Lena an.",
+     "richtig": "Nachdem er den Vortrag gehört hatte, rief er Lena an.",
+     "warum": "La principal está en pasado (rief an) → nachdem + Plusquamperfekt."
+    },
+    {
+     "falsch": "Bevor sie fahren zurück, essen sie zusammen.",
+     "richtig": "Bevor sie zurückfahren, essen sie zusammen.",
+     "warum": "En la subordinada el verbo va al final, y el separable va junto: zurückfahren."
+    },
+    {
+     "falsch": "Nachdem dem Essen gehen sie zum Bahnhof.",
+     "richtig": "Nach dem Essen gehen sie zum Bahnhof.",
+     "warum": "Con un sustantivo se usa la preposición nach (+ Dativ); nachdem necesita una frase con verbo."
+    }
+   ],
+   "kap": "kap06"
+  }
+ ],
+ "szenen": [
+  {
+   "titel": "Im Zug nach München",
+   "absaetze": [
+    {
+     "de": "Mitte Januar liegt in Stuttgart viel Schnee. Um sieben Uhr morgens sitzen Carlos und Lena im ICE nach München. Frau Krüger schickt sie zum Hersteller von KIRA. Dort sollen sie den Fehler vom Dezember erklären.",
+     "es": "A mediados de enero hay mucha nieve en Stuttgart. A las siete de la mañana, Carlos y Lena van sentados en el ICE a Múnich. La señora Krüger los envía al fabricante de KIRA. Allí tienen que explicar el fallo de diciembre."
+    },
+    {
+     "de": "Kurz hinter Ulm bleibt der Zug stehen. „Wegen des Schnees haben wir eine Verspätung von etwa zwanzig Minuten“, sagt eine Stimme durch den Lautsprecher. Lena seufzt und holt für beide einen heißen Tee aus dem Bordrestaurant.",
+     "es": "Poco después de Ulm, el tren se para. —Por la nieve llevamos un retraso de unos veinte minutos —dice una voz por megafonía. Lena suspira y va a buscar un té caliente para cada uno al vagón restaurante."
+    },
+    {
+     "de": "„Wie hat das mit KIRA eigentlich angefangen?“, fragt Carlos. „Letzten Sommer“, erzählt Lena. „Herr Brenner hatte auf einer Messe einen Vortrag über KI gehört. Am nächsten Tag hat er mich in sein Büro gerufen. Er war ganz begeistert.“",
+     "es": "—¿Y cómo empezó lo de KIRA? —pregunta Carlos. —El verano pasado —cuenta Lena—. El señor Brenner había oído una charla sobre IA en una feria. Al día siguiente me llamó a su despacho. Estaba entusiasmado."
+    },
+    {
+     "de": "„Und die Sensoren?“ – „Die hat der Hersteller geliefert. Er hatte uns versprochen: Alles wird vorher getestet.“ Lena schaut aus dem Fenster. „Das war unser Fehler. Niemand hatte die Stecker vor dem Einbau geprüft. Auch ich nicht.“ – „Ich auch nicht“, sagt Carlos leise.",
+     "es": "—¿Y los sensores? —Los suministró el fabricante. Nos había prometido que todo se probaba antes. Lena mira por la ventana—. Ese fue nuestro error. Nadie había revisado los conectores antes de la instalación. Yo tampoco. —Ni yo —dice Carlos en voz baja."
+    },
+    {
+     "de": "Draußen ist alles weiß. Carlos übt im Kopf seine Sätze für die Besprechung. Lena merkt, dass er nervös ist. „Keine Sorge“, sagt sie. „Sie erklären die Technik, und ich mache den Rest.“",
+     "es": "Fuera todo está blanco. Carlos repasa mentalmente sus frases para la reunión. Lena nota que está nervioso. —No se preocupe —dice—. Usted explica la parte técnica y yo me encargo del resto."
+    }
+   ],
+   "saetze": [
+    {
+     "id": "k06-01",
+     "es": "El señor Brenner había oído una charla sobre IA.",
+     "chunks": [
+      "Herr Brenner",
+      "hatte einen Vortrag über KI gehört"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "hatte",
+      "falsch": [
+       "war",
+       "ist",
+       "wird"
+      ],
+      "hinweis": "hören hace el Perfekt con haben → Plusquamperfekt: hatte + gehört."
+     },
+     "gram": [
+      "k-plusquam"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k06-02",
+     "es": "Nadie había revisado los conectores antes de la instalación.",
+     "chunks": [
+      "niemand",
+      "hatte",
+      "die Stecker",
+      "vor dem Einbau",
+      "geprüft"
+     ],
+     "loesungen": [
+      "01234",
+      "31024"
+     ],
+     "gram": [
+      "k-plusquam"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k06-03",
+     "es": "El fabricante nos lo había prometido todo.",
+     "chunks": [
+      "Der Hersteller hatte uns alles",
+      "versprochen"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "versprochen",
+      "falsch": [
+       "versprechen",
+       "versprach",
+       "verspricht"
+      ],
+      "hinweis": "Plusquamperfekt: hatte + Partizip II (versprochen)."
+     },
+     "gram": [
+      "k-plusquam"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k06-04",
+     "es": "Después de oír la charla, el señor Brenner llamó a Lena.",
+     "chunks": [
+      "Nachdem",
+      "Herr Brenner den Vortrag gehört hatte, hat er Lena gerufen"
+     ],
+     "konnektor": {
+      "i": 0,
+      "falsch": [
+       "bevor",
+       "obwohl",
+       "trotzdem"
+      ],
+      "warum": "Primero oyó la charla y después llamó a Lena → nachdem (+ Plusquamperfekt). bevor diría lo contrario."
+     },
+     "gram": [
+      "k-bevor-nachdem",
+      "k-plusquam"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k06-05",
+     "es": "Todo se prueba antes.",
+     "chunks": [
+      "Alles",
+      "wird vorher getestet"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "wird",
+      "falsch": [
+       "werden",
+       "hat",
+       "wirst"
+      ],
+      "hinweis": "alles = singular → wird + Partizip II."
+     },
+     "gram": [
+      "k-passiv"
+     ],
+     "neu": false
+    },
+    {
+     "id": "k06-06",
+     "es": "Lena trae un té caliente para cada uno.",
+     "chunks": [
+      "Lena holt für beide einen",
+      "heißen Tee"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "heißen",
+      "falsch": [
+       "heiße",
+       "heißer",
+       "heißes"
+      ],
+      "hinweis": "einen + masculino en Akkusativ → -en."
+     },
+     "gram": [
+      "k-adjektiv"
+     ],
+     "neu": false
+    }
+   ]
+  },
+  {
+   "titel": "Beim Hersteller",
+   "absaetze": [
+    {
+     "de": "Mit einer Stunde Verspätung kommen sie in München an. Die Firma liegt in einem modernen Gebäude mit großen Fenstern. Ein junger Mann mit grauem Pullover begrüßt sie: Herr Wagner, der Projektleiter. Er ist freundlich, aber ein bisschen nervös.",
+     "es": "Llegan a Múnich con una hora de retraso. La empresa está en un edificio moderno con grandes ventanales. Un hombre joven con un jersey gris los recibe: el señor Wagner, el jefe de proyecto. Es amable, pero está algo nervioso."
+    },
+    {
+     "de": "Im Besprechungsraum zeigt Carlos Fotos vom Stecker. Er spricht langsam, aber sicher. „Zwei Kabel waren vertauscht. Deshalb hat der Sensor immer denselben Wert geschickt, und KIRA hat nichts gemerkt.“",
+     "es": "En la sala de reuniones, Carlos enseña fotos del conector. Habla despacio, pero con seguridad. —Había dos cables intercambiados. Por eso el sensor enviaba siempre el mismo valor, y KIRA no se dio cuenta de nada."
+    },
+    {
+     "de": "Nachdem Carlos den Fehler erklärt hat, ist es ganz still im Raum. Herr Wagner sieht sich die Fotos lange an. Dann telefoniert er mit einer Kollegin aus der Produktion. Carlos und Lena warten.",
+     "es": "Cuando Carlos termina de explicar el fallo, en la sala se hace un silencio total. El señor Wagner mira las fotos largo rato. Luego llama por teléfono a una compañera de producción. Carlos y Lena esperan."
+    },
+    {
+     "de": "Nach einer halben Stunde ist alles klar. Herr Wagner erklärt: „Im September hat ein neuer Kollege Ihre Sensoren montiert. Man hatte ihm leider eine alte Anleitung gegeben. Und danach hat niemand die Stecker getestet.“",
+     "es": "Al cabo de media hora todo está claro. El señor Wagner explica: —En septiembre, un compañero nuevo montó sus sensores. Por desgracia, le habían dado unas instrucciones antiguas. Y después nadie probó los conectores."
+    },
+    {
+     "de": "Herr Wagner ist ehrlich. „Das ist unser Fehler, und es tut mir leid. Wir übernehmen die Kosten für den Ausfall.“ Lena schaut zu Carlos. Unter dem Tisch hebt sie kurz den Daumen.",
+     "es": "El señor Wagner es sincero. —La culpa es nuestra y lo siento. Nos hacemos cargo de los costes de la avería. Lena mira a Carlos. Debajo de la mesa levanta un momento el pulgar."
+    }
+   ],
+   "saetze": [
+    {
+     "id": "k06-07",
+     "es": "Cuando Carlos termina de explicar el fallo, se hace un silencio total.",
+     "chunks": [
+      "Nachdem",
+      "Carlos den Fehler erklärt hat, ist es ganz still"
+     ],
+     "konnektor": {
+      "i": 0,
+      "falsch": [
+       "bevor",
+       "obwohl",
+       "trotzdem"
+      ],
+      "warum": "Primero explica y después se hace el silencio → nachdem. La principal está en presente, así que nachdem va con Perfekt (erklärt hat)."
+     },
+     "gram": [
+      "k-bevor-nachdem"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k06-08",
+     "es": "Le habían dado unas instrucciones antiguas.",
+     "chunks": [
+      "Man",
+      "hatte ihm eine alte Anleitung gegeben"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "hatte",
+      "falsch": [
+       "war",
+       "ist",
+       "wird"
+      ],
+      "hinweis": "geben hace el Perfekt con haben → hatte gegeben."
+     },
+     "gram": [
+      "k-plusquam"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k06-09",
+     "es": "Después de ver las fotos, el señor Wagner llama por teléfono.",
+     "chunks": [
+      "nachdem",
+      "Herr Wagner",
+      "die Fotos",
+      "gesehen hat,",
+      "telefoniert er"
+     ],
+     "loesungen": [
+      "01234"
+     ],
+     "gram": [
+      "k-bevor-nachdem"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k06-10",
+     "es": "Después de que el compañero montara los sensores, nadie los probó.",
+     "chunks": [
+      "Nachdem der Kollege die Sensoren montiert",
+      "hatte, hat sie niemand getestet"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "hatte",
+      "falsch": [
+       "hat",
+       "ist",
+       "war"
+      ],
+      "hinweis": "La principal está en pasado (hat … getestet) → nachdem + Plusquamperfekt: hatte montiert."
+     },
+     "gram": [
+      "k-bevor-nachdem",
+      "k-plusquam"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k06-11",
+     "es": "El señor Wagner lleva un jersey gris.",
+     "chunks": [
+      "Herr Wagner trägt einen",
+      "grauen Pullover"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "grauen",
+      "falsch": [
+       "graue",
+       "grauer",
+       "graues"
+      ],
+      "hinweis": "einen + masculino en Akkusativ → -en."
+     },
+     "gram": [
+      "k-adjektiv"
+     ],
+     "neu": false
+    },
+    {
+     "id": "k06-12",
+     "es": "Los costes los asume el fabricante.",
+     "chunks": [
+      "Die Kosten",
+      "werden vom Hersteller übernommen"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "werden",
+      "falsch": [
+       "wird",
+       "sind",
+       "haben"
+      ],
+      "hinweis": "die Kosten = plural → werden + Partizip II."
+     },
+     "gram": [
+      "k-passiv"
+     ],
+     "neu": false
+    }
+   ]
+  },
+  {
+   "titel": "Die Lösung",
+   "absaetze": [
+    {
+     "de": "Nach dem Mittagessen zeigt Herr Wagner ihnen die Produktion. In einer hellen, ruhigen Halle werden kleine Sensoren montiert und getestet. „Ab jetzt wird jeder Stecker zweimal geprüft, bevor er unsere Firma verlässt“, erklärt er. „Zuerst von einem Mitarbeiter, dann von einer Maschine.“",
+     "es": "Después de comer, el señor Wagner les enseña la producción. En una nave luminosa y tranquila se montan y se prueban pequeños sensores. —A partir de ahora, cada conector se revisa dos veces antes de salir de nuestra empresa —explica—. Primero lo revisa un empleado y después una máquina."
+    },
+    {
+     "de": "„Und die anderen Sensoren in Stuttgart?“, fragt Carlos. „Die werden alle ausgetauscht. Nächste Woche schicken wir Ihnen neue. Ein Techniker kommt mit und hilft Ihnen beim Einbau.“",
+     "es": "—¿Y los demás sensores de Stuttgart? —pregunta Carlos. —Se cambian todos. La semana que viene les enviamos unos nuevos. Irá un técnico y les ayudará con la instalación."
+    },
+    {
+     "de": "Nachdem Herr Wagner ihnen die Halle gezeigt hat, sitzen sie noch eine Stunde zusammen. Lena hat eine Idee. „KIRA soll auch merken, wenn ein Wert zu lange gleich bleibt. Kein Motor hat wochenlang genau 40 Grad.“ Herr Wagner nickt. „Gute Idee. Die Software wird bis Februar angepasst.“",
+     "es": "Después de que el señor Wagner les enseñe la nave, se quedan una hora más reunidos. Lena tiene una idea. —KIRA también debería darse cuenta cuando un valor se queda igual demasiado tiempo. Ningún motor está semanas a exactamente 40 grados. El señor Wagner asiente. —Buena idea. Adaptaremos el software para febrero."
+    },
+    {
+     "de": "Am Ende gibt Herr Wagner Carlos die Hand. „Sie haben uns sehr geholfen. Und Ihr Deutsch ist wirklich gut.“ Carlos wird rot. „Danke. Bevor ich nach Stuttgart gekommen bin, habe ich nur ein paar Monate Deutsch gelernt. Den Rest lerne ich hier: im Kurs, bei meinen Kollegen und im Tippspiel.“",
+     "es": "Al final, el señor Wagner le da la mano a Carlos. —Nos ha ayudado mucho. Y su alemán es muy bueno de verdad. Carlos se pone rojo. —Gracias. Antes de venir a Stuttgart solo estudié alemán unos meses. El resto lo aprendo aquí: en el curso, con mis compañeros y en la porra."
+    }
+   ],
+   "saetze": [
+    {
+     "id": "k06-13",
+     "es": "A partir de ahora, cada conector se revisa dos veces.",
+     "chunks": [
+      "Ab jetzt wird jeder Stecker zweimal",
+      "geprüft"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "geprüft",
+      "falsch": [
+       "prüfen",
+       "geprüfen",
+       "prüft"
+      ],
+      "hinweis": "Pasivo: wird + Partizip II (geprüft) al final."
+     },
+     "gram": [
+      "k-passiv"
+     ],
+     "neu": false
+    },
+    {
+     "id": "k06-14",
+     "es": "Todos los demás sensores se cambian.",
+     "chunks": [
+      "die anderen Sensoren",
+      "werden",
+      "alle",
+      "ausgetauscht"
+     ],
+     "loesungen": [
+      "0123"
+     ],
+     "gram": [
+      "k-passiv"
+     ],
+     "neu": false
+    },
+    {
+     "id": "k06-15",
+     "es": "En una nave luminosa se montan sensores.",
+     "chunks": [
+      "In einer",
+      "hellen Halle werden Sensoren montiert"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "hellen",
+      "falsch": [
+       "helle",
+       "heller",
+       "hellem"
+      ],
+      "hinweis": "in + Dativ (¿dónde?); einer + femenino → -en."
+     },
+     "gram": [
+      "k-adjektiv"
+     ],
+     "neu": false
+    },
+    {
+     "id": "k06-16",
+     "es": "Cada conector se revisa antes de salir de la empresa.",
+     "chunks": [
+      "Jeder Stecker wird geprüft,",
+      "bevor",
+      "er die Firma verlässt"
+     ],
+     "konnektor": {
+      "i": 1,
+      "falsch": [
+       "nachdem",
+       "obwohl",
+       "trotzdem"
+      ],
+      "warum": "Primero se revisa y después sale de la empresa: lo de la subordinada pasa después → bevor."
+     },
+     "gram": [
+      "k-bevor-nachdem"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k06-17",
+     "es": "Después de enseñarles la nave, el señor Wagner se sienta con ellos.",
+     "chunks": [
+      "nachdem",
+      "Herr Wagner",
+      "die Halle",
+      "gezeigt hat,",
+      "sitzen sie zusammen"
+     ],
+     "loesungen": [
+      "01234"
+     ],
+     "gram": [
+      "k-bevor-nachdem"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k06-18",
+     "es": "Antes de venir a Stuttgart, aprendí poco alemán.",
+     "chunks": [
+      "Bevor ich nach Stuttgart gekommen",
+      "bin, habe ich wenig Deutsch gelernt"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "bin",
+      "falsch": [
+       "habe",
+       "war",
+       "hatte"
+      ],
+      "hinweis": "kommen hace el Perfekt con sein (bin gekommen). Con bevor, las dos partes van en el mismo tiempo."
+     },
+     "gram": [
+      "k-bevor-nachdem"
+     ],
+     "neu": true
+    }
+   ]
+  },
+  {
+   "titel": "Ein Abend in München",
+   "absaetze": [
+    {
+     "de": "Ihr Zug fährt erst um neun Uhr abends. Bevor sie zurückfahren, essen sie zusammen in einem kleinen, gemütlichen Restaurant in der Altstadt. Lena bestellt Käsespätzle, Carlos probiert einen bayerischen Schweinebraten mit Knödeln.",
+     "es": "Su tren no sale hasta las nueve de la noche. Antes de volver, cenan juntos en un restaurante pequeño y acogedor del casco antiguo. Lena pide Käsespätzle; Carlos prueba un asado de cerdo bávaro con Knödel."
+    },
+    {
+     "de": "Lena erzählt von ihrem Studium in Berlin, von ihrer Familie und von ihrem alten Hund. Carlos hört zu und merkt plötzlich etwas: Er versteht fast alles. Er übersetzt nicht mehr im Kopf. Er antwortet einfach.",
+     "es": "Lena habla de sus estudios en Berlín, de su familia y de su perro, que ya es mayor. Carlos escucha y de repente se da cuenta de algo: lo entiende casi todo. Ya no traduce mentalmente. Simplemente contesta."
+    },
+    {
+     "de": "Beim Nachtisch hebt Lena ihr Glas. „Nach so einem Tag … wollen wir uns duzen? Ich bin Lena.“ Carlos lacht. „Gern. Ich bin Carlos.“",
+     "es": "Con el postre, Lena levanta su copa. —Después de un día así… ¿nos tuteamos? Yo soy Lena. Carlos se ríe. —Encantado. Yo soy Carlos."
+    },
+    {
+     "de": "Im Zug schreibt Carlos eine Nachricht an Lucía: „Heute war ein guter Tag! Nachdem wir in München angekommen waren, sind wir direkt zum Hersteller gegangen. Nachdem ich den Fehler erklärt hatte, war es ganz still. Aber dann hat der Hersteller alles zugegeben. Lena und ich duzen uns jetzt. Und weißt du was? Ich habe den ganzen Tag fast alles verstanden!“",
+     "es": "En el tren, Carlos le escribe un mensaje a Lucía: «¡Hoy ha sido un buen día! Después de llegar a Múnich, fuimos directamente al fabricante. Cuando terminé de explicar el fallo, se hizo un silencio total. Pero luego el fabricante lo reconoció todo. Lena y yo ya nos tuteamos. ¿Y sabes qué? ¡Me he enterado de casi todo durante todo el día!»"
+    },
+    {
+     "de": "Lucía antwortet sofort: „Siehst du? Dein Deutsch ist besser, als du denkst.“ Carlos lächelt und schaut aus dem Fenster. Draußen fällt wieder Schnee.",
+     "es": "Lucía contesta enseguida: «¿Lo ves? Tu alemán es mejor de lo que crees». Carlos sonríe y mira por la ventana. Fuera vuelve a nevar."
+    }
+   ],
+   "saetze": [
+    {
+     "id": "k06-19",
+     "es": "Antes de volver, cenan juntos.",
+     "chunks": [
+      "Bevor",
+      "sie zurückfahren, essen sie zusammen"
+     ],
+     "konnektor": {
+      "i": 0,
+      "falsch": [
+       "nachdem",
+       "obwohl",
+       "weil"
+      ],
+      "warum": "Primero cenan y después vuelven: lo de la subordinada pasa después → bevor."
+     },
+     "gram": [
+      "k-bevor-nachdem"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k06-20",
+     "es": "Cuando terminé de explicar el fallo, se hizo un silencio total.",
+     "chunks": [
+      "Nachdem ich den Fehler erklärt",
+      "hatte, war es ganz still"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "hatte",
+      "falsch": [
+       "habe",
+       "hat",
+       "war"
+      ],
+      "hinweis": "La principal está en pasado (war) → nachdem + Plusquamperfekt: hatte erklärt."
+     },
+     "gram": [
+      "k-bevor-nachdem",
+      "k-plusquam"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k06-21",
+     "es": "Después de llegar a Múnich, fuimos al fabricante.",
+     "chunks": [
+      "nachdem",
+      "wir",
+      "in München",
+      "angekommen waren,",
+      "sind wir zum Hersteller gegangen"
+     ],
+     "loesungen": [
+      "01234"
+     ],
+     "gram": [
+      "k-bevor-nachdem",
+      "k-plusquam"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k06-22",
+     "es": "Habíamos llegado a Múnich.",
+     "chunks": [
+      "Wir",
+      "waren in München angekommen"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "waren",
+      "falsch": [
+       "hatten",
+       "haben",
+       "wurden"
+      ],
+      "hinweis": "ankommen hace el Perfekt con sein → Plusquamperfekt con war/waren."
+     },
+     "gram": [
+      "k-plusquam"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k06-23",
+     "es": "Cenan en un restaurante pequeño.",
+     "chunks": [
+      "Sie essen in einem",
+      "kleinen Restaurant"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "kleinen",
+      "falsch": [
+       "kleines",
+       "kleiner",
+       "kleine"
+      ],
+      "hinweis": "in + Dativ; einem + neutro → -en."
+     },
+     "gram": [
+      "k-adjektiv"
+     ],
+     "neu": false
+    },
+    {
+     "id": "k06-24",
+     "es": "Carlos prueba un asado de cerdo bávaro.",
+     "chunks": [
+      "Carlos probiert einen",
+      "bayerischen Schweinebraten"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "bayerischen",
+      "falsch": [
+       "bayerische",
+       "bayerischer",
+       "bayerisches"
+      ],
+      "hinweis": "einen + masculino en Akkusativ → -en."
+     },
+     "gram": [
+      "k-adjektiv"
+     ],
+     "neu": false
+    }
+   ]
+  }
+ ],
+ "abschluss": [
+  {
+   "id": "k06-25",
+   "es": "Lena no había revisado los conectores.",
+   "chunks": [
+    "Lena",
+    "hatte die Stecker nicht geprüft"
+   ],
+   "luecke": {
+    "i": 1,
+    "wort": "hatte",
+    "falsch": [
+     "war",
+     "ist",
+     "wird"
+    ],
+    "hinweis": "prüfen hace el Perfekt con haben → hatte geprüft."
+   },
+   "gram": [
+    "k-plusquam"
+   ],
+   "neu": true
+  },
+  {
+   "id": "k06-26",
+   "es": "Carlos había subido al tren a las siete.",
+   "chunks": [
+    "Carlos",
+    "war",
+    "um sieben Uhr",
+    "in den Zug",
+    "gestiegen"
+   ],
+   "loesungen": [
+    "01234",
+    "21034"
+   ],
+   "gram": [
+    "k-plusquam"
+   ],
+   "neu": true
+  },
+  {
+   "id": "k06-27",
+   "es": "El tren se había quedado parado por la nieve.",
+   "chunks": [
+    "Der Zug",
+    "war wegen des Schnees stehen geblieben"
+   ],
+   "luecke": {
+    "i": 1,
+    "wort": "war",
+    "falsch": [
+     "hatte",
+     "hat",
+     "wurde"
+    ],
+    "hinweis": "stehen bleiben hace el Perfekt con sein → war … stehen geblieben."
+   },
+   "gram": [
+    "k-plusquam"
+   ],
+   "neu": true
+  },
+  {
+   "id": "k06-28",
+   "es": "Antes de ir a Múnich, Carlos practica sus frases.",
+   "chunks": [
+    "Bevor",
+    "Carlos nach München fährt, übt er seine Sätze"
+   ],
+   "konnektor": {
+    "i": 0,
+    "falsch": [
+     "nachdem",
+     "obwohl",
+     "trotzdem"
+    ],
+    "warum": "Primero practica y después viaja: lo de la subordinada pasa después → bevor."
+   },
+   "gram": [
+    "k-bevor-nachdem"
+   ],
+   "neu": true
+  },
+  {
+   "id": "k06-29",
+   "es": "Después de cenar, van a la estación.",
+   "chunks": [
+    "Nachdem sie gegessen",
+    "haben, gehen sie zum Bahnhof"
+   ],
+   "luecke": {
+    "i": 1,
+    "wort": "haben",
+    "falsch": [
+     "hatten",
+     "sind",
+     "waren"
+    ],
+    "hinweis": "La principal está en presente (gehen) → nachdem + Perfekt: gegessen haben."
+   },
+   "gram": [
+    "k-bevor-nachdem"
+   ],
+   "neu": true
+  },
+  {
+   "id": "k06-30",
+   "es": "El software se adapta para febrero.",
+   "chunks": [
+    "Die Software",
+    "wird bis Februar angepasst"
+   ],
+   "luecke": {
+    "i": 1,
+    "wort": "wird",
+    "falsch": [
+     "werden",
+     "ist",
+     "hat"
+    ],
+    "hinweis": "die Software = singular → wird + Partizip II."
+   },
+   "gram": [
+    "k-passiv"
+   ],
+   "neu": false
+  },
+  {
+   "id": "k06-31",
+   "es": "En Múnich se montan sensores pequeños.",
+   "chunks": [
+    "in München",
+    "werden",
+    "kleine Sensoren",
+    "montiert"
+   ],
+   "loesungen": [
+    "0123"
+   ],
+   "gram": [
+    "k-passiv"
+   ],
+   "neu": false
+  },
+  {
+   "id": "k06-32",
+   "es": "Lena tiene un perro mayor.",
+   "chunks": [
+    "Lena hat einen",
+    "alten Hund"
+   ],
+   "luecke": {
+    "i": 1,
+    "wort": "alten",
+    "falsch": [
+     "alte",
+     "alter",
+     "altes"
+    ],
+    "hinweis": "einen + masculino en Akkusativ → -en."
+   },
+   "gram": [
+    "k-adjektiv"
+   ],
+   "neu": false
+  }
+ ],
+ "wortschatz": [
+  {
+   "id": "k06-w01",
+   "art": "die",
+   "de": "Verspätung",
+   "pl": "Verspätungen",
+   "es": "retraso",
+   "bsp": "Wegen des Schnees haben wir eine Verspätung von etwa zwanzig Minuten."
+  },
+  {
+   "id": "k06-w02",
+   "art": "der",
+   "de": "Lautsprecher",
+   "pl": "Lautsprecher",
+   "es": "altavoz, megafonía",
+   "bsp": "Eine Stimme sagt etwas durch den Lautsprecher."
+  },
+  {
+   "id": "k06-w03",
+   "art": "die",
+   "de": "Messe",
+   "pl": "Messen",
+   "es": "feria (comercial)",
+   "bsp": "Herr Brenner hatte auf einer Messe einen Vortrag über KI gehört."
+  },
+  {
+   "id": "k06-w04",
+   "art": "der",
+   "de": "Vortrag",
+   "pl": "Vorträge",
+   "es": "charla, conferencia",
+   "bsp": "Herr Brenner hatte einen Vortrag über KI gehört."
+  },
+  {
+   "id": "k06-w05",
+   "art": "",
+   "de": "liefern",
+   "pl": "",
+   "es": "suministrar, entregar",
+   "bsp": "Die Sensoren hat der Hersteller geliefert."
+  },
+  {
+   "id": "k06-w06",
+   "art": "",
+   "de": "versprechen",
+   "pl": "",
+   "es": "prometer",
+   "bsp": "Er hatte uns versprochen: Alles wird vorher getestet."
+  },
+  {
+   "id": "k06-w07",
+   "art": "der",
+   "de": "Einbau",
+   "pl": "",
+   "es": "instalación, montaje",
+   "bsp": "Niemand hatte die Stecker vor dem Einbau geprüft."
+  },
+  {
+   "id": "k06-w08",
+   "art": "das",
+   "de": "Bordrestaurant",
+   "pl": "Bordrestaurants",
+   "es": "vagón restaurante",
+   "bsp": "Lena holt für beide einen heißen Tee aus dem Bordrestaurant."
+  },
+  {
+   "id": "k06-w09",
+   "art": "der",
+   "de": "Projektleiter",
+   "pl": "Projektleiter",
+   "es": "jefe de proyecto",
+   "bsp": "Herr Wagner ist der Projektleiter."
+  },
+  {
+   "id": "k06-w10",
+   "art": "",
+   "de": "zugeben",
+   "pl": "",
+   "es": "admitir, reconocer",
+   "bsp": "Dann hat der Hersteller alles zugegeben."
+  },
+  {
+   "id": "k06-w11",
+   "art": "die",
+   "de": "Kosten (Pl.)",
+   "pl": "",
+   "es": "costes, gastos",
+   "bsp": "Wir übernehmen die Kosten für den Ausfall."
+  },
+  {
+   "id": "k06-w12",
+   "art": "",
+   "de": "übernehmen",
+   "pl": "",
+   "es": "asumir, hacerse cargo de",
+   "bsp": "Wir übernehmen die Kosten für den Ausfall."
+  },
+  {
+   "id": "k06-w13",
+   "art": "",
+   "de": "anpassen",
+   "pl": "",
+   "es": "adaptar",
+   "bsp": "Die Software wird bis Februar angepasst."
+  },
+  {
+   "id": "k06-w14",
+   "art": "der",
+   "de": "Nachtisch",
+   "pl": "Nachtische",
+   "es": "postre",
+   "bsp": "Beim Nachtisch hebt Lena ihr Glas."
+  },
+  {
+   "id": "k06-w15",
+   "art": "",
+   "de": "sich duzen",
+   "pl": "",
+   "es": "tutearse",
+   "bsp": "Wollen wir uns duzen?"
+  }
+ ]
+}

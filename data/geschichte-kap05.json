@@ -1,0 +1,977 @@
+{
+ "id": "kap05",
+ "nr": 5,
+ "titel": "Die Maschine steht",
+ "es": "La máquina se para",
+ "zeit": "Dezember",
+ "emoji": "🛑",
+ "neu": [
+  "k-passiv",
+  "k-wegen-trotz"
+ ],
+ "wiederholung": [
+  "k-genitiv",
+  "k-perfekt"
+ ],
+ "regeln": [
+  {
+   "id": "k-passiv",
+   "titel": "Passiv Präsens: werden + Partizip II",
+   "muster": "Activo:   Frau Krüger STOPPT die Produktion.\nPasivo:   Die Produktion WIRD GESTOPPT.         (lo importante es la acción)\nwerden conjugado en posición 2 · Partizip II al final\nsingular: … wird geprüft · plural: … werden geprüft\nCon quién lo hace: von + Dativ   Der Sensor wird von Carlos geprüft.\nCompara:  werden + INFINITIVO = Futur (Kap. 3) · werden + PARTIZIP II = Passiv",
+   "erklaerung_es": "El pasivo pone en primer plano lo que se hace, no quién lo hace. Es muy normal en la fábrica, en instrucciones y en noticias: «Der Sensor wird ausgetauscht» (se cambia el sensor). Se forma con werden conjugado en posición 2 y el Partizip II al final (el mismo del Perfekt). El objeto en Akkusativ de la frase activa pasa a ser el sujeto en Nominativ: «Carlos prüft den Motor» → «Der Motor wird geprüft». Si hace falta decir quién lo hace, se añade von + Dativ, pero casi siempre se omite. En español suele traducirse con «se»: «Die Produktion wird gestoppt» = «se detiene la producción». Ojo con werden: con infinitivo es futuro (Kap. 3), con Partizip II es pasivo.",
+   "beispiele": [
+    "Die Produktion wird gestoppt.",
+    "Die Maschinen werden ausgeschaltet und gesichert.",
+    "Zuerst wird die Stromversorgung geprüft.",
+    "Der Sensor wird ausgetauscht",
+    "Um elf Uhr wird die Linie wieder gestartet."
+   ],
+   "fehler": [
+    {
+     "falsch": "Die Produktion wird stoppen.",
+     "richtig": "Die Produktion wird gestoppt.",
+     "warum": "werden + infinitivo es futuro; el pasivo necesita el Partizip II."
+    },
+    {
+     "falsch": "Die Kabel wird geprüft.",
+     "richtig": "Die Kabel werden geprüft.",
+     "warum": "El sujeto está en plural (die Kabel) → werden."
+    },
+    {
+     "falsch": "Den Sensor wird ausgetauscht.",
+     "richtig": "Der Sensor wird ausgetauscht.",
+     "warum": "El sujeto del pasivo va en Nominativ: der Sensor."
+    }
+   ],
+   "kap": "kap05"
+  },
+  {
+   "id": "k-wegen-trotz",
+   "titel": "wegen und trotz + Genitiv",
+   "muster": "WEGEN + Genitiv = por, a causa de   Wegen DES Ausfalls arbeiten wir am Samstag.\nTROTZ + Genitiv = a pesar de        Trotz DES Stresses bleibt sie ruhig.\n                                    Trotz DER vielen Tests … (plural)\nCon una frase completa (verbo al final): weil / obwohl\n   Weil die Linie STEHT, …   ·   Obwohl sie viel Stress HAT, …",
+   "erklaerung_es": "wegen (por, a causa de) y trotz (a pesar de) son preposiciones con Genitiv: van con un sustantivo, no con una frase. Dicen lo mismo que weil y obwohl: «Wegen des Ausfalls …» = «Weil die Linie steht …»; «Trotz des Stresses …» = «Obwohl sie viel Stress hat …». Si la frase empieza por wegen/trotz + sustantivo, todo ese grupo ocupa la posición 1 y después viene el verbo: «Wegen des Ausfalls arbeiten wir alle am Samstag». Al hablar, mucha gente usa el Dativ (wegen dem Ausfall); por escrito y en el examen, usa el Genitiv.",
+   "beispiele": [
+    "Wegen des Ausfalls arbeiten wir alle am Samstag.",
+    "Trotz des teuren Systems steht die Linie",
+    "Trotz der vielen Tests wissen sie am Abend immer noch nicht",
+    "Trotz des Stresses bleibt Frau Krüger ruhig.",
+    "Wegen des Fehlers will Herr Brenner mit dem Hersteller von KIRA sprechen."
+   ],
+   "fehler": [
+    {
+     "falsch": "Wegen der Ausfall arbeiten wir am Samstag.",
+     "richtig": "Wegen des Ausfalls arbeiten wir am Samstag.",
+     "warum": "wegen + Genitiv: der Ausfall → des Ausfalls."
+    },
+    {
+     "falsch": "Trotz sie viel Stress hat, bleibt sie ruhig.",
+     "richtig": "Obwohl sie viel Stress hat, bleibt sie ruhig.",
+     "warum": "trotz solo va con un sustantivo; con una frase completa se usa obwohl."
+    },
+    {
+     "falsch": "Wegen des Ausfalls wir arbeiten am Samstag.",
+     "richtig": "Wegen des Ausfalls arbeiten wir am Samstag.",
+     "warum": "«Wegen des Ausfalls» ocupa la posición 1; el verbo va justo detrás."
+    }
+   ],
+   "kap": "kap05"
+  }
+ ],
+ "szenen": [
+  {
+   "titel": "Stillstand",
+   "absaetze": [
+    {
+     "de": "Anfang Dezember, kurz vor dem Ende des Jahres, hat Brenner Technik so viele Aufträge wie nie. Vor Weihnachten wollen alle Kunden ihre Teile haben. Die Linie 3 läuft von morgens bis abends, und in der Halle werden jeden Tag Hunderte Kisten verpackt.",
+     "es": "A principios de diciembre, poco antes de que acabe el año, Brenner Technik tiene más pedidos que nunca. Antes de Navidad todos los clientes quieren sus piezas. La línea 3 funciona de la mañana a la noche, y en la nave se embalan cada día cientos de cajas."
+    },
+    {
+     "de": "Am Dienstag um zehn Uhr wird es plötzlich still. Ein Motor brummt noch kurz, dann steht die ganze Linie. Über der Anlage blinkt eine rote Lampe. Lena schaut auf ihr Tablet: Alles ist grün. KIRA hat keine Warnung geschickt.",
+     "es": "El martes a las diez, de repente se hace el silencio. Un motor zumba un momento más y luego toda la línea se para. Sobre la instalación parpadea una luz roja. Lena mira su tableta: todo está en verde. KIRA no ha enviado ningún aviso."
+    },
+    {
+     "de": "Frau Krüger ist sofort da. Sie bleibt ruhig und gibt klare Anweisungen. „Die Produktion wird gestoppt. Die Maschinen werden ausgeschaltet und gesichert. Und bitte fassen Sie nichts an.“",
+     "es": "La señora Krüger llega enseguida. Mantiene la calma y da instrucciones claras. —Se detiene la producción. Las máquinas se apagan y se bloquean. Y, por favor, no toquen nada."
+    },
+    {
+     "de": "Eine Stunde später kommt Herr Brenner in die Halle. Er sieht müde aus. „Es tut mir leid. Wegen des Ausfalls arbeiten wir alle am Samstag. Die Kunden warten auf ihre Teile.“",
+     "es": "Una hora después, el señor Brenner entra en la nave. Parece cansado. —Lo siento. Por la avería, el sábado trabajamos todos. Los clientes esperan sus piezas."
+    },
+    {
+     "de": "Mehmet steht neben Carlos und schaut auf Lenas grünes Tablet. „Trotz des teuren Systems steht die Linie“, sagt er leise. „Und niemand weiß, warum.“",
+     "es": "Mehmet está al lado de Carlos y mira la tableta en verde de Lena. —Con un sistema tan caro, y la línea parada —dice en voz baja—. Y nadie sabe por qué."
+    }
+   ],
+   "saetze": [
+    {
+     "id": "k05-01",
+     "es": "Se detiene la producción.",
+     "chunks": [
+      "Die Produktion",
+      "wird gestoppt"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "wird",
+      "falsch": [
+       "werden",
+       "ist",
+       "hat"
+      ],
+      "hinweis": "die Produktion = singular → wird; el Partizip II (gestoppt) va al final."
+     },
+     "gram": [
+      "k-passiv"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k05-02",
+     "es": "Cada día se embalan cientos de cajas.",
+     "chunks": [
+      "jeden Tag",
+      "werden",
+      "Hunderte Kisten",
+      "verpackt"
+     ],
+     "loesungen": [
+      "0123",
+      "2103"
+     ],
+     "gram": [
+      "k-passiv"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k05-03",
+     "es": "Por la avería, todos trabajan el sábado.",
+     "chunks": [
+      "wegen des Ausfalls arbeiten alle am Samstag"
+     ],
+     "luecke": {
+      "i": 0,
+      "wort": "wegen",
+      "falsch": [
+       "trotz",
+       "weil",
+       "obwohl"
+      ],
+      "hinweis": "Causa + sustantivo en Genitiv (des Ausfalls) → wegen. weil y obwohl necesitan una frase con verbo."
+     },
+     "gram": [
+      "k-wegen-trotz"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k05-04",
+     "es": "A pesar del sistema tan caro, la línea está parada.",
+     "chunks": [
+      "Trotz",
+      "des teuren Systems steht die Linie"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "des",
+      "falsch": [
+       "dem",
+       "der",
+       "das"
+      ],
+      "hinweis": "trotz + Genitiv; das System (neutro) → des teuren Systems."
+     },
+     "gram": [
+      "k-wegen-trotz"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k05-05",
+     "es": "KIRA no ha enviado ningún aviso.",
+     "chunks": [
+      "KIRA",
+      "hat",
+      "keine Warnung",
+      "geschickt"
+     ],
+     "loesungen": [
+      "0123"
+     ],
+     "gram": [
+      "k-perfekt"
+     ],
+     "neu": false
+    },
+    {
+     "id": "k05-06",
+     "es": "Poco antes de final de año hay muchos pedidos.",
+     "chunks": [
+      "Kurz vor dem Ende",
+      "des Jahres gibt es viele Aufträge"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "des",
+      "falsch": [
+       "der",
+       "dem",
+       "den"
+      ],
+      "hinweis": "das Jahr (neutro) en Genitiv → des Jahres."
+     },
+     "gram": [
+      "k-genitiv"
+     ],
+     "neu": false
+    }
+   ]
+  },
+  {
+   "titel": "Die Fehlersuche",
+   "absaetze": [
+    {
+     "de": "Am Nachmittag beginnt die Fehlersuche. Frau Krüger verteilt die Aufgaben. „Zuerst wird die Stromversorgung geprüft. Das machen Sie, Herr García. Dann werden die Motoren kontrolliert. Das machen Jonas und Mehmet.“",
+     "es": "Por la tarde empieza la búsqueda de la avería. La señora Krüger reparte las tareas. —Primero se revisa la alimentación eléctrica. Eso lo hace usted, señor García. Después se controlan los motores. Eso lo hacen Jonas y Mehmet."
+    },
+    {
+     "de": "Carlos misst die Spannung in jedem Schaltschrank. Alles ist in Ordnung. Jonas und Mehmet kontrollieren die Motoren, einen nach dem anderen. Auch dort finden sie nichts. Trotz der vielen Tests wissen sie am Abend immer noch nicht, warum die Linie steht.",
+     "es": "Carlos mide la tensión en cada armario eléctrico. Todo está en orden. Jonas y Mehmet controlan los motores, uno tras otro. Tampoco ahí encuentran nada. A pesar de tantas pruebas, por la noche siguen sin saber por qué está parada la línea."
+    },
+    {
+     "de": "Lena sitzt mit ihrem Laptop in der Werkstatt. Auf dem Bildschirm werden die Daten der letzten Wochen angezeigt. „Das verstehe ich nicht“, sagt sie. „Alle Werte sind normal. Deshalb hat KIRA keinen Alarm gegeben.“",
+     "es": "Lena está sentada con su portátil en el taller. En la pantalla aparecen los datos de las últimas semanas. —No lo entiendo —dice—. Todos los valores son normales. Por eso KIRA no ha dado la alarma."
+    },
+    {
+     "de": "Mehmet trinkt einen Schluck aus seiner gelben Tasse. „Letzte Woche hat Motor 4 anders geklungen“, sagt er. „Ich habe es gehört. Aber das steht ja nicht in Ihren Daten.“",
+     "es": "Mehmet bebe un sorbo de su taza amarilla. —La semana pasada el motor 4 sonaba distinto —dice—. Lo oí. Pero eso no sale en sus datos, claro."
+    },
+    {
+     "de": "Lena sieht ihn lange an. Carlos denkt an ihre Worte vom Oktober: Eine Maschine merkt nicht, wenn ein Motor anders klingt. „Morgen früh prüfe ich den Sensor an Motor 4“, sagt er. Mehmet nickt nur.",
+     "es": "Lena lo mira largo rato. Carlos piensa en lo que ella dijo en octubre: una máquina no se da cuenta de que un motor suena distinto. —Mañana temprano reviso el sensor del motor 4 —dice. Mehmet solo asiente."
+    }
+   ],
+   "saetze": [
+    {
+     "id": "k05-07",
+     "es": "Primero se revisa la alimentación eléctrica.",
+     "chunks": [
+      "zuerst",
+      "wird",
+      "die Stromversorgung",
+      "geprüft"
+     ],
+     "loesungen": [
+      "0123",
+      "2103"
+     ],
+     "gram": [
+      "k-passiv"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k05-08",
+     "es": "Después se controlan los motores.",
+     "chunks": [
+      "Dann",
+      "werden die Motoren kontrolliert"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "werden",
+      "falsch": [
+       "wird",
+       "werdet",
+       "sind"
+      ],
+      "hinweis": "die Motoren = plural → werden + Partizip II."
+     },
+     "gram": [
+      "k-passiv"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k05-09",
+     "es": "En la pantalla aparecen los datos.",
+     "chunks": [
+      "Auf dem Bildschirm werden die Daten",
+      "angezeigt"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "angezeigt",
+      "falsch": [
+       "anzeigen",
+       "anzeigt",
+       "angezeigen"
+      ],
+      "hinweis": "Pasivo: werden + Partizip II. Verbo separable: an- + ge- + zeigt → angezeigt."
+     },
+     "gram": [
+      "k-passiv"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k05-10",
+     "es": "A pesar de tantas pruebas, no saben nada.",
+     "chunks": [
+      "Trotz",
+      "der vielen Tests wissen sie nichts"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "der",
+      "falsch": [
+       "den",
+       "dem",
+       "des"
+      ],
+      "hinweis": "trotz + Genitiv plural → der vielen Tests."
+     },
+     "gram": [
+      "k-wegen-trotz"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k05-11",
+     "es": "La semana pasada el motor 4 sonaba distinto.",
+     "chunks": [
+      "Letzte Woche hat Motor 4 anders",
+      "geklungen"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "geklungen",
+      "falsch": [
+       "klingt",
+       "geklingt",
+       "klang"
+      ],
+      "hinweis": "klingen es irregular: hat geklungen."
+     },
+     "gram": [
+      "k-perfekt"
+     ],
+     "neu": false
+    },
+    {
+     "id": "k05-12",
+     "es": "Lena enseña los datos de las últimas semanas.",
+     "chunks": [
+      "Lena",
+      "zeigt",
+      "die Daten",
+      "der letzten Wochen"
+     ],
+     "loesungen": [
+      "0123"
+     ],
+     "gram": [
+      "k-genitiv"
+     ],
+     "neu": false
+    }
+   ]
+  },
+  {
+   "titel": "Motor 4",
+   "absaetze": [
+    {
+     "de": "Am Mittwoch ist Carlos schon um sechs Uhr in der Halle. Draußen ist es noch dunkel und kalt. Er öffnet das kleine Gehäuse an Motor 4 und sieht sich den Sensor genau an. Im Oktober hat er ihn selbst eingebaut. Hat er einen Fehler gemacht?",
+     "es": "El miércoles, Carlos ya está en la nave a las seis. Fuera todavía está oscuro y hace frío. Abre la pequeña carcasa del motor 4 y examina el sensor con atención. En octubre lo instaló él mismo. ¿Se equivocó?"
+    },
+    {
+     "de": "Dann sieht er es: Im Stecker des Sensors sind zwei Kabel vertauscht. Der Stecker kommt so vom Hersteller, Carlos hat ihn nur eingesteckt. Deshalb misst der Sensor gar nicht die Temperatur des Motors. Er schickt seit Wochen immer denselben Wert: 40 Grad.",
+     "es": "Entonces lo ve: en el conector del sensor hay dos cables intercambiados. El conector viene así del fabricante; Carlos solo lo enchufó. Por eso el sensor no mide en absoluto la temperatura del motor. Desde hace semanas envía siempre el mismo valor: 40 grados."
+    },
+    {
+     "de": "Aber der Motor ist immer heißer geworden. Am Dienstag war er zu heiß, und er hat sich automatisch abgeschaltet. KIRA hat davon nichts gemerkt.",
+     "es": "Pero el motor se ha ido calentando cada vez más. El martes estaba demasiado caliente y se apagó automáticamente. KIRA no se enteró de nada."
+    },
+    {
+     "de": "Carlos ruft Frau Krüger und Lena. Lena wird blass. „KIRA ist nur so gut wie ihre Daten“, sagt sie leise.",
+     "es": "Carlos llama a la señora Krüger y a Lena. Lena se pone pálida. —KIRA solo es tan buena como sus datos —dice en voz baja."
+    },
+    {
+     "de": "Jetzt geht alles schnell. Der Sensor wird ausgetauscht, und die Kabel werden richtig angeschlossen. Der Motor wird gereinigt und getestet. Um elf Uhr wird die Linie wieder gestartet.",
+     "es": "Ahora todo va rápido. Se cambia el sensor y los cables se conectan bien. Se limpia y se prueba el motor. A las once se vuelve a poner en marcha la línea."
+    },
+    {
+     "de": "Mehmet steht neben Motor 4 und hört eine Minute lang zu. Dann nickt er. „Jetzt klingt er wieder richtig.“ Carlos lächelt. Er weiß: Den Fehler haben sie zusammen gefunden.",
+     "es": "Mehmet está junto al motor 4 y escucha durante un minuto. Luego asiente. —Ahora vuelve a sonar bien. Carlos sonríe. Sabe que el fallo lo han encontrado entre los dos."
+    }
+   ],
+   "saetze": [
+    {
+     "id": "k05-13",
+     "es": "Se cambia el sensor.",
+     "chunks": [
+      "Der Sensor",
+      "wird ausgetauscht"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "wird",
+      "falsch": [
+       "werden",
+       "ist",
+       "hat"
+      ],
+      "hinweis": "der Sensor = singular → wird + Partizip II al final."
+     },
+     "gram": [
+      "k-passiv"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k05-14",
+     "es": "Los cables se conectan bien.",
+     "chunks": [
+      "die Kabel",
+      "werden",
+      "richtig",
+      "angeschlossen"
+     ],
+     "loesungen": [
+      "0123"
+     ],
+     "gram": [
+      "k-passiv"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k05-15",
+     "es": "A las once se vuelve a poner en marcha la línea.",
+     "chunks": [
+      "um elf Uhr",
+      "wird",
+      "die Linie",
+      "wieder",
+      "gestartet"
+     ],
+     "loesungen": [
+      "01234",
+      "21034"
+     ],
+     "gram": [
+      "k-passiv"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k05-16",
+     "es": "Se limpia y se prueba el motor.",
+     "chunks": [
+      "Der Motor wird gereinigt und",
+      "getestet"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "getestet",
+      "falsch": [
+       "testen",
+       "testet",
+       "getesten"
+      ],
+      "hinweis": "Pasivo: el Partizip II de testen es getestet."
+     },
+     "gram": [
+      "k-passiv"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k05-17",
+     "es": "En el conector del sensor hay dos cables intercambiados.",
+     "chunks": [
+      "Im Stecker",
+      "des Sensors sind zwei Kabel vertauscht"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "des",
+      "falsch": [
+       "der",
+       "dem",
+       "den"
+      ],
+      "hinweis": "der Sensor (masculino) en Genitiv → des Sensors."
+     },
+     "gram": [
+      "k-genitiv"
+     ],
+     "neu": false
+    },
+    {
+     "id": "k05-18",
+     "es": "El motor se ha ido calentando cada vez más.",
+     "chunks": [
+      "Der Motor",
+      "ist immer heißer geworden"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "ist",
+      "falsch": [
+       "hat",
+       "wird",
+       "haben"
+      ],
+      "hinweis": "werden forma el Perfekt con sein: ist … geworden."
+     },
+     "gram": [
+      "k-perfekt"
+     ],
+     "neu": false
+    }
+   ]
+  },
+  {
+   "titel": "Samstagsschicht",
+   "absaetze": [
+    {
+     "de": "Am Samstag ist die Halle trotz des Wochenendes voll. Die Teile vom Dienstag werden jetzt produziert und verpackt. Trotz des Stresses bleibt Frau Krüger ruhig. Sie hat sogar zwei Bleche Apfelkuchen für alle mitgebracht.",
+     "es": "El sábado, aunque es fin de semana, la nave está llena. Ahora se fabrican y se embalan las piezas del martes. A pesar del estrés, la señora Krüger sigue tranquila. Hasta ha traído dos bandejas de tarta de manzana para todos."
+    },
+    {
+     "de": "Am Mittag kommt Herr Brenner vorbei. Er gibt jedem die Hand und bleibt bei Carlos stehen. „Ich habe gehört, wer den Fehler gefunden hat. Danke.“ – „Das war Teamarbeit“, sagt Carlos. „Mehmet hat den Motor gehört.“",
+     "es": "A mediodía pasa el señor Brenner. Da la mano a todos y se para junto a Carlos. —Me he enterado de quién encontró el fallo. Gracias. —Ha sido trabajo en equipo —dice Carlos—. Mehmet oyó el motor."
+    },
+    {
+     "de": "Am Abend ruft Carlos seine Schwester an. „Was für eine Woche!“, erzählt er. „Am Dienstag ist die Linie stehen geblieben. Wir haben einen ganzen Tag gesucht. Am Mittwoch habe ich dann den Fehler gefunden: Im Stecker eines Sensors waren zwei Kabel vertauscht.“",
+     "es": "Por la noche, Carlos llama a su hermana. —¡Vaya semana! —le cuenta—. El martes se paró la línea. Estuvimos buscando un día entero. Y el miércoles encontré el fallo: en el conector de un sensor había dos cables intercambiados."
+    },
+    {
+     "de": "„Und eure KI hat nichts gemerkt?“, fragt Lucía. „Nein. Aber Mehmet hat mir den richtigen Tipp gegeben. Diesmal nicht für das Tippspiel.“ Lucía lacht.",
+     "es": "—¿Y vuestra IA no se dio cuenta de nada? —pregunta Lucía. —No. Pero Mehmet me dio la pista buena. Esta vez no para la porra. Lucía se ríe."
+    },
+    {
+     "de": "Zum Schluss erzählt Carlos noch eine Neuigkeit. Wegen des Fehlers will Herr Brenner mit dem Hersteller von KIRA sprechen. Im Januar fährt Carlos deshalb mit Lena nach München.",
+     "es": "Al final, Carlos le cuenta una novedad. Por el fallo, el señor Brenner quiere hablar con el fabricante de KIRA. Por eso, en enero Carlos va a Múnich con Lena."
+    }
+   ],
+   "saetze": [
+    {
+     "id": "k05-19",
+     "es": "A pesar del estrés, la señora Krüger sigue tranquila.",
+     "chunks": [
+      "trotz des Stresses bleibt Frau Krüger ruhig"
+     ],
+     "luecke": {
+      "i": 0,
+      "wort": "trotz",
+      "falsch": [
+       "wegen",
+       "obwohl",
+       "weil"
+      ],
+      "hinweis": "Algo en contra (el estrés) + Genitiv → trotz. obwohl y weil necesitan una frase con verbo."
+     },
+     "gram": [
+      "k-wegen-trotz"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k05-20",
+     "es": "La señora Krüger sigue tranquila, aunque tiene mucho estrés.",
+     "chunks": [
+      "Frau Krüger bleibt ruhig,",
+      "obwohl",
+      "sie viel Stress hat"
+     ],
+     "konnektor": {
+      "i": 1,
+      "falsch": [
+       "trotz",
+       "wegen",
+       "weil"
+      ],
+      "warum": "Detrás viene una frase con el verbo al final (hat) → obwohl. trotz solo va con un sustantivo: trotz des Stresses."
+     },
+     "gram": [
+      "k-wegen-trotz",
+      "k-obwohl"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k05-21",
+     "es": "Ahora se fabrican y se embalan las piezas.",
+     "chunks": [
+      "die Teile",
+      "werden",
+      "jetzt",
+      "produziert und verpackt"
+     ],
+     "loesungen": [
+      "0123",
+      "2103"
+     ],
+     "gram": [
+      "k-passiv"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k05-22",
+     "es": "Por el fallo, el señor Brenner quiere hablar con el fabricante.",
+     "chunks": [
+      "wegen des Fehlers will Herr Brenner mit dem Hersteller sprechen"
+     ],
+     "luecke": {
+      "i": 0,
+      "wort": "wegen",
+      "falsch": [
+       "trotz",
+       "weil",
+       "obwohl"
+      ],
+      "hinweis": "Causa + Genitiv (des Fehlers) → wegen."
+     },
+     "gram": [
+      "k-wegen-trotz"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k05-23",
+     "es": "El martes se paró la línea.",
+     "chunks": [
+      "am Dienstag",
+      "ist",
+      "die Linie",
+      "stehen geblieben"
+     ],
+     "loesungen": [
+      "0123",
+      "2103"
+     ],
+     "gram": [
+      "k-perfekt"
+     ],
+     "neu": false
+    },
+    {
+     "id": "k05-24",
+     "es": "Mehmet me ha dado la pista buena.",
+     "chunks": [
+      "Mehmet hat mir den richtigen Tipp",
+      "gegeben"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "gegeben",
+      "falsch": [
+       "gegebt",
+       "geben",
+       "gibt"
+      ],
+      "hinweis": "geben es irregular: hat gegeben."
+     },
+     "gram": [
+      "k-perfekt"
+     ],
+     "neu": false
+    }
+   ]
+  }
+ ],
+ "abschluss": [
+  {
+   "id": "k05-25",
+   "es": "Las máquinas se apagan.",
+   "chunks": [
+    "Die Maschinen",
+    "werden ausgeschaltet"
+   ],
+   "luecke": {
+    "i": 1,
+    "wort": "werden",
+    "falsch": [
+     "wird",
+     "sind",
+     "haben"
+    ],
+    "hinweis": "die Maschinen = plural → werden + Partizip II."
+   },
+   "gram": [
+    "k-passiv"
+   ],
+   "neu": true
+  },
+  {
+   "id": "k05-26",
+   "es": "Cada mañana se controla la línea.",
+   "chunks": [
+    "jeden Morgen",
+    "wird",
+    "die Linie",
+    "kontrolliert"
+   ],
+   "loesungen": [
+    "0123",
+    "2103"
+   ],
+   "gram": [
+    "k-passiv"
+   ],
+   "neu": true
+  },
+  {
+   "id": "k05-27",
+   "es": "El sensor es revisado por Carlos.",
+   "chunks": [
+    "Der Sensor wird von Carlos",
+    "geprüft"
+   ],
+   "luecke": {
+    "i": 1,
+    "wort": "geprüft",
+    "falsch": [
+     "prüfen",
+     "geprüfen",
+     "prüft"
+    ],
+    "hinweis": "Pasivo con la persona que lo hace: von + Dativ; el Partizip II (geprüft) al final."
+   },
+   "gram": [
+    "k-passiv"
+   ],
+   "neu": true
+  },
+  {
+   "id": "k05-28",
+   "es": "A pesar de la nieve, Carlos va en bici al trabajo.",
+   "chunks": [
+    "Trotz",
+    "des Schnees fährt Carlos mit dem Fahrrad zur Arbeit"
+   ],
+   "luecke": {
+    "i": 1,
+    "wort": "des",
+    "falsch": [
+     "dem",
+     "der",
+     "den"
+    ],
+    "hinweis": "trotz + Genitiv; der Schnee (masculino) → des Schnees."
+   },
+   "gram": [
+    "k-wegen-trotz"
+   ],
+   "neu": true
+  },
+  {
+   "id": "k05-29",
+   "es": "Lena conoce los datos de las máquinas.",
+   "chunks": [
+    "Lena kennt die Daten",
+    "der Maschinen"
+   ],
+   "luecke": {
+    "i": 1,
+    "wort": "der",
+    "falsch": [
+     "den",
+     "des",
+     "die"
+    ],
+    "hinweis": "die Maschinen (plural) en Genitiv → der Maschinen."
+   },
+   "gram": [
+    "k-genitiv"
+   ],
+   "neu": false
+  },
+  {
+   "id": "k05-30",
+   "es": "Ese es el armario eléctrico de la línea 3.",
+   "chunks": [
+    "das",
+    "ist",
+    "der Schaltschrank",
+    "der Linie 3"
+   ],
+   "loesungen": [
+    "0123"
+   ],
+   "gram": [
+    "k-genitiv"
+   ],
+   "neu": false
+  },
+  {
+   "id": "k05-31",
+   "es": "Carlos ha encontrado el fallo.",
+   "chunks": [
+    "Carlos",
+    "hat den Fehler gefunden"
+   ],
+   "luecke": {
+    "i": 1,
+    "wort": "hat",
+    "falsch": [
+     "ist",
+     "wird",
+     "haben"
+    ],
+    "hinweis": "finden forma el Perfekt con haben: hat gefunden."
+   },
+   "gram": [
+    "k-perfekt"
+   ],
+   "neu": false
+  },
+  {
+   "id": "k05-32",
+   "es": "La señora Krüger ha traído tarta de manzana.",
+   "chunks": [
+    "Frau Krüger hat Apfelkuchen",
+    "mitgebracht"
+   ],
+   "luecke": {
+    "i": 1,
+    "wort": "mitgebracht",
+    "falsch": [
+     "mitbringt",
+     "mitgebringt",
+     "gebracht mit"
+    ],
+    "hinweis": "Verbo separable: mit- + ge- + bracht → mitgebracht."
+   },
+   "gram": [
+    "k-perfekt"
+   ],
+   "neu": false
+  }
+ ],
+ "wortschatz": [
+  {
+   "id": "k05-w01",
+   "art": "der",
+   "de": "Auftrag",
+   "pl": "Aufträge",
+   "es": "pedido, encargo",
+   "bsp": "Brenner Technik hat so viele Aufträge wie nie."
+  },
+  {
+   "id": "k05-w02",
+   "art": "der",
+   "de": "Ausfall",
+   "pl": "Ausfälle",
+   "es": "avería, parada",
+   "bsp": "Wegen des Ausfalls arbeiten wir alle am Samstag."
+  },
+  {
+   "id": "k05-w03",
+   "art": "die",
+   "de": "Anweisung",
+   "pl": "Anweisungen",
+   "es": "instrucción, orden",
+   "bsp": "Sie bleibt ruhig und gibt klare Anweisungen."
+  },
+  {
+   "id": "k05-w04",
+   "art": "",
+   "de": "ausschalten",
+   "pl": "",
+   "es": "apagar",
+   "bsp": "Die Maschinen werden ausgeschaltet und gesichert."
+  },
+  {
+   "id": "k05-w05",
+   "art": "die",
+   "de": "Fehlersuche",
+   "pl": "",
+   "es": "búsqueda de averías",
+   "bsp": "Am Nachmittag beginnt die Fehlersuche."
+  },
+  {
+   "id": "k05-w06",
+   "art": "die",
+   "de": "Stromversorgung",
+   "pl": "",
+   "es": "alimentación eléctrica",
+   "bsp": "Zuerst wird die Stromversorgung geprüft."
+  },
+  {
+   "id": "k05-w07",
+   "art": "die",
+   "de": "Spannung",
+   "pl": "Spannungen",
+   "es": "tensión (eléctrica)",
+   "bsp": "Carlos misst die Spannung in jedem Schaltschrank."
+  },
+  {
+   "id": "k05-w08",
+   "art": "der",
+   "de": "Wert",
+   "pl": "Werte",
+   "es": "valor",
+   "bsp": "Alle Werte sind normal."
+  },
+  {
+   "id": "k05-w09",
+   "art": "",
+   "de": "klingen",
+   "pl": "",
+   "es": "sonar",
+   "bsp": "Letzte Woche hat Motor 4 anders geklungen."
+  },
+  {
+   "id": "k05-w10",
+   "art": "der",
+   "de": "Stecker",
+   "pl": "Stecker",
+   "es": "conector, enchufe",
+   "bsp": "Der Stecker kommt so vom Hersteller."
+  },
+  {
+   "id": "k05-w11",
+   "art": "",
+   "de": "vertauschen",
+   "pl": "",
+   "es": "intercambiar (por error)",
+   "bsp": "Im Stecker des Sensors sind zwei Kabel vertauscht."
+  },
+  {
+   "id": "k05-w12",
+   "art": "",
+   "de": "austauschen",
+   "pl": "",
+   "es": "cambiar, sustituir (una pieza)",
+   "bsp": "Der Sensor wird ausgetauscht."
+  },
+  {
+   "id": "k05-w13",
+   "art": "",
+   "de": "anschließen",
+   "pl": "",
+   "es": "conectar",
+   "bsp": "Die Kabel werden richtig angeschlossen."
+  },
+  {
+   "id": "k05-w14",
+   "art": "der",
+   "de": "Hersteller",
+   "pl": "Hersteller",
+   "es": "fabricante",
+   "bsp": "Wegen des Fehlers will Herr Brenner mit dem Hersteller sprechen."
+  },
+  {
+   "id": "k05-w15",
+   "art": "der",
+   "de": "Stress",
+   "pl": "",
+   "es": "estrés",
+   "bsp": "Trotz des Stresses bleibt Frau Krüger ruhig."
+  }
+ ]
+}

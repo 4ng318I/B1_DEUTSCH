@@ -17,12 +17,16 @@ KAPITEL = dict(
                     "Das System WIRD uns HELFEN.\n"
                     "ich werde · du wirst · er/sie/es wird · wir werden · ihr werdet · sie/Sie werden\n"
                     "Pregunta:     WERDEN Sie in fünf Jahren hier ARBEITEN?\n"
-                    "Subordinada:  …, dass niemand seinen Arbeitsplatz VERLIEREN WIRD."),
+                    "Subordinada:  …, dass niemand seinen Arbeitsplatz VERLIEREN WIRD.\n"
+                    "Hablado, con expresión de tiempo:  Nächste Woche SCHREIBEN wir einen Test.   (Präsens)\n"
+                    "Predicción / promesa / suposición: Sie WERDEN ihn bestimmt SCHAFFEN.        (Futur I)"),
             erklaerung_es=(
                 "El Futur I se forma con werden conjugado en posición 2 y el infinitivo al final, igual que un verbo modal. "
-                "Se usa para planes, previsiones y promesas: «Niemand wird seinen Arbeitsplatz verlieren». "
-                "Ojo: cuando ya hay una expresión de tiempo (morgen, ab November), el alemán usa a menudo el presente "
-                "(«Morgen kommt Lena»); el Futur da un tono más seguro u oficial. "
+                "Importante: en el alemán hablado, el futuro se dice casi siempre en presente + una expresión de tiempo "
+                "(morgen, nächste Woche, ab November): «Nächste Woche schreiben wir einen Test». "
+                "El Futur I se usa sobre todo para predicciones («In zehn Jahren wird sie uns ganz ersetzen»), "
+                "promesas («Niemand wird seinen Arbeitsplatz verlieren») y suposiciones, a menudo con bestimmt o wohl "
+                "(«Sie werden ihn bestimmt schaffen»). Por eso suena más seguro, más serio u oficial, como en el discurso de Herr Brenner. "
                 "En una subordinada, werden va al final, detrás del infinitivo. "
                 "No lo confundas con werden + sustantivo/adjetivo, que significa «hacerse, ponerse»: «Er wird rot» (se pone rojo)."),
             beispiele=[
@@ -32,6 +36,8 @@ KAPITEL = dict(
                 "Wir werden Probleme früher erkennen.",
                 "Aber Herr Brenner hat gesagt, dass niemand seinen Arbeitsplatz verlieren wird.",
                 "In fünf Jahren werde ich besser Deutsch sprechen.",
+                "Nächste Woche schreiben wir einen Test.",
+                "Sie werden ihn bestimmt schaffen.",
             ],
             fehler=[
                 dict(falsch="KIRA wird überwacht die Maschinen.", richtig="KIRA wird die Maschinen überwachen.",
@@ -90,9 +96,9 @@ KAPITEL = dict(
                   "—Queridas compañeras y compañeros: este invierno la empresa va a dar un gran paso. "
                   "A partir de noviembre trabajará en la producción un sistema nuevo: una inteligencia artificial."),
                 P("Im Raum beginnen leise Gespräche. Herr Brenner hebt die Hand. „Keine Sorge. Niemand wird seinen Arbeitsplatz verlieren. "
-                  "Das System wird uns helfen, nicht ersetzen.“",
+                  "Das System wird uns helfen. Es wird uns nicht ersetzen.“",
                   "En la sala empiezan conversaciones en voz baja. El señor Brenner levanta la mano. —No se preocupen. "
-                  "Nadie va a perder su puesto de trabajo. El sistema nos ayudará, no nos sustituirá."),
+                  "Nadie va a perder su puesto de trabajo. El sistema nos ayudará. No nos sustituirá."),
                 P("Dann stellt er eine junge Frau mit kurzen schwarzen Haaren vor. „Das ist Frau Vogt aus der IT. "
                   "Sie wird das Projekt leiten.“ Lena Vogt lächelt. „Das System heißt KIRA. "
                   "Ich werde es Ihnen in den nächsten Tagen an den Maschinen zeigen.“",
@@ -248,9 +254,11 @@ KAPITEL = dict(
                   "So etwas wird es bei uns im Krankenhaus bestimmt auch bald geben“, sagt sie. „Ich weiß noch nicht, ob ich mich freuen soll.“",
                   "En la pausa, Olena pregunta: —¿Quién es Lena? Carlos le habla de KIRA. —¿Una inteligencia artificial en la fábrica? "
                   "Seguro que pronto también habrá algo así en nuestro hospital —dice ella—. Todavía no sé si alegrarme."),
-                P("Frau Petersen nickt zufrieden. „Sehr gut, Herr García. Das sind große Pläne.“ Auf dem Heimweg denkt Carlos "
+                P("Frau Petersen nickt zufrieden. „Sehr gut, Herr García. Das sind große Pläne.“ Am Ende der Stunde sagt sie: "
+                  "„Nächste Woche schreiben wir einen Test. Keine Angst, Sie werden ihn bestimmt schaffen.“ Auf dem Heimweg denkt Carlos "
                   "an Mehmet. Obwohl Mehmet so viel Erfahrung hat, spricht er nie über seine Pläne. Vielleicht hat er keine mehr.",
-                  "La señora Petersen asiente satisfecha. —Muy bien, señor García. Son grandes planes. De camino a casa, Carlos piensa "
+                  "La señora Petersen asiente satisfecha. —Muy bien, señor García. Son grandes planes. Al final de la clase dice: "
+                  "—La semana que viene hacemos un examen. No se preocupen, seguro que lo aprobarán. De camino a casa, Carlos piensa "
                   "en Mehmet. Aunque Mehmet tiene tanta experiencia, nunca habla de sus planes. Quizá ya no tiene ninguno."),
             ],
             saetze=[
@@ -297,6 +305,15 @@ KAPITEL = dict(
           es="Carlos es electricista, por eso Lena lo necesita.", gram=DD, neu=False),
         S("da | die Kantine | voll | ist, | stehen | viele Kollegen.",
           es="Como el comedor está lleno, muchos compañeros están de pie.", gram=DD, neu=False),
+        # Präsens + Zeitangabe gegenüber Futur I (nachträglich angehängt, IDs nicht verschieben)
+        L("Nächste Woche [schreiben] wir einen Test.", falsch=["werden", "schreibt", "geschrieben"],
+          hinweis="Plan con fecha (nächste Woche) → al hablar basta el presente. «Nächste Woche werden wir einen Test» "
+                  "no está completo: al Futur le faltaría el infinitivo al final.",
+          es="La semana que viene hacemos un examen.", gram=FUT, neu=True),
+        L("Keine Angst, Sie [werden] den Test bestimmt schaffen.", falsch=["wird", "haben", "sind"],
+          hinweis="Ánimo y suposición sobre el futuro → Futur I (Sie werden … schaffen); bestimmt lo refuerza. "
+                  "Compara: un plan con fecha va en presente (Nächste Woche schreiben wir einen Test).",
+          es="No se preocupen, seguro que aprobarán el examen.", gram=FUT, neu=True),
     ],
     wortschatz=[
         W("die", "Betriebsversammlung", "Betriebsversammlungen", "asamblea de personal", "An diesem Montag gibt es eine Betriebsversammlung."),
@@ -304,7 +321,7 @@ KAPITEL = dict(
         W("der", "Geschäftsführer", "Geschäftsführer", "director gerente", "Herr Brenner, der Geschäftsführer, spricht langsam und deutlich."),
         W("die", "künstliche Intelligenz (KI)", "", "inteligencia artificial (IA)", "Ein neues System wird in der Produktion arbeiten: eine künstliche Intelligenz."),
         W("der", "Arbeitsplatz", "Arbeitsplätze", "puesto de trabajo", "Niemand wird seinen Arbeitsplatz verlieren."),
-        W("", "ersetzen", "", "sustituir", "Das System wird uns helfen, nicht ersetzen."),
+        W("", "ersetzen", "", "sustituir", "Das System wird uns helfen. Es wird uns nicht ersetzen."),
         W("der", "Sensor", "Sensoren", "sensor", "An jeder Maschine werden wir kleine Sensoren anbringen."),
         W("", "anbringen", "", "colocar, montar", "Wer bringt die Sensoren an?"),
         W("", "messen", "", "medir", "Sie messen die Temperatur, den Strom und die Vibrationen."),
