@@ -58,18 +58,18 @@ KAPITEL = dict(
         dict(
             titel="Ein Sommer",
             absaetze=[
-                P("Auf der Fahrt erzählt Carlos von seinem Sommer. Im Juli machte er die B1-Prüfung an der Volkshochschule. "
+                P("Auf der Fahrt erzählt Carlos von seinem Sommer. Ende Juni musste Jonas für alle grillen. Leider verbrannten "
+                  "die ersten Würstchen, aber Mehmet rettete den Rest. Im Juli machte Carlos die B1-Prüfung an der Volkshochschule. "
                   "Nachdem er die Prüfung bestanden hatte, suchte er sofort eine eigene Wohnung. Auch Olena bestand. Sie arbeitet "
                   "jetzt in einem großen Krankenhaus, genau wie sie es geplant hatte.",
-                  "Durante el trayecto, Carlos cuenta cómo ha sido su verano. En julio hizo el examen B1 en la escuela de adultos. "
-                  "Después de aprobarlo, buscó enseguida un piso propio. Olena también aprobó. Ahora trabaja en un hospital grande, "
-                  "tal como lo había planeado."),
-                P("Ende Juni musste Jonas für alle grillen. Leider verbrannten die ersten Würstchen, aber Mehmet rettete den Rest. "
-                  "Im August flog Carlos nach Valencia. Er hatte seiner Mutter versprochen: Im Sommer komme ich nach Hause. "
+                  "Durante el trayecto, Carlos cuenta cómo ha sido su verano. A finales de junio, Jonas tuvo que hacer la barbacoa "
+                  "para todos. Por desgracia, las primeras salchichas se quemaron, pero Mehmet salvó el resto. En julio, Carlos hizo "
+                  "el examen B1 en la escuela de adultos. Después de aprobarlo, buscó enseguida un piso propio. Olena también aprobó. "
+                  "Ahora trabaja en un hospital grande, tal como lo había planeado."),
+                P("Im August flog Carlos nach Valencia. Er hatte seiner Mutter versprochen: Im Sommer komme ich nach Hause. "
                   "Am zehnten August war er da, pünktlich zu ihrem sechzigsten Geburtstag. Den Kuchen aus Stuttgart hatte er "
                   "dann doch nicht mitgenommen.",
-                  "A finales de junio, Jonas tuvo que hacer la barbacoa para todos. Por desgracia, las primeras salchichas se quemaron, "
-                  "pero Mehmet salvó el resto. En agosto, Carlos voló a Valencia. Le había prometido a su madre: en verano vuelvo a casa. "
+                  "En agosto, Carlos voló a Valencia. Le había prometido a su madre: en verano vuelvo a casa. "
                   "El diez de agosto estaba allí, justo a tiempo para su sesenta cumpleaños. Al final no se había llevado el pastel de Stuttgart."),
                 P("Auch Mehmet war im Urlaub, zum ersten Mal seit sieben Jahren. Am Whiteboard hängt jetzt eine Postkarte vom "
                   "Bodensee. Elif hat sie geschrieben: „Das Wasser ist kalt, aber Papa schwimmt trotzdem.“",
@@ -77,10 +77,10 @@ KAPITEL = dict(
                   "lago de Constanza. La ha escrito Elif: «El agua está fría, pero papá nada igualmente»."),
                 P("„Und die Arbeit? Ist sie schwer?“, fragt Ana. „Am Anfang ja“, sagt Carlos. „Aber hier hilft dir jeder. Du wirst "
                   "sehen.“ Dann merkt er es: Er hat sie geduzt. „Entschuldigung, ich meine: Sie werden sehen.“ Ana lacht. "
-                  "„Du ist gut. Ich bin Ana.“",
+                  "„Gern, wir können uns duzen. Ich bin Ana.“",
                   "—¿Y el trabajo? ¿Es difícil? —pregunta Ana. —Al principio, sí —dice Carlos—. Pero aquí todo el mundo te ayuda. "
                   "Ya verás. Entonces se da cuenta: la ha tuteado. —Perdón, quiero decir: ya verá usted. Ana se ríe. "
-                  "—El tú está bien. Soy Ana."),
+                  "—Claro, podemos tutearnos. Soy Ana."),
             ],
             saetze=[
                 K("[nachdem] Carlos die Prüfung bestanden hatte, suchte er eine eigene Wohnung.", falsch=["bevor", "während", "seitdem"],

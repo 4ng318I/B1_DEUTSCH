@@ -93,7 +93,7 @@ Ninguna es incorrecta en mi opinión, pero son las que más dudas me generan.
 | «Der VfB hat zwar nicht die teureren Spieler, aber die schönere Stadt.» (Kap. 4, esc. 2) | Es una broma de Frau Krüger: correcta, aunque comparar un club con una ciudad es intencionadamente ilógico. |
 | «„Respekt“, sagt der Chef.» (Kap. 4, esc. 4) | Coloquial (= «enhorabuena, chapó»). |
 | «Mehmet bringt zwei Kaffee in die Werkstatt.» (Kap. 4, esc. 4) | «zwei Kaffee» (= dos tazas) es lo normal al hablar; «zwei Kaffees» también se oye. |
-| «Wessen Tipp war das 2:1?» (Kap. 4, esc. 4) | Correcta. La voz del dispositivo podría leer «2:1» como una hora; si pasa, se puede escribir «das Zwei zu eins». |
+| «Wessen Tipp war das 2:1?» (Kap. 4, esc. 4) | Correcta. Resuelto: al leer en voz alta, los resultados se convierten en palabras («zwei zu eins»); en pantalla sigue «2:1». |
 
 ### Capítulos 5 y 6 (revisadas: se quedan)
 
@@ -139,19 +139,19 @@ Añadidos tras la revisión: regla «Los tres usos de werden» en el capítulo 8
 
 Cambio tras la revisión: en la traducción de «Wer etwas weiß, sollte es auch sagen» (Kap. 9, esc. 1) hay una nota corta: wer = quien / el que (relativo general).
 
-### Capítulos 11 y 12 (pendientes de revisar)
+### Capítulos 11 y 12 (revisadas: se quedan, con estos cambios)
 
 | Frase | Duda |
 |---|---|
 | «Am Ende wird Bayern wieder Meister werden, wie immer – das hast du im November gesagt.» (Kap. 11, esc. 1) | Cita literal del capítulo 4 (con el doble werden); sirve de repaso de Futur I + werden como verbo principal. |
 | «Dann solltest du schon mal Würstchen kaufen.» (Kap. 11, esc. 1) | «schon mal» = ya, de antemano (coloquial). |
 | «Leverkusen ist schon Meister.» (Kap. 11, esc. 2) | Ficción: el campeón y los resultados son inventados. |
-| «Jonas hat … getippt, diesmal 4:0 in Mainz.» (Kap. 11, esc. 2) | Como «2:1», la voz del dispositivo podría leer «4:0» como una hora. |
-| «Der Ball fliegt über die Mauer – Tor! 2:1!» (Kap. 11, esc. 3) | «die Mauer» = la barrera (en un tiro libre), no un muro; no está en el vocabulario. |
+| «Jonas hat … getippt, diesmal 4:0 in Mainz.» (Kap. 11, esc. 2) | Resuelto: la voz lee los resultados de toda la novela como «vier zu null», «zwei zu eins» (solo en el texto que se envía a la voz). |
+| «Der Ball fliegt über die Mauer – Tor! 2:1!» (Kap. 11, esc. 3) | «die Mauer» = la barrera (en un tiro libre); va como nota en la traducción del párrafo (el vocabulario del capítulo ya tiene 15 palabras). |
 | «„Siehst du? Jetzt stehe ich vor dir.“» (Kap. 11, esc. 4) | Juego de palabras: «vor jemandem stehen» = estar por delante (en la tabla) y estar de pie delante de alguien. |
 | «Auch Olena bestand.» (Kap. 12, esc. 2) | «bestehen» sin complemento (= aprobar) es correcto pero escueto; también «Auch Olena hat bestanden». |
 | «Den Kuchen aus Stuttgart hatte er dann doch nicht mitgenommen.» (Kap. 12, esc. 2) | Plusquamperfekt en la narración en Präteritum: correcto; es la respuesta a la broma de Lucía del capítulo 8. |
-| «„Du ist gut. Ich bin Ana.“» (Kap. 12, esc. 2) | Frase hecha: «Du ist gut» = «el tú está bien»; gramaticalmente es «Du» como sustantivo (das Du). |
+| «„Du ist gut. Ich bin Ana.“» (Kap. 12, esc. 2) | Cambiada a «Gern, wir können uns duzen. Ich bin Ana.» |
 | «Frag mich einfach.» / «Frag ruhig, wenn du etwas nicht weißt.» (Kap. 12) | Repiten a propósito las frases de Jonas (Kap. 2) y de Mehmet (Kap. 7). |
 
 ## Revisión de continuidad (toda la novela)
@@ -165,7 +165,7 @@ Revisados nombres, du/Sie, fechas y hechos que se repiten en los 12 capítulos. 
 | Kap. 10, esc. 1 | «Ende Mai» | «Mitte Mai» | La última jornada de la liga (Kap. 11) tiene que ser después de la tormenta. |
 | Kap. 10, esc. 1 | «Industriegebiet» | «Gewerbegebiet» | En el Kap. 1 la empresa está en el Gewerbegebiet (también en su vocabulario). |
 | Kap. 11, esc. 1 | «als Fünfzehnter angefangen» | «ganz unten angefangen» | En el Kap. 4 Carlos empieza el último y pasa a 15.º tras su primera jornada. |
-| Kap. 11–12 | barbacoa en julio | barbacoa en junio | En julio Jonas está en Noruega (Kap. 8). |
+| Kap. 11–12 | barbacoa en julio | barbacoa en junio | En julio Jonas está en Noruega (Kap. 8). El párrafo del verano del Kap. 12 va ahora en orden: barbacoa (junio), examen y piso (julio), Valencia (agosto). |
 | Kap. 11 y 12 | dos traducciones repetidas con k04-23 y k09-15 | traducciones distintas | El español de cada ejercicio es ahora único en toda la historia (validate.py lo comprueba). |
 
 Comprobado sin cambios: du/Sie (Carlos–Frau Haas, Frau Krüger, Herr Brenner, Frau Berger: Sie; Carlos–Jonas, Mehmet, Tim: du; Carlos–Lena: Sie hasta el Kap. 6, luego du; Mehmet–Lena y Mehmet–Frau Krüger: Sie; Ana: Sie con Frau Haas y Frau Krüger, du con los compañeros), los 20 años de Mehmet en la empresa, los 7 años de Elif y de su último viaje, los meses (septiembre → septiembre) y los cálculos de tiempo («vor sieben Monaten» en abril, «noch fünf Monate» en marzo, «zehn Monate» en casa de Frau Haas). Se queda a propósito: en el Kap. 6 anuncian 20 minutos de retraso y llegan con una hora (el retraso crece).

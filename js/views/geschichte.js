@@ -7,7 +7,7 @@
 import { h, add, put, pct, shuffle } from '../dom.js';
 import { C, gramById } from '../content.js';
 import { S, kapState, setKapPos, recordKapAntwort, finishKapitel, resetKapitel } from '../store.js';
-import { speakAll, speakBtn, hasTTS, stopSpeaking } from '../speech.js';
+import { speakAll, speakBtn as speakBtnRoh, hasTTS, stopSpeaking, ergebnisseInWorten } from '../speech.js';
 import { pick, isDue } from '../scheduler.js';
 import { runRound, roundEnd, fehlerListe } from './session.js';
 import { L, T, cue } from '../i18n.js';
@@ -15,6 +15,9 @@ import {
   kapById, schwelle, teilItems, teilStand, teilFertig, durchgangFertig, quote, kapOffen,
   szeneOffen, abschlussOffen, naechster, href, schrittText, aktuellesKapitel, abschlussName
 } from '../kapitel.js';
+
+// Vorlesen in der Geschichte: Ergebnisse wie 2:1 als „zwei zu eins“ (angezeigt bleibt 2:1)
+const speakBtn = text => speakBtnRoh(ergebnisseInWorten(text));
 
 const kapTag = it => {
   const k = kapById(it.s.kap);
@@ -178,7 +181,7 @@ function szeneLesen(root, k, sz) {
     h('p', { class: 'muted small', style: 'margin:0' }, `Kapitel ${k.nr} · Szene ${sz.nr} von ${k.szenen.length}`),
     h('h1', {}, sz.titel),
     hasTTS ? h('div', { class: 'row' },
-      h('button', { class: 'btn', onclick: () => speakAll(sz.absaetze.map(p => p.de)) }, '▶ Szene anhören'),
+      h('button', { class: 'btn', onclick: () => speakAll(sz.absaetze.map(p => ergebnisseInWorten(p.de))) }, '▶ Szene anhören'),
       h('button', { class: 'btn', onclick: stopSpeaking }, '■ Stopp')) : null,
     h('div', { class: 'story' }, sz.absaetze.map(para)),
     t.done === t.n ? h('p', { class: 'muted small' }, `Übungen zu dieser Szene: ${t.ok} von ${t.n} richtig.`) : null,

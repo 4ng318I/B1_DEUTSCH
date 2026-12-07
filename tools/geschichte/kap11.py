@@ -133,7 +133,7 @@ KAPITEL = dict(
                   "y Jonas apoya la cabeza en la mesa."),
                 P("In der Nachspielzeit bekommt Dortmund einen Freistoß. Der Ball fliegt über die Mauer – Tor! 2:1! Die ganze "
                   "Kneipe springt auf. Mehmet hebt Elif hoch und lacht lauter als alle anderen.",
-                  "En el tiempo de descuento, el Dortmund tiene un tiro libre. El balón pasa por encima de la barrera… ¡gol! ¡2:1! "
+                  "En el tiempo de descuento, el Dortmund tiene un tiro libre. El balón pasa por encima de la barrera… ¡gol! ¡2:1! (die Mauer = la barrera de jugadores en un tiro libre; normalmente, «muro») "
                   "Todo el bar se levanta de un salto. Mehmet levanta a Elif en brazos y se ríe más fuerte que nadie."),
                 P("Später schläft Elif auf seinem Schoß. Da erzählt Mehmet den anderen leise von ihrem Herzen und von den vielen "
                   "Wochen im Krankenhaus. Niemand sagt etwas. Dann legt Jonas ihm die Hand auf die Schulter.",

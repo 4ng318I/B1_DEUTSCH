@@ -1,6 +1,6 @@
 import { h, add, put } from '../dom.js';
 import { C, blockById, kapById } from '../content.js';
-import { speakBtn } from '../speech.js';
+import { speakBtn, ergebnisseInWorten } from '../speech.js';
 import { S } from '../store.js';
 import { L, T } from '../i18n.js';
 
@@ -32,7 +32,7 @@ function wortschatz(box) {
       (!selB.value || w.block === selB.value) && (!selA.value || w.abt === selA.value) &&
       (!s || w.de.toLowerCase().includes(s) || w.es.toLowerCase().includes(s)));
     put(list, h('p', { class: 'muted small' }, hits.length + ' Einträge'),
-      ...hits.map(w => h('div', { class: 'entry' }, speakBtn(w.bsp),
+      ...hits.map(w => h('div', { class: 'entry' }, speakBtn(w.kap ? ergebnisseInWorten(w.bsp) : w.bsp),
         h('div', {},
           h('div', {}, h('span', { class: 'w' }, (w.art ? w.art + ' ' : '') + w.de),
             w.pl && w.pl !== '-' ? h('span', { class: 'muted' }, ', Pl. ' + w.pl) : null,

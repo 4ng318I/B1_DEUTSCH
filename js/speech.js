@@ -44,6 +44,13 @@ export function speakAll(texts) {
 
 export const stopSpeaking = () => { if (hasTTS) speechSynthesis.cancel(); };
 
+// Fußballergebnisse für die Stimme ausschreiben: „2:1“ → „zwei zu eins“, sonst liest die Stimme
+// sie wie eine Uhrzeit. Nur für die Geschichte (dort stehen Uhrzeiten immer in Worten);
+// der angezeigte Text bleibt unverändert.
+const ZAHL = ['null', 'eins', 'zwei', 'drei', 'vier', 'fünf', 'sechs', 'sieben', 'acht', 'neun', 'zehn'];
+export const ergebnisseInWorten = text =>
+  text.replace(/(?<![\d:])(\d{1,2}):(\d{1,2})(?![\d:])/g, (m, a, b) => (+a <= 10 && +b <= 10) ? `${ZAHL[+a]} zu ${ZAHL[+b]}` : m);
+
 export const speakBtn = text => hasTTS
   ? h('button', { class: 'icon', title: 'Anhören', 'aria-label': 'Anhören', onclick: e => { e.stopPropagation(); speak(text); } }, '▶')
   : null;

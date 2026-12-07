@@ -378,6 +378,14 @@ with sync_playwright() as p:
               "Abschlussprüfung bestanden → Glückwunsch zum ganzen Roman")
         if SHOTS:
             page.screenshot(path=str(SHOTS / "geschichte-pruefung.png"), full_page=True)
+
+    # Vorlesen: Fußballergebnisse als Wörter, keine Uhrzeit-Lesart mehr in der Geschichte
+    st = page.evaluate("""Promise.all([import('/js/speech.js'), import('/js/content.js')]).then(([s, { C }]) => ({
+        bsp: s.ergebnisseInWorten('Dortmund führt 1:0, dann 2:1. Jonas tippt 4:0.'),
+        rest: C.kapitel.flatMap(k => k.szenen.flatMap(sz => sz.absaetze.map(p => s.ergebnisseInWorten(p.de))))
+          .concat(C.kapitel.flatMap(k => k.wortschatz.map(w => s.ergebnisseInWorten(w.bsp)))).filter(t => /\\d:\\d/.test(t)) }))""")
+    check(st["bsp"] == "Dortmund führt eins zu null, dann zwei zu eins. Jonas tippt vier zu null." and not st["rest"],
+          f"Vorlesen: Ergebnisse werden als „zwei zu eins“ gesprochen {st['rest'][:2]}")
     page.goto(base + "#/nachschlagen/wortschatz")
     page.wait_for_selector(".entry")
     page.select_option("select[aria-label=Block]", "geschichte")
