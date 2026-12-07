@@ -1,5 +1,5 @@
 # Cambio de nombres de la novela «Ein Jahr bei Brenner Technik».
-# Aplicado: Carlos → Ariel, Mehmet → Neo, Tim → Ole. A la izquierda están siempre los nombres actuales.
+# Aplicado: Carlos → Ariel, García → Martínez, Mehmet → Neo, Tim → Ole. A la izquierda están siempre los nombres actuales.
 #
 # Una línea por nombre:   nombre_viejo -> nombre_nuevo | sexo
 #   - Cambia solo lo que va a la derecha de «->». Si una línea se queda igual, ese nombre no cambia.
@@ -13,7 +13,7 @@
 
 # --- Personas ---
 Ariel    -> Ariel    | m   # protagonista, electricista de Valencia
-García   -> García         # apellido de Ariel («Herr García»)
+Martínez -> Martínez       # apellido de Ariel («Herr Martínez»)
 Lucía    -> Lucía    | f   # hermana de Ariel
 Haas     -> Haas     | f   # Frau Haas, la casera
 Novak    -> Novak    | m   # Herr Novak, estudiante vecino de habitación (solo se nombra)

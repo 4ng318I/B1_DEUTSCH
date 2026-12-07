@@ -79,15 +79,15 @@ KAPITEL = dict(
             titel="Am Bahnhof",
             absaetze=[
                 P("Es ist Freitagabend, kurz nach acht. Der Regionalzug hält in einer kleinen Stadt bei Stuttgart. "
-                  "Ariel García steigt mit einem großen Koffer und einer Sporttasche aus. Auf dem Bahnsteig ist es schon kühl.",
+                  "Ariel Martínez steigt mit einem großen Koffer und einer Sporttasche aus. Auf dem Bahnsteig ist es schon kühl.",
                   "Es viernes por la noche, poco después de las ocho. El tren regional para en una pequeña ciudad cerca de Stuttgart. "
-                  "Ariel García se baja con una maleta grande y una bolsa de deporte. En el andén ya hace fresco."),
-                P("Vor dem Bahnhof wartet eine ältere Frau mit Brille. Sie hält ein Schild in der Hand: „Herr García“. "
+                  "Ariel Martínez se baja con una maleta grande y una bolsa de deporte. En el andén ya hace fresco."),
+                P("Vor dem Bahnhof wartet eine ältere Frau mit Brille. Sie hält ein Schild in der Hand: „Herr Martínez“. "
                   "Das ist Frau Haas, die Vermieterin.",
-                  "Delante de la estación espera una señora mayor con gafas. Lleva un cartel en la mano: «Sr. García». "
+                  "Delante de la estación espera una señora mayor con gafas. Lleva un cartel en la mano: «Sr. Martínez». "
                   "Es la señora Haas, la casera."),
-                P("„Guten Abend, Herr García! Willkommen in Deutschland. Wie war die Reise?“",
-                  "—¡Buenas noches, señor García! Bienvenido a Alemania. ¿Qué tal el viaje?"),
+                P("„Guten Abend, Herr Martínez! Willkommen in Deutschland. Wie war die Reise?“",
+                  "—¡Buenas noches, señor Martínez! Bienvenido a Alemania. ¿Qué tal el viaje?"),
                 P("„Lang, aber gut. Ich bin heute Morgen um fünf Uhr aufgestanden. Dann bin ich von Valencia nach Stuttgart geflogen.“",
                   "—Largo, pero bien. Esta mañana me he levantado a las cinco. Luego he volado de Valencia a Stuttgart."),
                 P("„Und vom Flughafen sind Sie mit dem Zug gekommen?“",
@@ -237,10 +237,10 @@ KAPITEL = dict(
                   "calle larga. A los diez minutos ve el letrero: Brenner Technik. La empresa está en el polígono industrial, "
                   "a las afueras. El edificio de oficinas es moderno y detrás hay una nave grande. Hoy está todo tranquilo."),
                 P("Zu Hause schreibt Ariel seiner neuen Chefin eine kurze Nachricht: „Guten Tag, Frau Krüger, ich bin gut "
-                  "angekommen und freue mich auf Montag. Viele Grüße, Ariel García.“ Schon nach zehn Minuten antwortet sie: "
+                  "angekommen und freue mich auf Montag. Viele Grüße, Ariel Martínez.“ Schon nach zehn Minuten antwortet sie: "
                   "„Herzlich willkommen! Wir sehen uns um sieben Uhr am Empfang.“",
                   "En casa, Ariel le escribe un mensaje corto a su nueva jefa: «Buenos días, señora Krüger: he llegado bien "
-                  "y tengo ganas de que llegue el lunes. Saludos, Ariel García». A los diez minutos ella contesta: "
+                  "y tengo ganas de que llegue el lunes. Saludos, Ariel Martínez». A los diez minutos ella contesta: "
                   "«¡Bienvenido! Nos vemos a las siete en la recepción»."),
                 P("Am Abend schreibt er Lucía eine E-Mail:",
                   "Por la noche le escribe a Lucía un correo:"),

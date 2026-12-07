@@ -119,9 +119,9 @@ KAPITEL = dict(
                   "Er ist sehr groß, trägt eine Brille und hält einen Helm in der Hand. „Hallo, ich bin Ole. Ich bin der neue Praktikant.“",
                   "A principios de febrero, en Stuttgart está gris y hace frío. Un lunes por la mañana hay un joven delante del taller. "
                   "Es muy alto, lleva gafas y tiene un casco en la mano. —Hola, soy Ole. Soy el nuevo becario."),
-                P("Frau Krüger begrüßt ihn und dreht sich dann zu Ariel. „Herr García, können Sie dem Praktikanten heute die Halle zeigen? "
+                P("Frau Krüger begrüßt ihn und dreht sich dann zu Ariel. „Herr Martínez, können Sie dem Praktikanten heute die Halle zeigen? "
                   "Ich muss gleich zu Herrn Brenner. Wir haben einen Termin mit einem wichtigen Kunden.“ Ariel nickt.",
-                  "La señora Krüger lo saluda y luego se vuelve hacia Ariel. —Señor García, ¿puede enseñarle hoy la nave al becario? "
+                  "La señora Krüger lo saluda y luego se vuelve hacia Ariel. —Señor Martínez, ¿puede enseñarle hoy la nave al becario? "
                   "Ahora mismo tengo que ir a ver al señor Brenner. Tenemos una cita con un cliente importante. Ariel asiente."),
                 P("Ole studiert Elektrotechnik an der Hochschule in Esslingen. Er ist neugierig, hört Ariel genau zu. Ariel antwortet ihm geduldig. Er erinnert sich gut an seinen eigenen ersten Tag.",
                   "Ole estudia Ingeniería Eléctrica en la universidad de ciencias aplicadas de Esslingen. Es curioso, escucha a Ariel "

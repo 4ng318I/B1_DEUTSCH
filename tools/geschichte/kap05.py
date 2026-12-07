@@ -129,9 +129,9 @@ KAPITEL = dict(
             titel="Die Fehlersuche",
             absaetze=[
                 P("Am Nachmittag beginnt die Fehlersuche. Frau Krüger verteilt die Aufgaben. „Zuerst wird die Stromversorgung "
-                  "geprüft. Das machen Sie, Herr García. Dann werden die Motoren kontrolliert. Das machen Jonas und Neo.“",
+                  "geprüft. Das machen Sie, Herr Martínez. Dann werden die Motoren kontrolliert. Das machen Jonas und Neo.“",
                   "Por la tarde empieza la búsqueda de la avería. La señora Krüger reparte las tareas. —Primero se revisa la "
-                  "alimentación eléctrica. Eso lo hace usted, señor García. Después se controlan los motores. Eso lo hacen Jonas y Neo."),
+                  "alimentación eléctrica. Eso lo hace usted, señor Martínez. Después se controlan los motores. Eso lo hacen Jonas y Neo."),
                 P("Ariel misst die Spannung in jedem Schaltschrank. Alles ist in Ordnung. Jonas und Neo kontrollieren die Motoren, "
                   "einen nach dem anderen. Auch dort finden sie nichts. Trotz der vielen Tests wissen sie am Abend immer noch nicht, "
                   "warum die Linie steht.",

@@ -5,7 +5,7 @@ en 3–4 escenas de 150–250 palabras. Después de cada escena hay 5–8 ejerci
 con lo nuevo y lo anterior (en torno a un 60 % nuevo y un 40 % repaso). Se aprueba con un 70 %.
 
 **Personajes:**
-- **Ariel García:** electricista de Valencia.
+- **Ariel Martínez:** electricista de Valencia.
 - **Sabine Krüger:** jefa de Instandhaltung.
 - **Jonas:** mecatrónico, del Bayern, organiza el Tippspiel.
 - **Neo:** veterano, del Dortmund, desconfía de la IA.
@@ -173,4 +173,4 @@ Comprobado sin cambios: du/Sie (Ariel–Frau Haas, Frau Krüger, Herr Brenner, F
 ## Cambios posteriores
 
 - **Más repaso** (añadido al final, sin mover ID): k11-37 a k11-42 en el repaso del capítulo 11 (während + Gen, bis ×2, bevor, weder … noch, wegen) y k12-49 a k12-54 en el examen final (trotz, nicht nur … sondern auch, während + Gen, während conjunción, bis, dank). Ahora cada tema tiene al menos 6 ejercicios y al menos uno de repaso fuera de su capítulo.
-- **Nombres** (con `tools/namen_tauschen.py` y `tools/geschichte/namen.txt`): Carlos → Ariel, Mehmet → Neo, Tim → Ole. La regla del Genitiv (Kap. 4) usa ahora «Jonas'» como ejemplo de nombre acabado en -s.
+- **Nombres** (con `tools/namen_tauschen.py` y `tools/geschichte/namen.txt`): Carlos → Ariel, García → Martínez, Mehmet → Neo, Tim → Ole. La regla del Genitiv (Kap. 4) usa ahora «Jonas'» como ejemplo de nombre acabado en -s.

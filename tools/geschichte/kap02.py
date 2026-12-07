@@ -95,8 +95,8 @@ KAPITEL = dict(
                   "En la mano lleva una bolsa pequeña. Su comida: dos panecillos y una manzana verde. "
                   "A las siete en punto llega la señora Krüger. Es una mujer alta y delgada, con el pelo corto y gris. "
                   "Lleva una chaqueta de trabajo azul y tiene una voz tranquila y amable."),
-                P("„Guten Morgen, Herr García! Schön, dass Sie da sind. Haben Sie gut hergefunden?“",
-                  "—¡Buenos días, señor García! Me alegro de que esté aquí. ¿Ha encontrado bien el camino?"),
+                P("„Guten Morgen, Herr Martínez! Schön, dass Sie da sind. Haben Sie gut hergefunden?“",
+                  "—¡Buenos días, señor Martínez! Me alegro de que esté aquí. ¿Ha encontrado bien el camino?"),
                 P("„Ja, ich habe den Weg gestern schon mit dem Fahrrad ausprobiert.“",
                   "—Sí, ayer ya probé el camino en bici."),
                 P("„Sehr gut. Dann bekommen Sie zuerst Ihre Arbeitskleidung.“ Im Lager gibt sie ihm eine dunkelblaue Hose, "
@@ -241,8 +241,8 @@ KAPITEL = dict(
                   "A las nueve hay una reunión corta en la oficina que está junto a la nave. Diez compañeros están de pie alrededor de una mesa grande. "
                   "La señora Krüger habla de los planes de la semana. En una pantalla grande enseña una lista con todos los pedidos. Todos hablan rápido y usan muchas palabras técnicas. "
                   "Ariel solo entiende la mitad. Apunta tres palabras desconocidas en un papelito: mantenimiento, parada, turno."),
-                P("„Herr García, haben Sie noch Fragen?“, fragt Frau Krüger am Ende.",
-                  "—Señor García, ¿tiene alguna pregunta? —pregunta la señora Krüger al final."),
+                P("„Herr Martínez, haben Sie noch Fragen?“, fragt Frau Krüger am Ende.",
+                  "—Señor Martínez, ¿tiene alguna pregunta? —pregunta la señora Krüger al final."),
                 P("Ariel hat viele Fragen. Da er aber keinen Fehler machen will, sagt er nur: „Nein, danke. Alles klar.“ "
                   "Neo schaut ihn kurz an und sagt nichts.",
                   "Ariel tiene muchas preguntas. Pero como no quiere equivocarse, solo dice: —No, gracias. Todo claro. "

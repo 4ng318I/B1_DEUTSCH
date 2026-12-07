@@ -230,9 +230,9 @@ KAPITEL = dict(
         dict(
             titel="Nach der Präsentation",
             absaetze=[
-                P("Herr Brenner steht auf und gibt Ariel die Hand. „Danke, Herr García. Das war die ehrlichste Präsentation, "
+                P("Herr Brenner steht auf und gibt Ariel die Hand. „Danke, Herr Martínez. Das war die ehrlichste Präsentation, "
                   "die ich seit Langem gehört habe.“",
-                  "El señor Brenner se levanta y le da la mano a Ariel. —Gracias, señor García. Ha sido la presentación más sincera "
+                  "El señor Brenner se levanta y le da la mano a Ariel. —Gracias, señor Martínez. Ha sido la presentación más sincera "
                   "que he oído en mucho tiempo."),
                 P("Die Geschäftsleitung entscheidet noch am selben Tag: Im Herbst werden auch die Linien 1 und 2 mit Sensoren "
                   "ausgestattet. Die Kontrollrunde am Freitag bleibt. Und Ariel wird in der Instandhaltung der Ansprechpartner für KIRA.",
