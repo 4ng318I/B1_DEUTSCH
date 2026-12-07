@@ -48,13 +48,13 @@ N = nuevo · R = repaso. ✅ = escrito; el resto es el plan y puede cambiar alg�
 | Plusquamperfekt (N) | 6 ✅ | Esc. 1: en el tren, Lena: «Herr Brenner hatte auf einer Messe einen Vortrag über KI gehört», «Niemand hatte die Stecker vor dem Einbau geprüft». Esc. 2: «Man hatte ihm leider eine alte Anleitung gegeben». Esc. 4: mensaje a Lucía: «Nachdem wir in München angekommen waren, …» |
 | bevor / nachdem (N) | 6 ✅ | Esc. 2: «Nachdem Carlos den Fehler erklärt hat, ist es ganz still im Raum». Esc. 3: «… bevor er unsere Firma verlässt». Esc. 4: «Bevor sie zurückfahren, essen sie zusammen», «Nachdem ich den Fehler erklärt hatte, war es ganz still» |
 | Passiv, Adjektive (R) | 6 ✅ | Esc. 3: el fabricante explica la solución («Ab jetzt wird jeder Stecker zweimal geprüft», «Die Software wird bis Februar angepasst»); retratos y la cena |
-| Relativsätze im Dativ (N) | 7 | Esc. 2: «die Ingenieurin, der KIRA so gut gefällt». Esc. 4: «der Kollege, dem ich am meisten vertraue» |
-| Verben mit Dativ (N) | 7 | Esc. 3: discusión en la línea 3: vertrauen, helfen, gefallen, gehören, widersprechen |
-| N-Deklination (N) | 7 | Esc. 1: llega el Praktikant Tim: «Carlos zeigt dem Praktikanten die Halle», «Herrn Brenner», «den Kunden» |
-| Deklination, Komparativ (R) | 7 | Ejercicios de repaso |
-| Konjunktiv II de los Modalverben (N) | 8 | Esc. 2: planes en la pausa: «Wir könnten nach Norwegen fahren», «Du solltest im Juni fliegen», «Ich müsste eigentlich sparen» |
-| seitdem / während / bis, temporales (N) | 8 | Esc. 1: «Seitdem es regnet, …». Esc. 3: «Seitdem seine Tochter da ist, fährt Mehmet nicht mehr weg». Esc. 4: «Bis der Urlaub kommt, …» |
-| Futur I, Plusquamperfekt (R) | 8 | Esc. 4: Carlos planea agosto en España |
+| Relativsätze im Dativ (N) | 7 ✅ | Esc. 1: «die Kollegen, mit denen er jeden Tag arbeitet». Esc. 2: «eine Ingenieurin, der KIRA sehr gut gefällt», «Die Kollegin, der du das System erklärt hast». Esc. 4: «der Kollege, dem ich am meisten vertraue», «der Kollege, von dem du alles über Fußball gelernt hast» |
+| Verben mit Dativ (N) | 7 ✅ | Esc. 1: «Jetzt helfe ich dir». Esc. 3: discusión en la línea 3: gehören, glauben, vertrauen, widersprechen, fehlen, danken («Ich glaube dem Tablet nicht», «Ich muss Ihnen widersprechen»). Esc. 4: «Wem vertraust du hier am meisten?» |
+| N-Deklination (N) | 7 ✅ | Esc. 1: llega el Praktikant Tim: «dem Praktikanten die Halle zeigen», «zu Herrn Brenner», «mit einem wichtigen Kunden», «dem Studenten». Esc. 4: «einem Praktikanten» |
+| Deklination, Komparativ (R) | 7 ✅ | «Die neuen Sensoren sind viel genauer als die alten», «Mehmets Ohren sind manchmal besser als jeder Sensor», «bessere Fragen»; ejercicios de repaso |
+| Konjunktiv II de los Modalverben (N) | 8 ✅ | Esc. 2: planes en la pausa: «Meine Freundin und ich könnten … fahren», «Sie sollten lieber im Juni fliegen», «Du müsstest jetzt buchen», «Ich müsste eigentlich auch sparen». Esc. 3: «Wir könnten schon fahren, aber wir haben Angst». Esc. 4: «Das solltest du dir noch überlegen» |
+| seitdem / während / bis, temporales (N) | 8 ✅ | Esc. 1: «Seitdem es so viel regnet, …», «Während die anderen Leute auf ihre Handys schauen, …», «Bis der Sommer kommt, …». Esc. 3: «Während Carlos die Werte … kontrolliert, …», «Seitdem Elif da ist, …». Esc. 4: «Bis der Urlaub kommt, …» |
+| Futur I, Plusquamperfekt (R) | 8 ✅ | Esc. 1: «Im April wird die Sonne bestimmt wieder scheinen». Esc. 2: «Letzten Sommer hatte er schon alles … geplant». Esc. 3: Mehmet: «Wir hatten schon alles gebucht». Esc. 4: «Als er nach Stuttgart ging, hatte er seiner Mutter versprochen …», «Ich werde da sein» |
 | nicht nur … sondern auch (N) | 9 | Esc. 2: preparando la presentación con Lena: «KIRA spart nicht nur Zeit, sondern auch Energie» |
 | weder … noch (N) | 9 | Esc. 3: ante la dirección: «KIRA kann weder ein Kabel prüfen noch einen Sensor tauschen» |
 | während + Genitiv frente a während conjunción (N) | 9 | Esc. 3: «Während der Präsentation ist Carlos ruhig» frente a «Während Carlos spricht, hört Herr Brenner genau zu» |
@@ -93,7 +93,7 @@ Ninguna es incorrecta en mi opinión, pero son las que más dudas me generan.
 | «Mehmet bringt zwei Kaffee in die Werkstatt.» (Kap. 4, esc. 4) | «zwei Kaffee» (= dos tazas) es lo normal al hablar; «zwei Kaffees» también se oye. |
 | «Wessen Tipp war das 2:1?» (Kap. 4, esc. 4) | Correcta. La voz del dispositivo podría leer «2:1» como una hora; si pasa, se puede escribir «das Zwei zu eins». |
 
-### Capítulos 5 y 6 (pendientes de revisar)
+### Capítulos 5 y 6 (revisadas: se quedan)
 
 | Frase | Duda |
 |---|---|
@@ -101,7 +101,19 @@ Ninguna es incorrecta en mi opinión, pero son las que más dudas me generan.
 | «Sie hat sogar zwei Bleche Apfelkuchen mitgebracht.» (Kap. 5, esc. 4) | «ein Blech Kuchen» (una bandeja de horno) es muy típico en el sur de Alemania; en otras zonas se diría «zwei Apfelkuchen». |
 | «Die Teile vom Dienstag werden jetzt produziert …» (Kap. 5, esc. 4) | Quiere decir «las piezas que faltaron el martes»; es correcto, pero algo comprimido. |
 | «Kein Motor hat wochenlang genau 40 Grad.» (Kap. 6, esc. 3) | «haben» + grados es coloquial; lo más preciso sería «Kein Motor ist wochenlang genau 40 Grad warm». |
-| «Nachdem wir in München angekommen waren, sind wir … gegangen.» (Kap. 6, esc. 4) | Plusquamperfekt + Perfekt es lo normal al hablar y en un mensaje; la norma escrita prefiere Präteritum en la principal («… gingen wir»). |
-| «Nachdem Herr Brenner den Vortrag gehört hatte, hat er Lena gerufen.» (ejercicio k06-04) | Lo mismo: correcto en el habla; por escrito, «… rief er Lena». |
 | «Die Software wird bis Februar angepasst.» (Kap. 6, esc. 3) | Passiv Präsens con sentido de futuro: correcto y frecuente, aunque el alumno podría esperar Futur. |
-| «Carlos probiert einen bayerischen Schweinebraten mit Knödeln.» (Kap. 6, esc. 4) | Correcto; en Baviera se dice también «Schweinsbraten», pero «Schweinebraten» es la forma estándar. |
+
+Cambios tras la revisión: «Schweinsbraten»; nachdem + Plusquamperfekt con la principal en Präteritum en la narración y en los ejercicios («…, gingen wir …», «…, rief er Lena …», «…, testete sie niemand»); en los diálogos puede quedar el Perfekt.
+
+### Capítulos 7 y 8 (pendientes de revisar)
+
+| Frase | Duda |
+|---|---|
+| «Ich glaube dem Tablet nicht.» (Kap. 7, esc. 3) | glauben + Dativ con una cosa: se entiende como «no me creo lo que dice la tableta»; es coloquial pero natural. |
+| «Ein Lager ist fast trocken: Ihm fehlt Fett.» (Kap. 7, esc. 3) | «Lager» = rodamiento (en el vocabulario base es «almacén»); «Ihm fehlt Fett» con pronombre delante es correcto, aunque suena algo escrito. |
+| «Tim bestellt eine Apfelschorle» (Kap. 7, esc. 4) | Bebida muy alemana (zumo de manzana con agua con gas); en la traducción puse «mosto con gas». |
+| «Aber träumen darf man schon jetzt.» (Kap. 8, esc. 1) | Infinitivo delante para dar énfasis: correcto y natural, pero no es el orden básico. |
+| «Meine Mutter hat im August Geburtstag. Sie wird sechzig.» (Kap. 8, esc. 2) | «werden» = cumplir (años), no es Futur I. Puede confundir justo en un capítulo con repaso del Futur. |
+| «Sie ist zu früh auf die Welt gekommen.» (Kap. 8, esc. 3) | Correcto (= nació prematura); también se dice «Sie ist ein Frühchen». |
+| «Wir bleiben lieber in der Nähe ihrer Ärzte.» (Kap. 8, esc. 3) | Genitiv en el habla de Mehmet; algo más formal que «in der Nähe von ihren Ärzten», pero normal. |
+| «Danke fürs Zuhören.» (Kap. 8, esc. 3) | Coloquial (fürs = für das); correcta. |

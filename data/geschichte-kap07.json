@@ -1,0 +1,1023 @@
+{
+ "id": "kap07",
+ "nr": 7,
+ "titel": "Neue Kollegen",
+ "es": "Compañeros nuevos",
+ "zeit": "Februar",
+ "emoji": "👋",
+ "neu": [
+  "k-relativ-dativ",
+  "k-verben-dativ",
+  "k-n-dekl"
+ ],
+ "wiederholung": [
+  "k-kasus",
+  "k-komparativ"
+ ],
+ "regeln": [
+  {
+   "id": "k-relativ-dativ",
+   "titel": "Relativsätze im Dativ: dem, der, dem, denen",
+   "muster": "             mask.   fem.   neutro   plural\nNominativ    der     die    das      die\nDativ        DEM     DER    DEM      DENEN\nEr ist der Kollege, DEM ich am meisten VERTRAUE.        (vertrauen + Dativ)\nDie Kollegin, DER du das System erklärt HAST, …        (jemandem etwas erklären)\nCon preposición:  die Kollegen, MIT DENEN er jeden Tag arbeitet\nEl verbo conjugado va al final de la relativa.",
+   "erklaerung_es": "El pronombre relativo toma el género y el número del sustantivo al que se refiere, pero el caso lo decide el verbo (o la preposición) de la propia relativa. Si el verbo pide Dativ (vertrauen, helfen, gefallen…) o la persona recibe algo (erklären, zeigen, geben), el relativo va en Dativ: dem (masculino y neutro), der (femenino), denen (plural). Con preposiciones de Dativ (mit, bei, von, zu…) la preposición va delante: «der Kollege, von dem …». En español: «el compañero en quien más confío», «la compañera a la que le explicaste el sistema». Ojo: el plural es denen, no den.",
+   "beispiele": [
+    "die Kollegen vor, mit denen er jeden Tag arbeitet",
+    "eine Ingenieurin, der KIRA sehr gut gefällt",
+    "Die Kollegin, der du das System erklärt hast",
+    "Er ist der Kollege, dem ich am meisten vertraue.",
+    "Ich bin der Kollege, von dem du alles über Fußball gelernt hast!"
+   ],
+   "fehler": [
+    {
+     "falsch": "Er ist der Kollege, den ich am meisten vertraue.",
+     "richtig": "Er ist der Kollege, dem ich am meisten vertraue.",
+     "warum": "vertrauen pide Dativ → dem."
+    },
+    {
+     "falsch": "die Kollegen, mit den er arbeitet",
+     "richtig": "die Kollegen, mit denen er arbeitet",
+     "warum": "El relativo en Dativ plural es denen."
+    },
+    {
+     "falsch": "der Kollege, dem ich vertraue am meisten",
+     "richtig": "der Kollege, dem ich am meisten vertraue",
+     "warum": "En la relativa, el verbo conjugado va al final."
+    }
+   ],
+   "kap": "kap07"
+  },
+  {
+   "id": "k-verben-dativ",
+   "titel": "Verben mit Dativ: helfen, gefallen, vertrauen …",
+   "muster": "jemandem: helfen · danken · antworten · gefallen · gehören · glauben · vertrauen · widersprechen · zuhören · fehlen\nCarlos hilft DEM Praktikanten.          Wem hilft Carlos? – Dem Praktikanten.\nDie Taschenlampe gehört IHM.            KIRA gefällt IHR.\nmir · dir · ihm · ihr · uns · euch · ihnen / Ihnen",
+   "erklaerung_es": "Algunos verbos llevan el complemento en Dativ aunque en español parezca un complemento directo: «Jetzt helfe ich dir» (te ayudo), «Ich danke Ihnen» (le doy las gracias). Se pregunta con wem. Con gefallen, gehören y fehlen, la cosa es el sujeto y la persona va en Dativ: «KIRA gefällt ihr» (a ella le gusta KIRA), «Die Taschenlampe gehört ihm» (la linterna es suya), «Dem Lager fehlt Fett» (al rodamiento le falta grasa). glauben lleva Dativ con personas o fuentes («Ich glaube dem Tablet nicht»), pero Akkusativ con lo que se dice («Das glaube ich nicht»). Apréndelos siempre con «jemandem»: jemandem helfen, jemandem vertrauen.",
+   "beispiele": [
+    "Jetzt helfe ich dir.",
+    "Die gehört Mehmet.",
+    "Ich glaube dem Tablet nicht",
+    "Ich vertraue den Daten.",
+    "Entschuldigung, aber ich muss Ihnen widersprechen.",
+    "Ich danke Ihnen."
+   ],
+   "fehler": [
+    {
+     "falsch": "Ich danke dich.",
+     "richtig": "Ich danke dir.",
+     "warum": "danken pide Dativ: dir."
+    },
+    {
+     "falsch": "Die Kontrollrunde gefällt sie nicht.",
+     "richtig": "Die Kontrollrunde gefällt ihr nicht.",
+     "warum": "Con gefallen, la persona va en Dativ: ihr."
+    },
+    {
+     "falsch": "Wen hilfst du?",
+     "richtig": "Wem hilfst du?",
+     "warum": "helfen pide Dativ, así que la pregunta es wem."
+    }
+   ],
+   "kap": "kap07"
+  },
+  {
+   "id": "k-n-dekl",
+   "titel": "N-Deklination: der Praktikant → dem Praktikanten",
+   "muster": "            Nom.              Akk.                Dat.                Gen.\nsingular    der Praktikant    den PraktikantEN    dem PraktikantEN    des PraktikantEN\n            der Kollege       den KollegeN        dem KollegeN        des KollegeN\n            der Herr          den HerrN           dem HerrN           des HerrN\n¿Cuáles? masculinos de persona en -e (Kollege, Kunde, Junge) y en -ant, -ent, -ist\n(Praktikant, Student, Polizist); además Mensch, Herr, Nachbar.",
+   "erklaerung_es": "Un grupo de sustantivos masculinos añade -n o -en en todos los casos menos en el Nominativ singular: «Carlos zeigt dem Praktikanten die Halle», «Ich muss zu Herrn Brenner». Son sobre todo nombres de persona que acaban en -e (der Kollege, der Kunde, der Junge) o en -ant, -ent, -ist (der Praktikant, der Student, der Polizist), y unos pocos más: der Mensch, der Herr, der Nachbar. Herr añade solo -n en singular (Herrn) y -en en plural (Herren). Por eso en una carta se escribe «Sehr geehrter Herr Brenner», pero el sobre va «an Herrn Brenner». Truco: si el artículo ya no es der (den, dem, des), el sustantivo lleva -(e)n.",
+   "beispiele": [
+    "können Sie dem Praktikanten heute die Halle zeigen?",
+    "Ich muss gleich zu Herrn Brenner.",
+    "Wir haben einen Termin mit einem wichtigen Kunden.",
+    "In der Pause stellt Carlos dem Studenten die Kollegen vor",
+    "Heute erklärt er einem Praktikanten die Halle"
+   ],
+   "fehler": [
+    {
+     "falsch": "Carlos zeigt dem Praktikant die Halle.",
+     "richtig": "Carlos zeigt dem Praktikanten die Halle.",
+     "warum": "Praktikant es de la N-Deklination: dem Praktikanten."
+    },
+    {
+     "falsch": "Ich gehe zu Herr Brenner.",
+     "richtig": "Ich gehe zu Herrn Brenner.",
+     "warum": "zu + Dativ; Herr → Herrn."
+    },
+    {
+     "falsch": "Kennst du den neuen Kollege?",
+     "richtig": "Kennst du den neuen Kollegen?",
+     "warum": "Kollege en Akkusativ → Kollegen."
+    }
+   ],
+   "kap": "kap07"
+  }
+ ],
+ "szenen": [
+  {
+   "titel": "Der Praktikant",
+   "absaetze": [
+    {
+     "de": "Anfang Februar ist es in Stuttgart grau und kalt. An einem Montagmorgen steht ein junger Mann vor der Werkstatt. Er ist sehr groß, trägt eine Brille und hält einen Helm in der Hand. „Hallo, ich bin Tim. Ich bin der neue Praktikant.“",
+     "es": "A principios de febrero, en Stuttgart está gris y hace frío. Un lunes por la mañana hay un joven delante del taller. Es muy alto, lleva gafas y tiene un casco en la mano. —Hola, soy Tim. Soy el nuevo becario."
+    },
+    {
+     "de": "Frau Krüger begrüßt ihn und dreht sich dann zu Carlos. „Herr García, können Sie dem Praktikanten heute die Halle zeigen? Ich muss gleich zu Herrn Brenner. Wir haben einen Termin mit einem wichtigen Kunden.“ Carlos nickt.",
+     "es": "La señora Krüger lo saluda y luego se vuelve hacia Carlos. —Señor García, ¿puede enseñarle hoy la nave al becario? Ahora mismo tengo que ir a ver al señor Brenner. Tenemos una cita con un cliente importante. Carlos asiente."
+    },
+    {
+     "de": "Tim studiert Elektrotechnik an der Hochschule in Esslingen. Er ist neugierig, hört Carlos genau zu. Carlos antwortet ihm geduldig. Er erinnert sich gut an seinen eigenen ersten Tag.",
+     "es": "Tim estudia Ingeniería Eléctrica en la universidad de ciencias aplicadas de Esslingen. Es curioso, escucha a Carlos con atención. Carlos le contesta con paciencia. Se acuerda bien de su propio primer día."
+    },
+    {
+     "de": "In der Pause stellt Carlos dem Studenten die Kollegen vor, mit denen er jeden Tag arbeitet. Mehmet gibt dem jungen Mann die Hand. „Willkommen. Frag ruhig, wenn du etwas nicht weißt.“ Jonas will sofort wissen: „Für welchen Verein bist du?“ – „Für den VfB.“ Jonas stöhnt. „Noch einer!“",
+     "es": "En la pausa, Carlos le presenta al estudiante los compañeros con los que trabaja cada día. Mehmet le da la mano al joven. —Bienvenido. Pregunta tranquilo si no sabes algo. Jonas quiere saber enseguida: —¿De qué equipo eres? —Del VfB. Jonas resopla. —¡Otro más!"
+    },
+    {
+     "de": "Am Nachmittag erklärt Carlos dem Praktikanten den großen Schaltschrank der Linie 3. Tim ist begeistert. „Danke, dass du mir so viel zeigst.“ Carlos lacht. „Mir haben am Anfang auch alle geholfen. Jetzt helfe ich dir.“",
+     "es": "Por la tarde, Carlos le explica al becario el gran armario eléctrico de la línea 3. Tim está entusiasmado. —Gracias por enseñarme tanto. Carlos se ríe. —Al principio a mí también me ayudaron todos. Ahora te ayudo yo."
+    }
+   ],
+   "saetze": [
+    {
+     "id": "k07-01",
+     "es": "¿Puede enseñarle la nave al becario?",
+     "chunks": [
+      "Können Sie dem",
+      "Praktikanten die Halle zeigen"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "Praktikanten",
+      "falsch": [
+       "Praktikant",
+       "Praktikante",
+       "Praktikants"
+      ],
+      "hinweis": "der Praktikant es de la N-Deklination: en Dativ → dem Praktikanten."
+     },
+     "ende": "?",
+     "gram": [
+      "k-n-dekl"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k07-02",
+     "es": "Ahora mismo tengo que ir a ver al señor Brenner.",
+     "chunks": [
+      "Ich muss gleich zu",
+      "Herrn Brenner"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "Herrn",
+      "falsch": [
+       "Herr",
+       "Herren",
+       "Herrem"
+      ],
+      "hinweis": "zu + Dativ; Herr → Herrn (N-Deklination, en singular solo -n)."
+     },
+     "gram": [
+      "k-n-dekl"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k07-03",
+     "es": "Carlos le presenta los compañeros al estudiante.",
+     "chunks": [
+      "Carlos",
+      "stellt",
+      "dem Studenten",
+      "die Kollegen",
+      "vor"
+     ],
+     "loesungen": [
+      "01234"
+     ],
+     "gram": [
+      "k-n-dekl"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k07-04",
+     "es": "Ahora te ayudo yo.",
+     "chunks": [
+      "Jetzt helfe ich",
+      "dir"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "dir",
+      "falsch": [
+       "dich",
+       "du",
+       "dein"
+      ],
+      "hinweis": "helfen pide Dativ → dir."
+     },
+     "gram": [
+      "k-verben-dativ"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k07-05",
+     "es": "Tim tiene un casco en la mano.",
+     "chunks": [
+      "Tim hält einen Helm in",
+      "der Hand"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "der",
+      "falsch": [
+       "die",
+       "den",
+       "dem"
+      ],
+      "hinweis": "in + Dativ (¿dónde?); die Hand (femenino) → der Hand."
+     },
+     "gram": [
+      "k-kasus"
+     ],
+     "neu": false
+    },
+    {
+     "id": "k07-06",
+     "es": "Mehmet le da la mano al joven.",
+     "chunks": [
+      "Mehmet",
+      "gibt",
+      "dem jungen Mann",
+      "die Hand"
+     ],
+     "loesungen": [
+      "0123"
+     ],
+     "gram": [
+      "k-kasus"
+     ],
+     "neu": false
+    }
+   ]
+  },
+  {
+   "titel": "Die neue Ingenieurin",
+   "absaetze": [
+    {
+     "de": "Am Mittwoch gibt es eine kurze Besprechung in Frau Krügers Büro. Neben Lena sitzt eine Frau, die Carlos noch nicht kennt. Sie ist etwa dreißig, hat rote Locken und spricht sehr schnell. „Das ist Frau Berger“, sagt Frau Krüger. „Sie kommt aus Hamburg und ist unsere neue Ingenieurin für die Produktion.“",
+     "es": "El miércoles hay una reunión corta en el despacho de la señora Krüger. Al lado de Lena hay una mujer a la que Carlos todavía no conoce. Tiene unos treinta años, el pelo rojo y rizado y habla muy deprisa. —Esta es la señora Berger —dice la señora Krüger—. Viene de Hamburgo y es nuestra nueva ingeniera de producción."
+    },
+    {
+     "de": "Lena erklärt die Neuigkeiten. Seit letzter Woche laufen die neuen Sensoren aus München, und die Software ist angepasst. KIRA merkt jetzt auch, wenn ein Wert zu lange gleich bleibt.",
+     "es": "Lena explica las novedades. Desde la semana pasada funcionan los sensores nuevos de Múnich, y el software está adaptado. Ahora KIRA también se da cuenta cuando un valor se queda igual demasiado tiempo."
+    },
+    {
+     "de": "Schon nach zehn Minuten ist klar: Frau Berger ist eine Ingenieurin, der KIRA sehr gut gefällt. „Ein tolles System“, sagt sie. „Die neuen Sensoren sind viel genauer als die alten. Mit diesen Daten brauchen wir die Kontrollrunde am Freitag nicht mehr. Das spart jede Woche vier Stunden.“",
+     "es": "A los diez minutos ya está claro: la señora Berger es una ingeniera a la que le gusta mucho KIRA. —Un sistema estupendo —dice—. Los sensores nuevos son mucho más precisos que los antiguos. Con estos datos ya no necesitamos la ronda de control de los viernes. Eso ahorra cuatro horas cada semana."
+    },
+    {
+     "de": "Carlos schaut zu Lena, aber Lena sagt nichts. Carlos möchte etwas sagen. Er sucht die richtigen Wörter, doch dann ist die Besprechung schon vorbei.",
+     "es": "Carlos mira a Lena, pero Lena no dice nada. Carlos quiere decir algo. Busca las palabras adecuadas, pero entonces la reunión ya ha terminado."
+    },
+    {
+     "de": "Auf dem Flur sagt er zu Lena: „Die Kollegin, der du das System erklärt hast, will die Kontrollrunde abschaffen. Gefällt dir das?“ Lena seufzt. „Nein. Aber sie ist neu und voller Ideen. Gib ihr ein bisschen Zeit.“",
+     "es": "En el pasillo, le dice a Lena: —La compañera a la que le explicaste el sistema quiere suprimir la ronda de control. ¿Te parece bien? Lena suspira. —No. Pero es nueva y está llena de ideas. Dale un poco de tiempo."
+    }
+   ],
+   "saetze": [
+    {
+     "id": "k07-07",
+     "es": "La señora Berger es una ingeniera a la que le gusta mucho KIRA.",
+     "chunks": [
+      "Frau Berger ist eine Ingenieurin,",
+      "der KIRA sehr gut gefällt"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "der",
+      "falsch": [
+       "die",
+       "den",
+       "dem"
+      ],
+      "hinweis": "gefallen pide Dativ; die Ingenieurin (femenino) → der."
+     },
+     "gram": [
+      "k-relativ-dativ",
+      "k-verben-dativ"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k07-08",
+     "es": "La compañera a la que le explicaste el sistema es nueva.",
+     "chunks": [
+      "Die Kollegin,",
+      "der du das System erklärt hast, ist neu"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "der",
+      "falsch": [
+       "die",
+       "den",
+       "denen"
+      ],
+      "hinweis": "jemandem etwas erklären: la persona va en Dativ; die Kollegin → der."
+     },
+     "gram": [
+      "k-relativ-dativ"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k07-09",
+     "es": "Esa es la compañera a la que Lena le ha explicado el sistema.",
+     "chunks": [
+      "das ist",
+      "die Kollegin,",
+      "der",
+      "Lena",
+      "das System",
+      "erklärt hat"
+     ],
+     "loesungen": [
+      "012345"
+     ],
+     "gram": [
+      "k-relativ-dativ"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k07-10",
+     "es": "A ella le gusta mucho KIRA.",
+     "chunks": [
+      "KIRA gefällt",
+      "ihr sehr gut"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "ihr",
+      "falsch": [
+       "sie",
+       "ihn",
+       "ihre"
+      ],
+      "hinweis": "gefallen: la persona a la que le gusta algo va en Dativ → ihr."
+     },
+     "gram": [
+      "k-verben-dativ"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k07-11",
+     "es": "Los sensores nuevos son más precisos que los antiguos.",
+     "chunks": [
+      "Die neuen Sensoren sind",
+      "genauer als die alten"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "genauer",
+      "falsch": [
+       "genau",
+       "genauere",
+       "genauen"
+      ],
+      "hinweis": "Tras sein, el comparativo va sin terminación: genauer (als …)."
+     },
+     "gram": [
+      "k-komparativ"
+     ],
+     "neu": false
+    },
+    {
+     "id": "k07-12",
+     "es": "Dale un poco de tiempo.",
+     "chunks": [
+      "Gib",
+      "ihr ein bisschen Zeit"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "ihr",
+      "falsch": [
+       "sie",
+       "ihre",
+       "ihn"
+      ],
+      "hinweis": "geben: la persona que recibe algo va en Dativ → ihr."
+     },
+     "gram": [
+      "k-kasus"
+     ],
+     "neu": false
+    }
+   ]
+  },
+  {
+   "titel": "Streit an der Linie 3",
+   "absaetze": [
+    {
+     "de": "Am Freitag ist die Kontrollrunde. Carlos, Mehmet und Tim gehen mit Taschenlampen von Maschine zu Maschine. Tim findet eine alte Lampe auf einem Regal. „Wem gehört die?“ – „Die gehört Mehmet“, sagt Carlos. „Er benutzt sie seit fünfzehn Jahren.“",
+     "es": "El viernes toca la ronda de control. Carlos, Mehmet y Tim van con linternas de máquina en máquina. Tim encuentra una linterna vieja en una estantería. —¿De quién es? —Es de Mehmet —dice Carlos—. La usa desde hace quince años."
+    },
+    {
+     "de": "Da kommt Frau Berger mit ihrem Tablet. „Sehen Sie? Alles grün. Die Runde können Sie sich sparen.“ Mehmet bleibt bei Motor 2 stehen und hört genau hin. „Ich glaube dem Tablet nicht“, sagt er ruhig. „Der Motor klingt nicht gut.“ Frau Berger lächelt. „Ich vertraue den Daten. Daten lügen nicht.“",
+     "es": "En ese momento llega la señora Berger con su tableta. —¿Lo ven? Todo en verde. Pueden ahorrarse la ronda. Mehmet se para junto al motor 2 y escucha con atención. —No me creo lo que dice la tableta —dice tranquilo—. El motor no suena bien. La señora Berger sonríe. —Yo me fío de los datos. Los datos no mienten."
+    },
+    {
+     "de": "Jetzt kann Carlos nicht mehr schweigen. „Entschuldigung, aber ich muss Ihnen widersprechen. Im Dezember hat KIRA uns auch nicht gewarnt. Die Daten waren falsch, aber Mehmet hat den Fehler gehört.“",
+     "es": "Ahora Carlos ya no puede quedarse callado. —Perdone, pero tengo que llevarle la contraria. En diciembre KIRA tampoco nos avisó. Los datos estaban mal, pero Mehmet oyó el fallo."
+    },
+    {
+     "de": "Frau Berger sieht ihn überrascht an. Tim öffnet das Gehäuse, und Carlos leuchtet mit der Lampe hinein. Ein Lager ist fast trocken: Ihm fehlt Fett. Das kann KIRA noch nicht messen.",
+     "es": "La señora Berger lo mira sorprendida. Tim abre la carcasa y Carlos alumbra dentro con la linterna. Un rodamiento está casi seco: le falta grasa. Eso KIRA todavía no lo puede medir."
+    },
+    {
+     "de": "Frau Berger ist eine Weile still. Dann sagt sie: „Okay. Da haben Sie recht. Ich danke Ihnen.“ Am Nachmittag entscheidet Frau Krüger: Die Kontrollrunde bleibt. „Mehmets Ohren sind manchmal besser als jeder Sensor“, sagt sie. Mehmet sagt nichts, aber er klopft Carlos auf die Schulter.",
+     "es": "La señora Berger se queda un rato callada. Luego dice: —Vale. En eso tiene razón. Se lo agradezco. Por la tarde decide la señora Krüger: la ronda de control se queda. —Los oídos de Mehmet a veces son mejores que cualquier sensor —dice. Mehmet no dice nada, pero le da una palmada en el hombro a Carlos."
+    }
+   ],
+   "saetze": [
+    {
+     "id": "k07-13",
+     "es": "No me creo lo que dice la tableta.",
+     "chunks": [
+      "Ich glaube",
+      "dem Tablet nicht"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "dem",
+      "falsch": [
+       "das",
+       "den",
+       "der"
+      ],
+      "hinweis": "glauben + Dativ (a una persona o una fuente); das Tablet → dem Tablet."
+     },
+     "gram": [
+      "k-verben-dativ"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k07-14",
+     "es": "Tengo que llevarle la contraria.",
+     "chunks": [
+      "Ich muss",
+      "Ihnen widersprechen"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "Ihnen",
+      "falsch": [
+       "Sie",
+       "Ihr",
+       "Ihre"
+      ],
+      "hinweis": "widersprechen pide Dativ → Ihnen."
+     },
+     "gram": [
+      "k-verben-dativ"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k07-15",
+     "es": "La linterna es suya.",
+     "chunks": [
+      "Die Taschenlampe gehört",
+      "ihm"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "ihm",
+      "falsch": [
+       "ihn",
+       "er",
+       "sein"
+      ],
+      "hinweis": "gehören: la persona (el dueño) va en Dativ → ihm."
+     },
+     "gram": [
+      "k-verben-dativ"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k07-16",
+     "es": "Le agradezco su ayuda.",
+     "chunks": [
+      "ich",
+      "danke",
+      "Ihnen",
+      "für Ihre Hilfe"
+     ],
+     "loesungen": [
+      "0123",
+      "3102"
+     ],
+     "gram": [
+      "k-verben-dativ"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k07-17",
+     "es": "Los oídos de Mehmet son mejores que cualquier sensor.",
+     "chunks": [
+      "Mehmets Ohren sind",
+      "besser als jeder Sensor"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "besser",
+      "falsch": [
+       "gut",
+       "bessere",
+       "guter"
+      ],
+      "hinweis": "gut → besser; tras sein, sin terminación."
+     },
+     "gram": [
+      "k-komparativ"
+     ],
+     "neu": false
+    },
+    {
+     "id": "k07-18",
+     "es": "Mehmet le da una palmada en el hombro a Carlos.",
+     "chunks": [
+      "Mehmet",
+      "klopft",
+      "Carlos",
+      "auf die Schulter"
+     ],
+     "loesungen": [
+      "0123"
+     ],
+     "gram": [
+      "k-kasus"
+     ],
+     "neu": false
+    }
+   ]
+  },
+  {
+   "titel": "Feierabend",
+   "absaetze": [
+    {
+     "de": "Nach der Arbeit gehen Carlos, Jonas und Tim noch in die Kneipe neben der Firma. Tim bestellt eine Apfelschorle, die anderen ein Bier. Draußen regnet es, aber drinnen ist es warm und laut.",
+     "es": "Después del trabajo, Carlos, Jonas y Tim van todavía al bar de al lado de la empresa. Tim pide un mosto con gas; los otros, una cerveza. Fuera llueve, pero dentro hace calor y hay ruido."
+    },
+    {
+     "de": "„Darf ich dich etwas fragen?“, sagt Tim zu Carlos. „Wem vertraust du hier am meisten?“ Carlos überlegt nicht lange. „Mehmet. Er ist der Kollege, dem ich am meisten vertraue. Am Anfang hat er kaum mit mir gesprochen. Heute ist er mein bester Lehrer.“",
+     "es": "—¿Puedo preguntarte algo? —le dice Tim a Carlos—. ¿En quién confías más aquí? Carlos no se lo piensa mucho. —En Mehmet. Es el compañero en quien más confío. Al principio casi no hablaba conmigo. Hoy es mi mejor profesor."
+    },
+    {
+     "de": "Jonas tut beleidigt. „Und ich? Ich bin der Kollege, von dem du alles über Fußball gelernt hast!“ Alle lachen.",
+     "es": "Jonas se hace el ofendido. —¿Y yo qué? ¡Soy el compañero del que lo has aprendido todo sobre fútbol! Todos se ríen."
+    },
+    {
+     "de": "Dann erzählt Tim von seinem Studium. Er ist oft unsicher. „Manchmal glaube ich, Ingenieure wie Frau Berger sind klüger als wir alle.“ Carlos schüttelt den Kopf. „Sie weiß mehr über Software. Mehmet weiß mehr über Motoren. Und du stellst bessere Fragen als wir. Wir brauchen alle.“",
+     "es": "Luego Tim habla de sus estudios. A menudo se siente inseguro. —A veces creo que los ingenieros como la señora Berger son más listos que todos nosotros. Carlos niega con la cabeza. —Ella sabe más de software. Mehmet sabe más de motores. Y tú haces mejores preguntas que nosotros. Los necesitamos a todos."
+    },
+    {
+     "de": "Auf dem Heimweg denkt Carlos an den September. Damals hat er niemanden gekannt, und in Besprechungen hat er geschwiegen. Heute erklärt er einem Praktikanten die Halle und widerspricht sogar einer Ingenieurin. Er lächelt im Regen.",
+     "es": "De camino a casa, Carlos piensa en septiembre. Entonces no conocía a nadie y en las reuniones se quedaba callado. Hoy le explica la nave a un becario e incluso le lleva la contraria a una ingeniera. Sonríe bajo la lluvia."
+    }
+   ],
+   "saetze": [
+    {
+     "id": "k07-19",
+     "es": "Es el compañero en quien más confío.",
+     "chunks": [
+      "Er ist der Kollege,",
+      "dem ich am meisten vertraue"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "dem",
+      "falsch": [
+       "den",
+       "der",
+       "denen"
+      ],
+      "hinweis": "vertrauen pide Dativ; der Kollege (masculino) → dem."
+     },
+     "gram": [
+      "k-relativ-dativ",
+      "k-verben-dativ"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k07-20",
+     "es": "Soy el compañero del que lo has aprendido todo sobre fútbol.",
+     "chunks": [
+      "Ich bin der Kollege, von",
+      "dem du alles über Fußball gelernt hast"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "dem",
+      "falsch": [
+       "den",
+       "der",
+       "denen"
+      ],
+      "hinweis": "von + Dativ; der Kollege → von dem."
+     },
+     "gram": [
+      "k-relativ-dativ"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k07-21",
+     "es": "Hoy le explica la nave a un becario.",
+     "chunks": [
+      "heute",
+      "erklärt",
+      "er",
+      "einem Praktikanten",
+      "die Halle"
+     ],
+     "loesungen": [
+      "01234",
+      "21034"
+     ],
+     "gram": [
+      "k-n-dekl"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k07-22",
+     "es": "¿En quién confías más aquí?",
+     "chunks": [
+      "wem vertraust du hier am meisten"
+     ],
+     "luecke": {
+      "i": 0,
+      "wort": "wem",
+      "falsch": [
+       "wen",
+       "wer",
+       "wessen"
+      ],
+      "hinweis": "vertrauen pide Dativ, así que se pregunta con wem."
+     },
+     "ende": "?",
+     "gram": [
+      "k-verben-dativ"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k07-23",
+     "es": "Haces mejores preguntas que nosotros.",
+     "chunks": [
+      "Du stellst",
+      "bessere Fragen als wir"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "bessere",
+      "falsch": [
+       "besser",
+       "besseren",
+       "gute"
+      ],
+      "hinweis": "Delante del sustantivo, el comparativo lleva terminación: bessere Fragen (plural sin artículo → -e)."
+     },
+     "gram": [
+      "k-komparativ"
+     ],
+     "neu": false
+    },
+    {
+     "id": "k07-24",
+     "es": "La señora Berger sabe más de software.",
+     "chunks": [
+      "Frau Berger weiß",
+      "mehr über Software"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "mehr",
+      "falsch": [
+       "mehre",
+       "mehrere",
+       "meiste"
+      ],
+      "hinweis": "viel → mehr; mehr no se declina nunca."
+     },
+     "gram": [
+      "k-komparativ"
+     ],
+     "neu": false
+    }
+   ]
+  }
+ ],
+ "abschluss": [
+  {
+   "id": "k07-25",
+   "es": "Los compañeros con los que trabaja Carlos son simpáticos.",
+   "chunks": [
+    "Die Kollegen, mit",
+    "denen Carlos arbeitet, sind nett"
+   ],
+   "luecke": {
+    "i": 1,
+    "wort": "denen",
+    "falsch": [
+     "den",
+     "dem",
+     "die"
+    ],
+    "hinweis": "mit + Dativ plural → denen (no den)."
+   },
+   "gram": [
+    "k-relativ-dativ"
+   ],
+   "neu": true
+  },
+  {
+   "id": "k07-26",
+   "es": "Tenemos una cita con un cliente importante.",
+   "chunks": [
+    "Wir haben einen Termin mit einem wichtigen",
+    "Kunden"
+   ],
+   "luecke": {
+    "i": 1,
+    "wort": "Kunden",
+    "falsch": [
+     "Kunde",
+     "Kunds",
+     "Kundem"
+    ],
+    "hinweis": "der Kunde es de la N-Deklination: mit einem Kunden."
+   },
+   "gram": [
+    "k-n-dekl"
+   ],
+   "neu": true
+  },
+  {
+   "id": "k07-27",
+   "es": "Tim escucha con atención a Carlos.",
+   "chunks": [
+    "Tim",
+    "hört",
+    "Carlos",
+    "genau",
+    "zu"
+   ],
+   "loesungen": [
+    "01234"
+   ],
+   "gram": [
+    "k-verben-dativ"
+   ],
+   "neu": true
+  },
+  {
+   "id": "k07-28",
+   "es": "Carlos le contesta al becario con paciencia.",
+   "chunks": [
+    "Carlos antwortet",
+    "dem Praktikanten geduldig"
+   ],
+   "luecke": {
+    "i": 1,
+    "wort": "dem",
+    "falsch": [
+     "den",
+     "der",
+     "das"
+    ],
+    "hinweis": "antworten pide Dativ: dem Praktikanten (con -en por la N-Deklination)."
+   },
+   "gram": [
+    "k-verben-dativ",
+    "k-n-dekl"
+   ],
+   "neu": true
+  },
+  {
+   "id": "k07-29",
+   "es": "Carlos le enseña a Tim el armario eléctrico.",
+   "chunks": [
+    "Carlos zeigt Tim",
+    "den Schaltschrank"
+   ],
+   "luecke": {
+    "i": 1,
+    "wort": "den",
+    "falsch": [
+     "dem",
+     "der",
+     "des"
+    ],
+    "hinweis": "zeigen: la cosa que se enseña va en Akkusativ → den Schaltschrank."
+   },
+   "gram": [
+    "k-kasus"
+   ],
+   "neu": false
+  },
+  {
+   "id": "k07-30",
+   "es": "Jonas se toma una cerveza con sus compañeros.",
+   "chunks": [
+    "Jonas trinkt mit",
+    "seinen Kollegen ein Bier"
+   ],
+   "luecke": {
+    "i": 1,
+    "wort": "seinen",
+    "falsch": [
+     "seine",
+     "seiner",
+     "sein"
+    ],
+    "hinweis": "mit + Dativ plural → seinen Kollegen."
+   },
+   "gram": [
+    "k-kasus"
+   ],
+   "neu": false
+  },
+  {
+   "id": "k07-31",
+   "es": "Tim es más alto que Carlos.",
+   "chunks": [
+    "Tim ist",
+    "größer als Carlos"
+   ],
+   "luecke": {
+    "i": 1,
+    "wort": "größer",
+    "falsch": [
+     "großer",
+     "größere",
+     "groß"
+    ],
+    "hinweis": "groß → größer (con Umlaut), sin terminación tras sein."
+   },
+   "gram": [
+    "k-komparativ"
+   ],
+   "neu": false
+  },
+  {
+   "id": "k07-32",
+   "es": "La señora Berger tiene más experiencia con IA que Tim.",
+   "chunks": [
+    "Frau Berger",
+    "hat",
+    "mehr Erfahrung",
+    "mit KI",
+    "als Tim"
+   ],
+   "loesungen": [
+    "01234"
+   ],
+   "gram": [
+    "k-komparativ"
+   ],
+   "neu": false
+  }
+ ],
+ "wortschatz": [
+  {
+   "id": "k07-w01",
+   "art": "der",
+   "de": "Praktikant",
+   "pl": "Praktikanten",
+   "es": "becario, persona en prácticas",
+   "bsp": "Ich bin der neue Praktikant."
+  },
+  {
+   "id": "k07-w02",
+   "art": "die",
+   "de": "Hochschule",
+   "pl": "Hochschulen",
+   "es": "universidad (de ciencias aplicadas)",
+   "bsp": "Tim studiert an der Hochschule in Esslingen."
+  },
+  {
+   "id": "k07-w03",
+   "art": "",
+   "de": "neugierig",
+   "pl": "",
+   "es": "curioso",
+   "bsp": "Er ist neugierig und hört Carlos genau zu."
+  },
+  {
+   "id": "k07-w04",
+   "art": "",
+   "de": "geduldig",
+   "pl": "",
+   "es": "paciente; con paciencia",
+   "bsp": "Carlos antwortet ihm geduldig."
+  },
+  {
+   "id": "k07-w05",
+   "art": "",
+   "de": "sich erinnern an (+ Akk.)",
+   "pl": "",
+   "es": "acordarse de",
+   "bsp": "Er erinnert sich gut an seinen eigenen ersten Tag."
+  },
+  {
+   "id": "k07-w06",
+   "art": "die",
+   "de": "Ingenieurin",
+   "pl": "Ingenieurinnen",
+   "es": "ingeniera",
+   "bsp": "Sie ist unsere neue Ingenieurin für die Produktion."
+  },
+  {
+   "id": "k07-w07",
+   "art": "die",
+   "de": "Kontrollrunde",
+   "pl": "Kontrollrunden",
+   "es": "ronda de control",
+   "bsp": "Die Kontrollrunde bleibt."
+  },
+  {
+   "id": "k07-w08",
+   "art": "",
+   "de": "abschaffen",
+   "pl": "",
+   "es": "suprimir, eliminar",
+   "bsp": "Sie will die Kontrollrunde abschaffen."
+  },
+  {
+   "id": "k07-w09",
+   "art": "die",
+   "de": "Taschenlampe",
+   "pl": "Taschenlampen",
+   "es": "linterna",
+   "bsp": "Sie gehen mit Taschenlampen von Maschine zu Maschine."
+  },
+  {
+   "id": "k07-w10",
+   "art": "",
+   "de": "vertrauen (+ Dat.)",
+   "pl": "",
+   "es": "confiar en",
+   "bsp": "Er ist der Kollege, dem ich am meisten vertraue."
+  },
+  {
+   "id": "k07-w11",
+   "art": "",
+   "de": "widersprechen (+ Dat.)",
+   "pl": "",
+   "es": "llevar la contraria, contradecir",
+   "bsp": "Ich muss Ihnen widersprechen."
+  },
+  {
+   "id": "k07-w12",
+   "art": "das",
+   "de": "Lager",
+   "pl": "Lager",
+   "es": "rodamiento (en una máquina)",
+   "bsp": "Ein Lager ist fast trocken: Ihm fehlt Fett."
+  },
+  {
+   "id": "k07-w13",
+   "art": "das",
+   "de": "Fett",
+   "pl": "Fette",
+   "es": "grasa",
+   "bsp": "Ihm fehlt Fett."
+  },
+  {
+   "id": "k07-w14",
+   "art": "die",
+   "de": "Kneipe",
+   "pl": "Kneipen",
+   "es": "bar, taberna",
+   "bsp": "Sie gehen noch in die Kneipe neben der Firma."
+  },
+  {
+   "id": "k07-w15",
+   "art": "",
+   "de": "beleidigt",
+   "pl": "",
+   "es": "ofendido",
+   "bsp": "Jonas tut beleidigt."
+  }
+ ]
+}

@@ -14,7 +14,7 @@ KAPITEL = dict(
             id="k-plusquam",
             titel="Plusquamperfekt: hatte / war + Partizip II",
             muster=("Lo que pasó ANTES de otro momento del pasado:\n"
-                    "   Herr Brenner HATTE einen Vortrag GEHÖRT. Am nächsten Tag hat er Lena gerufen.\n"
+                    "   Herr Brenner HATTE einen Vortrag GEHÖRT. Am nächsten Tag RIEF er Lena.\n"
                     "hatte / war en posición 2 · Partizip II al final\n"
                     "ich hatte · du hattest · er/sie hatte · wir hatten · ihr hattet · sie/Sie hatten\n"
                     "ich war · du warst · er/sie war · wir waren · ihr wart · sie/Sie waren\n"
@@ -24,14 +24,17 @@ KAPITEL = dict(
                 "(«había oído»). Se forma igual que el Perfekt, pero con haben o sein en pasado: hatte gehört, war angekommen. "
                 "Los verbos que hacen el Perfekt con sein (kommen, fahren, gehen, bleiben…) llevan war. "
                 "Se usa sobre todo al contar una historia en pasado: lo que ocurrió primero va en Plusquamperfekt y lo de después, "
-                "en Perfekt o Präteritum («Herr Brenner hatte einen Vortrag gehört. Am nächsten Tag hat er mich gerufen»). "
-                "Si cuentas en presente, no hace falta: basta el Perfekt."),
+                "en Präteritum («Herr Brenner hatte einen Vortrag gehört. Am nächsten Tag rief er Lena»). "
+                "Hablado y escrito: en la narración y por escrito, la otra parte va en Präteritum («…, rief er Lena», «…, gingen wir essen»); "
+                "al hablar, mucha gente usa el Perfekt («Am nächsten Tag hat er mich in sein Büro gerufen»), y también es correcto. "
+                "Präteritum de los verbos de este capítulo: rufen → rief, gehen → ging, geben → gab; los regulares con -te: testen → testete. "
+                "Si cuentas en presente, no hace falta el Plusquamperfekt: basta el Perfekt."),
             beispiele=[
                 "Herr Brenner hatte auf einer Messe einen Vortrag über KI gehört.",
                 "Er hatte uns versprochen",
                 "Niemand hatte die Stecker vor dem Einbau geprüft.",
                 "Man hatte ihm leider eine alte Anleitung gegeben.",
-                "Nachdem wir in München angekommen waren, sind wir direkt zum Hersteller gegangen.",
+                "Nachdem wir in München angekommen waren, gingen wir direkt zum Hersteller.",
             ],
             fehler=[
                 dict(falsch="Er hatte einen Vortrag hören.", richtig="Er hatte einen Vortrag gehört.",
@@ -47,7 +50,7 @@ KAPITEL = dict(
             titel="bevor und nachdem: zuerst, dann",
             muster=("NACHDEM = después de (que): lo de la subordinada pasa PRIMERO\n"
                     "   Nachdem Carlos den Fehler erklärt HAT, IST es still.          Perfekt → principal en presente\n"
-                    "   Nachdem ich den Fehler erklärt HATTE, WAR es ganz still.       Plusquamperfekt → principal en pasado\n"
+                    "   Nachdem ich den Fehler erklärt HATTE, WAR es ganz still.       Plusquamperfekt → principal en Präteritum\n"
                     "BEVOR = antes de (que): lo de la subordinada pasa DESPUÉS\n"
                     "   Bevor sie zurückFAHREN, ESSEN sie zusammen.                    mismo tiempo en las dos partes\n"
                     "Verbo al final; si la subordinada va primero, la principal empieza por el verbo."),
@@ -56,7 +59,9 @@ KAPITEL = dict(
                 "bevor = antes de (que); nachdem = después de (que). "
                 "Con nachdem, la subordinada va un paso atrás en el tiempo: si la principal está en presente, nachdem va con Perfekt "
                 "(«Nachdem Carlos den Fehler erklärt hat, ist es still»); si la principal está en pasado, nachdem va con "
-                "Plusquamperfekt («Nachdem ich den Fehler erklärt hatte, war es ganz still»). "
+                "Plusquamperfekt y la principal, en Präteritum («Nachdem ich den Fehler erklärt hatte, war es ganz still», "
+                "«Nachdem wir angekommen waren, gingen wir essen»). Al hablar también se oye la principal en Perfekt "
+                "(«…, sind wir essen gegangen»); por escrito, mejor Präteritum. "
                 "Con bevor no hace falta cambiar de tiempo: las dos partes van en el mismo. "
                 "Ojo: «antes de comer» no se dice con bevor + infinitivo, sino «bevor wir essen» o «vor dem Essen»; "
                 "y «después de comer», «nachdem wir gegessen haben» o «nach dem Essen»."),
@@ -115,7 +120,7 @@ KAPITEL = dict(
                 L("Der Hersteller hatte uns alles [versprochen].", falsch=["versprechen", "versprach", "verspricht"],
                   hinweis="Plusquamperfekt: hatte + Partizip II (versprochen).",
                   es="El fabricante nos lo había prometido todo.", gram=PQP, neu=True),
-                K("[Nachdem] Herr Brenner den Vortrag gehört hatte, hat er Lena gerufen.", falsch=["bevor", "obwohl", "trotzdem"],
+                K("[Nachdem] Herr Brenner den Vortrag gehört hatte, rief er Lena in sein Büro.", falsch=["bevor", "obwohl", "trotzdem"],
                   warum="Primero oyó la charla y después llamó a Lena → nachdem (+ Plusquamperfekt). bevor diría lo contrario.",
                   es="Después de oír la charla, el señor Brenner llamó a Lena.", gram=BN + PQP, neu=True),
                 L("Alles [wird] vorher getestet.", falsch=["werden", "hat", "wirst"],
@@ -162,8 +167,8 @@ KAPITEL = dict(
                   es="Le habían dado unas instrucciones antiguas.", gram=PQP, neu=True),
                 S("nachdem | Herr Wagner | die Fotos | gesehen hat, | telefoniert er.",
                   es="Después de ver las fotos, el señor Wagner llama por teléfono.", gram=BN, neu=True),
-                L("Nachdem der Kollege die Sensoren montiert [hatte], hat sie niemand getestet.", falsch=["hat", "ist", "war"],
-                  hinweis="La principal está en pasado (hat … getestet) → nachdem + Plusquamperfekt: hatte montiert.",
+                L("Nachdem der Kollege die Sensoren montiert [hatte], testete sie niemand.", falsch=["hat", "ist", "war"],
+                  hinweis="La principal está en Präteritum (testete) → nachdem + Plusquamperfekt: hatte montiert.",
                   es="Después de que el compañero montara los sensores, nadie los probó.", gram=BN + PQP, neu=True),
                 L("Herr Wagner trägt einen [grauen] Pullover.", falsch=["graue", "grauer", "graues"],
                   hinweis="einen + masculino en Akkusativ → -en.",
@@ -222,7 +227,7 @@ KAPITEL = dict(
             titel="Ein Abend in München",
             absaetze=[
                 P("Ihr Zug fährt erst um neun Uhr abends. Bevor sie zurückfahren, essen sie zusammen in einem kleinen, gemütlichen "
-                  "Restaurant in der Altstadt. Lena bestellt Käsespätzle, Carlos probiert einen bayerischen Schweinebraten mit Knödeln.",
+                  "Restaurant in der Altstadt. Lena bestellt Käsespätzle, Carlos probiert einen bayerischen Schweinsbraten mit Knödeln.",
                   "Su tren no sale hasta las nueve de la noche. Antes de volver, cenan juntos en un restaurante pequeño y acogedor "
                   "del casco antiguo. Lena pide Käsespätzle; Carlos prueba un asado de cerdo bávaro con Knödel."),
                 P("Lena erzählt von ihrem Studium in Berlin, von ihrer Familie und von ihrem alten Hund. Carlos hört zu und merkt "
@@ -234,8 +239,8 @@ KAPITEL = dict(
                   "Con el postre, Lena levanta su copa. —Después de un día así… ¿nos tuteamos? Yo soy Lena. "
                   "Carlos se ríe. —Encantado. Yo soy Carlos."),
                 P("Im Zug schreibt Carlos eine Nachricht an Lucía: „Heute war ein guter Tag! Nachdem wir in München angekommen waren, "
-                  "sind wir direkt zum Hersteller gegangen. Nachdem ich den Fehler erklärt hatte, war es ganz still. "
-                  "Aber dann hat der Hersteller alles zugegeben. Lena und ich duzen uns jetzt. Und weißt du was? "
+                  "gingen wir direkt zum Hersteller. Nachdem ich den Fehler erklärt hatte, war es ganz still. "
+                  "Aber dann gab der Hersteller alles zu. Lena und ich duzen uns jetzt. Und weißt du was? "
                   "Ich habe den ganzen Tag fast alles verstanden!“",
                   "En el tren, Carlos le escribe un mensaje a Lucía: «¡Hoy ha sido un buen día! Después de llegar a Múnich, "
                   "fuimos directamente al fabricante. Cuando terminé de explicar el fallo, se hizo un silencio total. "
@@ -253,7 +258,7 @@ KAPITEL = dict(
                 L("Nachdem ich den Fehler erklärt [hatte], war es ganz still.", falsch=["habe", "hat", "war"],
                   hinweis="La principal está en pasado (war) → nachdem + Plusquamperfekt: hatte erklärt.",
                   es="Cuando terminé de explicar el fallo, se hizo un silencio total.", gram=BN + PQP, neu=True),
-                S("nachdem | wir | in München | angekommen waren, | sind wir zum Hersteller gegangen.",
+                S("nachdem | wir | in München | angekommen waren, | gingen wir zum Hersteller.",
                   es="Después de llegar a Múnich, fuimos al fabricante.", gram=BN + PQP, neu=True),
                 L("Wir [waren] in München angekommen.", falsch=["hatten", "haben", "wurden"],
                   hinweis="ankommen hace el Perfekt con sein → Plusquamperfekt con war/waren.",
@@ -261,7 +266,7 @@ KAPITEL = dict(
                 L("Sie essen in einem [kleinen] Restaurant.", falsch=["kleines", "kleiner", "kleine"],
                   hinweis="in + Dativ; einem + neutro → -en.",
                   es="Cenan en un restaurante pequeño.", gram=ADJ, neu=False),
-                L("Carlos probiert einen [bayerischen] Schweinebraten.", falsch=["bayerische", "bayerischer", "bayerisches"],
+                L("Carlos probiert einen [bayerischen] Schweinsbraten.", falsch=["bayerische", "bayerischer", "bayerisches"],
                   hinweis="einen + masculino en Akkusativ → -en.",
                   es="Carlos prueba un asado de cerdo bávaro.", gram=ADJ, neu=False),
             ],
@@ -302,7 +307,7 @@ KAPITEL = dict(
         W("der", "Einbau", "", "instalación, montaje", "Niemand hatte die Stecker vor dem Einbau geprüft."),
         W("das", "Bordrestaurant", "Bordrestaurants", "vagón restaurante", "Lena holt für beide einen heißen Tee aus dem Bordrestaurant."),
         W("der", "Projektleiter", "Projektleiter", "jefe de proyecto", "Herr Wagner ist der Projektleiter."),
-        W("", "zugeben", "", "admitir, reconocer", "Dann hat der Hersteller alles zugegeben."),
+        W("", "zugeben", "", "admitir, reconocer", "Aber dann gab der Hersteller alles zu."),
         W("die", "Kosten (Pl.)", "", "costes, gastos", "Wir übernehmen die Kosten für den Ausfall."),
         W("", "übernehmen", "", "asumir, hacerse cargo de", "Wir übernehmen die Kosten für den Ausfall."),
         W("", "anpassen", "", "adaptar", "Die Software wird bis Februar angepasst."),

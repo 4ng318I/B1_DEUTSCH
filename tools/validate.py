@@ -13,7 +13,7 @@ DATA = ROOT / "data"
 KONNEKTOREN = {
     "und", "oder", "aber", "denn", "sondern", "deshalb", "deswegen", "trotzdem", "außerdem", "dann",
     "danach", "weil", "dass", "ob", "wenn", "als", "obwohl", "damit", "um", "bevor", "nachdem", "da",
-    "während", "sobald", "bis", "falls", "sonst", "zuerst", "also",
+    "während", "sobald", "bis", "falls", "sonst", "zuerst", "also", "seitdem", "seit",
 }
 errors, warnings = [], []
 sys.stdout.reconfigure(encoding="utf-8")
