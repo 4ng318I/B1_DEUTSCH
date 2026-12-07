@@ -2,6 +2,7 @@ import { h, pct, rerender, add } from '../dom.js';
 import { C } from '../content.js';
 import { S, save } from '../store.js';
 import { pool } from '../scheduler.js';
+import { aktuellesKapitel, naechster, href, schrittText } from '../kapitel.js';
 import { L, T, G } from '../i18n.js';
 
 export const TYP_EMOJI = { '': '🎲', satzbau: '🧩', konnektor: '🔗', luecke: '✏️' };
@@ -13,6 +14,20 @@ function stats(items) {
 }
 
 const statLine = st => `${st.seen} von ${st.total} gesehen` + (st.n ? ` · ${pct(st.ok, st.n)} % richtig` : '');
+
+// Einstieg in die Geschichte: das Kapitel, an dem man gerade arbeitet
+function geschichteKarte() {
+  const k = aktuellesKapitel();
+  if (!k) return null;
+  const schritt = naechster(k);
+  return [h('h2', {}, '📖 ', L('geschichte')),
+    h('div', { class: 'card c-geschichte' },
+      h('div', { class: 'muted small' }, C.index.geschichte.titel),
+      h('h3', {}, h('span', { class: 'emo' }, k.emoji), `Kapitel ${k.nr}: ${k.titel}`),
+      h('div', { class: 'row', style: 'margin-top:10px' },
+        h('a', { class: 'btn primary', href: href(k, schritt) }, schrittText(k, schritt)),
+        h('a', { class: 'btn', href: '#/geschichte' }, 'Alle Kapitel')))];
+}
 
 export function startView(root) {
   const runde = h('div', { class: 'row' }, h('span', { class: 'muted' }, '⏱️ ' + T('rundenlaenge') + ':'),
@@ -32,6 +47,7 @@ export function startView(root) {
     runde,
     h('div', { class: 'grid', style: 'margin-top:14px' },
       typBtn('', 'gemischt'), typBtn('satzbau', 'satzbau'), typBtn('konnektor', 'konnektor'), typBtn('luecke', 'luecke')),
+    geschichteKarte(),
     h('h2', {}, '🗂️ ', L('bloecke')),
     h('div', { class: 'grid' }, C.bloecke.map(b => {
       const st = stats(pool({ block: b.id }));

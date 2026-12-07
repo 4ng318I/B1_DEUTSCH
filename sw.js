@@ -7,22 +7,24 @@
 // Der Ursprung (4ng318i.github.io) wird von allen Pages-Projekten geteilt. Deshalb
 // trägt der Cache ein eigenes Präfix und es werden NUR eigene Caches gelöscht.
 const PREFIX = 'deutschb1-';
-const VERSION = 1;
+const VERSION = 2;
 const CACHE = PREFIX + 'v' + VERSION;
 const LEGACY_CACHES = []; // Cache-Namen früherer Veröffentlichungen (für B1 keine)
 const ASSETS = [
   './', 'index.html', 'manifest.webmanifest', 'css/app.css',
   'icons/icon-192.png', 'icons/icon-512.png',
   'js/app.js', 'js/dom.js', 'js/store.js', 'js/content.js', 'js/scheduler.js',
-  'js/i18n.js', 'js/speech.js', 'js/charts.js',
+  'js/i18n.js', 'js/speech.js', 'js/charts.js', 'js/kapitel.js',
   'js/exercises/choice.js', 'js/exercises/satzbau.js', 'js/exercises/konnektor.js',
   'js/exercises/luecke.js',
   'js/views/start.js', 'js/views/session.js', 'js/views/anrufe.js',
   'js/views/nachschlagen.js', 'js/views/fortschritt.js', 'js/views/einstellungen.js',
+  'js/views/geschichte.js',
   'data/index.json', 'data/ui.json', 'data/wortschatz.json', 'data/redemittel.json',
   'data/anrufe.json', 'data/grammatik.json',
   'data/saetze-telefon.json', 'data/saetze-anfrage.json', 'data/saetze-termin.json',
-  'data/saetze-email.json', 'data/saetze-abteilung.json', 'data/saetze-dienstleister.json'
+  'data/saetze-email.json', 'data/saetze-abteilung.json', 'data/saetze-dienstleister.json',
+  'data/geschichte-kap01.json', 'data/geschichte-kap02.json'
 ];
 
 // Kein skipWaiting bei der Installation: Eine neue Version wartet, bis die App

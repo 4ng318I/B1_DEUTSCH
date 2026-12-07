@@ -1,0 +1,1011 @@
+{
+ "id": "kap02",
+ "nr": 2,
+ "titel": "Erster Arbeitstag",
+ "es": "Primer día de trabajo",
+ "zeit": "September",
+ "emoji": "🦺",
+ "neu": [
+  "k-adjektiv",
+  "k-deshalb-da"
+ ],
+ "wiederholung": [
+  "k-kasus",
+  "k-perfekt"
+ ],
+ "regeln": [
+  {
+   "id": "k-adjektiv",
+   "titel": "Adjektivdeklination: die Endungen",
+   "muster": "Tras der / die / das (y dieser, jeder):\n  Nom. singular y Akk. fem./neutro: -e   der erste Tag, die neue Anlage\n  todo lo demás: -en                    den großen Schaltschrank, an der neuen Maschine\nTras ein / kein / mein …:\n  mask. Nom.: -er          ein ruhiger Mann\n  neutro Nom./Akk.: -es    ein großes Lager\n  fem. Nom./Akk.: -e       eine blaue Jacke\n  todo lo demás: -en       einen weißen Helm, von seinem alten Auto\nSin artículo: la terminación del artículo   große Maschinen, mit kurzen Haaren\nTras sein: sin terminación                  Die Halle ist laut.",
+   "erklaerung_es": "Cuando el adjetivo va delante del sustantivo, lleva terminación; cuando va detrás de sein, no («Die Halle ist laut», pero «eine laute Halle»). Truco para B1: con der/die/das, la terminación es -e en las cinco formas «fáciles» (Nominativ singular y Akkusativ femenino y neutro) y -en en todas las demás. Con ein/kein/mein, el adjetivo «enseña» el género que el artículo no muestra: ein ruhiger Mann (der), ein großes Lager (das). En Dativ y en plural con artículo, casi siempre -en: mit der neuen Maschine, die neuen Kollegen. Varios adjetivos seguidos llevan la misma terminación: mit kurzen grauen Haaren.",
+   "beispiele": [
+    "Sie ist eine große, schlanke Frau mit kurzen grauen Haaren.",
+    "Im Lager gibt sie ihm eine dunkelblaue Hose, eine warme Jacke, feste Sicherheitsschuhe und einen weißen Helm.",
+    "Überall stehen große Maschinen, und zwischen den Maschinen fahren kleine gelbe Gabelstapler.",
+    "Er ist ein ruhiger Mann und redet nicht viel.",
+    "Er erzählt von seinem alten Auto, von seiner neuen Freundin und vom letzten Spiel.",
+    "Die Halle ist hell, hoch und sehr laut."
+   ],
+   "fehler": [
+    {
+     "falsch": "Mehmet ist ein ruhige Mann.",
+     "richtig": "Mehmet ist ein ruhiger Mann.",
+     "warum": "ein no muestra el masculino; lo muestra el adjetivo: -er."
+    },
+    {
+     "falsch": "Carlos arbeitet an der neue Maschine.",
+     "richtig": "Carlos arbeitet an der neuen Maschine.",
+     "warum": "Dativ con artículo determinado → -en."
+    },
+    {
+     "falsch": "Die Halle ist laute.",
+     "richtig": "Die Halle ist laut.",
+     "warum": "Detrás de sein el adjetivo no lleva terminación."
+    }
+   ],
+   "kap": "kap02"
+  },
+  {
+   "id": "k-deshalb-da",
+   "titel": "deshalb (Folge) und da (Grund)",
+   "muster": "Consecuencia con deshalb (= por eso), oración principal:\n  Die Maschine war teuer. DESHALB PASSEN wir gut auf.     deshalb + VERBO + sujeto\n  Wir PASSEN DESHALB gut auf.                             o detrás del verbo\nCausa con da (= como, ya que), subordinada:\n  DA es hier so laut IST, GIBT Frau Krüger ihm einen Gehörschutz.\n  da … VERBO AL FINAL, + VERBO de la principal",
+   "erklaerung_es": "deshalb y da son las dos caras de la misma relación. deshalb introduce la consecuencia y es un adverbio: ocupa la posición 1, así que el verbo va justo detrás y el sujeto después («Deshalb passen wir gut auf»). También puede ir detrás del verbo («Wir passen deshalb gut auf»). da introduce la causa, como weil, y es una conjunción subordinante: el verbo conjugado va al final. da suele ir al principio de la frase con una causa que ya se conoce o es evidente; entonces la oración principal empieza directamente por su verbo: «Da Carlos nicht alles versteht, nickt er nur». Error típico: poner el sujeto delante del verbo después de deshalb, como en español «por eso nosotros…».",
+   "beispiele": [
+    "Deshalb passen wir hier besonders gut auf.",
+    "Deshalb haben Sie immer ein Telefon dabei.",
+    "Da es hier so laut ist, gibt Frau Krüger Carlos einen Gehörschutz.",
+    "Da Carlos nicht alles versteht, nickt er nur und lächelt.",
+    "Deshalb sucht er am Abend im Internet einen Deutschkurs."
+   ],
+   "fehler": [
+    {
+     "falsch": "Deshalb wir passen gut auf.",
+     "richtig": "Deshalb passen wir gut auf.",
+     "warum": "deshalb ocupa la posición 1: el verbo va justo detrás."
+    },
+    {
+     "falsch": "Da er will keinen Fehler machen, sagt er nichts.",
+     "richtig": "Da er keinen Fehler machen will, sagt er nichts.",
+     "warum": "da es subordinante: el verbo conjugado (will) va al final."
+    },
+    {
+     "falsch": "Da es laut ist, Carlos trägt einen Gehörschutz.",
+     "richtig": "Da es laut ist, trägt Carlos einen Gehörschutz.",
+     "warum": "La subordinada ocupa la posición 1; la principal empieza por el verbo."
+    }
+   ],
+   "kap": "kap02"
+  }
+ ],
+ "szenen": [
+  {
+   "titel": "Am Empfang",
+   "absaetze": [
+    {
+     "de": "Am Montag steht Carlos schon um Viertel vor sieben am Empfang. Er hat schlecht geschlafen, aber er ist hellwach. In der Hand hält er eine kleine Tasche mit seinem Mittagessen: zwei Brötchen und ein grüner Apfel. Pünktlich um sieben kommt Frau Krüger. Sie ist eine große, schlanke Frau mit kurzen grauen Haaren. Sie trägt eine blaue Arbeitsjacke und hat eine ruhige, freundliche Stimme.",
+     "es": "El lunes, Carlos ya está en la recepción a las siete menos cuarto. Ha dormido mal, pero está totalmente despierto. En la mano lleva una bolsa pequeña con la comida: dos panecillos y una manzana verde. A las siete en punto llega la señora Krüger. Es una mujer alta y delgada, con el pelo corto y gris. Lleva una chaqueta de trabajo azul y tiene una voz tranquila y amable."
+    },
+    {
+     "de": "„Guten Morgen, Herr García! Schön, dass Sie da sind. Haben Sie gut hergefunden?“",
+     "es": "—¡Buenos días, señor García! Me alegro de que esté aquí. ¿Ha encontrado bien el camino?"
+    },
+    {
+     "de": "„Ja, ich habe den Weg gestern schon mit dem Fahrrad ausprobiert.“",
+     "es": "—Sí, ayer ya probé el camino en bici."
+    },
+    {
+     "de": "„Sehr gut. Dann bekommen Sie zuerst Ihre Arbeitskleidung.“ Im Lager gibt sie ihm eine dunkelblaue Hose, eine warme Jacke, feste Sicherheitsschuhe und einen weißen Helm. „In der Halle tragen alle Sicherheitsschuhe. Da wir dort mit schweren Teilen arbeiten, ist das Pflicht.“",
+     "es": "—Muy bien. Entonces primero recibe su ropa de trabajo. —En el almacén le da un pantalón azul oscuro, una chaqueta de abrigo, unas botas de seguridad resistentes y un casco blanco—. En la nave todos llevan calzado de seguridad. Como allí trabajamos con piezas pesadas, es obligatorio."
+    },
+    {
+     "de": "Dann zeigt sie ihm den Umkleideraum. „Das ist Ihr Spind. Den kleinen Schlüssel dürfen Sie nicht verlieren. Wir haben keinen zweiten.“",
+     "es": "Luego le enseña el vestuario. —Esta es su taquilla. No pierda la llave pequeña. No tenemos otra."
+    },
+    {
+     "de": "Carlos lacht. „Schon wieder ein kleiner Schlüssel! Seit Freitag sammle ich Schlüssel.“",
+     "es": "Carlos se ríe. —¡Otra llave pequeña! Desde el viernes colecciono llaves."
+    },
+    {
+     "de": "Frau Krüger lächelt. „Dann passen Sie gut auf Ihre Schlüssel auf. Kommen Sie, jetzt zeige ich Ihnen die Halle.“",
+     "es": "La señora Krüger sonríe. —Entonces cuide bien sus llaves. Venga, ahora le enseño la nave."
+    }
+   ],
+   "saetze": [
+    {
+     "id": "k02-01",
+     "es": "La señora Krüger lleva una chaqueta azul.",
+     "chunks": [
+      "Frau Krüger trägt eine",
+      "blaue Jacke"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "blaue",
+      "falsch": [
+       "blauen",
+       "blauer",
+       "blaues"
+      ],
+      "hinweis": "eine + femenino en Akkusativ → -e: eine blaue Jacke."
+     },
+     "gram": [
+      "k-adjektiv"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k02-02",
+     "es": "Carlos recibe un casco blanco.",
+     "chunks": [
+      "Carlos bekommt einen",
+      "weißen Helm"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "weißen",
+      "falsch": [
+       "weiße",
+       "weißer",
+       "weißes"
+      ],
+      "hinweis": "einen (masculino, Akkusativ) → el adjetivo termina en -en."
+     },
+     "gram": [
+      "k-adjektiv"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k02-03",
+     "es": "En la nave todos llevan calzado resistente.",
+     "chunks": [
+      "In der Halle tragen alle",
+      "feste Schuhe"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "feste",
+      "falsch": [
+       "festen",
+       "fester",
+       "festes"
+      ],
+      "hinweis": "Plural sin artículo, Akkusativ → -e (como die)."
+     },
+     "gram": [
+      "k-adjektiv"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k02-04",
+     "es": "Como trabajamos con piezas pesadas, el calzado de seguridad es obligatorio.",
+     "chunks": [
+      "Da",
+      "wir mit schweren Teilen arbeiten, sind Sicherheitsschuhe Pflicht"
+     ],
+     "konnektor": {
+      "i": 0,
+      "falsch": [
+       "deshalb",
+       "denn",
+       "trotzdem"
+      ],
+      "warum": "Causa en una subordinada → da, con el verbo al final (arbeiten). deshalb, denn y trotzdem no mandan el verbo al final."
+     },
+     "gram": [
+      "k-deshalb-da"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k02-05",
+     "es": "Carlos ha dormido mal.",
+     "chunks": [
+      "Carlos hat schlecht",
+      "geschlafen"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "geschlafen",
+      "falsch": [
+       "geschlaft",
+       "geschlafet",
+       "schlief"
+      ],
+      "hinweis": "schlafen es irregular: geschlafen."
+     },
+     "gram": [
+      "k-perfekt"
+     ],
+     "neu": false
+    },
+    {
+     "id": "k02-06",
+     "es": "La señora Krüger le enseña el vestuario.",
+     "chunks": [
+      "Frau Krüger zeigt ihm",
+      "den Umkleideraum"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "den",
+      "falsch": [
+       "dem",
+       "der",
+       "des"
+      ],
+      "hinweis": "der Umkleideraum es lo que se enseña (complemento directo) → Akkusativ: den."
+     },
+     "gram": [
+      "k-kasus"
+     ],
+     "neu": false
+    }
+   ]
+  },
+  {
+   "titel": "Die Halle",
+   "absaetze": [
+    {
+     "de": "Die Halle ist hell, hoch und sehr laut. Überall stehen große Maschinen, und zwischen den Maschinen fahren kleine gelbe Gabelstapler. Es riecht nach Öl und Metall. An den Wänden hängen große Schilder mit roten Buchstaben: „Gehörschutz tragen!“ Da es hier so laut ist, gibt Frau Krüger Carlos einen Gehörschutz.",
+     "es": "La nave es luminosa, alta y muy ruidosa. Por todas partes hay máquinas grandes, y entre ellas circulan pequeñas carretillas elevadoras amarillas. Huele a aceite y a metal. En las paredes hay grandes carteles con letras rojas: «¡Usar protección auditiva!». Como aquí hay tanto ruido, la señora Krüger le da a Carlos unos protectores auditivos."
+    },
+    {
+     "de": "In der Mitte steht eine neue, glänzende Anlage. „Das ist die Linie 3“, erklärt Frau Krüger. „Die Maschine kommt aus Italien und war sehr teuer. Deshalb passen wir hier besonders gut auf. Nur erfahrene Kollegen dürfen sie bedienen.“",
+     "es": "En el centro hay una instalación nueva y reluciente. —Esta es la línea 3 —explica la señora Krüger—. La máquina viene de Italia y fue muy cara. Por eso aquí tenemos especial cuidado. Solo los compañeros con experiencia pueden manejarla."
+    },
+    {
+     "de": "Ein älterer Kollege kommt vorbei und ruft etwas. Carlos versteht kein Wort. „Das ist Schwäbisch“, sagt Frau Krüger und lacht. „Keine Angst, das verstehen auch viele Deutsche nicht.“",
+     "es": "Un compañero mayor pasa por allí y grita algo. Carlos no entiende ni una palabra. —Es suabo —dice la señora Krüger riéndose—. No se preocupe, eso tampoco lo entienden muchos alemanes."
+    },
+    {
+     "de": "„Und was mache ich hier?“, fragt Carlos.",
+     "es": "—¿Y qué hago yo aquí? —pregunta Carlos."
+    },
+    {
+     "de": "„Sie kümmern sich mit Ihren Kollegen um die elektrischen Anlagen. Wenn eine Maschine steht, rufen wir Sie. Deshalb haben Sie immer ein Telefon dabei.“",
+     "es": "—Usted se encarga, con sus compañeros, de las instalaciones eléctricas. Cuando una máquina se para, le llamamos. Por eso siempre lleva un teléfono encima."
+    },
+    {
+     "de": "Am Ende zeigt sie ihm den großen Schaltschrank an der Wand. Carlos öffnet die Tür und schaut hinein: Kabel, Sicherungen, Schalter. Hier fühlt er sich sofort wohl. Das ist seine Welt.",
+     "es": "Al final le enseña el gran armario eléctrico de la pared. Carlos abre la puerta y mira dentro: cables, fusibles, interruptores. Aquí se siente a gusto enseguida. Este es su mundo."
+    }
+   ],
+   "saetze": [
+    {
+     "id": "k02-07",
+     "es": "Entre las máquinas circulan pequeñas carretillas elevadoras.",
+     "chunks": [
+      "Zwischen den Maschinen fahren",
+      "kleine Gabelstapler"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "kleine",
+      "falsch": [
+       "kleinen",
+       "kleiner",
+       "kleines"
+      ],
+      "hinweis": "Plural sin artículo, Nominativ → -e (como die)."
+     },
+     "gram": [
+      "k-adjektiv"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k02-08",
+     "es": "La máquina fue muy cara, por eso todos tienen cuidado.",
+     "chunks": [
+      "Die Maschine war sehr teuer,",
+      "deshalb",
+      "passen alle gut auf"
+     ],
+     "konnektor": {
+      "i": 1,
+      "falsch": [
+       "weil",
+       "denn",
+       "obwohl"
+      ],
+      "warum": "Consecuencia → deshalb, y justo detrás el verbo (passen). weil y obwohl mandarían el verbo al final; denn necesita sujeto + verbo."
+     },
+     "gram": [
+      "k-deshalb-da"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k02-09",
+     "es": "Por eso Carlos siempre lleva un teléfono encima.",
+     "chunks": [
+      "deshalb",
+      "hat",
+      "Carlos",
+      "immer",
+      "ein Telefon",
+      "dabei"
+     ],
+     "loesungen": [
+      "012345",
+      "210345"
+     ],
+     "gram": [
+      "k-deshalb-da"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k02-10",
+     "es": "Como hay tanto ruido, Carlos lleva protectores auditivos.",
+     "chunks": [
+      "da",
+      "es",
+      "so laut",
+      "ist,",
+      "trägt",
+      "Carlos",
+      "einen Gehörschutz"
+     ],
+     "loesungen": [
+      "0123456"
+     ],
+     "gram": [
+      "k-deshalb-da"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k02-11",
+     "es": "Carlos ha abierto la puerta del armario eléctrico.",
+     "chunks": [
+      "Carlos hat die Tür vom Schaltschrank",
+      "geöffnet"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "geöffnet",
+      "falsch": [
+       "geöffnen",
+       "geöffnetet",
+       "öffnete"
+      ],
+      "hinweis": "öffnen es regular: ge- + öffn + -et → geöffnet (con -et porque la raíz termina en -n tras consonante)."
+     },
+     "gram": [
+      "k-perfekt"
+     ],
+     "neu": false
+    },
+    {
+     "id": "k02-12",
+     "es": "La señora Krüger le ha enseñado la línea 3.",
+     "chunks": [
+      "Frau Krüger",
+      "hat",
+      "ihm",
+      "die Linie 3",
+      "gezeigt"
+     ],
+     "loesungen": [
+      "01234"
+     ],
+     "gram": [
+      "k-perfekt"
+     ],
+     "neu": false
+    }
+   ]
+  },
+  {
+   "titel": "Die Werkstatt",
+   "absaetze": [
+    {
+     "de": "Danach gehen sie in die Werkstatt. An einem langen Tisch sitzen zwei Männer und trinken Kaffee. Der eine ist jung und trägt eine rote Mütze vom FC Bayern. Carlos kennt ihn: Das ist der junge Mann aus dem Supermarkt!",
+     "es": "Después van al taller. En una mesa larga hay dos hombres sentados tomando café. Uno es joven y lleva una gorra roja del Bayern. Carlos lo conoce: ¡es el chico del supermercado!"
+    },
+    {
+     "de": "„Gang sieben, ganz hinten links!“, ruft der junge Mann und lacht. „Ich bin Jonas, Mechatroniker. Willkommen im Team!“",
+     "es": "—¡Pasillo siete, al fondo a la izquierda! —exclama el chico, riéndose—. Soy Jonas, mecatrónico. ¡Bienvenido al equipo!"
+    },
+    {
+     "de": "„Ihr kennt euch schon?“, fragt Frau Krüger überrascht.",
+     "es": "—¿Ya os conocéis? —pregunta la señora Krüger, sorprendida."
+    },
+    {
+     "de": "„Ja, vom Supermarkt“, sagt Carlos. „Jonas hat mir den Kaffee gezeigt.“",
+     "es": "—Sí, del supermercado —dice Carlos—. Jonas me enseñó dónde estaba el café."
+    },
+    {
+     "de": "Der zweite Mann ist älter und hat einen dunklen Schnurrbart. Er steht auf und gibt Carlos die Hand. „Mehmet“, sagt er nur. Er arbeitet schon seit zwanzig Jahren bei Brenner Technik und kennt jede Maschine. Er ist ein ruhiger Mann und redet nicht viel.",
+     "es": "El segundo hombre es mayor y tiene un bigote oscuro. Se levanta y le da la mano a Carlos. —Mehmet —dice solamente. Lleva veinte años trabajando en Brenner Technik y conoce cada máquina. Es un hombre tranquilo y no habla mucho."
+    },
+    {
+     "de": "„Spielst du eigentlich Fußball?“, fragt Jonas. „Nein, aber ich schaue gern zu.“ – „Super! Dann musst du bei unserem Tippspiel mitmachen!“ Carlos weiß nicht, was ein Tippspiel ist. Aber Jonas erzählt schon von etwas anderem.",
+     "es": "—¿Tú juegas al fútbol? —pregunta Jonas. —No, pero me gusta verlo. —¡Genial! ¡Entonces tienes que apuntarte a nuestra porra! Carlos no sabe qué es una «porra». Pero Jonas ya está hablando de otra cosa."
+    },
+    {
+     "de": "Jonas dagegen redet ohne Pause. Er erzählt von seinem alten Auto, von seiner neuen Freundin und vom letzten Spiel. Da Carlos nicht alles versteht, nickt er nur und lächelt.",
+     "es": "Jonas, en cambio, habla sin parar. Le cuenta cosas de su coche viejo, de su nueva novia y del último partido. Como Carlos no lo entiende todo, solo asiente y sonríe."
+    }
+   ],
+   "saetze": [
+    {
+     "id": "k02-13",
+     "es": "Jonas es un mecatrónico joven.",
+     "chunks": [
+      "Jonas ist ein",
+      "junger Mechatroniker"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "junger",
+      "falsch": [
+       "junge",
+       "jungen",
+       "junges"
+      ],
+      "hinweis": "ein + masculino en Nominativ: el adjetivo muestra el género → -er."
+     },
+     "gram": [
+      "k-adjektiv"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k02-14",
+     "es": "Mehmet tiene un bigote oscuro.",
+     "chunks": [
+      "Mehmet hat einen",
+      "dunklen Schnurrbart"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "dunklen",
+      "falsch": [
+       "dunkle",
+       "dunkler",
+       "dunkles"
+      ],
+      "hinweis": "einen (masculino, Akkusativ) → -en. Ojo: dunkel pierde la e: dunklen."
+     },
+     "gram": [
+      "k-adjektiv"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k02-15",
+     "es": "Jonas habla de su coche viejo.",
+     "chunks": [
+      "Jonas erzählt von seinem",
+      "alten Auto"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "alten",
+      "falsch": [
+       "alte",
+       "alter",
+       "altes"
+      ],
+      "hinweis": "von + Dativ; detrás de seinem el adjetivo termina en -en."
+     },
+     "gram": [
+      "k-adjektiv"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k02-16",
+     "es": "Como Carlos no lo entiende todo, solo asiente.",
+     "chunks": [
+      "Da",
+      "Carlos nicht alles versteht, nickt er nur"
+     ],
+     "konnektor": {
+      "i": 0,
+      "falsch": [
+       "deshalb",
+       "denn",
+       "trotzdem"
+      ],
+      "warum": "Causa al principio de la frase y verbo al final (versteht) → da."
+     },
+     "gram": [
+      "k-deshalb-da"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k02-17",
+     "es": "Jonas le ha enseñado dónde estaba el café.",
+     "chunks": [
+      "Jonas",
+      "hat",
+      "ihm",
+      "den Kaffee",
+      "gezeigt"
+     ],
+     "loesungen": [
+      "01234"
+     ],
+     "gram": [
+      "k-perfekt"
+     ],
+     "neu": false
+    },
+    {
+     "id": "k02-18",
+     "es": "Mehmet le da la mano al electricista.",
+     "chunks": [
+      "Mehmet gibt",
+      "dem Elektriker die Hand"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "dem",
+      "falsch": [
+       "den",
+       "der",
+       "des"
+      ],
+      "hinweis": "A quien se le da algo va en Dativ; der Elektriker → dem Elektriker."
+     },
+     "gram": [
+      "k-kasus"
+     ],
+     "neu": false
+    }
+   ]
+  },
+  {
+   "titel": "Die Besprechung",
+   "absaetze": [
+    {
+     "de": "Um neun Uhr gibt es eine kurze Besprechung im Büro neben der Halle. Zehn Kollegen stehen um einen großen Tisch. Frau Krüger spricht über die Pläne für die Woche. Auf einem großen Bildschirm zeigt sie eine Liste mit allen Aufträgen. Alle sprechen schnell und benutzen viele technische Wörter. Carlos versteht nur die Hälfte. Er schreibt drei unbekannte Wörter auf einen kleinen Zettel: Wartung, Stillstand, Schicht.",
+     "es": "A las nueve hay una reunión corta en la oficina que está junto a la nave. Diez compañeros están de pie alrededor de una mesa grande. La señora Krüger habla de los planes de la semana. En una pantalla grande enseña una lista con todos los pedidos. Todos hablan rápido y usan muchas palabras técnicas. Carlos solo entiende la mitad. Apunta tres palabras desconocidas en un papelito: mantenimiento, parada, turno."
+    },
+    {
+     "de": "„Herr García, haben Sie noch Fragen?“, fragt Frau Krüger am Ende.",
+     "es": "—Señor García, ¿tiene alguna pregunta? —pregunta la señora Krüger al final."
+    },
+    {
+     "de": "Carlos hat viele Fragen. Da er aber keinen Fehler machen will, sagt er nur: „Nein, danke. Alles klar.“ Mehmet schaut ihn kurz an und sagt nichts.",
+     "es": "Carlos tiene muchas preguntas. Pero como no quiere equivocarse, solo dice: —No, gracias. Todo claro. Mehmet lo mira un momento y no dice nada."
+    },
+    {
+     "de": "Nach der Besprechung kommt Jonas zu ihm. „Alles klar? Wirklich?“ Carlos lächelt. „Nicht ganz. Ihr sprecht sehr schnell.“ „Kein Problem. Frag mich einfach!“",
+     "es": "Después de la reunión, Jonas se le acerca. —¿Todo claro? ¿De verdad? Carlos sonríe. —No del todo. Habláis muy rápido. —No pasa nada. ¡Pregúntame a mí!"
+    },
+    {
+     "de": "Der erste Arbeitstag ist lang. Am Abend ist Carlos müde, aber glücklich. Die Arbeit gefällt ihm, und die Kollegen sind nett. Nur die Sprache ist noch ein großes Problem. Deshalb sucht er am Abend im Internet einen Deutschkurs. An der Volkshochschule gibt es einen passenden Kurs: dienstags und donnerstags von 18 bis 20 Uhr. Carlos meldet sich sofort an.",
+     "es": "El primer día de trabajo es largo. Por la noche, Carlos está cansado, pero contento. Le gusta el trabajo y los compañeros son majos. Solo el idioma sigue siendo un gran problema. Por eso, por la noche busca en internet un curso de alemán. En la escuela de adultos hay un curso que le viene bien: martes y jueves de 18 a 20 h. Carlos se apunta enseguida."
+    }
+   ],
+   "saetze": [
+    {
+     "id": "k02-19",
+     "es": "Diez compañeros están alrededor de una mesa grande.",
+     "chunks": [
+      "Zehn Kollegen stehen um einen",
+      "großen Tisch"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "großen",
+      "falsch": [
+       "große",
+       "großer",
+       "großes"
+      ],
+      "hinweis": "um + Akkusativ; einen (masculino) → -en."
+     },
+     "gram": [
+      "k-adjektiv"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k02-20",
+     "es": "Los compañeros son majos.",
+     "chunks": [
+      "Die Kollegen sind",
+      "nett"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "nett",
+      "falsch": [
+       "nette",
+       "netten",
+       "nettes"
+      ],
+      "hinweis": "Detrás de sein el adjetivo no lleva terminación."
+     },
+     "gram": [
+      "k-adjektiv"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k02-21",
+     "es": "Por eso Carlos busca un curso de alemán.",
+     "chunks": [
+      "deshalb",
+      "sucht",
+      "Carlos",
+      "einen Deutschkurs"
+     ],
+     "loesungen": [
+      "0123",
+      "2103"
+     ],
+     "gram": [
+      "k-deshalb-da"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k02-22",
+     "es": "Como no quiere equivocarse, no dice nada.",
+     "chunks": [
+      "da",
+      "er",
+      "keinen Fehler",
+      "machen will,",
+      "sagt er nichts"
+     ],
+     "loesungen": [
+      "01234"
+     ],
+     "gram": [
+      "k-deshalb-da"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k02-23",
+     "es": "Carlos se ha apuntado enseguida.",
+     "chunks": [
+      "Carlos hat sich sofort",
+      "angemeldet"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "angemeldet",
+      "falsch": [
+       "geanmeldet",
+       "angemeldetet",
+       "anmeldet"
+      ],
+      "hinweis": "anmelden es separable: an-ge-meldet."
+     },
+     "gram": [
+      "k-perfekt"
+     ],
+     "neu": false
+    },
+    {
+     "id": "k02-24",
+     "es": "Después de la reunión, Jonas se le ha acercado.",
+     "chunks": [
+      "nach der Besprechung",
+      "ist",
+      "Jonas",
+      "zu ihm",
+      "gekommen"
+     ],
+     "loesungen": [
+      "01234",
+      "21034"
+     ],
+     "gram": [
+      "k-perfekt"
+     ],
+     "neu": false
+    }
+   ]
+  }
+ ],
+ "abschluss": [
+  {
+   "id": "k02-25",
+   "es": "A Carlos le gusta trabajar con compañeros con experiencia.",
+   "chunks": [
+    "Carlos arbeitet gern mit",
+    "erfahrenen Kollegen"
+   ],
+   "luecke": {
+    "i": 1,
+    "wort": "erfahrenen",
+    "falsch": [
+     "erfahrene",
+     "erfahrener",
+     "erfahrenes"
+    ],
+    "hinweis": "mit + Dativ plural sin artículo → -en."
+   },
+   "gram": [
+    "k-adjektiv"
+   ],
+   "neu": true
+  },
+  {
+   "id": "k02-26",
+   "es": "El primer día de trabajo es largo.",
+   "chunks": [
+    "Der",
+    "erste Arbeitstag ist lang"
+   ],
+   "luecke": {
+    "i": 1,
+    "wort": "erste",
+    "falsch": [
+     "ersten",
+     "erster",
+     "erstes"
+    ],
+    "hinweis": "der + masculino en Nominativ → -e."
+   },
+   "gram": [
+    "k-adjektiv"
+   ],
+   "neu": true
+  },
+  {
+   "id": "k02-27",
+   "es": "La nave es muy ruidosa, por eso todos llevan protectores auditivos.",
+   "chunks": [
+    "Die Halle ist sehr laut,",
+    "deshalb",
+    "tragen alle einen Gehörschutz"
+   ],
+   "konnektor": {
+    "i": 1,
+    "falsch": [
+     "weil",
+     "obwohl",
+     "denn"
+    ],
+    "warum": "Consecuencia → deshalb + verbo (tragen)."
+   },
+   "gram": [
+    "k-deshalb-da"
+   ],
+   "neu": true
+  },
+  {
+   "id": "k02-28",
+   "es": "Mehmet conoce cada máquina, ya que lleva veinte años trabajando aquí.",
+   "chunks": [
+    "Mehmet kennt jede Maschine,",
+    "da",
+    "er schon zwanzig Jahre hier arbeitet"
+   ],
+   "konnektor": {
+    "i": 1,
+    "falsch": [
+     "deshalb",
+     "denn",
+     "trotzdem"
+    ],
+    "warum": "Causa con el verbo al final (arbeitet) → da. Con denn el verbo iría en segunda posición."
+   },
+   "gram": [
+    "k-deshalb-da"
+   ],
+   "neu": true
+  },
+  {
+   "id": "k02-29",
+   "es": "Carlos le enseña a Jonas una foto de su hermana.",
+   "chunks": [
+    "Carlos zeigt Jonas ein Foto von",
+    "seiner Schwester"
+   ],
+   "luecke": {
+    "i": 1,
+    "wort": "seiner",
+    "falsch": [
+     "seine",
+     "seinem",
+     "seinen"
+    ],
+    "hinweis": "von + Dativ; die Schwester → von seiner Schwester."
+   },
+   "gram": [
+    "k-kasus"
+   ],
+   "neu": false
+  },
+  {
+   "id": "k02-30",
+   "es": "El curso es en la escuela de adultos.",
+   "chunks": [
+    "Der Kurs findet an",
+    "der Volkshochschule statt"
+   ],
+   "luecke": {
+    "i": 1,
+    "wort": "der",
+    "falsch": [
+     "die",
+     "dem",
+     "den"
+    ],
+    "hinweis": "¿Dónde? → an + Dativ; die Volkshochschule → an der."
+   },
+   "gram": [
+    "k-kasus"
+   ],
+   "neu": false
+  },
+  {
+   "id": "k02-31",
+   "es": "El domingo, Carlos ha probado el camino.",
+   "chunks": [
+    "am Sonntag",
+    "hat",
+    "Carlos",
+    "den Weg",
+    "ausprobiert"
+   ],
+   "loesungen": [
+    "01234",
+    "21034"
+   ],
+   "gram": [
+    "k-perfekt"
+   ],
+   "neu": false
+  },
+  {
+   "id": "k02-32",
+   "es": "La señora Krüger ha llegado a las siete en punto.",
+   "chunks": [
+    "Frau Krüger",
+    "ist pünktlich um sieben gekommen"
+   ],
+   "luecke": {
+    "i": 1,
+    "wort": "ist",
+    "falsch": [
+     "hat",
+     "sind",
+     "habe"
+    ],
+    "hinweis": "kommen (movimiento) → Perfekt con sein."
+   },
+   "gram": [
+    "k-perfekt"
+   ],
+   "neu": false
+  }
+ ],
+ "wortschatz": [
+  {
+   "id": "k02-w01",
+   "art": "die",
+   "de": "Arbeitskleidung",
+   "pl": "",
+   "es": "ropa de trabajo",
+   "bsp": "Dann bekommen Sie zuerst Ihre Arbeitskleidung."
+  },
+  {
+   "id": "k02-w02",
+   "art": "die",
+   "de": "Sicherheitsschuhe",
+   "pl": "(Pl.)",
+   "es": "calzado de seguridad",
+   "bsp": "In der Halle tragen alle Sicherheitsschuhe."
+  },
+  {
+   "id": "k02-w03",
+   "art": "der",
+   "de": "Helm",
+   "pl": "Helme",
+   "es": "casco",
+   "bsp": "Im Lager gibt sie ihm einen weißen Helm."
+  },
+  {
+   "id": "k02-w04",
+   "art": "die",
+   "de": "Pflicht",
+   "pl": "Pflichten",
+   "es": "obligación",
+   "bsp": "Da wir dort mit schweren Teilen arbeiten, ist das Pflicht."
+  },
+  {
+   "id": "k02-w05",
+   "art": "der",
+   "de": "Spind",
+   "pl": "Spinde",
+   "es": "taquilla",
+   "bsp": "Das ist Ihr Spind."
+  },
+  {
+   "id": "k02-w06",
+   "art": "die",
+   "de": "Halle",
+   "pl": "Hallen",
+   "es": "nave (industrial)",
+   "bsp": "Die Halle ist hell, hoch und sehr laut."
+  },
+  {
+   "id": "k02-w07",
+   "art": "der",
+   "de": "Gabelstapler",
+   "pl": "Gabelstapler",
+   "es": "carretilla elevadora",
+   "bsp": "Zwischen den Maschinen fahren kleine gelbe Gabelstapler."
+  },
+  {
+   "id": "k02-w08",
+   "art": "der",
+   "de": "Gehörschutz",
+   "pl": "",
+   "es": "protección auditiva",
+   "bsp": "Frau Krüger gibt Carlos einen Gehörschutz."
+  },
+  {
+   "id": "k02-w09",
+   "art": "die",
+   "de": "Anlage",
+   "pl": "Anlagen",
+   "es": "instalación, equipo",
+   "bsp": "In der Mitte steht eine neue, glänzende Anlage."
+  },
+  {
+   "id": "k02-w10",
+   "art": "",
+   "de": "aufpassen",
+   "pl": "",
+   "es": "tener cuidado, prestar atención",
+   "bsp": "Deshalb passen wir hier besonders gut auf."
+  },
+  {
+   "id": "k02-w11",
+   "art": "",
+   "de": "sich kümmern um + Akk.",
+   "pl": "",
+   "es": "ocuparse de",
+   "bsp": "Sie kümmern sich um die elektrischen Anlagen."
+  },
+  {
+   "id": "k02-w12",
+   "art": "der",
+   "de": "Schaltschrank",
+   "pl": "Schaltschränke",
+   "es": "armario eléctrico",
+   "bsp": "Sie zeigt ihm den großen Schaltschrank an der Wand."
+  },
+  {
+   "id": "k02-w13",
+   "art": "die",
+   "de": "Sicherung",
+   "pl": "Sicherungen",
+   "es": "fusible",
+   "bsp": "Kabel, Sicherungen, Schalter: Das ist seine Welt."
+  },
+  {
+   "id": "k02-w14",
+   "art": "die",
+   "de": "Besprechung",
+   "pl": "Besprechungen",
+   "es": "reunión",
+   "bsp": "Um neun Uhr gibt es eine kurze Besprechung."
+  },
+  {
+   "id": "k02-w15",
+   "art": "",
+   "de": "sich anmelden für + Akk.",
+   "pl": "",
+   "es": "inscribirse en",
+   "bsp": "Carlos meldet sich für einen Deutschkurs an."
+  }
+ ]
+}

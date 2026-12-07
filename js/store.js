@@ -3,6 +3,7 @@
 // Zwei getrennte Welten:
 //  - items  : objektiv gemessene Aufgaben (Satzbau, Konnektor, Lückentext) → richtig/falsch
 //  - anrufe : Selbsteinschätzung pro Gesprächszug (2 = saß, 1 = fast, 0 = noch nicht)
+//  - geschichte: Stand der Kapitel (Lesestelle, Antworten des laufenden Durchgangs, bestanden)
 // Sie werden nie zu einer gemeinsamen Quote verrechnet.
 //
 // Alle Schlüssel tragen das Präfix "deutschb1:", weil sich alle GitHub-Pages-Projekte
@@ -30,7 +31,10 @@ const fresh = () => ({
   settings: { spanisch: 2, stimme: '', tempo: 1, theme: 'dark', runde: 10, nurHoeren: false },
   items: {},   // "anf-01:satzbau" → { box, n, ok, last }
   anrufe: {},  // "a-01:3" → { n, last, d }
-  tage: {}     // "2026-11-16" → { satzbau:[n,ok], konnektor:[n,ok], luecke:[n,ok], anruf:[nicht,fast,sass] }
+  tage: {},    // "2026-11-16" → { satzbau:[n,ok], konnektor:[n,ok], luecke:[n,ok], anruf:[nicht,fast,sass] }
+  // "kap01" → { pos:{s,teil}, antworten:{"k01-03":1|0}, best, bestanden, versuche, last }
+  // Kam mit dem Modus „Geschichte“ dazu; ältere Stände ohne das Feld werden in complete() ergänzt.
+  geschichte: {}
 });
 
 // Fehlende Felder ergänzen (z. B. neue Einstellungen), ohne Vorhandenes anzutasten.
@@ -39,7 +43,7 @@ function complete(s) {
   return {
     ...f, ...s,
     settings: { ...f.settings, ...(s.settings || {}) },
-    items: s.items || {}, anrufe: s.anrufe || {}, tage: s.tage || {}
+    items: s.items || {}, anrufe: s.anrufe || {}, tage: s.tage || {}, geschichte: s.geschichte || {}
   };
 }
 
@@ -159,6 +163,13 @@ export function importJSON(text, mode) {
     const mine = S.anrufe[k];
     if (!mine || v.d > mine.d || (v.d === mine.d && v.n > mine.n)) S.anrufe[k] = v;
   }
+  for (const [k, v] of Object.entries(r.geschichte)) {
+    const mine = S.geschichte[k];
+    if (!mine) { S.geschichte[k] = v; continue; }
+    const newer = (v.last || '') > (mine.last || '') ? v : mine;
+    S.geschichte[k] = { ...newer, best: Math.max(v.best || 0, mine.best || 0), bestanden: !!(v.bestanden || mine.bestanden),
+      versuche: Math.max(v.versuche || 0, mine.versuche || 0) };
+  }
   const sum = t => Object.values(t).flat().reduce((a, b) => a + b, 0);
   for (const [d, v] of Object.entries(r.tage)) {
     if (!S.tage[d] || sum(v) > sum(S.tage[d])) S.tage[d] = v;
@@ -172,5 +183,48 @@ export function resetAll() {
   S.settings = settings;
   blocked = false;
   status = { state: 'ok', msg: '' };
+  save();
+}
+
+// ---------- Geschichte ----------
+// Ein Durchgang durch ein Kapitel: Szenen lesen, Übungen pro Szene, Abschluss.
+// Die Antworten des laufenden Durchgangs liegen in "antworten"; sind alle beantwortet,
+// wird die Quote gewertet (finishKapitel). Jede Antwort zählt außerdem im Leitner-System (record).
+const kapFresh = () => ({ pos: null, antworten: {}, best: 0, bestanden: false, versuche: 0, last: '' });
+export const kapState = id => S.geschichte[id] || kapFresh();
+const kapEdit = id => S.geschichte[id] || (S.geschichte[id] = kapFresh());
+
+export function setKapPos(id, s, teil) {
+  const k = kapEdit(id);
+  if (k.pos && k.pos.s === s && k.pos.teil === teil) return;
+  k.pos = { s, teil };
+  k.last = today();
+  save();
+}
+
+export function recordKapAntwort(id, sid, ok) {
+  const k = kapEdit(id);
+  k.antworten[sid] = ok ? 1 : 0;
+  k.last = today();
+  save();
+}
+
+// q: Anteil richtig im Durchgang. Gibt zurück, ob das Kapitel (jetzt oder früher) bestanden ist.
+export function finishKapitel(id, q, schwelle) {
+  const k = kapEdit(id);
+  k.versuche++;
+  k.best = Math.max(k.best, q);
+  if (q >= schwelle) k.bestanden = true;
+  k.last = today();
+  save();
+  return k.bestanden;
+}
+
+// Neuer Durchgang: Antworten und Lesestelle zurücksetzen; bestanden und Bestwert bleiben.
+export function resetKapitel(id) {
+  const k = kapEdit(id);
+  k.antworten = {};
+  k.pos = { s: 1, teil: 'lesen' };
+  k.last = today();
   save();
 }

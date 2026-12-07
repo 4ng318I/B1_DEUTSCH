@@ -1,4 +1,4 @@
-"""Prüft die Datenbank in /data: IDs, Verweise, Lösungslisten und Zählung.
+"""Prüft die Datenbank in /data: IDs, Verweise, Lösungslisten und Zählung (auch die Geschichte).
 
 Aufruf (aus dem Projektordner):  python tools/validate.py
 Ende mit Code 1, wenn Fehler gefunden wurden. Warnungen sind nur Hinweise.
@@ -12,7 +12,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 DATA = ROOT / "data"
 KONNEKTOREN = {
     "und", "oder", "aber", "denn", "sondern", "deshalb", "deswegen", "trotzdem", "außerdem", "dann",
-    "danach", "weil", "dass", "ob", "wenn", "als", "obwohl", "damit", "um", "bevor", "nachdem",
+    "danach", "weil", "dass", "ob", "wenn", "als", "obwohl", "damit", "um", "bevor", "nachdem", "da",
     "während", "sobald", "bis", "falls", "sonst", "zuerst", "also",
 }
 errors, warnings = [], []
@@ -42,58 +42,64 @@ blocks = [b["id"] for b in index["bloecke"]]
 count = {"saetze": 0, "satzbau": 0, "konnektor": 0, "luecke": 0, "revisar": 0}
 all_s = []
 
+def check_sentence(s, gram_known, cnt=None):
+    """Prüft einen Satz und zählt seine Aufgaben (in cnt, Standard: count)."""
+    cnt = count if cnt is None else cnt
+    sid, n = s["id"], len(s["chunks"])
+    cnt["saetze"] += 1
+    cnt["revisar"] += bool(s.get("revisar"))
+    if n > 10:
+        errors.append(f"{sid}: mehr als 10 Satzteile")
+    if len(set(s["chunks"])) != n:
+        errors.append(f"{sid}: zwei gleiche Satzteile")
+    if not s.get("es"):
+        errors.append(f"{sid}: Übersetzung fehlt")
+    for g in s.get("gram", []):
+        if g not in gram_known:
+            errors.append(f"{sid}: unbekannte Regel {g}")
+    if "loesungen" in s:
+        cnt["satzbau"] += 1
+        want = sorted(str(i) for i in range(n))
+        if s["loesungen"][0] != "".join(want):
+            errors.append(f"{sid}: erste Lösung muss die Grundreihenfolge sein")
+        if len(set(s["loesungen"])) != len(s["loesungen"]):
+            errors.append(f"{sid}: doppelte Lösung")
+        for sol in s["loesungen"]:
+            if sorted(sol) != want:
+                errors.append(f"{sid}: Lösung {sol} ist keine Permutation von {n} Teilen")
+    if "konnektor" in s:
+        cnt["konnektor"] += 1
+        k = s["konnektor"]
+        if not 0 <= k["i"] < n:
+            errors.append(f"{sid}: konnektor.i außerhalb")
+        else:
+            word = s["chunks"][k["i"]].lower()
+            if word not in KONNEKTOREN:
+                warnings.append(f"{sid}: Satzteil {k['i']} („{word}“) ist kein bekannter Konnektor")
+            if word in [f.lower() for f in k["falsch"]]:
+                errors.append(f"{sid}: richtige Antwort steht unter den falschen")
+        if len(k["falsch"]) != 3 or len(set(k["falsch"])) != 3:
+            errors.append(f"{sid}: konnektor.falsch braucht 3 verschiedene Einträge")
+        if not k.get("warum"):
+            errors.append(f"{sid}: konnektor.warum fehlt")
+    if "luecke" in s:
+        cnt["luecke"] += 1
+        lu = s["luecke"]
+        if not 0 <= lu["i"] < n:
+            errors.append(f"{sid}: luecke.i außerhalb")
+        elif lu["wort"] not in [bare(w) for w in s["chunks"][lu["i"]].split(" ")]:
+            errors.append(f"{sid}: Wort „{lu['wort']}“ steht nicht in Satzteil {lu['i']}")
+        if "falsch" in lu and (len(lu["falsch"]) != 3 or len(set(f.lower() for f in lu["falsch"])) != 3
+                               or lu["wort"].lower() in [f.lower() for f in lu["falsch"]]):
+            errors.append(f"{sid}: luecke.falsch braucht 3 falsche Einträge")
+        if not (lu.get("lemma") or lu.get("hinweis")):
+            errors.append(f"{sid}: luecke braucht lemma oder hinweis")
+
+
 for b in blocks:
     for s in load(f"saetze-{b}"):
         all_s.append(s)
-        sid, n = s["id"], len(s["chunks"])
-        count["saetze"] += 1
-        count["revisar"] += bool(s.get("revisar"))
-        if n > 10:
-            errors.append(f"{sid}: mehr als 10 Satzteile")
-        if len(set(s["chunks"])) != n:
-            errors.append(f"{sid}: zwei gleiche Satzteile")
-        if not s.get("es"):
-            errors.append(f"{sid}: Übersetzung fehlt")
-        for g in s.get("gram", []):
-            if g not in gram_ids:
-                errors.append(f"{sid}: unbekannte Regel {g}")
-        if "loesungen" in s:
-            count["satzbau"] += 1
-            want = sorted(str(i) for i in range(n))
-            if s["loesungen"][0] != "".join(want):
-                errors.append(f"{sid}: erste Lösung muss die Grundreihenfolge sein")
-            if len(set(s["loesungen"])) != len(s["loesungen"]):
-                errors.append(f"{sid}: doppelte Lösung")
-            for sol in s["loesungen"]:
-                if sorted(sol) != want:
-                    errors.append(f"{sid}: Lösung {sol} ist keine Permutation von {n} Teilen")
-        if "konnektor" in s:
-            count["konnektor"] += 1
-            k = s["konnektor"]
-            if not 0 <= k["i"] < n:
-                errors.append(f"{sid}: konnektor.i außerhalb")
-            else:
-                word = s["chunks"][k["i"]].lower()
-                if word not in KONNEKTOREN:
-                    warnings.append(f"{sid}: Satzteil {k['i']} („{word}“) ist kein bekannter Konnektor")
-                if word in [f.lower() for f in k["falsch"]]:
-                    errors.append(f"{sid}: richtige Antwort steht unter den falschen")
-            if len(k["falsch"]) != 3 or len(set(k["falsch"])) != 3:
-                errors.append(f"{sid}: konnektor.falsch braucht 3 verschiedene Einträge")
-            if not k.get("warum"):
-                errors.append(f"{sid}: konnektor.warum fehlt")
-        if "luecke" in s:
-            count["luecke"] += 1
-            lu = s["luecke"]
-            if not 0 <= lu["i"] < n:
-                errors.append(f"{sid}: luecke.i außerhalb")
-            elif lu["wort"] not in [bare(w) for w in s["chunks"][lu["i"]].split(" ")]:
-                errors.append(f"{sid}: Wort „{lu['wort']}“ steht nicht in Satzteil {lu['i']}")
-            if "falsch" in lu and (len(lu["falsch"]) != 3 or len(set(f.lower() for f in lu["falsch"])) != 3
-                                   or lu["wort"].lower() in [f.lower() for f in lu["falsch"]]):
-                errors.append(f"{sid}: luecke.falsch braucht 3 falsche Einträge")
-            if not (lu.get("lemma") or lu.get("hinweis")):
-                errors.append(f"{sid}: luecke braucht lemma oder hinweis")
+        check_sentence(s, gram_ids)
 unique(all_s, "saetze")
 
 wort = load("wortschatz")
@@ -139,6 +145,138 @@ for g in gram:
     if g["id"] not in used:
         warnings.append(f"{g['id']}: keine Sätze zu dieser Regel")
 
+# ---------- Geschichte ----------
+def words(text):
+    return [w for w in text.split() if re.search(r"\w", w)]
+
+
+norm = lambda x: re.sub(r"\s+", " ", x).strip()
+story = index.get("geschichte")
+story_lines = []
+if story:
+    metas = story["kapitel"]
+    if [m["nr"] for m in metas] != list(range(1, len(metas) + 1)):
+        errors.append("index.geschichte: Kapitel nicht fortlaufend nummeriert")
+    bereit = [m for m in metas if m.get("bereit")]
+    if [m["nr"] for m in bereit] != list(range(1, len(bereit) + 1)):
+        errors.append("index.geschichte: fertige Kapitel müssen lückenlos ab Kapitel 1 kommen")
+    if not 0 < story.get("schwelle", 0) <= 1:
+        errors.append("index.geschichte: schwelle fehlt oder ist ungültig")
+    earlier = set()          # Regeln früherer Kapitel
+    seen_ids = {s["id"] for s in all_s}
+    seen_rules = set(gram_ids)
+    total_words = 0
+    for meta in bereit:
+        path = DATA / f"geschichte-{meta['id']}.json"
+        if not path.exists():
+            errors.append(f"{meta['id']}: Datei {path.name} fehlt")
+            continue
+        k = json.loads(path.read_text(encoding="utf-8"))
+        kid = k["id"]
+        for f in ("id", "nr", "titel"):
+            if k[f] != meta[f]:
+                errors.append(f"{kid}: Feld {f} passt nicht zu index.json")
+        own = {r["id"] for r in k["regeln"]}
+        if k["neu"] != [r["id"] for r in k["regeln"]]:
+            errors.append(f"{kid}: neu muss die Regeln des Kapitels auflisten")
+        for r in k["regeln"]:
+            if r["id"] in seen_rules:
+                errors.append(f"{kid}: Regel-ID {r['id']} doppelt")
+            seen_rules.add(r["id"])
+            if r.get("kap") != kid:
+                errors.append(f"{kid}: Regel {r['id']} ohne passendes Feld kap")
+            for f in ("titel", "muster", "erklaerung_es"):
+                if not r.get(f):
+                    errors.append(f"{kid}: Regel {r['id']}: Feld {f} fehlt")
+            if len(r.get("beispiele", [])) < 3 or len(r.get("fehler", [])) < 2:
+                errors.append(f"{kid}: Regel {r['id']} braucht ≥ 3 Beispiele und ≥ 2 typische Fehler")
+        allowed_review = gram_ids | earlier
+        for g in k["wiederholung"]:
+            if g not in allowed_review:
+                errors.append(f"{kid}: Wiederholung {g} ist keine Regel aus früheren Kapiteln oder der Grammatik")
+        known = allowed_review | own
+        cnt = {"saetze": 0, "satzbau": 0, "konnektor": 0, "luecke": 0, "revisar": 0}
+
+        if not 3 <= len(k["szenen"]) <= 4:
+            errors.append(f"{kid}: {len(k['szenen'])} Szenen (erwartet 3–4)")
+        text = ""
+        kw = 0
+        sents = []
+        for si, sz in enumerate(k["szenen"], 1):
+            for pa in sz["absaetze"]:
+                if not pa.get("de") or not pa.get("es"):
+                    errors.append(f"{kid} Szene {si}: Absatz ohne de oder es")
+            wc = sum(len(words(pa["de"])) for pa in sz["absaetze"])
+            kw += wc
+            text += " " + " ".join(pa["de"] for pa in sz["absaetze"])
+            if not 150 <= wc <= 250:
+                errors.append(f"{kid} Szene {si}: {wc} Wörter (erwartet 150–250)")
+            if not 5 <= len(sz["saetze"]) <= 8:
+                errors.append(f"{kid} Szene {si}: {len(sz['saetze'])} Übungen (erwartet 5–8)")
+            sents += sz["saetze"]
+        if not 5 <= len(k["abschluss"]) <= 10:
+            errors.append(f"{kid}: Abschluss mit {len(k['abschluss'])} Übungen (erwartet 5–10)")
+        if k["nr"] > 1 and not ({s["neu"] for s in k["abschluss"]} == {True, False}):
+            errors.append(f"{kid}: Abschluss braucht Neues und Wiederholung")
+        sents += k["abschluss"]
+        total_words += kw
+        if not 600 <= kw <= 800:
+            errors.append(f"{kid}: {kw} Wörter (erwartet etwa 700)")
+
+        es_seen = set()
+        review_grams = set()
+        for s in sents:
+            check_sentence(s, known, cnt)
+            sid = s["id"]
+            if sid in seen_ids:
+                errors.append(f"{kid}: doppelte Satz-ID {sid}")
+            seen_ids.add(sid)
+            if not sid.startswith(f"k{k['nr']:02d}-"):
+                errors.append(f"{kid}: Satz-ID {sid} passt nicht zum Kapitel")
+            if sum(("loesungen" in s, "konnektor" in s, "luecke" in s)) != 1:
+                errors.append(f"{sid}: Sätze der Geschichte liefern genau eine Übung")
+            if s["es"] in es_seen:
+                errors.append(f"{sid}: Übersetzung im Kapitel doppelt")
+            es_seen.add(s["es"])
+            if not s.get("gram"):
+                errors.append(f"{sid}: gram fehlt")
+            if s.get("neu") is True:
+                if not set(s["gram"]) & own:
+                    errors.append(f"{sid}: als neu markiert, aber ohne Regel des Kapitels")
+            elif s.get("neu") is False:
+                if set(s["gram"]) & own:
+                    errors.append(f"{sid}: Wiederholung mit einer neuen Regel des Kapitels")
+                review_grams |= set(s["gram"])
+            else:
+                errors.append(f"{sid}: Feld neu fehlt")
+        for g in set(k["wiederholung"]) - review_grams:
+            warnings.append(f"{kid}: Wiederholung {g} kommt in keiner Übung vor")
+        for g in own - {g for s in sents for g in s["gram"]}:
+            errors.append(f"{kid}: neue Regel {g} ohne Übung")
+        share = sum(s["neu"] for s in sents) / len(sents)
+        if own and not 0.5 <= share <= 0.7:
+            errors.append(f"{kid}: Anteil neuer Grammatik {share:.0%} (erwartet etwa 60 %)")
+
+        for r in k["regeln"]:
+            for b in r["beispiele"]:
+                if norm(b).rstrip(".!?:") not in norm(text):
+                    errors.append(f"{kid}: Beispiel der Regel {r['id']} steht nicht im Text: {b}")
+        unique(k["wortschatz"], f"{kid} wortschatz")
+        if not 10 <= len(k["wortschatz"]) <= 15:
+            errors.append(f"{kid}: {len(k['wortschatz'])} Wörter im Wortschatz (erwartet 10–15)")
+        for w in k["wortschatz"]:
+            for f in ("de", "es", "bsp"):
+                if not w.get(f):
+                    errors.append(f"{kid} {w.get('id')}: Feld {f} fehlt")
+        count["revisar"] += cnt["revisar"]
+        earlier |= own
+        story_lines.append(f"  Kap. {k['nr']} {k['titel']}: {len(k['szenen'])} Szenen, {kw} Wörter, {cnt['saetze']} Übungen "
+                           f"(Satzbau {cnt['satzbau']}, Konnektor {cnt['konnektor']}, Lückentext {cnt['luecke']}), "
+                           f"neu {share:.0%}, Wortschatz {len(k['wortschatz'])}")
+    if len(bereit) == len(metas) and not 8000 <= total_words <= 9000:
+        errors.append(f"Geschichte: {total_words} Wörter insgesamt (erwartet 8 000–9 000)")
+    story_lines.insert(0, f"Geschichte: {len(bereit)} von {len(metas)} Kapiteln fertig, {total_words} Wörter")
+
 ui = load("ui")
 for path in (ROOT / "js").rglob("*.js"):
     for key in re.findall(r"\b[TGL]\('([a-z_]+)'\)", path.read_text(encoding="utf-8")):
@@ -167,6 +305,8 @@ else:
 print(f"Sätze: {count['saetze']}  →  Satzbau {count['satzbau']}, Konnektor {count['konnektor']}, Lückentext {count['luecke']}")
 print(f"Wortschatz: {len(wort)}   Redemittel: {len(rede)}   Regeln: {len(gram)}")
 print(f"Anrufe: {len(anrufe)} mit {zuege} eigenen Gesprächszügen")
+for line in story_lines:
+    print(line)
 print(f"Mit „revisar“ markiert: {count['revisar']}")
 for w in warnings:
     print("WARNUNG:", w)

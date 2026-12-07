@@ -122,5 +122,13 @@
  },
  "daten_hinweis": {
   "de": "Der Fortschritt liegt nur auf diesem Gerät. Um ihn auf ein anderes Gerät zu bringen: hier exportieren, dort importieren."
+ },
+ "geschichte": {
+  "de": "Geschichte",
+  "es": "Historia: un curso en forma de novela"
+ },
+ "geschichte_hinweis": {
+  "de": "Jedes Kapitel: Szenen lesen, nach jeder Szene üben, am Ende eine Wiederholung. Ab 70 % richtig öffnet sich das nächste Kapitel. Falsche Antworten kommen bei „Wiederholen“ zuerst wieder.",
+  "es": "Cada capítulo: leer las escenas, practicar después de cada una y un repaso final. Con un 70 % de aciertos se abre el capítulo siguiente."
  }
 }

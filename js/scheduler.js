@@ -7,16 +7,17 @@ import { C } from './content.js';
 import { S, BOX_DAYS } from './store.js';
 import { shuffle } from './dom.js';
 
-export function pool({ typ, block, gram } = {}) {
-  return C.items.filter(i =>
+// list: Aufgabenliste (Standard: die Aufgaben aus „Üben“; die Geschichte übergibt C.gItems)
+export function pool({ typ, block, gram } = {}, list = C.items) {
+  return list.filter(i =>
     (!typ || i.typ === typ) &&
     (!block || i.s.block === block) &&
     (!gram || i.s.gram.includes(gram)));
 }
 
-export function pick(filter, n) {
+export function pick(filter, n, list = C.items) {
   const now = Date.now();
-  const scored = pool(filter).map(i => {
+  const scored = pool(filter, list).map(i => {
     const p = S.items[i.key];
     let pr = 1, box = 0;
     if (p) {
@@ -35,4 +36,11 @@ export function pick(filter, n) {
     if (out.length >= n) break;
   }
   return shuffle(out);
+}
+
+// Fällig = schon geübt und Wiedervorlage-Frist abgelaufen (oder zuletzt falsch).
+export function isDue(key, now = Date.now()) {
+  const p = S.items[key];
+  if (!p) return false;
+  return (now - new Date(p.last + 'T00:00:00').getTime()) / 864e5 >= BOX_DAYS[p.box];
 }

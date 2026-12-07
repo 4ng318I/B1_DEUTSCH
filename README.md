@@ -33,6 +33,7 @@ cuenta. Rondas cortas de 5, 10 o 20 ejercicios: sin rachas, sin objetivos diario
 | 🧩 **Satzbau** | Ordenar las partes de una frase: verbo en posición 2, inversión, Satzklammer, TeKaMoLo y subordinadas con el verbo al final. Se aceptan todos los órdenes correctos, no solo uno. |
 | 🔗 **Konnektoren** | Una frase y cuatro conectores: weil, dass, ob, wenn, als, obwohl, damit, um … zu, deshalb, trotzdem, außerdem, denn, sondern… |
 | ✏️ **Lückentext** | La palabra que falta: preposiciones fijas, Wechselpräpositionen, pronombres relativos, terminaciones de adjetivo, Partizip II, Konjunktiv II, Passiv, zu + Infinitiv y comparativos. |
+| 📖 **Geschichte** | Curso de gramática B1 contado como una novela, «Ein Jahr bei Brenner Technik»: 12 capítulos de unas 700 palabras, divididos en escenas con traducción por párrafo, ejercicios después de cada escena y un repaso al final. Con un 70 % de aciertos se abre el capítulo siguiente. |
 | 📞 **Anrufe** | Llamadas simuladas. El interlocutor habla en voz alta y tú respondes. |
 | 📚 **Nachschlagen** | Vocabulario por bloque y Abteilung, Redemittel (frases hechas) por función y gramática explicada en español. |
 | 📈 **Fortschritt** | Gráficas y dónde fallas: por regla gramatical, por conector, por verbo + preposición y por bloque. |
@@ -184,6 +185,28 @@ progreso se pierde.
 
 ---
 
+### 8. 📖 Geschichte: el curso en forma de novela
+
+Carlos, electricista español, pasa un año en Brenner Technik, una empresa mediana que introduce un
+sistema de IA en la producción. Cada capítulo trae gramática nueva y repasa la de los anteriores.
+
+1. **Lees una escena** (150–250 palabras). ▶ lee un párrafo en voz alta, **▶ Szene anhören** la escena
+   entera. El botón **ES** muestra la traducción de ese párrafo; está oculta por defecto.
+2. **Practicas esa escena**: 5–8 ejercicios (Satzbau, conectores, Lückentext) con frases de la historia.
+3. Tras la última escena viene el **Abschluss**: un repaso de lo nuevo y de capítulos anteriores.
+4. Si aciertas **al menos el 70 %** del capítulo, se abre el siguiente. Los capítulos ya superados se
+   pueden repetir cuando quieras (**Kapitel noch einmal**).
+
+La app **recuerda dónde lo dejaste**: escena y ejercicios ya contestados. «Weiterlesen» en la portada
+y en 📖 Geschichte te lleva directamente allí. Los fallos entran en el sistema Leitner de siempre: en
+**🔁 Wiederholen** salen primero. La gramática y el vocabulario de cada capítulo también están en
+📚 Nachschlagen.
+
+<p>
+  <img src="docs/img/geschichte.png" alt="Una escena de la Geschichte con la traducción de un párrafo abierta" width="49%">
+  <img src="docs/img/geschichte-kapitel.png" alt="Vista de un capítulo con escenas, resultado y gramática" width="49%">
+</p>
+
 ## Contenido
 
 | | Cantidad |
@@ -193,6 +216,7 @@ progreso se pierde.
 | Redemittel | 100 frases hechas en 10 funciones: presentarse al teléfono, pedir, pedir aclaración, acordar citas, cancelar y aplazar, disculparse, proponer, confirmar, empezar y cerrar correos, despedirse |
 | Gramática | 20 reglas B1 explicadas en español, con ejemplos de oficina y errores típicos de hispanohablantes |
 | Llamadas | 8 guiones completos (47 turnos propios) |
+| Geschichte | Capítulos 1–2 de 12 (unas 700 palabras cada uno, 4 escenas, 32 ejercicios, 15 palabras nuevas). Plan completo en [docs/geschichte-plan.md](docs/geschichte-plan.md) |
 
 Reglas de gramática: verbo en posición 2 · Satzklammer · TeKaMoLo · und/aber/oder/denn/sondern ·
 deshalb/trotzdem/außerdem/dann · weil/dass · ob y preguntas indirectas · wenn/als · obwohl/trotzdem ·
@@ -222,7 +246,14 @@ python tools/validate.py              # banco de datos + control de VERSION
 python tools/test_check_version.py    # prueba del control de VERSION y del hook
 python tools/e2e.py                   # prueba completa en Chromium (Playwright)
 python tools/screenshots.py           # regenera las capturas de docs/img/
+python tools/gen_geschichte.py        # genera data/geschichte-kapXX.json desde tools/geschichte/kapXX.py
 ```
+
+Los capítulos de la Geschichte se escriben en `tools/geschichte/kapXX.py` (texto, traducción,
+reglas, ejercicios y vocabulario) y `tools/gen_geschichte.py` los convierte en JSON. Ese script
+calcula los órdenes válidos de Satzbau a partir de frases completas y avisa si algo no cuadra. Los
+IDs de las frases (`k01-07`…) salen del orden: una vez publicado un capítulo, solo se añaden frases
+al final.
 
 `tools/e2e.py` comprueba:
 
@@ -230,7 +261,10 @@ python tools/screenshots.py           # regenera las capturas de docs/img/
 - todos los órdenes de Satzbau y todas las opciones de conector y Lückentext;
 - que el progreso y la caché de Satzbau B2 en el mismo origen quedan intactos;
 - la migración del progreso, el aviso de actualización y que no haya scroll horizontal en móvil
-  (360 px) ni en tablet.
+  (360 px) ni en tablet;
+- la Geschichte: bloqueo y desbloqueo con el 70 %, traducción oculta por defecto, que la posición
+  de lectura sobreviva a una recarga, los fallos en el sistema Leitner, la exportación y la
+  importación, y que funcione sin conexión.
 
 ### Esquema de una frase
 

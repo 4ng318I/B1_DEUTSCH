@@ -6,16 +6,17 @@ import { stopSpeaking } from './speech.js';
 import { startView } from './views/start.js';
 import { sessionView } from './views/session.js';
 import { anrufeView, anrufView } from './views/anrufe.js';
+import { geschichteView, kapitelView } from './views/geschichte.js';
 import { nachschlagenView } from './views/nachschlagen.js';
 import { fortschrittView } from './views/fortschritt.js';
 import { einstellungenView } from './views/einstellungen.js';
 
 const VIEWS = {
-  '': startView, ueben: sessionView, anrufe: anrufeView, anruf: anrufView,
+  '': startView, ueben: sessionView, anrufe: anrufeView, anruf: anrufView, geschichte: geschichteView, kapitel: kapitelView,
   nachschlagen: nachschlagenView, fortschritt: fortschrittView, einstellungen: einstellungenView
 };
-const NAV = [['', 'ueben', '🎯'], ['anrufe', 'anrufe', '📞'], ['nachschlagen', 'nachschlagen', '📚'], ['fortschritt', 'fortschritt', '📈'], ['einstellungen', 'einstellungen', '⚙️']];
-const NAV_OF = { ueben: '', anruf: 'anrufe' };
+const NAV = [['', 'ueben', '🎯'], ['geschichte', 'geschichte', '📖'], ['anrufe', 'anrufe', '📞'], ['nachschlagen', 'nachschlagen', '📚'], ['fortschritt', 'fortschritt', '📈'], ['einstellungen', 'einstellungen', '⚙️']];
+const NAV_OF = { ueben: '', anruf: 'anrufe', kapitel: 'geschichte' };
 
 const root = document.getElementById('view');
 const nav = document.getElementById('nav');
@@ -30,7 +31,7 @@ function route() {
   stopSpeaking();
   const active = name in NAV_OF ? NAV_OF[name] : (VIEWS[name] ? name : '');
   nav.replaceChildren(...NAV.map(([id, key, emo]) =>
-    h('a', { href: '#/' + id, class: id === active ? 'on' : '' }, emo + ' ' + T(key))));
+    h('a', { href: '#/' + id, class: id === active ? 'on' : '', title: T(key) }, emo + ' ', h('span', { class: 'lbl' }, T(key)))));
   root.replaceChildren();
   root.className = '';
   view(root, arg, params);

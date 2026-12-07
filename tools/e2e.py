@@ -1,4 +1,4 @@
-"""End-to-End-Test in Chromium (Playwright): Installierbarkeit, Offline, alle Übungen.
+"""End-to-End-Test in Chromium (Playwright): Installierbarkeit, Offline, alle Übungen, Geschichte.
 
 Aufruf (aus dem Projektordner):  python tools/e2e.py [Ordner für Screenshots]
 """
@@ -72,7 +72,7 @@ async () => {
     if (!b) throw new Error('Knopf fehlt: ' + text);
     b.click();
   };
-  for (const it of C.items) {
+  for (const it of [...C.items, ...C.gItems]) {
     const s = it.s;
     if (it.typ === 'satzbau') {
       const orders = [...s.loesungen, [...s.loesungen[0]].reverse().join('')];
@@ -110,6 +110,44 @@ async () => {
   return out;
 }
 """
+
+# Beantwortet die gerade angezeigte Aufgabe der Geschichte (erkannt an der spanischen Übersetzung).
+ANSWER = r"""
+async (wrong) => {
+  const { C } = await import('/js/content.js');
+  const cue = document.querySelector('main .cue')?.textContent;
+  const it = C.gItems.find(i => i.s.es === cue);
+  if (!it) return 'keine Aufgabe zu: ' + cue;
+  const s = it.s;
+  const btn = (sel, txt) => [...document.querySelectorAll(sel)].find(b => b.textContent.toLowerCase() === txt.toLowerCase());
+  if (it.typ === 'satzbau') {
+    const ord = wrong ? [...s.loesungen[0]].reverse().join('') : s.loesungen[0];
+    for (const d of ord) btn('.bank button', s.chunks[+d]).click();
+    document.querySelector('.ex .btn.primary').click();
+  } else {
+    const right = it.typ === 'konnektor' ? s.chunks[s.konnektor.i] : s.luecke.wort;
+    const opts = [...document.querySelectorAll('.opts button')];
+    (wrong ? opts.find(b => b.textContent.toLowerCase() !== right.toLowerCase()) : btn('.opts button', right)).click();
+  }
+  return 'ok';
+}"""
+
+
+def answer_round(page, wrong=False, limit=None):
+    """Beantwortet Aufgaben, bis die Auswertung kommt (oder limit erreicht ist). Gibt die Anzahl zurück."""
+    n = 0
+    while limit is None or n < limit:
+        page.wait_for_selector(".ex, .result-emo")
+        if not page.locator(".ex").count():
+            break
+        r = page.evaluate(ANSWER, wrong)
+        if r != "ok":
+            check(False, "Geschichte: " + r)
+            break
+        n += 1
+        page.locator("button.next").click()
+    return n
+
 
 srv = serve()
 base = f"http://127.0.0.1:{srv.server_address[1]}/"
@@ -213,6 +251,106 @@ with sync_playwright() as p:
     if SHOTS:
         page.screenshot(path=str(SHOTS / "anruf.png"), full_page=True)
 
+    # ---------- Geschichte ----------
+    # Stand aus der Zeit vor dem Modus (ohne Feld "geschichte") bleibt erhalten
+    alt = page.evaluate("localStorage.getItem('deutschb1:progress')")
+    page.evaluate("""() => { const s = JSON.parse(localStorage.getItem('deutschb1:progress')); delete s.geschichte;
+        s.items['tel-01:satzbau'] = { box: 3, n: 4, ok: 4, last: '2026-11-30' };
+        localStorage.setItem('deutschb1:progress', JSON.stringify(s)); }""")
+    page.goto(base + "#/geschichte")
+    page.reload()
+    page.wait_for_selector(".card")
+    st = page.evaluate("import('/js/store.js').then(m => [m.S.geschichte, m.S.items['tel-01:satzbau'], m.S.v])")
+    check(st[0] == {} and st[1]["box"] == 3 and st[2] == 1, "Geschichte: älterer Fortschritt ohne Geschichte wird übernommen, nichts geht verloren")
+    k = page.evaluate("""import('/js/content.js').then(({ C }) => C.kapitel.map(k => ({ id: k.id, szenen: k.szenen.map(s => [s.absaetze.length, s.saetze.length]),
+        abschluss: k.abschluss.length, n: k.items.length })))""")
+    check(len(k) >= 2 and all(x["n"] == sum(s[1] for s in x["szenen"]) + x["abschluss"] for x in k),
+          f"Geschichte: {len(k)} Kapitel geladen, je eine Übung pro Satz")
+    check(page.locator(".card.locked", has_text="Erst Kapitel 1").count() == 1, "Geschichte: Kapitel 2 ist gesperrt, solange Kapitel 1 nicht bestanden ist")
+    page.goto(base + "#/kapitel/kap02")
+    page.wait_for_selector("main h1")
+    check(page.locator(".note", has_text="öffnet sich").count() == 1, "Geschichte: gesperrtes Kapitel zeigt Hinweis statt Inhalt")
+
+    # Szene lesen: Absätze, Übersetzung verborgen bis zum Antippen
+    page.goto(base + "#/kapitel/kap01?s=1")
+    page.wait_for_selector(".para")
+    check(page.locator(".para").count() == k[0]["szenen"][0][0], "Szene 1: alle Absätze werden angezeigt")
+    check(not page.locator(".para .es").first.is_visible(), "Szene 1: spanische Übersetzung zunächst verborgen")
+    page.locator(".para .es-btn").first.click()
+    check(page.locator(".para .es").first.is_visible() and page.locator(".para .es:visible").count() == 1,
+          "Szene 1: Übersetzung pro Absatz auf Knopfdruck")
+    if SHOTS:
+        page.screenshot(path=str(SHOTS / "geschichte-szene.png"), full_page=True)
+
+    # Lesestelle: Übungen anfangen, abbrechen, neu laden → es geht dort weiter
+    page.locator("a", has_text="Übungen zur Szene").click()
+    answer_round(page, limit=2)
+    page.goto(base + "#/geschichte")
+    page.reload()
+    page.wait_for_selector(".card")
+    check(page.locator("a.btn.primary", has_text="Übungen zu Szene 1").count() == 1, "Lesestelle: nach Neuladen geht es mit den Übungen zu Szene 1 weiter")
+    page.locator("a.btn.primary", has_text="Übungen zu Szene 1").click()
+    page.wait_for_selector(".ex")
+    rest = k[0]["szenen"][0][1] - 2
+    check(page.locator(".sess-head", has_text=f"1 / {rest}").count() == 1, f"Lesestelle: nur die {rest} offenen Übungen der Szene")
+    answer_round(page)
+    page.goto(base + "#/kapitel/kap01?s=2")
+    page.wait_for_selector(".para")
+    page.goto(base + "#/")
+    page.wait_for_selector("main h1")
+    check(page.locator(".card.c-geschichte a.btn.primary", has_text="Szene 2").count() == 1, "Lesestelle: Start zeigt „Weiterlesen: Szene 2“")
+
+    # Kapitel 1 vollständig richtig → bestanden, Kapitel 2 offen
+    for nr in range(2, len(k[0]["szenen"]) + 1):
+        page.goto(base + f"#/kapitel/kap01?s={nr}&ueben=1")
+        answer_round(page)
+    page.goto(base + "#/kapitel/kap01?s=a")
+    answer_round(page)
+    page.wait_for_selector(".card.result")
+    check(page.locator(".card.result", has_text="100 % richtig").count() == 1 and page.locator(".card.result", has_text="Bestanden").count() == 1,
+          "Kapitel 1: alles richtig → 100 %, bestanden")
+    if SHOTS:
+        page.screenshot(path=str(SHOTS / "geschichte-ergebnis.png"), full_page=True)
+    page.goto(base + "#/geschichte")
+    page.wait_for_selector(".card")
+    check(page.locator(".card.locked", has_text="Erst Kapitel").count() == 0, "Kapitel 2 ist nach dem Bestehen offen")
+
+    # Kapitel 2 alles falsch → nicht bestanden; Fehler landen im Leitner-System
+    for nr in range(1, len(k[1]["szenen"]) + 1):
+        page.goto(base + f"#/kapitel/kap02?s={nr}&ueben=1")
+        answer_round(page, wrong=True)
+    page.goto(base + "#/kapitel/kap02?s=a")
+    answer_round(page, wrong=True)
+    page.wait_for_selector(".card.result")
+    st = page.evaluate("""import('/js/store.js').then(m => ({ g: m.S.geschichte.kap02,
+        box0: Object.entries(m.S.items).filter(([key, v]) => key.startsWith('k02-') && v.box === 0).length }))""")
+    check(not st["g"]["bestanden"] and st["g"]["versuche"] == 1 and page.locator(".card.result", has_text="Zum Bestehen").count() == 1,
+          "Kapitel 2: unter 70 % → nicht bestanden, Hinweis zum Wiederholen")
+    check(st["box0"] == k[1]["n"], f"Leitner: alle {k[1]['n']} falschen Antworten aus Kapitel 2 stehen in Fach 0")
+    page.goto(base + "#/geschichte")
+    page.wait_for_selector(".card")
+    due = page.locator("a.btn", has_text="Wiederholen").inner_text()
+    check(f"{k[1]['n']} fällig" in due, f"Geschichte: Wiederholen zeigt die fälligen Aufgaben ({due})")
+    page.locator("a.btn", has_text="Wiederholen").click()
+    answer_round(page)
+    check(page.locator("h1", has_text="richtig").count() == 1, "Geschichte: Wiederholungsrunde bis zur Auswertung")
+    # neuer Durchgang: Antworten weg, bester Wert und „bestanden“ bleiben
+    page.goto(base + "#/kapitel/kap01")
+    page.wait_for_selector(".card.result")
+    page.locator("button", has_text="Kapitel noch einmal").click()
+    page.wait_for_selector(".para")
+    st = page.evaluate("import('/js/store.js').then(m => m.S.geschichte.kap01)")
+    check(st["bestanden"] and st["best"] == 1 and st["antworten"] == {} and st["pos"]["s"] == 1,
+          "Kapitel noch einmal: neuer Durchgang, Bestanden bleibt")
+    page.goto(base + "#/nachschlagen/wortschatz")
+    page.wait_for_selector(".entry")
+    page.select_option("select[aria-label=Block]", "geschichte")
+    n_ws = page.evaluate("import('/js/content.js').then(({ C }) => C.kapitel.reduce((a, k) => a + k.wortschatz.length, 0))")
+    check(page.locator(".entry").count() == n_ws, f"Nachschlagen: {n_ws} Wörter aus der Geschichte filterbar")
+    page.goto(base + "#/nachschlagen/grammatik")
+    page.wait_for_selector("details")
+    check(page.locator("h2", has_text="Aus der Geschichte").count() == 1, "Nachschlagen: Grammatik der Geschichte eigener Abschnitt")
+
     page.goto(base + "#/fortschritt")
     page.wait_for_selector("text=Selbst eingeschätzt")
     check(page.locator(".chart svg").count() == 0, "Fortschritt: mit nur einem Übungstag noch kein Diagramm")
@@ -235,15 +373,17 @@ with sync_playwright() as p:
     page.evaluate("import('/js/store.js').then(m => m.resetAll())")
     empty = page.evaluate("import('/js/store.js').then(m => Object.keys(m.S.items).length)")
     page.evaluate("t => import('/js/store.js').then(m => m.importJSON(t, 'zusammenfuehren'))", exp)
-    back = page.evaluate("import('/js/store.js').then(m => [Object.keys(m.S.items).length, Object.keys(m.S.anrufe).length])")
-    check(empty == 0 and back[0] >= 10 and back[1] == eigene, f"Export/Import stellt den Fortschritt wieder her {back}")
+    back = page.evaluate("import('/js/store.js').then(m => [Object.keys(m.S.items).length, Object.keys(m.S.anrufe).length, m.S.geschichte])")
+    check(empty == 0 and back[0] >= 10 and back[1] == eigene, f"Export/Import stellt den Fortschritt wieder her {back[:2]}")
+    check(back[2].get("kap01", {}).get("bestanden") and "kap02" in back[2], "Export/Import: Stand der Geschichte kommt mit")
 
     # Kein "null" / "[object …]" als Text – auf allen Spanisch-Stufen
     junk = []
     for level in (2, 1, 0):
         page.evaluate(f"import('/js/store.js').then(m => {{ m.S.settings.spanisch = {level}; m.save(); }})")
         for route in ["#/", "#/ueben", "#/anrufe", "#/anruf/a-04", "#/nachschlagen/wortschatz", "#/nachschlagen/redemittel",
-                      "#/nachschlagen/grammatik", "#/fortschritt", "#/einstellungen"]:
+                      "#/nachschlagen/grammatik", "#/fortschritt", "#/einstellungen", "#/geschichte", "#/kapitel/kap01",
+                      "#/kapitel/kap02", "#/kapitel/kap01?s=1"]:
             page.goto(base + route)
             page.wait_for_selector("main h1, main h2")
             if route == "#/anruf/a-04":
@@ -275,7 +415,8 @@ with sync_playwright() as p:
         page.set_viewport_size({"width": w, "height": hgt})
         bad = []
         for route in ["#/", "#/ueben?typ=satzbau", "#/ueben?typ=konnektor", "#/anrufe", "#/anruf/a-01", "#/nachschlagen/wortschatz",
-                      "#/nachschlagen/grammatik", "#/fortschritt", "#/einstellungen"]:
+                      "#/nachschlagen/grammatik", "#/fortschritt", "#/einstellungen", "#/geschichte", "#/kapitel/kap01",
+                      "#/kapitel/kap01?s=2", "#/kapitel/kap01?s=1&ueben=1"]:
             page.goto(base + route)
             page.wait_for_selector("main h1, main h2")
             if not page.evaluate("document.documentElement.scrollWidth <= window.innerWidth"):
@@ -327,7 +468,9 @@ with sync_playwright() as p:
     page.wait_for_selector(".bank button")
     page.goto(base + "#/nachschlagen/grammatik")
     page.wait_for_selector("details")
-    check(True, "Offline (Server gestoppt): Start, Übung und Nachschlagen laden aus dem Cache")
+    page.goto(base + "#/kapitel/kap02?s=1")
+    page.wait_for_selector(".para")
+    check(True, "Offline (Server gestoppt): Start, Übung, Nachschlagen und Geschichte laden aus dem Cache")
     ctx.close()
 
 check(not errors, f"Keine JavaScript-Fehler in der Konsole {errors[:5]}")

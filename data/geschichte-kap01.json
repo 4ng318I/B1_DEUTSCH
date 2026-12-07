@@ -1,0 +1,1018 @@
+{
+ "id": "kap01",
+ "nr": 1,
+ "titel": "Ankunft",
+ "es": "Llegada",
+ "zeit": "September",
+ "emoji": "🧳",
+ "neu": [
+  "k-kasus",
+  "k-perfekt"
+ ],
+ "wiederholung": [
+  "g-verb2",
+  "g-klammer",
+  "g-konn0"
+ ],
+ "regeln": [
+  {
+   "id": "k-kasus",
+   "titel": "Nominativ, Akkusativ, Dativ: die Artikel",
+   "muster": "            mask.          fem.           neutro         plural\nNom. wer?   der / ein      die / eine     das / ein      die\nAkk. wen?   den / einen    die / eine     das / ein      die\nDat. wem?   dem / einem    der / einer    dem / einem    den (+n)\nPronombres: er → ihn → ihm · sie → sie → ihr · Sie → Sie → Ihnen",
+   "erklaerung_es": "El alemán marca la función de cada sustantivo en el artículo. Nominativ = sujeto (¿quién?): «Die Vermieterin wartet». Akkusativ = complemento directo (¿qué?, ¿a quién?): «Carlos trägt den Koffer». En Akkusativ solo cambia el masculino: der → den, ein → einen. Dativ = la persona que recibe algo (¿a quién?): con geben, zeigen, schreiben, schicken o leihen la persona va en Dativ y la cosa en Akkusativ: «Sie gibt ihm den Schlüssel». Además, mit, bei, nach, von, zu, aus y seit siempre llevan Dativ: mit dem Zug, von meinem Sohn. Los posesivos (mein, sein, ihr…) llevan las mismas terminaciones que ein: seiner Schwester, seinen Rucksack.",
+   "beispiele": [
+    "Sie nimmt die Sporttasche, und Carlos trägt den Koffer zum Auto.",
+    "Frau Haas zeigt ihm die Küche und das Bad.",
+    "Im Keller steht das Fahrrad von meinem Sohn.",
+    "Carlos bezahlt mit der Karte und packt alles in seinen Rucksack.",
+    "Zu Hause schreibt Carlos seiner neuen Chefin eine kurze Nachricht."
+   ],
+   "fehler": [
+    {
+     "falsch": "Carlos trägt der Koffer zum Auto.",
+     "richtig": "Carlos trägt den Koffer zum Auto.",
+     "warum": "El maletín es el complemento directo y es masculino: der → den."
+    },
+    {
+     "falsch": "Er fährt mit das Fahrrad.",
+     "richtig": "Er fährt mit dem Fahrrad.",
+     "warum": "mit siempre lleva Dativ: das Fahrrad → dem Fahrrad."
+    },
+    {
+     "falsch": "Frau Haas zeigt ihn die Küche.",
+     "richtig": "Frau Haas zeigt ihm die Küche.",
+     "warum": "A quien se le enseña algo va en Dativ: ihm, no ihn."
+    }
+   ],
+   "kap": "kap01"
+  },
+  {
+   "id": "k-perfekt",
+   "titel": "Perfekt: haben oder sein + Partizip II",
+   "muster": "Posición 2: haben / sein … final: Partizip II\nIch BIN heute Morgen um fünf Uhr AUFGESTANDEN.\nregular:     ge- … -t     warten → gewartet, kochen → gekocht\nirregular:   ge- … -en    finden → gefunden, fliegen → geflogen\nseparable:   an-ge-kommen, ein-ge-kauft\nsin ge-:     be-/ver-/er-… (bekommen, vergessen) y -ieren (telefoniert, ausprobiert)",
+   "erklaerung_es": "El Perfekt es el pasado normal cuando hablamos o escribimos mensajes y correos. Se forma con haben o sein en posición 2 y el Partizip II al final de la frase. La mayoría de los verbos usan haben. Usan sein los verbos de movimiento de un lugar a otro (fahren, fliegen, gehen, kommen) y de cambio de estado (aufstehen, ankommen), además de sein y bleiben. En los verbos separables el ge- va en medio: ein-ge-kauft. Los verbos con prefijo no separable (be-, ver-, er-, ent-…) y los terminados en -ieren no llevan ge-.",
+   "beispiele": [
+    "Ich bin heute Morgen um fünf Uhr aufgestanden.",
+    "Dann bin ich von Valencia nach Stuttgart geflogen.",
+    "Am Hauptbahnhof habe ich fast eine Stunde gewartet.",
+    "Ich habe den richtigen Bahnsteig nicht gefunden.",
+    "Gestern habe ich im Supermarkt eingekauft."
+   ],
+   "fehler": [
+    {
+     "falsch": "Ich habe nach Stuttgart geflogen.",
+     "richtig": "Ich bin nach Stuttgart geflogen.",
+     "warum": "fliegen es un desplazamiento de un lugar a otro: Perfekt con sein."
+    },
+    {
+     "falsch": "Ich habe im Supermarkt geeinkauft.",
+     "richtig": "Ich habe im Supermarkt eingekauft.",
+     "warum": "Verbo separable: el ge- va entre el prefijo y la raíz."
+    },
+    {
+     "falsch": "Ich habe gefunden den Bahnsteig nicht.",
+     "richtig": "Ich habe den Bahnsteig nicht gefunden.",
+     "warum": "El participio va siempre al final de la frase."
+    }
+   ],
+   "kap": "kap01"
+  }
+ ],
+ "szenen": [
+  {
+   "titel": "Am Bahnhof",
+   "absaetze": [
+    {
+     "de": "Es ist Freitagabend, kurz nach acht. Der Regionalzug hält in einer kleinen Stadt bei Stuttgart. Carlos García steigt mit einem großen Koffer und einer Sporttasche aus. Auf dem Bahnsteig ist es schon kühl.",
+     "es": "Es viernes por la noche, poco después de las ocho. El tren regional para en una pequeña ciudad cerca de Stuttgart. Carlos García se baja con una maleta grande y una bolsa de deporte. En el andén ya hace fresco."
+    },
+    {
+     "de": "Vor dem Bahnhof wartet eine ältere Frau mit Brille. Sie hält ein Schild in der Hand: „Herr García“. Das ist Frau Haas, die Vermieterin.",
+     "es": "Delante de la estación espera una señora mayor con gafas. Lleva un cartel en la mano: «Sr. García». Es la señora Haas, la casera."
+    },
+    {
+     "de": "„Guten Abend, Herr García! Willkommen in Deutschland. Wie war die Reise?“",
+     "es": "—¡Buenas noches, señor García! Bienvenido a Alemania. ¿Qué tal el viaje?"
+    },
+    {
+     "de": "„Lang, aber gut. Ich bin heute Morgen um fünf Uhr aufgestanden. Dann bin ich von Valencia nach Stuttgart geflogen.“",
+     "es": "—Largo, pero bien. Esta mañana me he levantado a las cinco. Luego he volado de Valencia a Stuttgart."
+    },
+    {
+     "de": "„Und vom Flughafen sind Sie mit dem Zug gekommen?“",
+     "es": "—¿Y desde el aeropuerto ha venido en tren?"
+    },
+    {
+     "de": "„Ja, zuerst mit der S-Bahn, dann mit dem Regionalzug. Am Hauptbahnhof habe ich fast eine Stunde gewartet. Ich habe den richtigen Bahnsteig nicht gefunden.“",
+     "es": "—Sí, primero en el tren de cercanías y después en el regional. En la estación central he esperado casi una hora. No he encontrado el andén correcto."
+    },
+    {
+     "de": "Frau Haas lacht. „Das passiert vielen Leuten. Der Bahnhof in Stuttgart ist sehr groß.“",
+     "es": "La señora Haas se ríe. —Eso le pasa a mucha gente. La estación de Stuttgart es muy grande."
+    },
+    {
+     "de": "Sie nimmt die Sporttasche, und Carlos trägt den Koffer zum Auto. Die Fahrt dauert nur fünf Minuten.",
+     "es": "Ella coge la bolsa de deporte y Carlos lleva la maleta al coche. El trayecto dura solo cinco minutos."
+    },
+    {
+     "de": "Im Auto fragt Frau Haas: „Haben Sie heute schon etwas gegessen?“ – „Ja, ich habe am Flughafen ein Sandwich gekauft. Aber jetzt habe ich wieder Hunger.“ – „Kein Problem. Ich habe Ihnen Brot und Käse in den Kühlschrank gestellt.“",
+     "es": "En el coche, la señora Haas pregunta: —¿Ha comido algo hoy? —Sí, me he comprado un sándwich en el aeropuerto. Pero ahora vuelvo a tener hambre. —No pasa nada. Le he dejado pan y queso en la nevera."
+    }
+   ],
+   "saetze": [
+    {
+     "id": "k01-01",
+     "es": "Carlos se ha levantado a las cinco.",
+     "chunks": [
+      "Carlos",
+      "ist um fünf Uhr aufgestanden"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "ist",
+      "falsch": [
+       "hat",
+       "sind",
+       "habe"
+      ],
+      "hinweis": "aufstehen es un cambio de estado → Perfekt con sein: ist aufgestanden."
+     },
+     "gram": [
+      "k-perfekt"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k01-02",
+     "es": "Ha volado de Valencia a Stuttgart.",
+     "chunks": [
+      "Er ist von Valencia nach Stuttgart",
+      "geflogen"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "geflogen",
+      "falsch": [
+       "gefliegt",
+       "geflogt",
+       "fliegen"
+      ],
+      "hinweis": "fliegen es irregular: geflogen. Va con sein porque es un desplazamiento."
+     },
+     "gram": [
+      "k-perfekt"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k01-03",
+     "es": "En la estación central, Carlos ha esperado casi una hora.",
+     "chunks": [
+      "am Hauptbahnhof",
+      "hat",
+      "Carlos",
+      "fast eine Stunde",
+      "gewartet"
+     ],
+     "loesungen": [
+      "01234",
+      "21034"
+     ],
+     "gram": [
+      "k-perfekt"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k01-04",
+     "es": "Carlos lleva la maleta al coche.",
+     "chunks": [
+      "Carlos trägt",
+      "den Koffer zum Auto"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "den",
+      "falsch": [
+       "der",
+       "dem",
+       "des"
+      ],
+      "hinweis": "der Koffer es lo que lleva (complemento directo) → Akkusativ masculino: den Koffer."
+     },
+     "gram": [
+      "k-kasus"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k01-05",
+     "es": "Delante de la estación espera la señora Haas.",
+     "chunks": [
+      "vor dem Bahnhof",
+      "wartet",
+      "Frau Haas"
+     ],
+     "loesungen": [
+      "012",
+      "210"
+     ],
+     "gram": [
+      "g-verb2"
+     ],
+     "neu": false
+    },
+    {
+     "id": "k01-06",
+     "es": "El viaje ha sido largo, pero bien.",
+     "chunks": [
+      "Die Reise war lang,",
+      "aber",
+      "gut"
+     ],
+     "konnektor": {
+      "i": 1,
+      "falsch": [
+       "denn",
+       "oder",
+       "sondern"
+      ],
+      "warum": "Dos ideas que contrastan → aber. sondern solo va después de una negación."
+     },
+     "gram": [
+      "g-konn0"
+     ],
+     "neu": false
+    }
+   ]
+  },
+  {
+   "titel": "Das Zimmer",
+   "absaetze": [
+    {
+     "de": "Das Haus von Frau Haas ist alt, aber sehr gepflegt. Das Zimmer von Carlos liegt im ersten Stock. Es ist klein, aber hell, und es hat einen Balkon. Frau Haas zeigt ihm die Küche und das Bad.",
+     "es": "La casa de la señora Haas es antigua, pero está muy cuidada. La habitación de Carlos está en el primer piso. Es pequeña pero luminosa, y tiene balcón. La señora Haas le enseña la cocina y el baño."
+    },
+    {
+     "de": "„Die Küche teilen Sie mit Herrn Novak. Er ist Student und wohnt im Zimmer nebenan. Und hier hinten stehen die Mülltonnen: Papier, Plastik, Bio und Restmüll.“",
+     "es": "—La cocina la comparte con el señor Novak. Es estudiante y vive en la habitación de al lado. Y aquí detrás están los cubos de basura: papel, plástico, orgánico y resto."
+    },
+    {
+     "de": "„Vier Tonnen? Das muss ich erst lernen“, sagt Carlos.",
+     "es": "—¿Cuatro cubos? Eso tengo que aprenderlo primero —dice Carlos."
+    },
+    {
+     "de": "„Das lernen Sie schnell.“ Dann gibt sie ihm zwei Schlüssel. „Der große Schlüssel ist für die Haustür, der kleine für Ihr Zimmer.“",
+     "es": "—Lo aprenderá rápido. —Luego le da dos llaves—. La grande es para la puerta de la calle; la pequeña, para su habitación."
+    },
+    {
+     "de": "„Danke. Und wie komme ich am Montag zur Firma? Ich habe noch kein Auto.“",
+     "es": "—Gracias. ¿Y cómo llego el lunes a la empresa? Todavía no tengo coche."
+    },
+    {
+     "de": "„Zu Brenner Technik? Das ist nicht weit. Im Keller steht das Fahrrad von meinem Sohn. Er wohnt jetzt in Hamburg. Ich leihe es Ihnen gern.“",
+     "es": "—¿A Brenner Technik? No está lejos. En el sótano está la bicicleta de mi hijo. Ahora vive en Hamburgo. Se la presto con mucho gusto."
+    },
+    {
+     "de": "„Vielen Dank! Das ist sehr nett von Ihnen.“",
+     "es": "—¡Muchas gracias! Es usted muy amable."
+    },
+    {
+     "de": "Am Abend ruft Carlos seine Schwester Lucía an. „Ich bin gut angekommen. Das Zimmer ist schön, und die Vermieterin hat mir sogar ein Fahrrad geliehen.“",
+     "es": "Por la noche, Carlos llama a su hermana Lucía. —He llegado bien. La habitación es bonita, y la casera hasta me ha prestado una bicicleta."
+    }
+   ],
+   "saetze": [
+    {
+     "id": "k01-07",
+     "es": "La señora Haas le enseña la cocina.",
+     "chunks": [
+      "Frau Haas zeigt",
+      "ihm die Küche"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "ihm",
+      "falsch": [
+       "ihn",
+       "er",
+       "sein"
+      ],
+      "hinweis": "zeigen: a quién (Dativ) + qué (Akkusativ). er → ihm en Dativ."
+     },
+     "gram": [
+      "k-kasus"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k01-08",
+     "es": "En el sótano está la bicicleta de su hijo.",
+     "chunks": [
+      "Im Keller steht das Fahrrad von",
+      "ihrem Sohn"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "ihrem",
+      "falsch": [
+       "ihren",
+       "ihr",
+       "ihre"
+      ],
+      "hinweis": "von siempre lleva Dativ; der Sohn → von ihrem Sohn."
+     },
+     "gram": [
+      "k-kasus"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k01-09",
+     "es": "La llave pequeña es para la habitación.",
+     "chunks": [
+      "Der kleine Schlüssel ist für",
+      "das Zimmer"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "das",
+      "falsch": [
+       "dem",
+       "der",
+       "den"
+      ],
+      "hinweis": "für siempre lleva Akkusativ; das Zimmer es neutro y no cambia: für das Zimmer."
+     },
+     "gram": [
+      "k-kasus"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k01-10",
+     "es": "La casera le ha prestado una bicicleta.",
+     "chunks": [
+      "Die Vermieterin hat ihm ein Fahrrad",
+      "geliehen"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "geliehen",
+      "falsch": [
+       "geleiht",
+       "geliehet",
+       "leiht"
+      ],
+      "hinweis": "leihen es irregular: geliehen."
+     },
+     "gram": [
+      "k-perfekt"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k01-11",
+     "es": "Por la noche, Carlos llama a su hermana.",
+     "chunks": [
+      "am Abend",
+      "ruft",
+      "Carlos",
+      "seine Schwester",
+      "an"
+     ],
+     "loesungen": [
+      "01234",
+      "21034",
+      "21304"
+     ],
+     "gram": [
+      "g-klammer"
+     ],
+     "neu": false
+    },
+    {
+     "id": "k01-12",
+     "es": "Eso Carlos tiene que aprenderlo primero.",
+     "chunks": [
+      "das",
+      "muss",
+      "Carlos",
+      "erst",
+      "lernen"
+     ],
+     "loesungen": [
+      "01234",
+      "21034"
+     ],
+     "gram": [
+      "g-klammer"
+     ],
+     "neu": false
+    }
+   ]
+  },
+  {
+   "titel": "Im Supermarkt",
+   "absaetze": [
+    {
+     "de": "Am Samstagmorgen fährt Carlos mit dem Fahrrad in die Stadt. Er braucht Brot, Milch, Käse und Kaffee. Der Supermarkt ist groß und voll. Carlos sucht lange den Kaffee, aber er findet ihn nicht. Am Ende fragt er einen jungen Mann im roten Fußballtrikot.",
+     "es": "El sábado por la mañana, Carlos va en bici al centro. Necesita pan, leche, queso y café. El supermercado es grande y está lleno. Carlos busca el café mucho rato, pero no lo encuentra. Al final le pregunta a un chico con una camiseta de fútbol roja."
+    },
+    {
+     "de": "„Entschuldigung, wo finde ich den Kaffee?“",
+     "es": "—Perdona, ¿dónde encuentro el café?"
+    },
+    {
+     "de": "„Gang sieben, ganz hinten links“, sagt der junge Mann. „Bist du neu hier?“",
+     "es": "—Pasillo siete, al fondo a la izquierda —dice el chico—. ¿Eres nuevo por aquí?"
+    },
+    {
+     "de": "„Ja, ich bin gestern angekommen. Ich komme aus Spanien.“",
+     "es": "—Sí, llegué ayer. Soy de España."
+    },
+    {
+     "de": "„Cool! Dann viel Glück hier!“ Er lächelt und geht weiter.",
+     "es": "—¡Genial! ¡Pues mucha suerte! —Sonríe y sigue su camino."
+    },
+    {
+     "de": "An der Kasse sagt die Kassiererin etwas. Carlos versteht es nicht. „Wie bitte?“ – „Haben Sie eine Kundenkarte?“, wiederholt sie langsam. „Nein, leider nicht.“ Carlos bezahlt mit der Karte und packt alles in seinen Rucksack.",
+     "es": "En la caja, la cajera dice algo. Carlos no lo entiende. —¿Perdón? —¿Tiene tarjeta de cliente? —repite ella despacio. —No, lo siento. Carlos paga con tarjeta y lo mete todo en la mochila."
+    },
+    {
+     "de": "Am Ausgang steht ein Automat für leere Flaschen. Eine Frau steckt eine Flasche nach der anderen hinein. Carlos schaut neugierig zu. „Das ist Pfand“, erklärt sie ihm freundlich. „Für diese Flaschen bekommen Sie Geld zurück.“",
+     "es": "En la salida hay una máquina para botellas vacías. Una mujer mete una botella tras otra. Carlos mira con curiosidad. —Es el depósito —le explica ella amablemente—. Por estas botellas le devuelven dinero."
+    },
+    {
+     "de": "Danach geht er durch die Altstadt. Die Häuser sind alt und bunt. Auf dem Marktplatz sitzen viele Leute in der Sonne und trinken Kaffee. Carlos kauft sich ein Eis und schickt Lucía ein Foto vom Marktplatz.",
+     "es": "Después pasea por el casco antiguo. Las casas son antiguas y de colores. En la plaza del mercado hay mucha gente sentada al sol tomando café. Carlos se compra un helado y le manda a Lucía una foto de la plaza."
+    }
+   ],
+   "saetze": [
+    {
+     "id": "k01-13",
+     "es": "Carlos le pregunta a un chico por el café.",
+     "chunks": [
+      "Carlos fragt einen jungen Mann nach",
+      "dem Kaffee"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "dem",
+      "falsch": [
+       "den",
+       "der",
+       "das"
+      ],
+      "hinweis": "fragen nach siempre con Dativ; der Kaffee → nach dem Kaffee."
+     },
+     "gram": [
+      "k-kasus"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k01-14",
+     "es": "Busca el café, pero no lo encuentra.",
+     "chunks": [
+      "Er sucht den Kaffee, aber er findet",
+      "ihn nicht"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "ihn",
+      "falsch": [
+       "ihm",
+       "er",
+       "sein"
+      ],
+      "hinweis": "der Kaffee como complemento directo → pronombre en Akkusativ: ihn."
+     },
+     "gram": [
+      "k-kasus"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k01-15",
+     "es": "Lo mete todo en la mochila.",
+     "chunks": [
+      "Er packt alles in",
+      "den Rucksack"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "den",
+      "falsch": [
+       "dem",
+       "der",
+       "des"
+      ],
+      "hinweis": "¿Adónde? → in + Akkusativ; der Rucksack → in den Rucksack."
+     },
+     "gram": [
+      "k-kasus"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k01-16",
+     "es": "Llegué ayer.",
+     "chunks": [
+      "Ich bin gestern",
+      "angekommen"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "angekommen",
+      "falsch": [
+       "angekommt",
+       "geankommen",
+       "ankommen"
+      ],
+      "hinweis": "ankommen es separable e irregular: an-ge-kommen."
+     },
+     "gram": [
+      "k-perfekt"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k01-17",
+     "es": "El sábado por la mañana, Carlos va al centro.",
+     "chunks": [
+      "am Samstagmorgen",
+      "fährt",
+      "Carlos",
+      "in die Stadt"
+     ],
+     "loesungen": [
+      "0123",
+      "2103"
+     ],
+     "gram": [
+      "g-verb2"
+     ],
+     "neu": false
+    },
+    {
+     "id": "k01-18",
+     "es": "Carlos no paga en efectivo, sino con tarjeta.",
+     "chunks": [
+      "Carlos bezahlt nicht bar,",
+      "sondern",
+      "mit der Karte"
+     ],
+     "konnektor": {
+      "i": 1,
+      "falsch": [
+       "aber",
+       "denn",
+       "oder"
+      ],
+      "warum": "Después de una negación (nicht bar) se corrige con sondern."
+     },
+     "gram": [
+      "g-konn0"
+     ],
+     "neu": false
+    }
+   ]
+  },
+  {
+   "titel": "Der Weg zur Firma",
+   "absaetze": [
+    {
+     "de": "Am Sonntag will Carlos den Weg zur Firma ausprobieren. Er fährt mit dem Fahrrad durch den Park und dann eine lange Straße entlang. Nach zehn Minuten sieht er das Schild: Brenner Technik. Die Firma liegt im Gewerbegebiet am Stadtrand. Das Bürogebäude ist modern, und dahinter steht eine große Halle. Heute ist alles ruhig.",
+     "es": "El domingo, Carlos quiere probar el camino a la empresa. Va en bici por el parque y luego a lo largo de una calle larga. A los diez minutos ve el letrero: Brenner Technik. La empresa está en el polígono industrial, a las afueras. El edificio de oficinas es moderno y detrás hay una nave grande. Hoy está todo tranquilo."
+    },
+    {
+     "de": "Zu Hause schreibt Carlos seiner neuen Chefin eine kurze Nachricht: „Guten Tag, Frau Krüger, ich bin gut angekommen und freue mich auf Montag. Viele Grüße, Carlos García.“ Schon nach zehn Minuten antwortet sie: „Herzlich willkommen! Wir sehen uns um sieben Uhr am Empfang.“",
+     "es": "En casa, Carlos le escribe un mensaje corto a su nueva jefa: «Buenos días, señora Krüger: he llegado bien y tengo ganas de que llegue el lunes. Saludos, Carlos García». A los diez minutos ella contesta: «¡Bienvenido! Nos vemos a las siete en la recepción»."
+    },
+    {
+     "de": "Am Abend schreibt er Lucía eine E-Mail:",
+     "es": "Por la noche le escribe a Lucía un correo:"
+    },
+    {
+     "de": "„Liebe Lucía, die ersten Tage sind vorbei! Gestern habe ich im Supermarkt eingekauft. Dort habe ich auch einen netten jungen Mann im Fußballtrikot getroffen. Heute bin ich zur Firma gefahren. Sie ist nicht sehr groß, aber modern. Und Frau Haas hat mir heute Mittag eine Suppe gekocht! Morgen beginnt die Arbeit. Ich bin ein bisschen nervös, aber ich freue mich auch. Liebe Grüße, dein Carlos“",
+     "es": "«Querida Lucía: ¡ya han pasado los primeros días! Ayer hice la compra en el supermercado. Allí también conocí a un chico muy majo con una camiseta de fútbol. Hoy he ido a la empresa. No es muy grande, pero es moderna. ¡Y la señora Haas me ha hecho una sopa al mediodía! Mañana empieza el trabajo. Estoy un poco nervioso, pero también tengo ganas. Un abrazo, Carlos»"
+    }
+   ],
+   "saetze": [
+    {
+     "id": "k01-19",
+     "es": "Carlos le escribe un mensaje a su jefa.",
+     "chunks": [
+      "Carlos schreibt",
+      "seiner Chefin eine Nachricht"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "seiner",
+      "falsch": [
+       "seine",
+       "seinen",
+       "seinem"
+      ],
+      "hinweis": "A quien se le escribe va en Dativ; die Chefin (fem.) → seiner Chefin."
+     },
+     "gram": [
+      "k-kasus"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k01-20",
+     "es": "La señora Haas le ha hecho una sopa.",
+     "chunks": [
+      "Frau Haas hat ihm eine Suppe",
+      "gekocht"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "gekocht",
+      "falsch": [
+       "gekochen",
+       "gekochtet",
+       "kocht"
+      ],
+      "hinweis": "kochen es regular: ge- + koch + -t → gekocht."
+     },
+     "gram": [
+      "k-perfekt"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k01-21",
+     "es": "Hoy he ido a la empresa.",
+     "chunks": [
+      "Heute",
+      "bin ich zur Firma gefahren"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "bin",
+      "falsch": [
+       "habe",
+       "hat",
+       "ist"
+      ],
+      "hinweis": "fahren (de un lugar a otro) → sein; con ich: bin."
+     },
+     "gram": [
+      "k-perfekt"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k01-22",
+     "es": "Allí he conocido a un chico majo.",
+     "chunks": [
+      "dort",
+      "habe",
+      "ich",
+      "einen netten Mann",
+      "getroffen"
+     ],
+     "loesungen": [
+      "01234",
+      "21034"
+     ],
+     "gram": [
+      "k-perfekt"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k01-23",
+     "es": "A los diez minutos, Carlos ve el letrero.",
+     "chunks": [
+      "nach zehn Minuten",
+      "sieht",
+      "Carlos",
+      "das Schild"
+     ],
+     "loesungen": [
+      "0123",
+      "2103"
+     ],
+     "gram": [
+      "g-verb2"
+     ],
+     "neu": false
+    },
+    {
+     "id": "k01-24",
+     "es": "Carlos se acuesta pronto, porque mañana empieza el trabajo.",
+     "chunks": [
+      "Carlos geht früh ins Bett,",
+      "denn",
+      "morgen beginnt die Arbeit"
+     ],
+     "konnektor": {
+      "i": 1,
+      "falsch": [
+       "weil",
+       "deshalb",
+       "oder"
+      ],
+      "warum": "denn da la causa y no cambia el orden: detrás viene sujeto + verbo o, como aquí, morgen + verbo. Con weil el verbo iría al final; con deshalb, justo detrás."
+     },
+     "gram": [
+      "g-konn0"
+     ],
+     "neu": false
+    }
+   ]
+  }
+ ],
+ "abschluss": [
+  {
+   "id": "k01-25",
+   "es": "Le da las gracias a la casera por la bicicleta.",
+   "chunks": [
+    "Er dankt",
+    "der Vermieterin für das Fahrrad"
+   ],
+   "luecke": {
+    "i": 1,
+    "wort": "der",
+    "falsch": [
+     "die",
+     "den",
+     "dem"
+    ],
+    "hinweis": "danken lleva Dativ; die Vermieterin → der Vermieterin."
+   },
+   "gram": [
+    "k-kasus"
+   ],
+   "neu": true
+  },
+  {
+   "id": "k01-26",
+   "es": "Carlos le manda una foto a su hermana.",
+   "chunks": [
+    "Carlos schickt seiner Schwester",
+    "ein Foto"
+   ],
+   "luecke": {
+    "i": 1,
+    "wort": "ein",
+    "falsch": [
+     "einen",
+     "einem",
+     "eine"
+    ],
+    "hinweis": "das Foto (neutro) es el complemento directo → Akkusativ: ein Foto."
+   },
+   "gram": [
+    "k-kasus"
+   ],
+   "neu": true
+  },
+  {
+   "id": "k01-27",
+   "es": "Carlos no ha encontrado el andén correcto.",
+   "chunks": [
+    "Carlos hat den richtigen Bahnsteig nicht",
+    "gefunden"
+   ],
+   "luecke": {
+    "i": 1,
+    "wort": "gefunden",
+    "falsch": [
+     "gefindet",
+     "gefandt",
+     "findet"
+    ],
+    "hinweis": "finden es irregular: gefunden."
+   },
+   "gram": [
+    "k-perfekt"
+   ],
+   "neu": true
+  },
+  {
+   "id": "k01-28",
+   "es": "El domingo, Carlos ha ido en bici a la empresa.",
+   "chunks": [
+    "am Sonntag",
+    "ist",
+    "Carlos",
+    "zur Firma",
+    "gefahren"
+   ],
+   "loesungen": [
+    "01234",
+    "21034"
+   ],
+   "gram": [
+    "k-perfekt"
+   ],
+   "neu": true
+  },
+  {
+   "id": "k01-29",
+   "es": "Mañana empieza el trabajo.",
+   "chunks": [
+    "morgen",
+    "fängt",
+    "die Arbeit",
+    "an"
+   ],
+   "loesungen": [
+    "0123",
+    "2103"
+   ],
+   "gram": [
+    "g-klammer"
+   ],
+   "neu": false
+  },
+  {
+   "id": "k01-30",
+   "es": "¿Cómo llego el lunes a la empresa?",
+   "chunks": [
+    "wie",
+    "komme",
+    "ich",
+    "am Montag",
+    "zur Firma"
+   ],
+   "loesungen": [
+    "01234"
+   ],
+   "ende": "?",
+   "gram": [
+    "g-verb2"
+   ],
+   "neu": false
+  },
+  {
+   "id": "k01-31",
+   "es": "La habitación es pequeña, pero luminosa.",
+   "chunks": [
+    "Das Zimmer ist klein,",
+    "aber",
+    "hell"
+   ],
+   "konnektor": {
+    "i": 1,
+    "falsch": [
+     "denn",
+     "oder",
+     "sondern"
+    ],
+    "warum": "Dos ideas que contrastan (pequeña ↔ luminosa) → aber."
+   },
+   "gram": [
+    "g-konn0"
+   ],
+   "neu": false
+  },
+  {
+   "id": "k01-32",
+   "es": "El lunes, Carlos quiere ser puntual.",
+   "chunks": [
+    "am Montag",
+    "möchte",
+    "Carlos",
+    "pünktlich",
+    "sein"
+   ],
+   "loesungen": [
+    "01234",
+    "21034"
+   ],
+   "gram": [
+    "g-klammer"
+   ],
+   "neu": false
+  }
+ ],
+ "wortschatz": [
+  {
+   "id": "k01-w01",
+   "art": "der",
+   "de": "Bahnsteig",
+   "pl": "Bahnsteige",
+   "es": "andén",
+   "bsp": "Ich habe den richtigen Bahnsteig nicht gefunden."
+  },
+  {
+   "id": "k01-w02",
+   "art": "die",
+   "de": "Vermieterin",
+   "pl": "Vermieterinnen",
+   "es": "casera, arrendadora",
+   "bsp": "Das ist Frau Haas, die Vermieterin."
+  },
+  {
+   "id": "k01-w03",
+   "art": "der",
+   "de": "Koffer",
+   "pl": "Koffer",
+   "es": "maleta",
+   "bsp": "Carlos trägt den Koffer zum Auto."
+  },
+  {
+   "id": "k01-w04",
+   "art": "die",
+   "de": "Reise",
+   "pl": "Reisen",
+   "es": "viaje",
+   "bsp": "Wie war die Reise?"
+  },
+  {
+   "id": "k01-w05",
+   "art": "",
+   "de": "aufstehen",
+   "pl": "",
+   "es": "levantarse",
+   "bsp": "Ich bin heute Morgen um fünf Uhr aufgestanden."
+  },
+  {
+   "id": "k01-w06",
+   "art": "",
+   "de": "ankommen",
+   "pl": "",
+   "es": "llegar",
+   "bsp": "Ich bin gut angekommen."
+  },
+  {
+   "id": "k01-w07",
+   "art": "der",
+   "de": "Schlüssel",
+   "pl": "Schlüssel",
+   "es": "llave",
+   "bsp": "Dann gibt sie ihm zwei Schlüssel."
+  },
+  {
+   "id": "k01-w08",
+   "art": "die",
+   "de": "Mülltonne",
+   "pl": "Mülltonnen",
+   "es": "cubo de basura",
+   "bsp": "Hier hinten stehen die Mülltonnen."
+  },
+  {
+   "id": "k01-w09",
+   "art": "der",
+   "de": "Keller",
+   "pl": "Keller",
+   "es": "sótano",
+   "bsp": "Im Keller steht das Fahrrad von meinem Sohn."
+  },
+  {
+   "id": "k01-w10",
+   "art": "",
+   "de": "leihen",
+   "pl": "",
+   "es": "prestar",
+   "bsp": "Ich leihe es Ihnen gern."
+  },
+  {
+   "id": "k01-w11",
+   "art": "die",
+   "de": "Kasse",
+   "pl": "Kassen",
+   "es": "caja (de la tienda)",
+   "bsp": "An der Kasse sagt die Kassiererin etwas."
+  },
+  {
+   "id": "k01-w12",
+   "art": "",
+   "de": "bezahlen",
+   "pl": "",
+   "es": "pagar",
+   "bsp": "Carlos bezahlt mit der Karte."
+  },
+  {
+   "id": "k01-w13",
+   "art": "das",
+   "de": "Gewerbegebiet",
+   "pl": "Gewerbegebiete",
+   "es": "polígono industrial",
+   "bsp": "Die Firma liegt im Gewerbegebiet am Stadtrand."
+  },
+  {
+   "id": "k01-w14",
+   "art": "der",
+   "de": "Empfang",
+   "pl": "",
+   "es": "recepción",
+   "bsp": "Wir sehen uns um sieben Uhr am Empfang."
+  },
+  {
+   "id": "k01-w15",
+   "art": "",
+   "de": "sich freuen auf + Akk.",
+   "pl": "",
+   "es": "tener ganas de, alegrarse por (algo futuro)",
+   "bsp": "Ich freue mich auf Montag."
+  }
+ ]
+}

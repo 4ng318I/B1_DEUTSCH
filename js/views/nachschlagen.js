@@ -1,5 +1,5 @@
 import { h, add, put } from '../dom.js';
-import { C, blockById } from '../content.js';
+import { C, blockById, kapById } from '../content.js';
 import { speakBtn } from '../speech.js';
 import { S } from '../store.js';
 import { L, T } from '../i18n.js';
@@ -7,12 +7,23 @@ import { L, T } from '../i18n.js';
 const TABS = [['wortschatz', 'wortschatz', '📖'], ['redemittel', 'redemittel', '💬'], ['grammatik', 'grammatik', '🧠']];
 const flag = e => (e.revisar ? h('span', { class: 'flag' }, 'prüfen lassen') : null);
 
+// Etikett: Themenblock oder Kapitel der Geschichte
+function herkunft(w) {
+  if (w.kap) {
+    const k = kapById(w.kap);
+    return h('a', { class: 'tag c-geschichte', href: '#/kapitel/' + k.id }, `📖 Kap. ${k.nr} · ${k.titel}`);
+  }
+  const b = blockById(w.block);
+  return h('span', { class: 'tag c-' + b.id }, b.emoji + ' ' + b.titel);
+}
+
 function wortschatz(box) {
   const list = h('div', {});
   const q = h('input', { type: 'search', placeholder: 'Suchen (Deutsch oder Spanisch) …', 'aria-label': 'Suchen' });
   const selB = h('select', { 'aria-label': 'Block' }, h('option', { value: '' }, 'Alle Blöcke'),
-    C.bloecke.map(b => h('option', { value: b.id }, b.titel)));
-  const abts = [...new Set(C.wortschatz.map(w => w.abt))].sort();
+    C.bloecke.map(b => h('option', { value: b.id }, b.titel)),
+    C.kapitel.length ? h('option', { value: 'geschichte' }, '📖 Geschichte') : null);
+  const abts = [...new Set(C.wortschatz.filter(w => !w.kap).map(w => w.abt))].sort();
   const selA = h('select', { 'aria-label': 'Abteilung' }, h('option', { value: '' }, 'Alle Abteilungen'),
     abts.map(a => h('option', { value: a }, a)));
   function draw() {
@@ -27,7 +38,7 @@ function wortschatz(box) {
             w.pl && w.pl !== '-' ? h('span', { class: 'muted' }, ', Pl. ' + w.pl) : null,
             ' – ', w.es, ' ', flag(w)),
           h('div', { class: 'bsp' }, w.bsp),
-          h('div', {}, h('span', { class: 'tag c-' + w.block }, blockById(w.block).emoji + ' ' + blockById(w.block).titel), h('span', { class: 'tag' }, w.abt))))));
+          h('div', {}, herkunft(w), w.kap ? null : h('span', { class: 'tag' }, w.abt))))));
   }
   q.addEventListener('input', draw); selB.addEventListener('change', draw); selA.addEventListener('change', draw);
   add(box, h('div', { class: 'row' }, q, selB, selA), list);
@@ -50,19 +61,28 @@ function redemittel(box) {
 }
 
 function grammatik(box) {
-  for (const g of C.grammatik) {
-    const n = C.items.filter(i => i.s.gram.includes(g.id)).length;
-    add(box, h('details', {},
-      h('summary', {}, g.titel),
-      h('p', { class: 'muster' }, g.muster),
-      h('p', {}, g.erklaerung_es),
-      h('h3', {}, 'Beispiele'),
-      h('ul', {}, g.beispiele.map(b => h('li', {}, b))),
-      h('h3', {}, 'Typische Fehler'),
-      h('ul', {}, g.fehler.map(f => h('li', {}, h('s', { class: 'muted' }, f.falsch), ' → ', h('strong', {}, f.richtig),
-        f.warum ? h('div', { class: 'small muted' }, f.warum) : null))),
-      n ? h('a', { class: 'btn primary', href: '#/ueben?gram=' + g.id }, `${T('ueben')} (${n} Aufgaben)`) : null));
+  const basis = C.grammatik.filter(g => !g.kap), story = C.grammatik.filter(g => g.kap);
+  for (const g of basis) add(box, regelBox(g));
+  if (story.length) {
+    add(box, h('h2', {}, '📖 Aus der Geschichte'));
+    for (const g of story) add(box, regelBox(g));
   }
+}
+
+function regelBox(g) {
+  const n = C.items.filter(i => i.s.gram.includes(g.id)).length;
+  const k = g.kap && kapById(g.kap);
+  return h('details', {},
+    h('summary', {}, g.titel),
+    h('p', { class: 'muster' }, g.muster),
+    h('p', {}, g.erklaerung_es),
+    h('h3', {}, 'Beispiele'),
+    h('ul', {}, g.beispiele.map(b => h('li', {}, b))),
+    h('h3', {}, 'Typische Fehler'),
+    h('ul', {}, g.fehler.map(f => h('li', {}, h('s', { class: 'muted' }, f.falsch), ' → ', h('strong', {}, f.richtig),
+      f.warum ? h('div', { class: 'small muted' }, f.warum) : null))),
+    n ? h('a', { class: 'btn primary', href: '#/ueben?gram=' + g.id }, `${T('ueben')} (${n} Aufgaben)`) : null,
+    k ? h('a', { class: 'btn', href: '#/kapitel/' + k.id }, `📖 Kapitel ${k.nr}: ${k.titel}`) : null);
 }
 
 const RENDER = { wortschatz, redemittel, grammatik };

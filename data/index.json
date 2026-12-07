@@ -19,5 +19,24 @@
     { "id": "bestaetigen", "titel": "Bestätigen und zustimmen", "es": "Confirmar", "emoji": "✅" },
     { "id": "email", "titel": "E-Mails beginnen und beenden", "es": "Empezar y cerrar correos", "emoji": "✉️" },
     { "id": "abschliessen", "titel": "Gespräch beenden", "es": "Cerrar la conversación", "emoji": "👋" }
-  ]
+  ],
+  "geschichte": {
+    "titel": "Ein Jahr bei Brenner Technik",
+    "es": "Carlos, electricista español, empieza a trabajar en una empresa alemana que introduce un sistema de IA en la producción. Un curso de gramática B1 contado como una novela en 12 capítulos.",
+    "schwelle": 0.7,
+    "kapitel": [
+      { "id": "kap01", "nr": 1, "titel": "Ankunft", "es": "Llegada", "zeit": "September", "emoji": "🧳", "bereit": true },
+      { "id": "kap02", "nr": 2, "titel": "Erster Arbeitstag", "es": "Primer día de trabajo", "zeit": "September", "emoji": "🦺", "bereit": true },
+      { "id": "kap03", "nr": 3, "titel": "Die KI kommt", "es": "Llega la IA", "zeit": "Oktober", "emoji": "🤖", "bereit": false },
+      { "id": "kap04", "nr": 4, "titel": "Das Tippspiel", "es": "La porra de fútbol", "zeit": "November", "emoji": "⚽", "bereit": false },
+      { "id": "kap05", "nr": 5, "titel": "Die Maschine steht", "es": "La máquina se para", "zeit": "Dezember", "emoji": "🛑", "bereit": false },
+      { "id": "kap06", "nr": 6, "titel": "Die Dienstreise", "es": "El viaje de trabajo", "zeit": "Januar", "emoji": "🚄", "bereit": false },
+      { "id": "kap07", "nr": 7, "titel": "Neue Kollegen", "es": "Compañeros nuevos", "zeit": "Februar", "emoji": "👋", "bereit": false },
+      { "id": "kap08", "nr": 8, "titel": "Urlaubspläne und Wetter", "es": "Planes de vacaciones y el tiempo", "zeit": "März", "emoji": "🌦️", "bereit": false },
+      { "id": "kap09", "nr": 9, "titel": "Die Präsentation", "es": "La presentación", "zeit": "April", "emoji": "📊", "bereit": false },
+      { "id": "kap10", "nr": 10, "titel": "Der Ausfall", "es": "El apagón", "zeit": "Mai", "emoji": "⚡", "bereit": false },
+      { "id": "kap11", "nr": 11, "titel": "Das Finale im Tippspiel", "es": "La final de la porra", "zeit": "Mai", "emoji": "🏆", "bereit": false },
+      { "id": "kap12", "nr": 12, "titel": "Ein Jahr später", "es": "Un año después", "zeit": "September", "emoji": "🎓", "bereit": false }
+    ]
+  }
 }
