@@ -1,4 +1,4 @@
-"""Kapitel 8 – Urlaubspläne und Wetter. Neu: Konjunktiv II der Modalverben, seitdem / während / bis.
+"""Kapitel 8 – Urlaubspläne und Wetter. Neu: Konjunktiv II der Modalverben, seitdem / während / bis, die drei Bedeutungen von werden.
 Wiederholung: Futur I, Plusquamperfekt."""
 from bausteine import S, L, K, P, W
 
@@ -6,6 +6,7 @@ K2 = ["k-konj2-modal"]
 TMP = ["k-temporal"]
 FUT = ["k-futur"]
 PQP = ["k-plusquam"]
+WER = ["k-werden"]
 
 KAPITEL = dict(
     id="kap08", nr=8, titel="Urlaubspläne und Wetter", es="Planes de vacaciones y el tiempo", zeit="März", emoji="🌦️",
@@ -74,6 +75,40 @@ KAPITEL = dict(
                      warum="während manda el verbo conjugado al final."),
                 dict(falsch="Seitdem es geregnet hat, fährt er mit der Straßenbahn.", richtig="Seitdem es regnet, fährt er mit der Straßenbahn.",
                      warum="Si la situación sigue (todavía llueve), seitdem va en presente."),
+            ],
+        ),
+        dict(
+            id="k-werden",
+            titel="Los tres usos de werden",
+            muster=("1. VERBO PRINCIPAL (= hacerse, ponerse, cumplir)   werden + sustantivo / adjetivo / número\n"
+                    "      Meine Mutter WIRD sechzig. · Bayern WIRD Meister. · Elif WIRD größer.\n"
+                    "2. FUTUR I                                          werden + INFINITIVO\n"
+                    "      Im April WIRD die Sonne wieder SCHEINEN.\n"
+                    "3. PASSIV                                           werden + PARTIZIP II\n"
+                    "      Die neuen Sensoren WERDEN KALIBRIERT.\n"
+                    "Mira siempre el final de la frase: ¿infinitivo, Partizip II o ninguno de los dos?"),
+            erklaerung_es=(
+                "werden aparece en tres construcciones distintas, y lo que decide el significado es lo que hay al final de la frase. "
+                "Si no hay otro verbo, werden es el verbo principal y significa hacerse, ponerse o, con una edad, cumplir: "
+                "«Sie wird sechzig» (cumple sesenta), «Lena wird blass» (se pone pálida). "
+                "Si al final hay un infinitivo, es Futur I: «Im April wird die Sonne bestimmt wieder scheinen». "
+                "Si al final hay un Partizip II, es Passiv: «Die neuen Sensoren werden kalibriert». "
+                "Ojo: una expresión de tiempo no convierte un pasivo en futuro: «Die Software wird bis Februar angepasst» "
+                "sigue siendo Passiv (Partizip II al final). Y las dos cosas pueden ir juntas: "
+                "«Bayern wird wieder Meister werden» = Futur I del verbo principal werden."),
+            beispiele=[
+                "Sie wird sechzig.",
+                "Im April wird die Sonne bestimmt wieder scheinen.",
+                "Am Nachmittag werden die neuen Sensoren an der Linie 3 kalibriert.",
+                "Aber Elif wird größer",
+            ],
+            fehler=[
+                dict(falsch="Meine Mutter wird sechzig werden. (= cumple este mes)", richtig="Meine Mutter wird sechzig.",
+                     warum="Para algo que pasa ya (este mes) basta werden como verbo principal; con «werden» al final sería una predicción."),
+                dict(falsch="Die Sensoren werden kalibrieren. (= se calibran)", richtig="Die Sensoren werden kalibriert.",
+                     warum="Con infinitivo sería futuro activo («los sensores calibrarán»); el pasivo necesita el Partizip II."),
+                dict(falsch="Die Sonne wird wieder geschienen.", richtig="Die Sonne wird wieder scheinen.",
+                     warum="Para el futuro, werden + infinitivo, no Partizip II."),
             ],
         ),
     ],
@@ -176,9 +211,9 @@ KAPITEL = dict(
         dict(
             titel="Mehmets Geschichte",
             absaetze=[
-                P("Am Nachmittag kalibrieren Carlos und Mehmet die neuen Sensoren an der Linie 3. Während Carlos die Werte am Tablet "
+                P("Am Nachmittag werden die neuen Sensoren an der Linie 3 kalibriert. Carlos und Mehmet machen das zusammen. Während Carlos die Werte am Tablet "
                   "kontrolliert, prüft Mehmet die Kabel. Lange sprechen sie nicht.",
-                  "Por la tarde, Carlos y Mehmet calibran los sensores nuevos de la línea 3. Mientras Carlos controla los valores "
+                  "Por la tarde se calibran los sensores nuevos de la línea 3. Carlos y Mehmet lo hacen juntos. Mientras Carlos controla los valores "
                   "en la tableta, Mehmet revisa los cables. Durante un buen rato no hablan."),
                 P("Dann sagt Mehmet leise: „Ich habe eine Tochter. Sie heißt Elif und ist sieben. Sie ist zu früh auf die Welt gekommen, "
                   "und ihr Herz ist nicht stark. Sie muss oft ins Krankenhaus.“",
@@ -292,6 +327,19 @@ KAPITEL = dict(
         L("Der Zug [war] schon abgefahren.", falsch=["hatte", "hat", "wurde"],
           hinweis="abfahren hace el Perfekt con sein → Plusquamperfekt con war.",
           es="El tren ya había salido.", gram=PQP, neu=False),
+        # Drei Bedeutungen von werden (nachträglich angehängt, IDs nicht verschieben)
+        L("„Meine Mutter wird sechzig.“ – Typ: [Vollverb].", falsch=["Futur", "Passiv", "Perfekt"],
+          hinweis="Al final no hay otro verbo, solo un número → werden es el verbo principal (aquí: cumplir años).",
+          es="«Mi madre cumple sesenta»: ¿qué werden es?", gram=WER, neu=True),
+        L("„Niemand wird seinen Arbeitsplatz verlieren.“ – Typ: [Futur].", falsch=["Vollverb", "Passiv", "Perfekt"],
+          hinweis="Al final hay un infinitivo (verlieren) → Futur I. Es una promesa de Herr Brenner (Kap. 3).",
+          es="«Nadie va a perder su puesto de trabajo»: ¿qué werden es?", gram=WER, neu=True),
+        L("„Der Sensor wird ausgetauscht.“ – Typ: [Passiv].", falsch=["Vollverb", "Futur", "Perfekt"],
+          hinweis="Al final hay un Partizip II (ausgetauscht) → Passiv (Kap. 5).",
+          es="«Se cambia el sensor»: ¿qué werden es?", gram=WER, neu=True),
+        L("„Die Software wird bis Februar angepasst.“ – Typ: [Passiv].", falsch=["Vollverb", "Futur", "Perfekt"],
+          hinweis="Aunque habla del futuro (bis Februar), al final hay un Partizip II (angepasst) → Passiv (Kap. 6).",
+          es="«El software se adaptará para febrero»: ¿qué werden es?", gram=WER, neu=True),
     ],
     wortschatz=[
         W("der", "Regen", "", "lluvia", "Draußen regnet es immer noch. Carlos hört dem Regen zu."),

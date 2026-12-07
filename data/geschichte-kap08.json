@@ -7,7 +7,8 @@
  "emoji": "🌦️",
  "neu": [
   "k-konj2-modal",
-  "k-temporal"
+  "k-temporal",
+  "k-werden"
  ],
  "wiederholung": [
   "k-futur",
@@ -73,6 +74,36 @@
      "falsch": "Seitdem es geregnet hat, fährt er mit der Straßenbahn.",
      "richtig": "Seitdem es regnet, fährt er mit der Straßenbahn.",
      "warum": "Si la situación sigue (todavía llueve), seitdem va en presente."
+    }
+   ],
+   "kap": "kap08"
+  },
+  {
+   "id": "k-werden",
+   "titel": "Los tres usos de werden",
+   "muster": "1. VERBO PRINCIPAL (= hacerse, ponerse, cumplir)   werden + sustantivo / adjetivo / número\n      Meine Mutter WIRD sechzig. · Bayern WIRD Meister. · Elif WIRD größer.\n2. FUTUR I                                          werden + INFINITIVO\n      Im April WIRD die Sonne wieder SCHEINEN.\n3. PASSIV                                           werden + PARTIZIP II\n      Die neuen Sensoren WERDEN KALIBRIERT.\nMira siempre el final de la frase: ¿infinitivo, Partizip II o ninguno de los dos?",
+   "erklaerung_es": "werden aparece en tres construcciones distintas, y lo que decide el significado es lo que hay al final de la frase. Si no hay otro verbo, werden es el verbo principal y significa hacerse, ponerse o, con una edad, cumplir: «Sie wird sechzig» (cumple sesenta), «Lena wird blass» (se pone pálida). Si al final hay un infinitivo, es Futur I: «Im April wird die Sonne bestimmt wieder scheinen». Si al final hay un Partizip II, es Passiv: «Die neuen Sensoren werden kalibriert». Ojo: una expresión de tiempo no convierte un pasivo en futuro: «Die Software wird bis Februar angepasst» sigue siendo Passiv (Partizip II al final). Y las dos cosas pueden ir juntas: «Bayern wird wieder Meister werden» = Futur I del verbo principal werden.",
+   "beispiele": [
+    "Sie wird sechzig.",
+    "Im April wird die Sonne bestimmt wieder scheinen.",
+    "Am Nachmittag werden die neuen Sensoren an der Linie 3 kalibriert.",
+    "Aber Elif wird größer"
+   ],
+   "fehler": [
+    {
+     "falsch": "Meine Mutter wird sechzig werden. (= cumple este mes)",
+     "richtig": "Meine Mutter wird sechzig.",
+     "warum": "Para algo que pasa ya (este mes) basta werden como verbo principal; con «werden» al final sería una predicción."
+    },
+    {
+     "falsch": "Die Sensoren werden kalibrieren. (= se calibran)",
+     "richtig": "Die Sensoren werden kalibriert.",
+     "warum": "Con infinitivo sería futuro activo («los sensores calibrarán»); el pasivo necesita el Partizip II."
+    },
+    {
+     "falsch": "Die Sonne wird wieder geschienen.",
+     "richtig": "Die Sonne wird wieder scheinen.",
+     "warum": "Para el futuro, werden + infinitivo, no Partizip II."
     }
    ],
    "kap": "kap08"
@@ -378,8 +409,8 @@
    "titel": "Mehmets Geschichte",
    "absaetze": [
     {
-     "de": "Am Nachmittag kalibrieren Carlos und Mehmet die neuen Sensoren an der Linie 3. Während Carlos die Werte am Tablet kontrolliert, prüft Mehmet die Kabel. Lange sprechen sie nicht.",
-     "es": "Por la tarde, Carlos y Mehmet calibran los sensores nuevos de la línea 3. Mientras Carlos controla los valores en la tableta, Mehmet revisa los cables. Durante un buen rato no hablan."
+     "de": "Am Nachmittag werden die neuen Sensoren an der Linie 3 kalibriert. Carlos und Mehmet machen das zusammen. Während Carlos die Werte am Tablet kontrolliert, prüft Mehmet die Kabel. Lange sprechen sie nicht.",
+     "es": "Por la tarde se calibran los sensores nuevos de la línea 3. Carlos y Mehmet lo hacen juntos. Mientras Carlos controla los valores en la tableta, Mehmet revisa los cables. Durante un buen rato no hablan."
     },
     {
      "de": "Dann sagt Mehmet leise: „Ich habe eine Tochter. Sie heißt Elif und ist sieben. Sie ist zu früh auf die Welt gekommen, und ihr Herz ist nicht stark. Sie muss oft ins Krankenhaus.“",
@@ -849,6 +880,94 @@
     "k-plusquam"
    ],
    "neu": false
+  },
+  {
+   "id": "k08-33",
+   "es": "«Mi madre cumple sesenta»: ¿qué werden es?",
+   "chunks": [
+    "„Meine Mutter wird sechzig.“ – Typ:",
+    "Vollverb"
+   ],
+   "luecke": {
+    "i": 1,
+    "wort": "Vollverb",
+    "falsch": [
+     "Futur",
+     "Passiv",
+     "Perfekt"
+    ],
+    "hinweis": "Al final no hay otro verbo, solo un número → werden es el verbo principal (aquí: cumplir años)."
+   },
+   "gram": [
+    "k-werden"
+   ],
+   "neu": true
+  },
+  {
+   "id": "k08-34",
+   "es": "«Nadie va a perder su puesto de trabajo»: ¿qué werden es?",
+   "chunks": [
+    "„Niemand wird seinen Arbeitsplatz verlieren.“ – Typ:",
+    "Futur"
+   ],
+   "luecke": {
+    "i": 1,
+    "wort": "Futur",
+    "falsch": [
+     "Vollverb",
+     "Passiv",
+     "Perfekt"
+    ],
+    "hinweis": "Al final hay un infinitivo (verlieren) → Futur I. Es una promesa de Herr Brenner (Kap. 3)."
+   },
+   "gram": [
+    "k-werden"
+   ],
+   "neu": true
+  },
+  {
+   "id": "k08-35",
+   "es": "«Se cambia el sensor»: ¿qué werden es?",
+   "chunks": [
+    "„Der Sensor wird ausgetauscht.“ – Typ:",
+    "Passiv"
+   ],
+   "luecke": {
+    "i": 1,
+    "wort": "Passiv",
+    "falsch": [
+     "Vollverb",
+     "Futur",
+     "Perfekt"
+    ],
+    "hinweis": "Al final hay un Partizip II (ausgetauscht) → Passiv (Kap. 5)."
+   },
+   "gram": [
+    "k-werden"
+   ],
+   "neu": true
+  },
+  {
+   "id": "k08-36",
+   "es": "«El software se adaptará para febrero»: ¿qué werden es?",
+   "chunks": [
+    "„Die Software wird bis Februar angepasst.“ – Typ:",
+    "Passiv"
+   ],
+   "luecke": {
+    "i": 1,
+    "wort": "Passiv",
+    "falsch": [
+     "Vollverb",
+     "Futur",
+     "Perfekt"
+    ],
+    "hinweis": "Aunque habla del futuro (bis Februar), al final hay un Partizip II (angepasst) → Passiv (Kap. 6)."
+   },
+   "gram": [
+    "k-werden"
+   ],
+   "neu": true
   }
  ],
  "wortschatz": [

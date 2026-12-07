@@ -55,14 +55,15 @@ N = nuevo · R = repaso. ✅ = escrito; el resto es el plan y puede cambiar alg�
 | Konjunktiv II de los Modalverben (N) | 8 ✅ | Esc. 2: planes en la pausa: «Meine Freundin und ich könnten … fahren», «Sie sollten lieber im Juni fliegen», «Du müsstest jetzt buchen», «Ich müsste eigentlich auch sparen». Esc. 3: «Wir könnten schon fahren, aber wir haben Angst». Esc. 4: «Das solltest du dir noch überlegen» |
 | seitdem / während / bis, temporales (N) | 8 ✅ | Esc. 1: «Seitdem es so viel regnet, …», «Während die anderen Leute auf ihre Handys schauen, …», «Bis der Sommer kommt, …». Esc. 3: «Während Carlos die Werte … kontrolliert, …», «Seitdem Elif da ist, …». Esc. 4: «Bis der Urlaub kommt, …» |
 | Futur I, Plusquamperfekt (R) | 8 ✅ | Esc. 1: «Im April wird die Sonne bestimmt wieder scheinen». Esc. 2: «Letzten Sommer hatte er schon alles … geplant». Esc. 3: Mehmet: «Wir hatten schon alles gebucht». Esc. 4: «Als er nach Stuttgart ging, hatte er seiner Mutter versprochen …», «Ich werde da sein» |
-| nicht nur … sondern auch (N) | 9 | Esc. 2: preparando la presentación con Lena: «KIRA spart nicht nur Zeit, sondern auch Energie» |
-| weder … noch (N) | 9 | Esc. 3: ante la dirección: «KIRA kann weder ein Kabel prüfen noch einen Sensor tauschen» |
-| während + Genitiv frente a während conjunción (N) | 9 | Esc. 3: «Während der Präsentation ist Carlos ruhig» frente a «Während Carlos spricht, hört Herr Brenner genau zu» |
-| dank + Genitiv (N) | 9 | Esc. 2 y 4: «Dank der Hilfe von Lena …», «Dank des neuen Systems gibt es weniger Stillstände» |
-| Passiv, Relativsätze (R) | 9 | Ejercicios de repaso |
-| je … desto (N) | 10 | Esc. 2: el apagón: «Je länger der Strom weg ist, desto nervöser werden alle» |
-| Partizip als Adjektiv, declinado (N) | 10 | Esc. 1 y 3: «die ausgefallene Anlage», «die laufenden Maschinen», «das reparierte Kabel» |
-| wegen/trotz, N-Deklination, Konjunktiv II (R) | 10 | Esc. 3–4: Carlos y Mehmet arrancan la línea a mano |
+| Los tres usos de werden (N, añadido) | 8 ✅ | Verbo principal «Sie wird sechzig», «Elif wird größer»; Futur I «Im April wird die Sonne … scheinen»; Passiv «Am Nachmittag werden die neuen Sensoren … kalibriert». Ejercicios k08-33 a k08-36 con frases de los capítulos 3, 5, 6 y 8 |
+| nicht nur … sondern auch (N) | 9 ✅ | Esc. 1: «Sie kennen nicht nur die Technik, sondern auch die Probleme». Esc. 2: «KIRA spart nicht nur Zeit, sondern auch Energie», «nicht nur über Erfolge …, sondern auch über Fehler». Esc. 3: «nicht nur gute Daten, sondern auch Menschen …». Esc. 4: «nicht nur die Linie …, sondern auch eine Freundschaft» (Kap. 10) |
+| weder … noch (N) | 9 ✅ | Esc. 1: «Er denkt weder an das Tippspiel noch an seinen Urlaub». Esc. 3: «KIRA kann weder ein Kabel prüfen noch einen Sensor tauschen», «weder einen kranken Motor noch ein trockenes Lager». Esc. 4: Mehmet: «weder Zeit für das Tippspiel noch für einen Kaffee» |
+| während + Genitiv frente a während conjunción (N) | 9 ✅ | Esc. 1: «Während des Abendessens ist er sehr still». Esc. 3: «Während der Präsentation spricht er langsam und klar» frente a «Während Carlos spricht, hört Herr Brenner genau zu». Esc. 4: «Während Carlos erzählt, …» |
+| dank + Genitiv (N) | 9 ✅ | Esc. 2: «Dank der Hilfe von Lena sind die Folien schnell fertig». Esc. 3: «Dank des neuen Systems gibt es weniger Stillstände», «dank KIRA … Personal sparen?» |
+| Passiv, Relativsätze (R) | 9 ✅ | «Der Bericht wird … vorgestellt», «Die Motoren werden jetzt besser eingestellt», «Im Herbst werden auch die Linien 1 und 2 … ausgestattet»; «Mehmet, dem die alte Taschenlampe gehört», «Menschen, die diese Daten kontrollieren», «das Whiteboard, auf dem …» |
+| je … desto (N) | 10 ✅ | Esc. 1: Tim: «Je länger das dauert, desto teurer wird es». Esc. 2: «Je länger der Strom weg ist, desto nervöser werden alle», «Je mehr Zeit vergeht, desto lauter wird seine Stimme». Esc. 3: «Je mehr Motoren laufen, …». Esc. 4: Mehmet: «Je besser ich dich kenne, desto mehr vertraue ich dir» |
+| Partizip als Adjektiv, declinado (N) | 10 ✅ | Esc. 1: «die laufenden Maschinen», «die ausgefallene Anlage», «einer blinkenden Lampe». Esc. 2: «ein wartender Lkw». Esc. 3: «ein verbranntes Kabel», «das reparierte Kabel». Esc. 4: «der beladene Lkw», «den erschöpften Kollegen» |
+| wegen/trotz, N-Deklination, Konjunktiv II (R) | 10 ✅ | «Wegen des Gewitters …», «Trotz des Gewitters …», «Trotz der Hitze …»; «mit dem Kunden», «den Kollegen kennenlernen»; «Wir könnten …», «Wir müssten …», «Du solltest zuerst die Schaltschränke prüfen», «Am Sonntag könntest du …» |
 | Repaso mezclado de todo | 11 | La última jornada del Tippspiel, de la tabla previa a la entrega del premio |
 | Final de la historia y examen final | 12 | Carlos recibe en la estación a la nueva electricista, piso propio, responsable de KIRA; examen de todo el temario |
 
@@ -105,7 +106,7 @@ Ninguna es incorrecta en mi opinión, pero son las que más dudas me generan.
 
 Cambios tras la revisión: «Schweinsbraten»; nachdem + Plusquamperfekt con la principal en Präteritum en la narración y en los ejercicios («…, gingen wir …», «…, rief er Lena …», «…, testete sie niemand»); en los diálogos puede quedar el Perfekt.
 
-### Capítulos 7 y 8 (pendientes de revisar)
+### Capítulos 7 y 8 (revisadas: se quedan)
 
 | Frase | Duda |
 |---|---|
@@ -117,3 +118,20 @@ Cambios tras la revisión: «Schweinsbraten»; nachdem + Plusquamperfekt con la 
 | «Sie ist zu früh auf die Welt gekommen.» (Kap. 8, esc. 3) | Correcto (= nació prematura); también se dice «Sie ist ein Frühchen». |
 | «Wir bleiben lieber in der Nähe ihrer Ärzte.» (Kap. 8, esc. 3) | Genitiv en el habla de Mehmet; algo más formal que «in der Nähe von ihren Ärzten», pero normal. |
 | «Danke fürs Zuhören.» (Kap. 8, esc. 3) | Coloquial (fürs = für das); correcta. |
+
+Añadidos tras la revisión: regla «Los tres usos de werden» en el capítulo 8 con 4 ejercicios al final del repaso (k08-33 a k08-36; el repaso del capítulo 8 tiene ahora 12 ejercicios); «das Lager» con los dos significados (almacén y rodamiento = Kugellager) en el capítulo 7 y en el vocabulario base.
+
+### Capítulos 9 y 10 (pendientes de revisar)
+
+| Frase | Duda |
+|---|---|
+| «Davon hat sogar Herr Brenner gehört.» (Kap. 9, esc. 1) | Correcta; «von etwas hören» = enterarse de algo. |
+| «Wer etwas weiß, sollte es auch sagen.» (Kap. 9, esc. 1) | Relativa con «wer» sin antecedente (quien…): correcta, pero es una estructura que no se ha explicado. |
+| «Seit November ist die Linie 3 nur zweimal ungeplant stehen geblieben.» (Kap. 9, esc. 2) | «ungeplant» como adverbio es algo técnico; alternativa: «… nur zweimal ohne Plan stehen geblieben» suena peor, por eso lo dejé. |
+| «Mehmet, dem die alte Taschenlampe gehört» (Kap. 9, esc. 2) | Correcta (gehören + Dativ); en español queda mejor «el dueño de la linterna». |
+| «Das war die ehrlichste Präsentation, die ich seit Langem gehört habe.» (Kap. 9, esc. 4) | Superlativo declinado + relativa: correcto, algo por encima del nivel del capítulo. |
+| «„Sonderpunkte für Carlos: 3“» (Kap. 9, esc. 4) | Broma con el Tippspiel; «Sonderpunkte» es una palabra compuesta inventada pero transparente. |
+| «Dann schlägt ganz in der Nähe ein Blitz ein.» (Kap. 10, esc. 1) | «einschlagen» (caer un rayo) es separable; correcto. |
+| «Noch ein junger Mann, der nur an Computer glaubt.» (Kap. 10, esc. 4) | Frase sin verbo principal (habla). «an Computer» en plural sin artículo; también se oye «an Computer und Daten». |
+| «Gestern ist nicht nur die Linie wieder angelaufen, sondern auch eine Freundschaft.» (Kap. 10, esc. 4) | «Eine Freundschaft läuft an» es una metáfora (arrancar una amistad); se entiende, pero es un juego de palabras. |
+| «Sie bekommt einen eigenen Notstrom.» (Kap. 10, esc. 4) | «Notstrom» = suministro de emergencia; lo técnico sería «eine eigene Notstromversorgung». |

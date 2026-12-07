@@ -13,7 +13,7 @@ DATA = ROOT / "data"
 KONNEKTOREN = {
     "und", "oder", "aber", "denn", "sondern", "deshalb", "deswegen", "trotzdem", "außerdem", "dann",
     "danach", "weil", "dass", "ob", "wenn", "als", "obwohl", "damit", "um", "bevor", "nachdem", "da",
-    "während", "sobald", "bis", "falls", "sonst", "zuerst", "also", "seitdem", "seit",
+    "während", "sobald", "bis", "falls", "sonst", "zuerst", "also", "seitdem", "seit", "weder", "noch", "je", "desto",
 }
 errors, warnings = [], []
 sys.stdout.reconfigure(encoding="utf-8")
@@ -214,8 +214,9 @@ if story:
             if not 5 <= len(sz["saetze"]) <= 8:
                 errors.append(f"{kid} Szene {si}: {len(sz['saetze'])} Übungen (erwartet 5–8)")
             sents += sz["saetze"]
-        if not 5 <= len(k["abschluss"]) <= 10:
-            errors.append(f"{kid}: Abschluss mit {len(k['abschluss'])} Übungen (erwartet 5–10)")
+        # 5–10, plus bis zu 4 nachträglich angehängte Übungen (IDs dürfen nicht verschoben werden)
+        if not 5 <= len(k["abschluss"]) <= 12:
+            errors.append(f"{kid}: Abschluss mit {len(k['abschluss'])} Übungen (erwartet 5–12)")
         if k["nr"] > 1 and not ({s["neu"] for s in k["abschluss"]} == {True, False}):
             errors.append(f"{kid}: Abschluss braucht Neues und Wiederholung")
         sents += k["abschluss"]

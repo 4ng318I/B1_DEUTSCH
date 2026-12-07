@@ -338,7 +338,7 @@ KAPITEL = dict(
         W("die", "Taschenlampe", "Taschenlampen", "linterna", "Sie gehen mit Taschenlampen von Maschine zu Maschine."),
         W("", "vertrauen (+ Dat.)", "", "confiar en", "Er ist der Kollege, dem ich am meisten vertraue."),
         W("", "widersprechen (+ Dat.)", "", "llevar la contraria, contradecir", "Ich muss Ihnen widersprechen."),
-        W("das", "Lager", "Lager", "rodamiento (en una máquina)", "Ein Lager ist fast trocken: Ihm fehlt Fett."),
+        W("das", "Lager", "Lager", "1. almacén · 2. rodamiento (= Kugellager, en una máquina)", "Die Teile liegen im Lager. – Ein Lager ist fast trocken: Ihm fehlt Fett."),
         W("das", "Fett", "Fette", "grasa", "Ihm fehlt Fett."),
         W("die", "Kneipe", "Kneipen", "bar, taberna", "Sie gehen noch in die Kneipe neben der Firma."),
         W("", "beleidigt", "", "ofendido", "Jonas tut beleidigt."),

@@ -1,0 +1,1005 @@
+{
+ "id": "kap10",
+ "nr": 10,
+ "titel": "Der Ausfall",
+ "es": "El apagón",
+ "zeit": "Mai",
+ "emoji": "⚡",
+ "neu": [
+  "k-je-desto",
+  "k-partizip-adj"
+ ],
+ "wiederholung": [
+  "k-wegen-trotz",
+  "k-n-dekl",
+  "k-konj2-modal"
+ ],
+ "regeln": [
+  {
+   "id": "k-je-desto",
+   "titel": "je … desto + Komparativ",
+   "muster": "JE + comparativo … VERBO AL FINAL,   DESTO + comparativo + VERBO + resto\nJe länger der Strom weg IST,          desto nervöser WERDEN alle.\nJe mehr Zeit VERGEHT,                 desto lauter WIRD seine Stimme.\n= cuanto más …, más …   (en vez de desto también se oye umso)",
+   "erklaerung_es": "je … desto une dos cosas que cambian juntas: «cuanto más …, más …». La primera parte (je + comparativo) es una subordinada: el verbo conjugado va al final. La segunda empieza por desto + comparativo; ese grupo ocupa la posición 1, así que el verbo va justo detrás: «Je länger der Strom weg ist, desto nervöser werden alle». El comparativo va siempre pegado a je y a desto, aunque haya un sustantivo: «je mehr Motoren …», «desto mehr Strom …». En lugar de desto se oye también umso, con el mismo orden.",
+   "beispiele": [
+    "Je länger das dauert, desto teurer wird es für die Firma.",
+    "Je länger der Strom weg ist, desto nervöser werden alle.",
+    "Je mehr Zeit vergeht, desto lauter wird seine Stimme.",
+    "Je mehr Motoren laufen, desto lauter wird es in der Halle.",
+    "Je besser ich dich kenne, desto mehr vertraue ich dir."
+   ],
+   "fehler": [
+    {
+     "falsch": "Je länger der Strom ist weg, desto nervöser werden alle.",
+     "richtig": "Je länger der Strom weg ist, desto nervöser werden alle.",
+     "warum": "La parte con je es subordinada: el verbo va al final."
+    },
+    {
+     "falsch": "Je länger der Strom weg ist, desto alle werden nervöser.",
+     "richtig": "Je länger der Strom weg ist, desto nervöser werden alle.",
+     "warum": "desto va pegado al comparativo y justo detrás viene el verbo."
+    },
+    {
+     "falsch": "Je lang der Strom weg ist, desto nervös werden alle.",
+     "richtig": "Je länger der Strom weg ist, desto nervöser werden alle.",
+     "warum": "Con je y desto hacen falta comparativos: länger, nervöser."
+    }
+   ],
+   "kap": "kap10"
+  },
+  {
+   "id": "k-partizip-adj",
+   "titel": "Partizip als Adjektiv: die laufenden Maschinen, das reparierte Kabel",
+   "muster": "PARTIZIP I = infinitivo + d → algo que está pasando ahora (activo)\n   laufen → laufend: die laufenden Maschinen · warten → wartend: ein wartender Lkw\nPARTIZIP II → algo que ya ha pasado o que se ha hecho\n   reparieren → repariert: das reparierte Kabel · ausfallen → ausgefallen: die ausgefallene Anlage\nDelante del sustantivo llevan la terminación normal del adjetivo (Kap. 2).",
+   "erklaerung_es": "Los dos participios pueden ir delante de un sustantivo como un adjetivo más, con las terminaciones de siempre: «die laufenden Maschinen», «das reparierte Kabel». El Partizip I se forma con el infinitivo + d (laufend, wartend, blinkend) y describe algo que está ocurriendo en ese momento: «ein wartender Lkw» = un camión que está esperando. El Partizip II (repariert, verbrannt, ausgefallen) describe algo que ya ha pasado o que alguien ha hecho: «das reparierte Kabel» = el cable que ha sido reparado; «die ausgefallene Anlage» = la instalación que se ha averiado. En español a menudo se traduce con una relativa: «las máquinas que estaban funcionando».",
+   "beispiele": [
+    "Die laufenden Maschinen bleiben mit einem langen Brummen stehen.",
+    "Die ausgefallene Anlage wird gesichert.",
+    "Vor dem Tor steht ein wartender Lkw.",
+    "Carlos findet ein verbranntes Kabel",
+    "Dann prüft er das reparierte Kabel noch einmal.",
+    "Um neun Uhr fährt der beladene Lkw vom Hof."
+   ],
+   "fehler": [
+    {
+     "falsch": "die laufende Maschinen",
+     "richtig": "die laufenden Maschinen",
+     "warum": "Como cualquier adjetivo: die + plural → -en."
+    },
+    {
+     "falsch": "das reparierende Kabel (= ya arreglado)",
+     "richtig": "das reparierte Kabel",
+     "warum": "Algo ya hecho → Partizip II. El Partizip I diría que el cable «está reparando»."
+    },
+    {
+     "falsch": "ein wartend Lkw",
+     "richtig": "ein wartender Lkw",
+     "warum": "Delante del sustantivo el participio lleva terminación: ein + masculino → -er."
+    }
+   ],
+   "kap": "kap10"
+  }
+ ],
+ "szenen": [
+  {
+   "titel": "Das Gewitter",
+   "absaetze": [
+    {
+     "de": "Ende Mai ist es plötzlich heiß wie im Sommer. An einem Mittwochnachmittag werden die Wolken über Stuttgart immer dunkler. Um drei Uhr beginnt ein heftiges Gewitter. Der Regen schlägt laut gegen die Fenster der Halle.",
+     "es": "A finales de mayo, de repente hace un calor de verano. Un miércoles por la tarde, las nubes sobre Stuttgart se van poniendo cada vez más oscuras. A las tres empieza una tormenta fuerte. La lluvia golpea con ruido contra las ventanas de la nave."
+    },
+    {
+     "de": "Dann schlägt ganz in der Nähe ein Blitz ein. Ein lauter Knall – und es ist dunkel. Die laufenden Maschinen bleiben mit einem langen Brummen stehen. Nur die grünen Notlampen über den Türen leuchten noch.",
+     "es": "Entonces cae un rayo muy cerca. Un estallido fuerte… y todo queda a oscuras. Las máquinas que estaban en marcha se paran con un zumbido largo. Solo siguen encendidas las luces verdes de emergencia sobre las puertas."
+    },
+    {
+     "de": "Lena kommt mit ihrem Laptop in die Halle gerannt. „Wegen des Gewitters ist der Strom im ganzen Industriegebiet weg“, ruft sie. „Und KIRA ist komplett ausgefallen. Der Server hat keinen Strom mehr.“",
+     "es": "Lena entra corriendo en la nave con su portátil. —Por la tormenta no hay luz en todo el polígono —grita—. Y KIRA se ha caído por completo. El servidor se ha quedado sin corriente."
+    },
+    {
+     "de": "Trotz des Gewitters bleibt Frau Krüger ruhig, wie immer. „Die ausgefallene Anlage wird gesichert. Niemand arbeitet an den Maschinen, bis der Strom zurück ist.“ Mehmet und Carlos gehen mit ihren Taschenlampen durch die dunkle Halle.",
+     "es": "A pesar de la tormenta, la señora Krüger mantiene la calma, como siempre. —Se asegura la instalación averiada. Nadie trabaja en las máquinas hasta que vuelva la corriente. Mehmet y Carlos recorren la nave a oscuras con sus linternas."
+    },
+    {
+     "de": "Tim steht neben einer blinkenden Lampe und liest auf seinem Handy: Ein Blitz hat das Umspannwerk getroffen. „Das kann Stunden dauern“, sagt er. „Je länger das dauert, desto teurer wird es für die Firma.“",
+     "es": "Tim está al lado de una lámpara que parpadea y lee en el móvil que un rayo ha alcanzado la subestación eléctrica. —Esto puede durar horas —dice—. Cuanto más dure, más caro le saldrá a la empresa."
+    }
+   ],
+   "saetze": [
+    {
+     "id": "k10-01",
+     "es": "Las máquinas que estaban en marcha se paran.",
+     "chunks": [
+      "Die",
+      "laufenden Maschinen bleiben stehen"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "laufenden",
+      "falsch": [
+       "laufende",
+       "gelaufenen",
+       "laufend"
+      ],
+      "hinweis": "Partizip I (laufend = que están funcionando) como adjetivo; die + plural → -en."
+     },
+     "gram": [
+      "k-partizip-adj"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k10-02",
+     "es": "Se asegura la instalación averiada.",
+     "chunks": [
+      "Die",
+      "ausgefallene Anlage wird gesichert"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "ausgefallene",
+      "falsch": [
+       "ausfallende",
+       "ausgefallen",
+       "ausgefallenen"
+      ],
+      "hinweis": "Partizip II (ausgefallen = ya averiada); die + femenino en Nominativ → -e."
+     },
+     "gram": [
+      "k-partizip-adj"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k10-03",
+     "es": "Tim está al lado de una lámpara que parpadea.",
+     "chunks": [
+      "Tim steht neben einer",
+      "blinkenden Lampe"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "blinkenden",
+      "falsch": [
+       "blinkende",
+       "geblinkten",
+       "blinkender"
+      ],
+      "hinweis": "neben + Dativ (¿dónde?); einer + femenino → -en. Partizip I: blinkend (que parpadea)."
+     },
+     "gram": [
+      "k-partizip-adj"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k10-04",
+     "es": "Cuanto más dure, más caro saldrá.",
+     "chunks": [
+      "Je",
+      "länger das dauert, desto teurer wird es"
+     ],
+     "konnektor": {
+      "i": 0,
+      "falsch": [
+       "so",
+       "wie",
+       "als"
+      ],
+      "warum": "cuanto más …, más … → je … desto."
+     },
+     "gram": [
+      "k-je-desto"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k10-05",
+     "es": "Por la tormenta no hay corriente.",
+     "chunks": [
+      "wegen des Gewitters ist der Strom weg"
+     ],
+     "luecke": {
+      "i": 0,
+      "wort": "wegen",
+      "falsch": [
+       "trotz",
+       "dank",
+       "während"
+      ],
+      "hinweis": "Causa negativa + Genitiv (des Gewitters) → wegen."
+     },
+     "gram": [
+      "k-wegen-trotz"
+     ],
+     "neu": false
+    },
+    {
+     "id": "k10-06",
+     "es": "A pesar de la tormenta, la señora Krüger mantiene la calma.",
+     "chunks": [
+      "Trotz",
+      "des Gewitters bleibt Frau Krüger ruhig"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "des",
+      "falsch": [
+       "dem",
+       "der",
+       "den"
+      ],
+      "hinweis": "trotz + Genitiv; das Gewitter (neutro) → des Gewitters."
+     },
+     "gram": [
+      "k-wegen-trotz"
+     ],
+     "neu": false
+    }
+   ]
+  },
+  {
+   "titel": "Warten",
+   "absaetze": [
+    {
+     "de": "Eine Stunde vergeht, dann noch eine. Je länger der Strom weg ist, desto nervöser werden alle. Vor dem Tor steht ein wartender Lkw. Er soll heute noch zweihundert Teile zu einem wichtigen Kunden bringen.",
+     "es": "Pasa una hora, luego otra. Cuanto más tiempo está cortada la luz, más nerviosos se ponen todos. Delante de la puerta hay un camión esperando. Hoy mismo tiene que llevar doscientas piezas a un cliente importante."
+    },
+    {
+     "de": "Herr Brenner telefoniert mit dem Kunden. Je mehr Zeit vergeht, desto lauter wird seine Stimme. „Wir könnten Ihnen die Teile morgen früh schicken“, sagt er. „Nein? Dann müssten wir über einen Rabatt sprechen …“",
+     "es": "El señor Brenner habla por teléfono con el cliente. Cuanto más tiempo pasa, más alta se le pone la voz. —Podríamos enviarle las piezas mañana temprano —dice—. ¿No? Entonces tendríamos que hablar de un descuento…"
+    },
+    {
+     "de": "Frau Berger sitzt mit ihrem Laptop auf einer Kiste. Sie versucht immer wieder, KIRA zu starten. „Ohne Netz geht gar nichts“, sagt sie müde. „Wir sollten für KIRA einen eigenen Notstrom haben.“",
+     "es": "La señora Berger está sentada en una caja con su portátil. Intenta una y otra vez arrancar KIRA. —Sin red no funciona nada —dice cansada—. Deberíamos tener un sistema de emergencia propio para KIRA."
+    },
+    {
+     "de": "Um halb sechs geht das Licht wieder an. Alle jubeln. Aber die Freude ist kurz: Der Server von KIRA startet nicht. Und die digitale Checkliste für den Start der Linie 3 ist nur im System.",
+     "es": "A las cinco y media vuelve la luz. Todos lo celebran. Pero la alegría dura poco: el servidor de KIRA no arranca. Y la lista de comprobación digital para arrancar la línea 3 solo está en el sistema."
+    },
+    {
+     "de": "Frau Berger schaut auf die Uhr. „Wir müssten bis morgen warten. Der Techniker aus München kommt erst um acht.“ Herr Brenner schließt die Augen. Jonas läuft nervös hin und her. „Je länger wir warten, desto mehr Arbeit haben wir morgen.“",
+     "es": "La señora Berger mira el reloj. —Tendríamos que esperar hasta mañana. El técnico de Múnich no llega hasta las ocho. El señor Brenner cierra los ojos. Jonas va y viene nervioso. —Cuanto más esperemos, más trabajo tendremos mañana."
+    }
+   ],
+   "saetze": [
+    {
+     "id": "k10-07",
+     "es": "Cuanto más tiempo está cortada la luz, más nerviosos se ponen todos.",
+     "chunks": [
+      "Je länger der Strom weg ist,",
+      "desto",
+      "nervöser werden alle"
+     ],
+     "konnektor": {
+      "i": 1,
+      "falsch": [
+       "als",
+       "so",
+       "dann"
+      ],
+      "warum": "La segunda parte de je … empieza por desto + comparativo, y después el verbo."
+     },
+     "gram": [
+      "k-je-desto"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k10-08",
+     "es": "Cuanto más tiempo pasa, más alta se le pone la voz.",
+     "chunks": [
+      "je mehr Zeit",
+      "vergeht,",
+      "desto lauter",
+      "wird",
+      "seine Stimme"
+     ],
+     "loesungen": [
+      "01234"
+     ],
+     "gram": [
+      "k-je-desto"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k10-09",
+     "es": "Delante de la puerta hay un camión esperando.",
+     "chunks": [
+      "Vor dem Tor steht ein",
+      "wartender Lkw"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "wartender",
+      "falsch": [
+       "wartende",
+       "gewarteter",
+       "wartenden"
+      ],
+      "hinweis": "Partizip I (wartend = que está esperando); ein + masculino en Nominativ → -er."
+     },
+     "gram": [
+      "k-partizip-adj"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k10-10",
+     "es": "Cuanto más tiempo pasa, más cara sale la avería.",
+     "chunks": [
+      "Je mehr Zeit vergeht, desto",
+      "teurer wird der Ausfall"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "teurer",
+      "falsch": [
+       "teuer",
+       "teuerer",
+       "teurere"
+      ],
+      "hinweis": "desto + comparativo: teuer → teurer (pierde la e)."
+     },
+     "gram": [
+      "k-je-desto"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k10-11",
+     "es": "Podríamos enviarle las piezas mañana temprano.",
+     "chunks": [
+      "Wir",
+      "könnten Ihnen die Teile morgen früh schicken"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "könnten",
+      "falsch": [
+       "konnten",
+       "könnt",
+       "könnte"
+      ],
+      "hinweis": "Propuesta amable → Konjunktiv II: wir könnten."
+     },
+     "gram": [
+      "k-konj2-modal"
+     ],
+     "neu": false
+    },
+    {
+     "id": "k10-12",
+     "es": "El señor Brenner habla por teléfono con el cliente.",
+     "chunks": [
+      "Herr Brenner telefoniert mit dem",
+      "Kunden"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "Kunden",
+      "falsch": [
+       "Kunde",
+       "Kunds",
+       "Kundem"
+      ],
+      "hinweis": "der Kunde es de la N-Deklination: mit dem Kunden."
+     },
+     "gram": [
+      "k-n-dekl"
+     ],
+     "neu": false
+    }
+   ]
+  },
+  {
+   "titel": "Von Hand",
+   "absaetze": [
+    {
+     "de": "Da steht Mehmet auf. „Ich kenne die Reihenfolge“, sagt er ruhig. „Bevor es KIRA gab, habe ich die Linie jeden Morgen von Hand gestartet. Aber ich brauche einen Elektriker.“ Er schaut Carlos an. „Du solltest zuerst die Schaltschränke prüfen.“",
+     "es": "Entonces Mehmet se levanta. —Yo conozco el orden —dice tranquilo—. Antes de que existiera KIRA, arrancaba la línea a mano todas las mañanas. Pero necesito un electricista. —Mira a Carlos—. Deberías revisar primero los armarios eléctricos."
+    },
+    {
+     "de": "Im dritten Schrank riecht es verbrannt. Wegen der Überspannung ist ein Kabel kaputt. Carlos findet ein verbranntes Kabel und tauscht es aus. Mehmet hält die Lampe. Frau Krüger steht daneben und sagt nichts: Sie vertraut den beiden. Trotz der Hitze in der Halle arbeiten die beiden ruhig und konzentriert.",
+     "es": "En el tercer armario huele a quemado. Por la sobretensión se ha estropeado un cable. Carlos encuentra un cable quemado y lo cambia. Mehmet sujeta la linterna. La señora Krüger está al lado y no dice nada: confía en los dos. A pesar del calor que hace en la nave, los dos trabajan tranquilos y concentrados."
+    },
+    {
+     "de": "Dann prüft er das reparierte Kabel noch einmal. Alles in Ordnung. Jetzt sagt Mehmet die Schritte an, und Carlos schaltet: zuerst die Pumpe, dann die Kühlung, dann die Motoren, einen nach dem anderen.",
+     "es": "Luego revisa otra vez el cable reparado. Todo en orden. Ahora Mehmet va diciendo los pasos y Carlos conecta: primero la bomba, después la refrigeración, después los motores, uno tras otro."
+    },
+    {
+     "de": "Je mehr Motoren laufen, desto lauter wird es in der Halle. Mehmet hört genau hin. Bei Motor 2 hebt er die Hand. „Warte … Jetzt.“ Um halb acht läuft die ganze Linie wieder.",
+     "es": "Cuantos más motores funcionan, más ruido hay en la nave. Mehmet escucha con atención. En el motor 2 levanta la mano. —Espera… Ahora. A las siete y media vuelve a funcionar toda la línea."
+    },
+    {
+     "de": "Die Kollegen klatschen. Frau Berger hat jeden Schritt aufgeschrieben. „Das kommt in eine Anleitung auf Papier“, sagt sie. „Für den nächsten Ausfall.“",
+     "es": "Los compañeros aplauden. La señora Berger ha apuntado cada paso. —Esto va a unas instrucciones en papel —dice—. Para la próxima avería."
+    }
+   ],
+   "saetze": [
+    {
+     "id": "k10-13",
+     "es": "Carlos encuentra un cable quemado.",
+     "chunks": [
+      "Carlos findet ein",
+      "verbranntes Kabel"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "verbranntes",
+      "falsch": [
+       "verbrennendes",
+       "verbrannt",
+       "verbrannte"
+      ],
+      "hinweis": "Partizip II (verbrannt = ya quemado); ein + neutro en Akkusativ → -es."
+     },
+     "gram": [
+      "k-partizip-adj"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k10-14",
+     "es": "Revisa otra vez el cable reparado.",
+     "chunks": [
+      "Er prüft das",
+      "reparierte Kabel noch einmal"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "reparierte",
+      "falsch": [
+       "reparierende",
+       "repariert",
+       "reparierten"
+      ],
+      "hinweis": "Partizip II: el cable ya ha sido reparado; das + neutro en Akkusativ → -e."
+     },
+     "gram": [
+      "k-partizip-adj"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k10-15",
+     "es": "Cuantos más motores funcionan, más ruido hay en la nave.",
+     "chunks": [
+      "je mehr Motoren",
+      "laufen,",
+      "desto lauter",
+      "wird es",
+      "in der Halle"
+     ],
+     "loesungen": [
+      "01234"
+     ],
+     "gram": [
+      "k-je-desto"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k10-16",
+     "es": "Carlos cambia el cable quemado.",
+     "chunks": [
+      "Carlos",
+      "tauscht",
+      "das verbrannte Kabel",
+      "aus"
+     ],
+     "loesungen": [
+      "0123"
+     ],
+     "gram": [
+      "k-partizip-adj"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k10-17",
+     "es": "A pesar del calor, los dos trabajan con calma.",
+     "chunks": [
+      "Trotz",
+      "der Hitze arbeiten die beiden ruhig"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "der",
+      "falsch": [
+       "die",
+       "den",
+       "dem"
+      ],
+      "hinweis": "trotz + Genitiv; die Hitze (femenino) → der Hitze."
+     },
+     "gram": [
+      "k-wegen-trotz"
+     ],
+     "neu": false
+    },
+    {
+     "id": "k10-18",
+     "es": "Deberías revisar primero los armarios eléctricos.",
+     "chunks": [
+      "Du",
+      "solltest zuerst die Schaltschränke prüfen"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "solltest",
+      "falsch": [
+       "solltet",
+       "sollte",
+       "sollten"
+      ],
+      "hinweis": "Consejo a du → Konjunktiv II: solltest."
+     },
+     "gram": [
+      "k-konj2-modal"
+     ],
+     "neu": false
+    }
+   ]
+  },
+  {
+   "titel": "Nach dem Sturm",
+   "absaetze": [
+    {
+     "de": "Um neun Uhr fährt der beladene Lkw vom Hof. Der Kunde bekommt seine Teile doch noch pünktlich. Herr Brenner bedankt sich bei den erschöpften Kollegen, bei jedem Einzelnen.",
+     "es": "A las nueve, el camión cargado sale del patio. El cliente recibe sus piezas a tiempo, al final. El señor Brenner da las gracias a los compañeros agotados, uno por uno."
+    },
+    {
+     "de": "Carlos und Mehmet sitzen draußen auf einer Bank. Die Luft ist frisch, und es riecht nach Regen. Eine Weile sagen sie nichts.",
+     "es": "Carlos y Mehmet están sentados fuera, en un banco. El aire es fresco y huele a lluvia. Durante un rato no dicen nada."
+    },
+    {
+     "de": "Dann sagt Mehmet: „Weißt du, was ich im September gedacht habe? Noch ein junger Mann, der nur an Computer glaubt. Ich habe mich geirrt.“ Er lacht leise. „Je besser ich dich kenne, desto mehr vertraue ich dir.“",
+     "es": "Luego dice Mehmet: —¿Sabes qué pensé en septiembre? Otro joven que solo cree en los ordenadores. Me equivoqué. —Se ríe bajito—. Cuanto mejor te conozco, más confío en ti."
+    },
+    {
+     "de": "„Und ich habe gedacht, du magst mich nicht“, sagt Carlos. „Am Anfang stimmte das auch“, antwortet Mehmet, und beide lachen.",
+     "es": "—Y yo pensaba que no te caía bien —dice Carlos. —Al principio era verdad —contesta Mehmet, y los dos se ríen."
+    },
+    {
+     "de": "Mehmet steht auf. „Am Sonntag könntest du zu uns zum Essen kommen. Meine Frau kocht, und Elif möchte endlich den Kollegen kennenlernen, von dem ich so viel erzähle. Du solltest Hunger mitbringen.“ Er zeigt ihm ein Foto auf dem Handy: ein kleines Mädchen mit großen braunen Augen in einem gelben Dortmund-Trikot.",
+     "es": "Mehmet se levanta. —El domingo podrías venir a comer a casa. Mi mujer cocina, y Elif por fin quiere conocer al compañero del que tanto hablo. Más te vale venir con hambre. Le enseña una foto en el móvil: una niña pequeña de ojos grandes y marrones con una camiseta amarilla del Dortmund."
+    },
+    {
+     "de": "Am nächsten Morgen kommt der Techniker aus München, und um zehn läuft auch KIRA wieder. Sie bekommt einen eigenen Notstrom. Carlos denkt an den Abend auf der Bank: Gestern ist nicht nur die Linie wieder angelaufen, sondern auch eine Freundschaft.",
+     "es": "A la mañana siguiente llega el técnico de Múnich y a las diez KIRA también vuelve a funcionar. Le ponen un suministro de emergencia propio. Carlos piensa en la noche del banco: ayer no solo volvió a arrancar la línea, sino también una amistad."
+    }
+   ],
+   "saetze": [
+    {
+     "id": "k10-19",
+     "es": "El camión cargado sale del patio.",
+     "chunks": [
+      "Der",
+      "beladene Lkw fährt vom Hof"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "beladene",
+      "falsch": [
+       "beladende",
+       "beladen",
+       "beladenen"
+      ],
+      "hinweis": "Partizip II (beladen = ya cargado); der + masculino en Nominativ → -e."
+     },
+     "gram": [
+      "k-partizip-adj"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k10-20",
+     "es": "Cuanto mejor te conozco, más confío en ti.",
+     "chunks": [
+      "Je besser ich dich kenne,",
+      "desto",
+      "mehr vertraue ich dir"
+     ],
+     "konnektor": {
+      "i": 1,
+      "falsch": [
+       "als",
+       "so",
+       "dann"
+      ],
+      "warum": "je … desto: la segunda parte empieza por desto + comparativo, y después el verbo."
+     },
+     "gram": [
+      "k-je-desto"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k10-21",
+     "es": "El señor Brenner da las gracias a los compañeros agotados.",
+     "chunks": [
+      "Herr Brenner bedankt sich bei den",
+      "erschöpften Kollegen"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "erschöpften",
+      "falsch": [
+       "erschöpfenden",
+       "erschöpfte",
+       "erschöpft"
+      ],
+      "hinweis": "Partizip II (erschöpft = agotado); bei + Dativ plural → -en."
+     },
+     "gram": [
+      "k-partizip-adj"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k10-22",
+     "es": "Cuanto más tiempo trabaja Carlos aquí, mejor entiende a Mehmet.",
+     "chunks": [
+      "je länger",
+      "Carlos",
+      "hier arbeitet,",
+      "desto besser",
+      "versteht er",
+      "Mehmet"
+     ],
+     "loesungen": [
+      "012345"
+     ],
+     "gram": [
+      "k-je-desto"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k10-23",
+     "es": "Elif quiere conocer al compañero.",
+     "chunks": [
+      "Elif möchte den",
+      "Kollegen kennenlernen"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "Kollegen",
+      "falsch": [
+       "Kollege",
+       "Kollegem",
+       "Kolleges"
+      ],
+      "hinweis": "der Kollege es de la N-Deklination: en Akkusativ → den Kollegen."
+     },
+     "gram": [
+      "k-n-dekl"
+     ],
+     "neu": false
+    },
+    {
+     "id": "k10-24",
+     "es": "El domingo podrías venir a casa.",
+     "chunks": [
+      "Am Sonntag",
+      "könntest du zu uns kommen"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "könntest",
+      "falsch": [
+       "konntest",
+       "könntet",
+       "könnten"
+      ],
+      "hinweis": "Invitación amable → Konjunktiv II; du → könntest."
+     },
+     "gram": [
+      "k-konj2-modal"
+     ],
+     "neu": false
+    }
+   ]
+  }
+ ],
+ "abschluss": [
+  {
+   "id": "k10-25",
+   "es": "Cuantos más datos tiene KIRA, mejor trabaja.",
+   "chunks": [
+    "Je",
+    "mehr Daten KIRA hat, desto besser arbeitet sie"
+   ],
+   "luecke": {
+    "i": 1,
+    "wort": "mehr",
+    "falsch": [
+     "viel",
+     "mehrere",
+     "meisten"
+    ],
+    "hinweis": "je + comparativo: viel → mehr."
+   },
+   "gram": [
+    "k-je-desto"
+   ],
+   "neu": true
+  },
+  {
+   "id": "k10-26",
+   "es": "Cuanto más calor hace, más corriente necesitan los motores.",
+   "chunks": [
+    "Je wärmer es ist,",
+    "desto",
+    "mehr Strom brauchen die Motoren"
+   ],
+   "konnektor": {
+    "i": 1,
+    "falsch": [
+     "als",
+     "so",
+     "dann"
+    ],
+    "warum": "je … desto + comparativo, y el verbo justo detrás."
+   },
+   "gram": [
+    "k-je-desto"
+   ],
+   "neu": true
+  },
+  {
+   "id": "k10-27",
+   "es": "La línea reparada vuelve a funcionar.",
+   "chunks": [
+    "Die",
+    "reparierte Linie läuft wieder"
+   ],
+   "luecke": {
+    "i": 1,
+    "wort": "reparierte",
+    "falsch": [
+     "reparierende",
+     "repariert",
+     "reparierten"
+    ],
+    "hinweis": "Partizip II (ya reparada); die + femenino en Nominativ → -e."
+   },
+   "gram": [
+    "k-partizip-adj"
+   ],
+   "neu": true
+  },
+  {
+   "id": "k10-28",
+   "es": "Los compañeros que esperaban lo celebran.",
+   "chunks": [
+    "Die",
+    "wartenden Kollegen jubeln"
+   ],
+   "luecke": {
+    "i": 1,
+    "wort": "wartenden",
+    "falsch": [
+     "gewarteten",
+     "wartende",
+     "wartend"
+    ],
+    "hinweis": "Partizip I (wartend = que esperan); die + plural → -en."
+   },
+   "gram": [
+    "k-partizip-adj"
+   ],
+   "neu": true
+  },
+  {
+   "id": "k10-29",
+   "es": "Por la sobretensión se ha estropeado un cable.",
+   "chunks": [
+    "wegen der Überspannung ist ein Kabel kaputt"
+   ],
+   "luecke": {
+    "i": 0,
+    "wort": "wegen",
+    "falsch": [
+     "trotz",
+     "dank",
+     "während"
+    ],
+    "hinweis": "Causa negativa + Genitiv (der Überspannung) → wegen."
+   },
+   "gram": [
+    "k-wegen-trotz"
+   ],
+   "neu": false
+  },
+  {
+   "id": "k10-30",
+   "es": "Carlos le explica el orden al becario.",
+   "chunks": [
+    "Carlos erklärt",
+    "dem Praktikanten die Reihenfolge"
+   ],
+   "luecke": {
+    "i": 1,
+    "wort": "dem",
+    "falsch": [
+     "den",
+     "der",
+     "das"
+    ],
+    "hinweis": "erklären: la persona va en Dativ → dem Praktikanten (con -en por la N-Deklination)."
+   },
+   "gram": [
+    "k-n-dekl"
+   ],
+   "neu": false
+  },
+  {
+   "id": "k10-31",
+   "es": "Tendríamos que esperar hasta mañana.",
+   "chunks": [
+    "Wir",
+    "müssten bis morgen warten"
+   ],
+   "luecke": {
+    "i": 1,
+    "wort": "müssten",
+    "falsch": [
+     "mussten",
+     "müsste",
+     "müsstet"
+    ],
+    "hinweis": "Algo necesario «en teoría» → Konjunktiv II: wir müssten."
+   },
+   "gram": [
+    "k-konj2-modal"
+   ],
+   "neu": false
+  },
+  {
+   "id": "k10-32",
+   "es": "A pesar del apagón, el cliente recibe sus piezas.",
+   "chunks": [
+    "Trotz",
+    "des Stromausfalls bekommt der Kunde seine Teile"
+   ],
+   "luecke": {
+    "i": 1,
+    "wort": "des",
+    "falsch": [
+     "dem",
+     "der",
+     "den"
+    ],
+    "hinweis": "trotz + Genitiv; der Stromausfall → des Stromausfalls."
+   },
+   "gram": [
+    "k-wegen-trotz"
+   ],
+   "neu": false
+  }
+ ],
+ "wortschatz": [
+  {
+   "id": "k10-w01",
+   "art": "das",
+   "de": "Gewitter",
+   "pl": "Gewitter",
+   "es": "tormenta (con rayos)",
+   "bsp": "Um drei Uhr beginnt ein heftiges Gewitter."
+  },
+  {
+   "id": "k10-w02",
+   "art": "der",
+   "de": "Blitz",
+   "pl": "Blitze",
+   "es": "rayo",
+   "bsp": "Ganz in der Nähe schlägt ein Blitz ein."
+  },
+  {
+   "id": "k10-w03",
+   "art": "der",
+   "de": "Knall",
+   "pl": "Knalle",
+   "es": "estallido, estruendo",
+   "bsp": "Ein lauter Knall – und es ist dunkel."
+  },
+  {
+   "id": "k10-w04",
+   "art": "der",
+   "de": "Stromausfall",
+   "pl": "Stromausfälle",
+   "es": "apagón",
+   "bsp": "Trotz des Stromausfalls bekommt der Kunde seine Teile."
+  },
+  {
+   "id": "k10-w05",
+   "art": "die",
+   "de": "Notlampe",
+   "pl": "Notlampen",
+   "es": "luz de emergencia",
+   "bsp": "Nur die grünen Notlampen leuchten noch."
+  },
+  {
+   "id": "k10-w06",
+   "art": "der",
+   "de": "Server",
+   "pl": "Server",
+   "es": "servidor",
+   "bsp": "Der Server hat keinen Strom mehr."
+  },
+  {
+   "id": "k10-w07",
+   "art": "das",
+   "de": "Umspannwerk",
+   "pl": "Umspannwerke",
+   "es": "subestación eléctrica",
+   "bsp": "Ein Blitz hat das Umspannwerk getroffen."
+  },
+  {
+   "id": "k10-w08",
+   "art": "der",
+   "de": "Lkw",
+   "pl": "Lkw / Lkws",
+   "es": "camión",
+   "bsp": "Vor dem Tor steht ein wartender Lkw."
+  },
+  {
+   "id": "k10-w09",
+   "art": "der",
+   "de": "Rabatt",
+   "pl": "Rabatte",
+   "es": "descuento",
+   "bsp": "Dann müssten wir über einen Rabatt sprechen."
+  },
+  {
+   "id": "k10-w10",
+   "art": "der",
+   "de": "Notstrom",
+   "pl": "",
+   "es": "suministro eléctrico de emergencia",
+   "bsp": "Wir sollten für KIRA einen eigenen Notstrom haben."
+  },
+  {
+   "id": "k10-w11",
+   "art": "die",
+   "de": "Reihenfolge",
+   "pl": "Reihenfolgen",
+   "es": "orden (secuencia)",
+   "bsp": "Ich kenne die Reihenfolge."
+  },
+  {
+   "id": "k10-w12",
+   "art": "die",
+   "de": "Überspannung",
+   "pl": "Überspannungen",
+   "es": "sobretensión",
+   "bsp": "Wegen der Überspannung ist ein Kabel kaputt."
+  },
+  {
+   "id": "k10-w13",
+   "art": "",
+   "de": "verbrannt",
+   "pl": "",
+   "es": "quemado",
+   "bsp": "Carlos findet ein verbranntes Kabel."
+  },
+  {
+   "id": "k10-w14",
+   "art": "",
+   "de": "erschöpft",
+   "pl": "",
+   "es": "agotado",
+   "bsp": "Herr Brenner bedankt sich bei den erschöpften Kollegen."
+  },
+  {
+   "id": "k10-w15",
+   "art": "",
+   "de": "sich irren",
+   "pl": "",
+   "es": "equivocarse",
+   "bsp": "Ich habe mich geirrt."
+  }
+ ]
+}
