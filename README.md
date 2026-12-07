@@ -187,7 +187,7 @@ progreso se pierde.
 
 ### 8. 📖 Geschichte: el curso en forma de novela
 
-Carlos, electricista español, pasa un año en Brenner Technik, una empresa mediana que introduce un
+Ariel, electricista español, pasa un año en Brenner Technik, una empresa mediana que introduce un
 sistema de IA en la producción. Cada capítulo trae gramática nueva y repasa la de los anteriores.
 
 1. **Lees una escena** (150–250 palabras). ▶ lee un párrafo en voz alta, **▶ Szene anhören** la escena

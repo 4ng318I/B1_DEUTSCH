@@ -62,7 +62,7 @@ KAPITEL = dict(
                 "Die laufenden Maschinen bleiben mit einem langen Brummen stehen.",
                 "Die ausgefallene Anlage wird gesichert.",
                 "Vor dem Tor steht ein wartender Lkw.",
-                "Carlos findet ein verbranntes Kabel",
+                "Ariel findet ein verbranntes Kabel",
                 "Dann prüft er das reparierte Kabel noch einmal.",
                 "Um neun Uhr fährt der beladene Lkw vom Hof.",
             ],
@@ -93,12 +93,12 @@ KAPITEL = dict(
                   "Lena entra corriendo en la nave con su portátil. —Por la tormenta no hay luz en todo el polígono —grita—. "
                   "Y KIRA se ha caído por completo. El servidor se ha quedado sin corriente."),
                 P("Trotz des Gewitters bleibt Frau Krüger ruhig, wie immer. „Die ausgefallene Anlage wird gesichert. Niemand arbeitet "
-                  "an den Maschinen, bis der Strom zurück ist.“ Mehmet und Carlos gehen mit ihren Taschenlampen durch die dunkle Halle.",
+                  "an den Maschinen, bis der Strom zurück ist.“ Neo und Ariel gehen mit ihren Taschenlampen durch die dunkle Halle.",
                   "A pesar de la tormenta, la señora Krüger mantiene la calma, como siempre. —Se asegura la instalación averiada. Nadie trabaja "
-                  "en las máquinas hasta que vuelva la corriente. Mehmet y Carlos recorren la nave a oscuras con sus linternas."),
-                P("Tim steht neben einer blinkenden Lampe und liest auf seinem Handy: Ein Blitz hat das Umspannwerk getroffen. "
+                  "en las máquinas hasta que vuelva la corriente. Neo y Ariel recorren la nave a oscuras con sus linternas."),
+                P("Ole steht neben einer blinkenden Lampe und liest auf seinem Handy: Ein Blitz hat das Umspannwerk getroffen. "
                   "„Das kann Stunden dauern“, sagt er. „Je länger das dauert, desto teurer wird es für die Firma.“",
-                  "Tim está al lado de una lámpara que parpadea y lee en el móvil que un rayo ha alcanzado la subestación eléctrica. "
+                  "Ole está al lado de una lámpara que parpadea y lee en el móvil que un rayo ha alcanzado la subestación eléctrica. "
                   "—Esto puede durar horas —dice—. Cuanto más dure, más caro le saldrá a la empresa."),
             ],
             saetze=[
@@ -108,9 +108,9 @@ KAPITEL = dict(
                 L("Die [ausgefallene] Anlage wird gesichert.", falsch=["ausfallende", "ausgefallen", "ausgefallenen"],
                   hinweis="Partizip II (ausgefallen = ya averiada); die + femenino en Nominativ → -e.",
                   es="Se asegura la instalación averiada.", gram=PA, neu=True),
-                L("Tim steht neben einer [blinkenden] Lampe.", falsch=["blinkende", "geblinkten", "blinkender"],
+                L("Ole steht neben einer [blinkenden] Lampe.", falsch=["blinkende", "geblinkten", "blinkender"],
                   hinweis="neben + Dativ (¿dónde?); einer + femenino → -en. Partizip I: blinkend (que parpadea).",
-                  es="Tim está al lado de una lámpara que parpadea.", gram=PA, neu=True),
+                  es="Ole está al lado de una lámpara que parpadea.", gram=PA, neu=True),
                 K("[Je] länger das dauert, desto teurer wird es.", falsch=["so", "wie", "als"],
                   warum="cuanto más …, más … → je … desto.",
                   es="Cuanto más dure, más caro saldrá.", gram=JD, neu=True),
@@ -169,21 +169,21 @@ KAPITEL = dict(
         dict(
             titel="Von Hand",
             absaetze=[
-                P("Da steht Mehmet auf. „Ich kenne die Reihenfolge“, sagt er ruhig. „Bevor es KIRA gab, habe ich die Linie jeden Morgen "
-                  "von Hand gestartet. Aber ich brauche einen Elektriker.“ Er schaut Carlos an. „Du solltest zuerst die Schaltschränke prüfen.“",
-                  "Entonces Mehmet se levanta. —Yo conozco el orden —dice tranquilo—. Antes de que existiera KIRA, arrancaba la línea "
-                  "a mano todas las mañanas. Pero necesito un electricista. —Mira a Carlos—. Deberías revisar primero los armarios eléctricos."),
-                P("Im dritten Schrank riecht es verbrannt. Wegen der Überspannung ist ein Kabel kaputt. Carlos findet ein verbranntes Kabel "
-                  "und tauscht es aus. Mehmet hält die Lampe. Frau Krüger steht daneben und sagt nichts: Sie vertraut den beiden. Trotz der Hitze in der Halle arbeiten die beiden ruhig und konzentriert.",
-                  "En el tercer armario huele a quemado. Por la sobretensión se ha estropeado un cable. Carlos encuentra un cable quemado "
-                  "y lo cambia. Mehmet sujeta la linterna. La señora Krüger está al lado y no dice nada: confía en los dos. A pesar del calor que hace en la nave, los dos trabajan tranquilos y concentrados."),
-                P("Dann prüft er das reparierte Kabel noch einmal. Alles in Ordnung. Jetzt sagt Mehmet die Schritte an, und Carlos "
+                P("Da steht Neo auf. „Ich kenne die Reihenfolge“, sagt er ruhig. „Bevor es KIRA gab, habe ich die Linie jeden Morgen "
+                  "von Hand gestartet. Aber ich brauche einen Elektriker.“ Er schaut Ariel an. „Du solltest zuerst die Schaltschränke prüfen.“",
+                  "Entonces Neo se levanta. —Yo conozco el orden —dice tranquilo—. Antes de que existiera KIRA, arrancaba la línea "
+                  "a mano todas las mañanas. Pero necesito un electricista. —Mira a Ariel—. Deberías revisar primero los armarios eléctricos."),
+                P("Im dritten Schrank riecht es verbrannt. Wegen der Überspannung ist ein Kabel kaputt. Ariel findet ein verbranntes Kabel "
+                  "und tauscht es aus. Neo hält die Lampe. Frau Krüger steht daneben und sagt nichts: Sie vertraut den beiden. Trotz der Hitze in der Halle arbeiten die beiden ruhig und konzentriert.",
+                  "En el tercer armario huele a quemado. Por la sobretensión se ha estropeado un cable. Ariel encuentra un cable quemado "
+                  "y lo cambia. Neo sujeta la linterna. La señora Krüger está al lado y no dice nada: confía en los dos. A pesar del calor que hace en la nave, los dos trabajan tranquilos y concentrados."),
+                P("Dann prüft er das reparierte Kabel noch einmal. Alles in Ordnung. Jetzt sagt Neo die Schritte an, und Ariel "
                   "schaltet: zuerst die Pumpe, dann die Kühlung, dann die Motoren, einen nach dem anderen.",
-                  "Luego revisa otra vez el cable reparado. Todo en orden. Ahora Mehmet va diciendo los pasos y Carlos "
+                  "Luego revisa otra vez el cable reparado. Todo en orden. Ahora Neo va diciendo los pasos y Ariel "
                   "conecta: primero la bomba, después la refrigeración, después los motores, uno tras otro."),
-                P("Je mehr Motoren laufen, desto lauter wird es in der Halle. Mehmet hört genau hin. Bei Motor 2 hebt er die Hand. "
+                P("Je mehr Motoren laufen, desto lauter wird es in der Halle. Neo hört genau hin. Bei Motor 2 hebt er die Hand. "
                   "„Warte … Jetzt.“ Um halb acht läuft die ganze Linie wieder.",
-                  "Cuantos más motores funcionan, más ruido hay en la nave. Mehmet escucha con atención. En el motor 2 levanta la mano. "
+                  "Cuantos más motores funcionan, más ruido hay en la nave. Neo escucha con atención. En el motor 2 levanta la mano. "
                   "—Espera… Ahora. A las siete y media vuelve a funcionar toda la línea."),
                 P("Die Kollegen klatschen. Frau Berger hat jeden Schritt aufgeschrieben. „Das kommt in eine Anleitung auf Papier“, "
                   "sagt sie. „Für den nächsten Ausfall.“",
@@ -191,16 +191,16 @@ KAPITEL = dict(
                   "—dice—. Para la próxima avería."),
             ],
             saetze=[
-                L("Carlos findet ein [verbranntes] Kabel.", falsch=["verbrennendes", "verbrannt", "verbrannte"],
+                L("Ariel findet ein [verbranntes] Kabel.", falsch=["verbrennendes", "verbrannt", "verbrannte"],
                   hinweis="Partizip II (verbrannt = ya quemado); ein + neutro en Akkusativ → -es.",
-                  es="Carlos encuentra un cable quemado.", gram=PA, neu=True),
+                  es="Ariel encuentra un cable quemado.", gram=PA, neu=True),
                 L("Er prüft das [reparierte] Kabel noch einmal.", falsch=["reparierende", "repariert", "reparierten"],
                   hinweis="Partizip II: el cable ya ha sido reparado; das + neutro en Akkusativ → -e.",
                   es="Revisa otra vez el cable reparado.", gram=PA, neu=True),
                 S("je mehr Motoren | laufen, | desto lauter | wird es | in der Halle.",
                   es="Cuantos más motores funcionan, más ruido hay en la nave.", gram=JD, neu=True),
-                S("Carlos | tauscht | das verbrannte Kabel | aus.",
-                  es="Carlos cambia el cable quemado.", gram=PA, neu=True),
+                S("Ariel | tauscht | das verbrannte Kabel | aus.",
+                  es="Ariel cambia el cable quemado.", gram=PA, neu=True),
                 L("Trotz [der] Hitze arbeiten die beiden ruhig.", falsch=["die", "den", "dem"],
                   hinweis="trotz + Genitiv; die Hitze (femenino) → der Hitze.",
                   es="A pesar del calor, los dos trabajan con calma.", gram=WT, neu=False),
@@ -216,27 +216,27 @@ KAPITEL = dict(
                   "Herr Brenner bedankt sich bei den erschöpften Kollegen, bei jedem Einzelnen.",
                   "A las nueve, el camión cargado sale del patio. El cliente recibe sus piezas a tiempo, al final. "
                   "El señor Brenner da las gracias a los compañeros agotados, uno por uno."),
-                P("Carlos und Mehmet sitzen draußen auf einer Bank. Die Luft ist frisch, und es riecht nach Regen. "
+                P("Ariel und Neo sitzen draußen auf einer Bank. Die Luft ist frisch, und es riecht nach Regen. "
                   "Eine Weile sagen sie nichts.",
-                  "Carlos y Mehmet están sentados fuera, en un banco. El aire es fresco y huele a lluvia. "
+                  "Ariel y Neo están sentados fuera, en un banco. El aire es fresco y huele a lluvia. "
                   "Durante un rato no dicen nada."),
-                P("Dann sagt Mehmet: „Weißt du, was ich im September gedacht habe? Noch ein junger Mann, der nur an Computer glaubt. "
+                P("Dann sagt Neo: „Weißt du, was ich im September gedacht habe? Noch ein junger Mann, der nur an Computer glaubt. "
                   "Ich habe mich geirrt.“ Er lacht leise. „Je besser ich dich kenne, desto mehr vertraue ich dir.“",
-                  "Luego dice Mehmet: —¿Sabes qué pensé en septiembre? Otro joven que solo cree en los ordenadores. "
+                  "Luego dice Neo: —¿Sabes qué pensé en septiembre? Otro joven que solo cree en los ordenadores. "
                   "Me equivoqué. —Se ríe bajito—. Cuanto mejor te conozco, más confío en ti."),
-                P("„Und ich habe gedacht, du magst mich nicht“, sagt Carlos. „Am Anfang stimmte das auch“, antwortet Mehmet, "
+                P("„Und ich habe gedacht, du magst mich nicht“, sagt Ariel. „Am Anfang stimmte das auch“, antwortet Neo, "
                   "und beide lachen.",
-                  "—Y yo pensaba que no te caía bien —dice Carlos. —Al principio era verdad —contesta Mehmet, "
+                  "—Y yo pensaba que no te caía bien —dice Ariel. —Al principio era verdad —contesta Neo, "
                   "y los dos se ríen."),
-                P("Mehmet steht auf. „Am Sonntag könntest du zu uns zum Essen kommen. Meine Frau kocht, und Elif möchte endlich "
+                P("Neo steht auf. „Am Sonntag könntest du zu uns zum Essen kommen. Meine Frau kocht, und Elif möchte endlich "
                   "den Kollegen kennenlernen, von dem ich so viel erzähle. Du solltest Hunger mitbringen.“ Er zeigt ihm ein Foto auf dem Handy: "
                   "ein kleines Mädchen mit großen braunen Augen in einem gelben Dortmund-Trikot.",
-                  "Mehmet se levanta. —El domingo podrías venir a comer a casa. Mi mujer cocina, y Elif por fin quiere "
+                  "Neo se levanta. —El domingo podrías venir a comer a casa. Mi mujer cocina, y Elif por fin quiere "
                   "conocer al compañero del que tanto hablo. Más te vale venir con hambre. Le enseña una foto en el móvil: "
                   "una niña pequeña de ojos grandes y marrones con una camiseta amarilla del Dortmund."),
-                P("Auf dem Heimweg denkt Carlos: Heute ist nicht nur die Linie wieder angelaufen, sondern auch eine Freundschaft entstanden. "
+                P("Auf dem Heimweg denkt Ariel: Heute ist nicht nur die Linie wieder angelaufen, sondern auch eine Freundschaft entstanden. "
                   "Am nächsten Morgen kommt der Techniker aus München, und um zehn läuft auch KIRA wieder. Sie bekommt eine eigene USV.",
-                  "De camino a casa, Carlos piensa: hoy no solo ha vuelto a arrancar la línea, sino que también ha nacido una amistad. "
+                  "De camino a casa, Ariel piensa: hoy no solo ha vuelto a arrancar la línea, sino que también ha nacido una amistad. "
                   "A la mañana siguiente llega el técnico de Múnich y a las diez KIRA también vuelve a funcionar. Le ponen un SAI propio."),
             ],
             saetze=[
@@ -249,8 +249,8 @@ KAPITEL = dict(
                 L("Herr Brenner bedankt sich bei den [erschöpften] Kollegen.", falsch=["erschöpfenden", "erschöpfte", "erschöpft"],
                   hinweis="Partizip II (erschöpft = agotado); bei + Dativ plural → -en.",
                   es="El señor Brenner da las gracias a los compañeros agotados.", gram=PA, neu=True),
-                S("je länger | Carlos | hier arbeitet, | desto besser | versteht er | Mehmet.",
-                  es="Cuanto más tiempo trabaja Carlos aquí, mejor entiende a Mehmet.", gram=JD, neu=True),
+                S("je länger | Ariel | hier arbeitet, | desto besser | versteht er | Neo.",
+                  es="Cuanto más tiempo trabaja Ariel aquí, mejor entiende a Neo.", gram=JD, neu=True),
                 L("Elif möchte den [Kollegen] kennenlernen.", falsch=["Kollege", "Kollegem", "Kolleges"],
                   hinweis="der Kollege es de la N-Deklination: en Akkusativ → den Kollegen.",
                   es="Elif quiere conocer al compañero.", gram=ND, neu=False),
@@ -276,9 +276,9 @@ KAPITEL = dict(
         L("[wegen] der Überspannung ist ein Kabel kaputt.", falsch=["trotz", "dank", "während"],
           hinweis="Causa negativa + Genitiv (der Überspannung) → wegen.",
           es="Por la sobretensión se ha estropeado un cable.", gram=WT, neu=False),
-        L("Carlos erklärt [dem] Praktikanten die Reihenfolge.", falsch=["den", "der", "das"],
+        L("Ariel erklärt [dem] Praktikanten die Reihenfolge.", falsch=["den", "der", "das"],
           hinweis="erklären: la persona va en Dativ → dem Praktikanten (con -en por la N-Deklination).",
-          es="Carlos le explica el orden al becario.", gram=ND, neu=False),
+          es="Ariel le explica el orden al becario.", gram=ND, neu=False),
         L("Wir [müssten] bis morgen warten.", falsch=["mussten", "müsste", "müsstet"],
           hinweis="Algo necesario «en teoría» → Konjunktiv II: wir müssten.",
           es="Tendríamos que esperar hasta mañana.", gram=K2, neu=False),
@@ -298,7 +298,7 @@ KAPITEL = dict(
         W("der", "Notstrom", "", "suministro eléctrico de emergencia", "Wir sollten für KIRA einen eigenen Notstrom haben."),
         W("die", "Reihenfolge", "Reihenfolgen", "orden (secuencia)", "Ich kenne die Reihenfolge."),
         W("die", "Überspannung", "Überspannungen", "sobretensión", "Wegen der Überspannung ist ein Kabel kaputt."),
-        W("", "verbrannt", "", "quemado", "Carlos findet ein verbranntes Kabel."),
+        W("", "verbrannt", "", "quemado", "Ariel findet ein verbranntes Kabel."),
         W("", "erschöpft", "", "agotado", "Herr Brenner bedankt sich bei den erschöpften Kollegen."),
         W("", "sich irren", "", "equivocarse", "Ich habe mich geirrt."),
         W("die", "USV (unterbrechungsfreie Stromversorgung)", "USVs", "SAI (sistema de alimentación ininterrumpida)",

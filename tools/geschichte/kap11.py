@@ -1,5 +1,5 @@
 """Kapitel 11 – Das Finale im Tippspiel. Keine neue Grammatik: gemischte Wiederholung aller Kapitel.
-Schließt den Faden Tippspiel (Kap. 4, 9) und Mehmets Geschichte (Kap. 8) ab."""
+Schließt den Faden Tippspiel (Kap. 4, 9) und Neos Geschichte (Kap. 8) ab."""
 from bausteine import S, L, K, P, W
 
 KAPITEL = dict(
@@ -17,26 +17,26 @@ KAPITEL = dict(
                   "der Saison, das Finale im Tippspiel. Jonas hat die Tabelle neu geschrieben, mit roten und grünen Pfeilen.",
                   "El lunes después de la tormenta, medio taller está delante de la pizarra. El sábado es la última jornada "
                   "de la temporada: la final de la porra. Jonas ha vuelto a escribir la clasificación, con flechas rojas y verdes."),
-                P("Ganz oben steht Herr Brenner, nur einen Punkt vor Mehmet. Dahinter folgt Carlos, der im November ganz "
+                P("Ganz oben steht Herr Brenner, nur einen Punkt vor Neo. Dahinter folgt Ariel, der im November ganz "
                   "unten angefangen hat. Seitdem er nach der Tabelle der Bundesliga tippt, ist er immer weiter nach oben "
                   "gekommen. Aber ohne die drei Sonderpunkte von Jonas wäre er nur Vierter.",
-                  "Arriba del todo está el señor Brenner, solo un punto por delante de Mehmet. Detrás viene Carlos, que en noviembre "
+                  "Arriba del todo está el señor Brenner, solo un punto por delante de Neo. Detrás viene Ariel, que en noviembre "
                   "empezó el último. Desde que apuesta según la clasificación de la Bundesliga, ha ido subiendo cada vez más. "
                   "Pero sin los tres puntos extra de Jonas solo sería cuarto."),
                 P("Ganz unten steht ein Name, den niemand erwartet hatte: Jonas. Er hat die ganze Saison auf Bayern getippt, "
-                  "und Bayern hat seit dem Winter oft verloren. Mehmet grinst. „Am Ende wird Bayern wieder Meister werden, wie immer – "
-                  "das hast du im November gesagt.“ Ein Punkt vor Jonas steht Tim. „Dann solltest du schon mal Würstchen kaufen“, "
+                  "und Bayern hat seit dem Winter oft verloren. Neo grinst. „Am Ende wird Bayern wieder Meister werden, wie immer – "
+                  "das hast du im November gesagt.“ Ein Punkt vor Jonas steht Ole. „Dann solltest du schon mal Würstchen kaufen“, "
                   "sagt er.",
                   "Abajo del todo hay un nombre que nadie esperaba: Jonas. Toda la temporada ha apostado por el Bayern, "
-                  "y el Bayern ha perdido a menudo desde el invierno. Mehmet sonríe. —Al final el Bayern volverá a ser campeón, "
-                  "como siempre: eso dijiste en noviembre. Un punto por delante de Jonas está Tim. —Pues ya puedes ir comprando "
+                  "y el Bayern ha perdido a menudo desde el invierno. Neo sonríe. —Al final el Bayern volverá a ser campeón, "
+                  "como siempre: eso dijiste en noviembre. Un punto por delante de Jonas está Ole. —Pues ya puedes ir comprando "
                   "salchichas —dice."),
-                P("Da nimmt Carlos den roten Stift. „Bitte streich meine Sonderpunkte. Ich habe sie für die Präsentation bekommen, "
-                  "nicht für meine Tipps.“ Jonas sieht ihn ungläubig an. „Bist du sicher? Dann wird es sehr schwer, Mehmet noch "
-                  "zu überholen.“ – „Ich weiß.“ Mehmet sagt nichts. Aber er nickt langsam.",
-                  "Entonces Carlos coge el rotulador rojo. —Por favor, tacha mis puntos extra. Me los dieron por la presentación, "
+                P("Da nimmt Ariel den roten Stift. „Bitte streich meine Sonderpunkte. Ich habe sie für die Präsentation bekommen, "
+                  "nicht für meine Tipps.“ Jonas sieht ihn ungläubig an. „Bist du sicher? Dann wird es sehr schwer, Neo noch "
+                  "zu überholen.“ – „Ich weiß.“ Neo sagt nichts. Aber er nickt langsam.",
+                  "Entonces Ariel coge el rotulador rojo. —Por favor, tacha mis puntos extra. Me los dieron por la presentación, "
                   "no por mis pronósticos. Jonas lo mira sin creérselo. —¿Estás seguro? Entonces va a ser muy difícil adelantar "
-                  "todavía a Mehmet. —Lo sé. Mehmet no dice nada. Pero asiente despacio."),
+                  "todavía a Neo. —Lo sé. Neo no dice nada. Pero asiente despacio."),
             ],
             saetze=[
                 S("am Samstag | ist | der letzte Spieltag | der Saison.", "Der letzte Spieltag der Saison ist am Samstag.",
@@ -47,9 +47,9 @@ KAPITEL = dict(
                 K("[seitdem] er nach der Tabelle tippt, ist er immer weiter nach oben gekommen.", falsch=["bis", "bevor", "während"],
                   warum="seitdem: desde que empezó algo que sigue hasta hoy.",
                   es="Desde que apuesta según la clasificación, ha ido subiendo cada vez más.", gram=["k-temporal"], neu=False),
-                L("Ohne die Sonderpunkte [wäre] Carlos nur Vierter.", falsch=["ist", "war", "würde"],
+                L("Ohne die Sonderpunkte [wäre] Ariel nur Vierter.", falsch=["ist", "war", "würde"],
                   hinweis="Algo que no es real (los puntos sí están) → Konjunktiv II de sein: wäre.",
-                  es="Sin los puntos extra, Carlos solo sería cuarto.", gram=["g-konj2"], neu=False),
+                  es="Sin los puntos extra, Ariel solo sería cuarto.", gram=["g-konj2"], neu=False),
                 L("Jonas hat gesagt: Am Ende wird Bayern wieder Meister [werden].", falsch=["wird", "geworden", "worden"],
                   hinweis="Futur I: wird … + infinitivo al final. Aquí el infinitivo es el verbo principal werden (= llegar a ser).",
                   es="Jonas dijo: al final el Bayern volverá a ser campeón.", gram=["k-futur", "k-werden"], neu=False),
@@ -64,10 +64,10 @@ KAPITEL = dict(
         dict(
             titel="Die letzten Tipps",
             absaetze=[
-                P("Am Donnerstagabend sitzt Carlos wieder vor dem Laptop, wie im November. Damals hatte er nur zwei Mannschaften "
+                P("Am Donnerstagabend sitzt Ariel wieder vor dem Laptop, wie im November. Damals hatte er nur zwei Mannschaften "
                   "gekannt. Heute kennt er fast alle Spieler, und jeden Montag liest er nicht nur die Ergebnisse, sondern auch "
                   "die Berichte über die Spiele.",
-                  "El jueves por la noche, Carlos vuelve a estar delante del portátil, como en noviembre. Entonces solo conocía "
+                  "El jueves por la noche, Ariel vuelve a estar delante del portátil, como en noviembre. Entonces solo conocía "
                   "dos equipos. Hoy conoce a casi todos los jugadores, y cada lunes no solo lee los resultados, sino también "
                   "las crónicas de los partidos."),
                 P("Diesmal ist es schwierig. Am letzten Spieltag spielen viele Mannschaften um alles: um Europa oder gegen den "
@@ -76,32 +76,32 @@ KAPITEL = dict(
                   "Esta vez es difícil. En la última jornada muchos equipos se lo juegan todo: Europa o el descenso. "
                   "El Leverkusen ya es campeón. El Dortmund juega en casa contra el Bremen. Si el BVB gana, el año que viene "
                   "juega la Champions League."),
-                P("Dann ruft Tim an. „Hilfst du mir? Ich will auf keinen Fall Letzter werden.“ Carlos erklärt dem Praktikanten "
-                  "seine Methode: die Tabelle lesen, die letzten Spiele vergleichen, logisch bleiben. „Und bei Dortmund?“, fragt Tim. "
-                  "Carlos lacht. „Bei Dortmund bin ich nicht logisch. Ich tippe 2:1, wie im November.“",
-                  "Entonces llama Tim. —¿Me ayudas? No quiero quedar último de ninguna manera. Carlos le explica al becario "
-                  "su método: leer la clasificación, comparar los últimos partidos, ser lógico. —¿Y con el Dortmund? —pregunta Tim. "
-                  "Carlos se ríe. —Con el Dortmund no soy lógico. Pongo 2:1, como en noviembre."),
+                P("Dann ruft Ole an. „Hilfst du mir? Ich will auf keinen Fall Letzter werden.“ Ariel erklärt dem Praktikanten "
+                  "seine Methode: die Tabelle lesen, die letzten Spiele vergleichen, logisch bleiben. „Und bei Dortmund?“, fragt Ole. "
+                  "Ariel lacht. „Bei Dortmund bin ich nicht logisch. Ich tippe 2:1, wie im November.“",
+                  "Entonces llama Ole. —¿Me ayudas? No quiero quedar último de ninguna manera. Ariel le explica al becario "
+                  "su método: leer la clasificación, comparar los últimos partidos, ser lógico. —¿Y con el Dortmund? —pregunta Ole. "
+                  "Ariel se ríe. —Con el Dortmund no soy lógico. Pongo 2:1, como en noviembre."),
                 P("Am Freitag gibt jeder seinen Zettel ab. Jonas hat wie immer auf Bayern getippt, diesmal 4:0 in Mainz. "
-                  "Mehmet hat seine Tipps mit dem grünen Stift geschrieben. Herr Brenner hat seinen Zettel schon am Mittwoch "
+                  "Neo hat seine Tipps mit dem grünen Stift geschrieben. Herr Brenner hat seinen Zettel schon am Mittwoch "
                   "abgegeben, weil er am Wochenende auf einer Messe ist.",
                   "El viernes cada uno entrega su papel. Jonas ha apostado por el Bayern como siempre, esta vez 4:0 en Maguncia. "
-                  "Mehmet ha escrito sus pronósticos con el rotulador verde. El señor Brenner entregó su papel ya el miércoles, "
+                  "Neo ha escrito sus pronósticos con el rotulador verde. El señor Brenner entregó su papel ya el miércoles, "
                   "porque el fin de semana está en una feria."),
             ],
             saetze=[
-                L("Im November [hatte] Carlos nur zwei Mannschaften gekannt.", falsch=["hat", "war", "ist"],
+                L("Im November [hatte] Ariel nur zwei Mannschaften gekannt.", falsch=["hat", "war", "ist"],
                   hinweis="Plusquamperfekt: hatte + Partizip II (algo anterior a otro momento del pasado).",
-                  es="En noviembre Carlos solo conocía dos equipos.", gram=["k-plusquam"], neu=False),
-                K("Carlos liest nicht nur die Ergebnisse, [sondern] auch die Berichte.", falsch=["aber", "oder", "denn"],
+                  es="En noviembre Ariel solo conocía dos equipos.", gram=["k-plusquam"], neu=False),
+                K("Ariel liest nicht nur die Ergebnisse, [sondern] auch die Berichte.", falsch=["aber", "oder", "denn"],
                   warum="nicht nur …, sondern auch: no solo …, sino también.",
-                  es="Carlos no solo lee los resultados, sino también las crónicas.", gram=["k-doppelkonj"], neu=False),
+                  es="Ariel no solo lee los resultados, sino también las crónicas.", gram=["k-doppelkonj"], neu=False),
                 K("[wenn] der BVB gewinnt, spielt er nächstes Jahr in der Champions League.", falsch=["als", "ob", "obwohl"],
                   warum="Condición (si …): wenn. als es solo para el pasado, ob para preguntas.",
                   es="Si el BVB gana, el año que viene juega la Champions League.", gram=["g-wennals"], neu=False),
-                S("Carlos | erklärt | dem Praktikanten | seine Methode.", "Seine Methode erklärt Carlos dem Praktikanten.",
-                  "Dem Praktikanten erklärt Carlos seine Methode.",
-                  es="Carlos le explica su método al becario.", gram=["k-n-dekl", "k-kasus"], neu=False),
+                S("Ariel | erklärt | dem Praktikanten | seine Methode.", "Seine Methode erklärt Ariel dem Praktikanten.",
+                  "Dem Praktikanten erklärt Ariel seine Methode.",
+                  es="Ariel le explica su método al becario.", gram=["k-n-dekl", "k-kasus"], neu=False),
                 L("Ich will auf keinen Fall Letzter [werden].", falsch=["wird", "worden", "geworden"],
                   hinweis="Modalverb + infinitivo al final; werden es aquí el verbo principal (= quedar, llegar a ser).",
                   es="No quiero quedar último de ninguna manera.", gram=["k-werden"], neu=False),
@@ -119,45 +119,45 @@ KAPITEL = dict(
                   "Alle Spiele beginnen gleichzeitig um halb vier.",
                   "El sábado los compañeros quedan en el bar que hay al lado de la empresa. Encima de la barra hay una tele grande. "
                   "Todos los partidos empiezan a la vez, a las tres y media."),
-                P("Kurz vor dem Anpfiff geht die Tür auf. Mehmet kommt herein, aber nicht allein: Neben ihm stehen seine Frau und "
-                  "Elif in ihrem gelben Trikot. Elif läuft sofort zu Carlos, denn er war am Sonntag nach dem Gewitter bei ihnen "
-                  "zum Essen. „Sie wollte endlich sehen, mit wem ich arbeite“, sagt Mehmet. Jonas ist zum ersten Mal sprachlos.",
-                  "Poco antes del pitido inicial se abre la puerta. Mehmet entra, pero no solo: a su lado están su mujer y "
-                  "Elif con su camiseta amarilla. Elif corre enseguida hacia Carlos, porque el domingo después de la tormenta "
-                  "él comió en su casa. —Quería ver por fin con quién trabajo —dice Mehmet. Jonas se queda sin palabras por primera vez."),
+                P("Kurz vor dem Anpfiff geht die Tür auf. Neo kommt herein, aber nicht allein: Neben ihm stehen seine Frau und "
+                  "Elif in ihrem gelben Trikot. Elif läuft sofort zu Ariel, denn er war am Sonntag nach dem Gewitter bei ihnen "
+                  "zum Essen. „Sie wollte endlich sehen, mit wem ich arbeite“, sagt Neo. Jonas ist zum ersten Mal sprachlos.",
+                  "Poco antes del pitido inicial se abre la puerta. Neo entra, pero no solo: a su lado están su mujer y "
+                  "Elif con su camiseta amarilla. Elif corre enseguida hacia Ariel, porque el domingo después de la tormenta "
+                  "él comió en su casa. —Quería ver por fin con quién trabajo —dice Neo. Jonas se queda sin palabras por primera vez."),
                 P("Nach zwanzig Minuten führt Dortmund 1:0, und Elif jubelt am lautesten. Aber kurz nach der Pause schießt Bremen "
-                  "den Ausgleich. Je länger das Spiel dauert, desto stiller wird Mehmet. Auch Bayern verliert, und Jonas legt den "
+                  "den Ausgleich. Je länger das Spiel dauert, desto stiller wird Neo. Auch Bayern verliert, und Jonas legt den "
                   "Kopf auf den Tisch.",
                   "A los veinte minutos el Dortmund gana 1:0, y Elif es la que más lo celebra. Pero poco después del descanso "
-                  "el Bremen marca el empate. Cuanto más dura el partido, más callado se queda Mehmet. El Bayern también pierde, "
+                  "el Bremen marca el empate. Cuanto más dura el partido, más callado se queda Neo. El Bayern también pierde, "
                   "y Jonas apoya la cabeza en la mesa."),
                 P("In der Nachspielzeit bekommt Dortmund einen Freistoß. Der Ball fliegt über die Mauer – Tor! 2:1! Die ganze "
-                  "Kneipe springt auf. Mehmet hebt Elif hoch und lacht lauter als alle anderen.",
+                  "Kneipe springt auf. Neo hebt Elif hoch und lacht lauter als alle anderen.",
                   "En el tiempo de descuento, el Dortmund tiene un tiro libre. El balón pasa por encima de la barrera… ¡gol! ¡2:1! (die Mauer = la barrera de jugadores en un tiro libre; normalmente, «muro») "
-                  "Todo el bar se levanta de un salto. Mehmet levanta a Elif en brazos y se ríe más fuerte que nadie."),
-                P("Später schläft Elif auf seinem Schoß. Da erzählt Mehmet den anderen leise von ihrem Herzen und von den vielen "
+                  "Todo el bar se levanta de un salto. Neo levanta a Elif en brazos y se ríe más fuerte que nadie."),
+                P("Später schläft Elif auf seinem Schoß. Da erzählt Neo den anderen leise von ihrem Herzen und von den vielen "
                   "Wochen im Krankenhaus. Niemand sagt etwas. Dann legt Jonas ihm die Hand auf die Schulter.",
-                  "Más tarde, Elif se duerme en su regazo. Entonces Mehmet les cuenta a los demás en voz baja lo de su corazón "
+                  "Más tarde, Elif se duerme en su regazo. Entonces Neo les cuenta a los demás en voz baja lo de su corazón "
                   "y las muchas semanas en el hospital. Nadie dice nada. Luego Jonas le pone la mano en el hombro."),
             ],
             saetze=[
                 L("Über der Theke hängt ein [großer] Fernseher.", falsch=["große", "großen", "großes"],
                   hinweis="ein + masculino en Nominativ → -er.",
                   es="Encima de la barra hay una tele grande.", gram=["k-adjektiv"], neu=False),
-                K("Elif läuft zu Carlos, [denn] er war am Sonntag bei ihnen zum Essen.", falsch=["weil", "dass", "ob"],
+                K("Elif läuft zu Ariel, [denn] er war am Sonntag bei ihnen zum Essen.", falsch=["weil", "dass", "ob"],
                   warum="denn + verbo en segunda posición (er war …). weil llevaría el verbo al final.",
-                  es="Elif corre hacia Carlos, porque el domingo estuvo comiendo en su casa.", gram=["g-konn0"], neu=False),
+                  es="Elif corre hacia Ariel, porque el domingo estuvo comiendo en su casa.", gram=["g-konn0"], neu=False),
                 L("Sie wollte endlich sehen, mit [wem] ich arbeite.", falsch=["wer", "wen", "wessen"],
                   hinweis="Pregunta indirecta; mit + Dativ → wem.",
                   es="Quería ver por fin con quién trabajo.", gram=["g-ob", "k-kasus"], neu=False),
-                S("je länger | das Spiel | dauert, | desto stiller | wird | Mehmet.",
-                  es="Cuanto más dura el partido, más callado se queda Mehmet.", gram=["k-je-desto"], neu=False),
+                S("je länger | das Spiel | dauert, | desto stiller | wird | Neo.",
+                  es="Cuanto más dura el partido, más callado se queda Neo.", gram=["k-je-desto"], neu=False),
                 L("Trotz [des] Ausgleichs glaubt Elif an den Sieg.", falsch=["dem", "den", "der"],
                   hinweis="trotz + Genitiv; der Ausgleich → des Ausgleichs.",
                   es="A pesar del empate, Elif cree en la victoria.", gram=["k-wegen-trotz"], neu=False),
-                L("Mehmet lacht lauter [als] alle anderen.", falsch=["wie", "so", "dann"],
+                L("Neo lacht lauter [als] alle anderen.", falsch=["wie", "so", "dann"],
                   hinweis="Comparativo + als.",
-                  es="Mehmet se ríe más fuerte que todos los demás.", gram=["g-komparativ"], neu=False),
+                  es="Neo se ríe más fuerte que todos los demás.", gram=["g-komparativ"], neu=False),
                 L("Dann legt Jonas [ihm] die Hand auf die Schulter.", falsch=["ihn", "er", "sein"],
                   hinweis="A quién se la pone: Dativ → ihm (a él).",
                   es="Luego Jonas le pone la mano en el hombro.", gram=["k-kasus"], neu=False),
@@ -166,29 +166,29 @@ KAPITEL = dict(
         dict(
             titel="Die Siegerehrung",
             absaetze=[
-                P("Am Montag trägt Jonas die letzten Punkte ein. Herr Brenner hatte das Dortmund-Spiel 1:1 getippt. Mehmet und "
-                  "Carlos haben beide genau 2:1 getippt. Damit ist Mehmet Erster, zwei Punkte vor dem Chef. Carlos wird Dritter, "
-                  "ganz ohne Sonderpunkte. Und ganz unten? Tim hat mit Carlos' Methode sechs Punkte geholt, Jonas nur zwei. "
+                P("Am Montag trägt Jonas die letzten Punkte ein. Herr Brenner hatte das Dortmund-Spiel 1:1 getippt. Neo und "
+                  "Ariel haben beide genau 2:1 getippt. Damit ist Neo Erster, zwei Punkte vor dem Chef. Ariel wird Dritter, "
+                  "ganz ohne Sonderpunkte. Und ganz unten? Ole hat mit Ariels Methode sechs Punkte geholt, Jonas nur zwei. "
                   "Er muss im Juni für alle grillen.",
-                  "El lunes Jonas apunta los últimos puntos. El señor Brenner había puesto 1:1 en el partido del Dortmund. Mehmet y "
-                  "Carlos pusieron los dos exactamente 2:1. Así, Mehmet queda primero, dos puntos por delante del jefe. Carlos queda tercero, "
-                  "sin ningún punto extra. ¿Y abajo del todo? Tim ha sacado seis puntos con el método de Carlos; Jonas, solo dos. "
+                  "El lunes Jonas apunta los últimos puntos. El señor Brenner había puesto 1:1 en el partido del Dortmund. Neo y "
+                  "Ariel pusieron los dos exactamente 2:1. Así, Neo queda primero, dos puntos por delante del jefe. Ariel queda tercero, "
+                  "sin ningún punto extra. ¿Y abajo del todo? Ole ha sacado seis puntos con el método de Ariel; Jonas, solo dos. "
                   "En junio le toca hacer la barbacoa para todos."),
                 P("In der Mittagspause kommt Herr Brenner mit dem Pokal in die Werkstatt. „Der Sieger ist ein Kollege, dem wir alle "
-                  "vertrauen – sogar beim Tippen“, sagt er und gibt Mehmet den Pokal. Alle gratulieren dem Sieger.",
+                  "vertrauen – sogar beim Tippen“, sagt er und gibt Neo den Pokal. Alle gratulieren dem Sieger.",
                   "En la pausa del mediodía, el señor Brenner llega al taller con la copa. —El ganador es un compañero en el que "
-                  "todos confiamos, incluso cuando apuesta —dice, y le da la copa a Mehmet. Todos felicitan al ganador."),
-                P("Mehmet muss eine kleine Rede halten. „Danke. Und ich habe noch eine Neuigkeit: Im August fahren wir in Urlaub, "
+                  "todos confiamos, incluso cuando apuesta —dice, y le da la copa a Neo. Todos felicitan al ganador."),
+                P("Neo muss eine kleine Rede halten. „Danke. Und ich habe noch eine Neuigkeit: Im August fahren wir in Urlaub, "
                   "zum ersten Mal seit sieben Jahren. Nur an den Bodensee, nicht weit. Elifs Ärztin sagt, sie ist jetzt stark genug.“ "
-                  "Am lautesten klatscht Carlos.",
-                  "Mehmet tiene que dar un pequeño discurso. —Gracias. Y tengo otra noticia: en agosto nos vamos de vacaciones, "
+                  "Am lautesten klatscht Ariel.",
+                  "Neo tiene que dar un pequeño discurso. —Gracias. Y tengo otra noticia: en agosto nos vamos de vacaciones, "
                   "por primera vez en siete años. Solo al lago de Constanza, no muy lejos. La médica de Elif dice que ahora está "
-                  "lo bastante fuerte. Carlos es el que más aplaude."),
-                P("Dann macht Carlos ein Foto für das Whiteboard. Er stellt sich mit dem Handy direkt vor Mehmet. Mehmet grinst. "
-                  "„Im November hast du gesagt: Am Ende der Saison werde ich vor dir stehen.“ – „Siehst du?“, sagt Carlos. "
+                  "lo bastante fuerte. Ariel es el que más aplaude."),
+                P("Dann macht Ariel ein Foto für das Whiteboard. Er stellt sich mit dem Handy direkt vor Neo. Neo grinst. "
+                  "„Im November hast du gesagt: Am Ende der Saison werde ich vor dir stehen.“ – „Siehst du?“, sagt Ariel. "
                   "„Jetzt stehe ich vor dir.“ – „Das zählt nicht. Nächste Saison.“ – „Nächste Saison.“",
-                  "Luego Carlos hace una foto para la pizarra. Se pone con el móvil justo delante de Mehmet. Mehmet sonríe. "
-                  "—En noviembre dijiste: al final de la temporada estaré por delante de ti. —¿Lo ves? —dice Carlos—. "
+                  "Luego Ariel hace una foto para la pizarra. Se pone con el móvil justo delante de Neo. Neo sonríe. "
+                  "—En noviembre dijiste: al final de la temporada estaré por delante de ti. —¿Lo ves? —dice Ariel—. "
                   "Ahora estoy delante de ti. —Eso no cuenta. La próxima temporada. —La próxima temporada."),
             ],
             saetze=[
@@ -209,7 +209,7 @@ KAPITEL = dict(
                 S("im August | fahren | wir | an den Bodensee.", "Wir fahren im August an den Bodensee.",
                   es="En agosto nos vamos al lago de Constanza.", gram=["g-verb2", "g-tekamolo"], neu=False),
                 L("Am Ende der Saison [werde] ich vor dir stehen.", falsch=["wird", "werdet", "worden"],
-                  hinweis="Futur I: werden + infinitivo; ich → werde. Es la promesa de Carlos en el Kap. 4.",
+                  hinweis="Futur I: werden + infinitivo; ich → werde. Es la promesa de Ariel en el Kap. 4.",
                   es="Al acabar la temporada estaré por delante de ti.", gram=["k-futur"], neu=False),
             ],
         ),
@@ -217,21 +217,21 @@ KAPITEL = dict(
     abschluss=[
         S("Jonas | muss | im Juni | für alle | grillen.", "Im Juni muss Jonas für alle grillen.",
           es="En junio Jonas tiene que hacer la barbacoa para todos.", gram=["g-klammer", "g-verb2"], neu=False),
-        K("Carlos streicht seine Sonderpunkte, [obwohl] er dann nicht mehr gewinnen kann.", falsch=["weil", "damit", "denn"],
+        K("Ariel streicht seine Sonderpunkte, [obwohl] er dann nicht mehr gewinnen kann.", falsch=["weil", "damit", "denn"],
           warum="obwohl: aunque (algo que va en contra). weil daría una causa que no tiene sentido.",
-          es="Carlos tacha sus puntos extra, aunque así ya no puede ganar.", gram=["k-obwohl"], neu=False),
-        K("Tim hat mit Carlos' Methode getippt, [deshalb] ist er nicht Letzter.", falsch=["weil", "obwohl", "denn"],
+          es="Ariel tacha sus puntos extra, aunque así ya no puede ganar.", gram=["k-obwohl"], neu=False),
+        K("Ole hat mit Ariels Methode getippt, [deshalb] ist er nicht Letzter.", falsch=["weil", "obwohl", "denn"],
           warum="deshalb (consecuencia) ocupa la posición 1: el verbo va justo detrás (ist er).",
-          es="Tim apostó con el método de Carlos; por eso no es el último.", gram=["k-deshalb-da"], neu=False),
-        L("Tim tippt [besser] als Jonas.", falsch=["gut", "guter", "bester"],
+          es="Ole apostó con el método de Ariel; por eso no es el último.", gram=["k-deshalb-da"], neu=False),
+        L("Ole tippt [besser] als Jonas.", falsch=["gut", "guter", "bester"],
           hinweis="gut → besser (irregular), y después als.",
-          es="Tim acierta más que Jonas.", gram=["g-komparativ"], neu=False),
+          es="Ole acierta más que Jonas.", gram=["g-komparativ"], neu=False),
         L("Wegen [der] Messe gibt Herr Brenner seinen Zettel früher ab.", falsch=["die", "dem", "den"],
           hinweis="wegen + Genitiv; die Messe → der Messe.",
           es="Por la feria, el señor Brenner entrega su papel antes.", gram=["k-wegen-trotz"], neu=False),
-        L("Mit mehr Glück [könnte] Carlos nächste Saison gewinnen.", falsch=["kann", "konnte", "könnten"],
+        L("Mit mehr Glück [könnte] Ariel nächste Saison gewinnen.", falsch=["kann", "konnte", "könnten"],
           hinweis="Posibilidad → Konjunktiv II: könnte (con Umlaut).",
-          es="Con más suerte, Carlos podría ganar la próxima temporada.", gram=["k-konj2-modal"], neu=False),
+          es="Con más suerte, Ariel podría ganar la próxima temporada.", gram=["k-konj2-modal"], neu=False),
         L("Nachdem Dortmund das zweite Tor geschossen [hatte], sprang die ganze Kneipe auf.", falsch=["hat", "ist", "war"],
           hinweis="nachdem + Plusquamperfekt (hatte + Partizip II); la principal, al narrar, en Präteritum (sprang).",
           es="Después de que el Dortmund marcara el segundo gol, todo el bar se levantó de un salto.",
@@ -245,12 +245,30 @@ KAPITEL = dict(
         L("Die [jubelnden] Kollegen springen auf.", falsch=["gejubelten", "jubelnde", "jubelnd"],
           hinweis="Partizip I (jubelnd = que gritan de alegría); die + plural → -en.",
           es="Los compañeros, gritando de alegría, se ponen de pie de un salto.", gram=["k-partizip-adj"], neu=False),
+        # Nachträglich angehängt (IDs nicht verschieben): mehr Wiederholung für während, bis, bevor, weder, wegen
+        L("Während [des] Spiels ist Neo sehr nervös.", falsch=["dem", "den", "der"],
+          hinweis="während + Genitiv; das Spiel → des Spiels.",
+          es="Durante el partido, Neo está muy nervioso.", gram=["k-waehrend-dank"], neu=False),
+        K("Niemand geht nach Hause, [bis] das Spiel vorbei ist.", falsch=["seitdem", "während", "als"],
+          warum="bis: hasta que (hasta el final de algo); el verbo va al final.",
+          es="Nadie se va a casa hasta que se acaba el partido.", gram=["k-temporal"], neu=False),
+        S("Neo | glaubt | nicht an den Sieg, | bis | der Ball | ins Tor | fliegt.",
+          es="Neo no cree en la victoria hasta que el balón entra en la portería.", gram=["k-temporal"], neu=False),
+        K("Herr Brenner gibt seinen Zettel ab, [bevor] er zur Messe fährt.", falsch=["nachdem", "seitdem", "bis"],
+          warum="bevor: primero entrega el papel y después se va. Con nachdem haría falta un tiempo anterior (gefahren ist).",
+          es="El señor Brenner entrega su papel antes de irse a la feria.", gram=["k-bevor-nachdem"], neu=False),
+        K("Am Ende gewinnt [weder] Jonas noch Ole den Pokal.", falsch=["nicht", "kein", "entweder"],
+          warum="weder … noch: ni … ni.",
+          es="Al final, ni Jonas ni Ole ganan la copa.", gram=["k-doppelkonj"], neu=False),
+        L("Wegen [des] Ausgleichs wird Neo ganz still.", falsch=["dem", "den", "der"],
+          hinweis="wegen + Genitiv; der Ausgleich → des Ausgleichs.",
+          es="Por el empate, Neo se queda muy callado.", gram=["k-wegen-trotz"], neu=False),
     ],
     wortschatz=[
         W("das", "Finale", "Finale", "final (de una competición)", "Am Samstag ist das Finale im Tippspiel."),
         W("der", "Pfeil", "Pfeile", "flecha", "Jonas hat die Tabelle mit roten und grünen Pfeilen geschrieben."),
         W("", "streichen", "", "tachar; (también) pintar", "Bitte streich meine Sonderpunkte."),
-        W("", "überholen", "", "adelantar (a alguien)", "Dann wird es sehr schwer, Mehmet noch zu überholen."),
+        W("", "überholen", "", "adelantar (a alguien)", "Dann wird es sehr schwer, Neo noch zu überholen."),
         W("der", "Abstieg", "Abstiege", "descenso (de categoría)", "Viele Mannschaften spielen gegen den Abstieg."),
         W("die", "Theke", "Theken", "barra (de un bar)", "Über der Theke hängt ein großer Fernseher."),
         W("der", "Anpfiff", "Anpfiffe", "pitido inicial", "Kurz vor dem Anpfiff geht die Tür auf."),
@@ -261,6 +279,6 @@ KAPITEL = dict(
         W("der", "Schoß", "Schöße", "regazo", "Später schläft Elif auf seinem Schoß."),
         W("die", "Siegerehrung", "Siegerehrungen", "entrega de premios", "Nach der Siegerehrung hängt ein neues Foto am Whiteboard."),
         W("", "gratulieren (+ Dat.)", "", "felicitar", "Alle gratulieren dem Sieger."),
-        W("", "eine Rede halten", "", "dar un discurso", "Mehmet muss eine kleine Rede halten."),
+        W("", "eine Rede halten", "", "dar un discurso", "Neo muss eine kleine Rede halten."),
     ],
 )

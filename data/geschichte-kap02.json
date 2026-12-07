@@ -29,13 +29,13 @@
    ],
    "fehler": [
     {
-     "falsch": "Mehmet ist ein ruhige Mann.",
-     "richtig": "Mehmet ist ein ruhiger Mann.",
+     "falsch": "Neo ist ein ruhige Mann.",
+     "richtig": "Neo ist ein ruhiger Mann.",
      "warum": "ein no muestra el masculino; lo muestra el adjetivo: -er."
     },
     {
-     "falsch": "Carlos arbeitet an der neue Maschine.",
-     "richtig": "Carlos arbeitet an der neuen Maschine.",
+     "falsch": "Ariel arbeitet an der neue Maschine.",
+     "richtig": "Ariel arbeitet an der neuen Maschine.",
      "warum": "Dativ con artículo determinado → -en."
     },
     {
@@ -50,12 +50,12 @@
    "id": "k-deshalb-da",
    "titel": "deshalb (Folge) und da (Grund)",
    "muster": "Consecuencia con deshalb (= por eso), oración principal:\n  Die Maschine war teuer. DESHALB PASSEN wir gut auf.     deshalb + VERBO + sujeto\n  Wir PASSEN DESHALB gut auf.                             o detrás del verbo\nCausa con da (= como, ya que), subordinada:\n  DA es hier so laut IST, GIBT Frau Krüger ihm einen Gehörschutz.\n  da … VERBO AL FINAL, + VERBO de la principal",
-   "erklaerung_es": "deshalb y da son las dos caras de la misma relación. deshalb introduce la consecuencia y es un adverbio: ocupa la posición 1, así que el verbo va justo detrás y el sujeto después («Deshalb passen wir gut auf»). También puede ir detrás del verbo («Wir passen deshalb gut auf»). da introduce la causa, como weil, y es una conjunción subordinante: el verbo conjugado va al final. da suele ir al principio de la frase con una causa que ya se conoce o es evidente; entonces la oración principal empieza directamente por su verbo: «Da Carlos nicht alles versteht, nickt er nur». Error típico: poner el sujeto delante del verbo después de deshalb, como en español «por eso nosotros…».",
+   "erklaerung_es": "deshalb y da son las dos caras de la misma relación. deshalb introduce la consecuencia y es un adverbio: ocupa la posición 1, así que el verbo va justo detrás y el sujeto después («Deshalb passen wir gut auf»). También puede ir detrás del verbo («Wir passen deshalb gut auf»). da introduce la causa, como weil, y es una conjunción subordinante: el verbo conjugado va al final. da suele ir al principio de la frase con una causa que ya se conoce o es evidente; entonces la oración principal empieza directamente por su verbo: «Da Ariel nicht alles versteht, nickt er nur». Error típico: poner el sujeto delante del verbo después de deshalb, como en español «por eso nosotros…».",
    "beispiele": [
     "Deshalb passen wir hier besonders gut auf.",
     "Deshalb haben Sie immer ein Telefon dabei.",
-    "Da es hier so laut ist, gibt Frau Krüger Carlos einen Gehörschutz.",
-    "Da Carlos nicht alles versteht, nickt er nur und lächelt.",
+    "Da es hier so laut ist, gibt Frau Krüger Ariel einen Gehörschutz.",
+    "Da Ariel nicht alles versteht, nickt er nur und lächelt.",
     "Deshalb sucht er am Abend im Internet einen Deutschkurs."
    ],
    "fehler": [
@@ -70,8 +70,8 @@
      "warum": "da es subordinante: el verbo conjugado (will) va al final."
     },
     {
-     "falsch": "Da es laut ist, Carlos trägt einen Gehörschutz.",
-     "richtig": "Da es laut ist, trägt Carlos einen Gehörschutz.",
+     "falsch": "Da es laut ist, Ariel trägt einen Gehörschutz.",
+     "richtig": "Da es laut ist, trägt Ariel einen Gehörschutz.",
      "warum": "La subordinada ocupa la posición 1; la principal empieza por el verbo."
     }
    ],
@@ -83,8 +83,8 @@
    "titel": "Am Empfang",
    "absaetze": [
     {
-     "de": "Am Montag steht Carlos schon um Viertel vor sieben am Empfang. Er hat schlecht geschlafen, aber er ist hellwach. In der Hand hält er eine kleine Tasche. Sein Mittagessen: zwei Brötchen und ein grüner Apfel. Pünktlich um sieben kommt Frau Krüger. Sie ist eine große, schlanke Frau mit kurzen grauen Haaren. Sie trägt eine blaue Arbeitsjacke und hat eine ruhige, freundliche Stimme.",
-     "es": "El lunes, Carlos ya está en la recepción a las siete menos cuarto. Ha dormido mal, pero está totalmente despierto. En la mano lleva una bolsa pequeña. Su comida: dos panecillos y una manzana verde. A las siete en punto llega la señora Krüger. Es una mujer alta y delgada, con el pelo corto y gris. Lleva una chaqueta de trabajo azul y tiene una voz tranquila y amable."
+     "de": "Am Montag steht Ariel schon um Viertel vor sieben am Empfang. Er hat schlecht geschlafen, aber er ist hellwach. In der Hand hält er eine kleine Tasche. Sein Mittagessen: zwei Brötchen und ein grüner Apfel. Pünktlich um sieben kommt Frau Krüger. Sie ist eine große, schlanke Frau mit kurzen grauen Haaren. Sie trägt eine blaue Arbeitsjacke und hat eine ruhige, freundliche Stimme.",
+     "es": "El lunes, Ariel ya está en la recepción a las siete menos cuarto. Ha dormido mal, pero está totalmente despierto. En la mano lleva una bolsa pequeña. Su comida: dos panecillos y una manzana verde. A las siete en punto llega la señora Krüger. Es una mujer alta y delgada, con el pelo corto y gris. Lleva una chaqueta de trabajo azul y tiene una voz tranquila y amable."
     },
     {
      "de": "„Guten Morgen, Herr García! Schön, dass Sie da sind. Haben Sie gut hergefunden?“",
@@ -103,8 +103,8 @@
      "es": "Luego le enseña el vestuario. —Esta es su taquilla. No pierda la llave pequeña. No tenemos otra."
     },
     {
-     "de": "Carlos lacht. „Schon wieder ein kleiner Schlüssel! Seit Freitag sammle ich Schlüssel.“",
-     "es": "Carlos se ríe. —¡Otra llave pequeña! Desde el viernes colecciono llaves."
+     "de": "Ariel lacht. „Schon wieder ein kleiner Schlüssel! Seit Freitag sammle ich Schlüssel.“",
+     "es": "Ariel se ríe. —¡Otra llave pequeña! Desde el viernes colecciono llaves."
     },
     {
      "de": "Frau Krüger lächelt. „Dann passen Sie gut auf Ihre Schlüssel auf. Kommen Sie, jetzt zeige ich Ihnen die Halle.“",
@@ -136,9 +136,9 @@
     },
     {
      "id": "k02-02",
-     "es": "Carlos recibe un casco blanco.",
+     "es": "Ariel recibe un casco blanco.",
      "chunks": [
-      "Carlos bekommt einen",
+      "Ariel bekommt einen",
       "weißen Helm"
      ],
      "luecke": {
@@ -201,9 +201,9 @@
     },
     {
      "id": "k02-05",
-     "es": "Carlos ha dormido mal.",
+     "es": "Ariel ha dormido mal.",
      "chunks": [
-      "Carlos hat schlecht",
+      "Ariel hat schlecht",
       "geschlafen"
      ],
      "luecke": {
@@ -249,28 +249,28 @@
    "titel": "Die Halle",
    "absaetze": [
     {
-     "de": "Die Halle ist hell, hoch und sehr laut. Überall stehen große Maschinen, und zwischen den Maschinen fahren kleine gelbe Gabelstapler. Es riecht nach Öl und Metall. An den Wänden hängen große Schilder mit roten Buchstaben: „Gehörschutz tragen!“ Da es hier so laut ist, gibt Frau Krüger Carlos einen Gehörschutz.",
-     "es": "La nave es luminosa, alta y muy ruidosa. Por todas partes hay máquinas grandes, y entre ellas circulan pequeñas carretillas elevadoras amarillas. Huele a aceite y a metal. En las paredes hay grandes carteles con letras rojas: «¡Usar protección auditiva!». Como aquí hay tanto ruido, la señora Krüger le da a Carlos unos protectores auditivos."
+     "de": "Die Halle ist hell, hoch und sehr laut. Überall stehen große Maschinen, und zwischen den Maschinen fahren kleine gelbe Gabelstapler. Es riecht nach Öl und Metall. An den Wänden hängen große Schilder mit roten Buchstaben: „Gehörschutz tragen!“ Da es hier so laut ist, gibt Frau Krüger Ariel einen Gehörschutz.",
+     "es": "La nave es luminosa, alta y muy ruidosa. Por todas partes hay máquinas grandes, y entre ellas circulan pequeñas carretillas elevadoras amarillas. Huele a aceite y a metal. En las paredes hay grandes carteles con letras rojas: «¡Usar protección auditiva!». Como aquí hay tanto ruido, la señora Krüger le da a Ariel unos protectores auditivos."
     },
     {
      "de": "In der Mitte steht eine neue, glänzende Anlage. „Das ist die Linie 3“, erklärt Frau Krüger. „Die Maschine kommt aus Italien und war sehr teuer. Deshalb passen wir hier besonders gut auf. Nur erfahrene Kollegen dürfen sie bedienen.“",
      "es": "En el centro hay una instalación nueva y reluciente. —Esta es la línea 3 —explica la señora Krüger—. La máquina viene de Italia y fue muy cara. Por eso aquí tenemos especial cuidado. Solo los compañeros con experiencia pueden manejarla."
     },
     {
-     "de": "Ein älterer Kollege kommt vorbei und ruft etwas. Carlos versteht kein Wort. „Das ist Schwäbisch“, sagt Frau Krüger und lacht. „Keine Angst, das verstehen auch viele Deutsche nicht.“",
-     "es": "Un compañero mayor pasa por allí y grita algo. Carlos no entiende ni una palabra. —Es suabo —dice la señora Krüger riéndose—. No se preocupe, eso tampoco lo entienden muchos alemanes."
+     "de": "Ein älterer Kollege kommt vorbei und ruft etwas. Ariel versteht kein Wort. „Das ist Schwäbisch“, sagt Frau Krüger und lacht. „Keine Angst, das verstehen auch viele Deutsche nicht.“",
+     "es": "Un compañero mayor pasa por allí y grita algo. Ariel no entiende ni una palabra. —Es suabo —dice la señora Krüger riéndose—. No se preocupe, eso tampoco lo entienden muchos alemanes."
     },
     {
-     "de": "„Und was mache ich hier?“, fragt Carlos.",
-     "es": "—¿Y qué hago yo aquí? —pregunta Carlos."
+     "de": "„Und was mache ich hier?“, fragt Ariel.",
+     "es": "—¿Y qué hago yo aquí? —pregunta Ariel."
     },
     {
      "de": "„Sie kümmern sich mit Ihren Kollegen um die elektrischen Anlagen. Wenn eine Maschine steht, rufen wir Sie. Deshalb haben Sie immer ein Telefon dabei.“",
      "es": "—Usted se encarga, con sus compañeros, de las instalaciones eléctricas. Cuando una máquina se para, le llamamos. Por eso siempre lleva un teléfono encima."
     },
     {
-     "de": "Am Ende zeigt sie ihm den großen Schaltschrank an der Wand. Carlos öffnet die Tür und schaut hinein: Kabel, Sicherungen, Schalter. Hier fühlt er sich sofort wohl. Das ist seine Welt.",
-     "es": "Al final le enseña el gran armario eléctrico de la pared. Carlos abre la puerta y mira dentro: cables, fusibles, interruptores. Aquí se siente a gusto enseguida. Este es su mundo."
+     "de": "Am Ende zeigt sie ihm den großen Schaltschrank an der Wand. Ariel öffnet die Tür und schaut hinein: Kabel, Sicherungen, Schalter. Hier fühlt er sich sofort wohl. Das ist seine Welt.",
+     "es": "Al final le enseña el gran armario eléctrico de la pared. Ariel abre la puerta y mira dentro: cables, fusibles, interruptores. Aquí se siente a gusto enseguida. Este es su mundo."
     }
    ],
    "saetze": [
@@ -320,11 +320,11 @@
     },
     {
      "id": "k02-09",
-     "es": "Por eso Carlos siempre lleva un teléfono encima.",
+     "es": "Por eso Ariel siempre lleva un teléfono encima.",
      "chunks": [
       "deshalb",
       "hat",
-      "Carlos",
+      "Ariel",
       "immer",
       "ein Telefon",
       "dabei"
@@ -340,14 +340,14 @@
     },
     {
      "id": "k02-10",
-     "es": "Como hay tanto ruido, Carlos lleva protectores auditivos.",
+     "es": "Como hay tanto ruido, Ariel lleva protectores auditivos.",
      "chunks": [
       "da",
       "es",
       "so laut",
       "ist,",
       "trägt",
-      "Carlos",
+      "Ariel",
       "einen Gehörschutz"
      ],
      "loesungen": [
@@ -360,9 +360,9 @@
     },
     {
      "id": "k02-11",
-     "es": "Carlos ha abierto la puerta del armario eléctrico.",
+     "es": "Ariel ha abierto la puerta del armario eléctrico.",
      "chunks": [
-      "Carlos hat die Tür vom Schaltschrank",
+      "Ariel hat die Tür vom Schaltschrank",
       "geöffnet"
      ],
      "luecke": {
@@ -404,8 +404,8 @@
    "titel": "Die Werkstatt",
    "absaetze": [
     {
-     "de": "Danach gehen sie in die Werkstatt. An einem langen Tisch sitzen zwei Männer und trinken Kaffee. Der eine ist jung und trägt eine rote Mütze vom FC Bayern. Carlos kennt ihn: Das ist der junge Mann aus dem Supermarkt!",
-     "es": "Después van al taller. En una mesa larga hay dos hombres sentados tomando café. Uno es joven y lleva una gorra roja del Bayern. Carlos lo conoce: ¡es el chico del supermercado!"
+     "de": "Danach gehen sie in die Werkstatt. An einem langen Tisch sitzen zwei Männer und trinken Kaffee. Der eine ist jung und trägt eine rote Mütze vom FC Bayern. Ariel kennt ihn: Das ist der junge Mann aus dem Supermarkt!",
+     "es": "Después van al taller. En una mesa larga hay dos hombres sentados tomando café. Uno es joven y lleva una gorra roja del Bayern. Ariel lo conoce: ¡es el chico del supermercado!"
     },
     {
      "de": "„Gang sieben, ganz hinten links!“, ruft der junge Mann und lacht. „Ich bin Jonas, Mechatroniker. Willkommen im Team!“",
@@ -416,20 +416,20 @@
      "es": "—¿Ya os conocéis? —pregunta la señora Krüger, sorprendida."
     },
     {
-     "de": "„Ja, vom Supermarkt“, sagt Carlos. „Jonas hat mir gezeigt, wo es Kaffee gibt.“",
-     "es": "—Sí, del supermercado —dice Carlos—. Jonas me enseñó dónde había café."
+     "de": "„Ja, vom Supermarkt“, sagt Ariel. „Jonas hat mir gezeigt, wo es Kaffee gibt.“",
+     "es": "—Sí, del supermercado —dice Ariel—. Jonas me enseñó dónde había café."
     },
     {
-     "de": "Der zweite Mann ist älter und hat einen dunklen Schnurrbart. Er steht auf und gibt Carlos die Hand. „Mehmet“, sagt er nur. Er arbeitet schon seit zwanzig Jahren bei Brenner Technik und kennt jede Maschine. Er ist ein ruhiger Mann und redet nicht viel.",
-     "es": "El segundo hombre es mayor y tiene un bigote oscuro. Se levanta y le da la mano a Carlos. —Mehmet —dice solamente. Lleva veinte años trabajando en Brenner Technik y conoce cada máquina. Es un hombre tranquilo y no habla mucho."
+     "de": "Der zweite Mann ist älter und hat einen dunklen Schnurrbart. Er steht auf und gibt Ariel die Hand. „Neo“, sagt er nur. Er arbeitet schon seit zwanzig Jahren bei Brenner Technik und kennt jede Maschine. Er ist ein ruhiger Mann und redet nicht viel.",
+     "es": "El segundo hombre es mayor y tiene un bigote oscuro. Se levanta y le da la mano a Ariel. —Neo —dice solamente. Lleva veinte años trabajando en Brenner Technik y conoce cada máquina. Es un hombre tranquilo y no habla mucho."
     },
     {
-     "de": "„Spielst du eigentlich Fußball?“, fragt Jonas. „Nein, aber ich schaue gern zu.“ – „Super! Dann musst du bei unserem Tippspiel mitmachen!“ Carlos weiß nicht, was ein Tippspiel ist. Aber Jonas erzählt schon von etwas anderem.",
-     "es": "—¿Tú juegas al fútbol? —pregunta Jonas. —No, pero me gusta verlo. —¡Genial! ¡Entonces tienes que apuntarte a nuestra porra! Carlos no sabe qué es una «porra». Pero Jonas ya está hablando de otra cosa."
+     "de": "„Spielst du eigentlich Fußball?“, fragt Jonas. „Nein, aber ich schaue gern zu.“ – „Super! Dann musst du bei unserem Tippspiel mitmachen!“ Ariel weiß nicht, was ein Tippspiel ist. Aber Jonas erzählt schon von etwas anderem.",
+     "es": "—¿Tú juegas al fútbol? —pregunta Jonas. —No, pero me gusta verlo. —¡Genial! ¡Entonces tienes que apuntarte a nuestra porra! Ariel no sabe qué es una «porra». Pero Jonas ya está hablando de otra cosa."
     },
     {
-     "de": "Jonas dagegen redet ohne Pause. Er erzählt von seinem alten Auto, von seiner neuen Freundin und vom letzten Spiel. Da Carlos nicht alles versteht, nickt er nur und lächelt.",
-     "es": "Jonas, en cambio, habla sin parar. Le cuenta cosas de su coche viejo, de su nueva novia y del último partido. Como Carlos no lo entiende todo, solo asiente y sonríe."
+     "de": "Jonas dagegen redet ohne Pause. Er erzählt von seinem alten Auto, von seiner neuen Freundin und vom letzten Spiel. Da Ariel nicht alles versteht, nickt er nur und lächelt.",
+     "es": "Jonas, en cambio, habla sin parar. Le cuenta cosas de su coche viejo, de su nueva novia y del último partido. Como Ariel no lo entiende todo, solo asiente y sonríe."
     }
    ],
    "saetze": [
@@ -457,9 +457,9 @@
     },
     {
      "id": "k02-14",
-     "es": "Mehmet tiene un bigote oscuro.",
+     "es": "Neo tiene un bigote oscuro.",
      "chunks": [
-      "Mehmet hat einen",
+      "Neo hat einen",
       "dunklen Schnurrbart"
      ],
      "luecke": {
@@ -501,10 +501,10 @@
     },
     {
      "id": "k02-16",
-     "es": "Como Carlos no lo entiende todo, solo asiente.",
+     "es": "Como Ariel no lo entiende todo, solo asiente.",
      "chunks": [
       "Da",
-      "Carlos nicht alles versteht, nickt er nur"
+      "Ariel nicht alles versteht, nickt er nur"
      ],
      "konnektor": {
       "i": 0,
@@ -542,9 +542,9 @@
     },
     {
      "id": "k02-18",
-     "es": "Mehmet le da la mano al electricista.",
+     "es": "Neo le da la mano al electricista.",
      "chunks": [
-      "Mehmet gibt",
+      "Neo gibt",
       "dem Elektriker die Hand"
      ],
      "luecke": {
@@ -568,24 +568,24 @@
    "titel": "Die Besprechung",
    "absaetze": [
     {
-     "de": "Um neun Uhr gibt es eine kurze Besprechung im Büro neben der Halle. Zehn Kollegen stehen um einen großen Tisch. Frau Krüger spricht über die Pläne für die Woche. Auf einem großen Bildschirm zeigt sie eine Liste mit allen Aufträgen. Alle sprechen schnell und benutzen viele technische Wörter. Carlos versteht nur die Hälfte. Er schreibt drei unbekannte Wörter auf einen kleinen Zettel: Wartung, Stillstand, Schicht.",
-     "es": "A las nueve hay una reunión corta en la oficina que está junto a la nave. Diez compañeros están de pie alrededor de una mesa grande. La señora Krüger habla de los planes de la semana. En una pantalla grande enseña una lista con todos los pedidos. Todos hablan rápido y usan muchas palabras técnicas. Carlos solo entiende la mitad. Apunta tres palabras desconocidas en un papelito: mantenimiento, parada, turno."
+     "de": "Um neun Uhr gibt es eine kurze Besprechung im Büro neben der Halle. Zehn Kollegen stehen um einen großen Tisch. Frau Krüger spricht über die Pläne für die Woche. Auf einem großen Bildschirm zeigt sie eine Liste mit allen Aufträgen. Alle sprechen schnell und benutzen viele technische Wörter. Ariel versteht nur die Hälfte. Er schreibt drei unbekannte Wörter auf einen kleinen Zettel: Wartung, Stillstand, Schicht.",
+     "es": "A las nueve hay una reunión corta en la oficina que está junto a la nave. Diez compañeros están de pie alrededor de una mesa grande. La señora Krüger habla de los planes de la semana. En una pantalla grande enseña una lista con todos los pedidos. Todos hablan rápido y usan muchas palabras técnicas. Ariel solo entiende la mitad. Apunta tres palabras desconocidas en un papelito: mantenimiento, parada, turno."
     },
     {
      "de": "„Herr García, haben Sie noch Fragen?“, fragt Frau Krüger am Ende.",
      "es": "—Señor García, ¿tiene alguna pregunta? —pregunta la señora Krüger al final."
     },
     {
-     "de": "Carlos hat viele Fragen. Da er aber keinen Fehler machen will, sagt er nur: „Nein, danke. Alles klar.“ Mehmet schaut ihn kurz an und sagt nichts.",
-     "es": "Carlos tiene muchas preguntas. Pero como no quiere equivocarse, solo dice: —No, gracias. Todo claro. Mehmet lo mira un momento y no dice nada."
+     "de": "Ariel hat viele Fragen. Da er aber keinen Fehler machen will, sagt er nur: „Nein, danke. Alles klar.“ Neo schaut ihn kurz an und sagt nichts.",
+     "es": "Ariel tiene muchas preguntas. Pero como no quiere equivocarse, solo dice: —No, gracias. Todo claro. Neo lo mira un momento y no dice nada."
     },
     {
-     "de": "Nach der Besprechung kommt Jonas zu ihm. „Alles klar? Wirklich?“ Carlos lächelt. „Nicht ganz. Ihr sprecht sehr schnell.“ „Kein Problem. Frag mich einfach!“",
-     "es": "Después de la reunión, Jonas se le acerca. —¿Todo claro? ¿De verdad? Carlos sonríe. —No del todo. Habláis muy rápido. —No pasa nada. ¡Pregúntame a mí!"
+     "de": "Nach der Besprechung kommt Jonas zu ihm. „Alles klar? Wirklich?“ Ariel lächelt. „Nicht ganz. Ihr sprecht sehr schnell.“ „Kein Problem. Frag mich einfach!“",
+     "es": "Después de la reunión, Jonas se le acerca. —¿Todo claro? ¿De verdad? Ariel sonríe. —No del todo. Habláis muy rápido. —No pasa nada. ¡Pregúntame a mí!"
     },
     {
-     "de": "Der erste Arbeitstag ist lang. Am Abend ist Carlos müde, aber glücklich. Die Arbeit gefällt ihm, und die Kollegen sind nett. Nur die Sprache ist noch ein großes Problem. Deshalb sucht er am Abend im Internet einen Deutschkurs. An der Volkshochschule gibt es einen passenden Kurs: dienstags und donnerstags von 18 bis 20 Uhr. Carlos meldet sich sofort an.",
-     "es": "El primer día de trabajo es largo. Por la noche, Carlos está cansado, pero contento. Le gusta el trabajo y los compañeros son majos. Solo el idioma sigue siendo un gran problema. Por eso, por la noche busca en internet un curso de alemán. En la escuela de adultos hay un curso que le viene bien: martes y jueves de 18 a 20 h. Carlos se apunta enseguida."
+     "de": "Der erste Arbeitstag ist lang. Am Abend ist Ariel müde, aber glücklich. Die Arbeit gefällt ihm, und die Kollegen sind nett. Nur die Sprache ist noch ein großes Problem. Deshalb sucht er am Abend im Internet einen Deutschkurs. An der Volkshochschule gibt es einen passenden Kurs: dienstags und donnerstags von 18 bis 20 Uhr. Ariel meldet sich sofort an.",
+     "es": "El primer día de trabajo es largo. Por la noche, Ariel está cansado, pero contento. Le gusta el trabajo y los compañeros son majos. Solo el idioma sigue siendo un gran problema. Por eso, por la noche busca en internet un curso de alemán. En la escuela de adultos hay un curso que le viene bien: martes y jueves de 18 a 20 h. Ariel se apunta enseguida."
     }
    ],
    "saetze": [
@@ -635,11 +635,11 @@
     },
     {
      "id": "k02-21",
-     "es": "Por eso Carlos busca un curso de alemán.",
+     "es": "Por eso Ariel busca un curso de alemán.",
      "chunks": [
       "deshalb",
       "sucht",
-      "Carlos",
+      "Ariel",
       "einen Deutschkurs"
      ],
      "loesungen": [
@@ -671,9 +671,9 @@
     },
     {
      "id": "k02-23",
-     "es": "Carlos se ha apuntado enseguida.",
+     "es": "Ariel se ha apuntado enseguida.",
      "chunks": [
-      "Carlos hat sich sofort",
+      "Ariel hat sich sofort",
       "angemeldet"
      ],
      "luecke": {
@@ -716,9 +716,9 @@
  "abschluss": [
   {
    "id": "k02-25",
-   "es": "A Carlos le gusta trabajar con compañeros con experiencia.",
+   "es": "A Ariel le gusta trabajar con compañeros con experiencia.",
    "chunks": [
-    "Carlos arbeitet gern mit",
+    "Ariel arbeitet gern mit",
     "erfahrenen Kollegen"
    ],
    "luecke": {
@@ -782,9 +782,9 @@
   },
   {
    "id": "k02-28",
-   "es": "Mehmet conoce cada máquina, ya que lleva veinte años trabajando aquí.",
+   "es": "Neo conoce cada máquina, ya que lleva veinte años trabajando aquí.",
    "chunks": [
-    "Mehmet kennt jede Maschine,",
+    "Neo kennt jede Maschine,",
     "da",
     "er schon zwanzig Jahre hier arbeitet"
    ],
@@ -804,9 +804,9 @@
   },
   {
    "id": "k02-29",
-   "es": "Carlos le enseña a Jonas una foto de su hermana.",
+   "es": "Ariel le enseña a Jonas una foto de su hermana.",
    "chunks": [
-    "Carlos zeigt Jonas ein Foto von",
+    "Ariel zeigt Jonas ein Foto von",
     "seiner Schwester"
    ],
    "luecke": {
@@ -848,11 +848,11 @@
   },
   {
    "id": "k02-31",
-   "es": "El domingo, Carlos ha probado el camino.",
+   "es": "El domingo, Ariel ha probado el camino.",
    "chunks": [
     "am Sonntag",
     "hat",
-    "Carlos",
+    "Ariel",
     "den Weg",
     "ausprobiert"
    ],
@@ -951,7 +951,7 @@
    "de": "Gehörschutz",
    "pl": "",
    "es": "protección auditiva",
-   "bsp": "Frau Krüger gibt Carlos einen Gehörschutz."
+   "bsp": "Frau Krüger gibt Ariel einen Gehörschutz."
   },
   {
    "id": "k02-w09",
@@ -1007,7 +1007,7 @@
    "de": "sich anmelden für + Akk.",
    "pl": "",
    "es": "inscribirse en",
-   "bsp": "Carlos meldet sich für einen Deutschkurs an."
+   "bsp": "Ariel meldet sich für einen Deutschkurs an."
   }
  ]
 }

@@ -217,14 +217,15 @@ if story:
             sents += sz["saetze"]
         if k.get("pruefung"):
             # Abschlussprüfung: größer, und jede Regel der Geschichte kommt mindestens einmal vor
-            if not 20 <= len(k["abschluss"]) <= 30:
-                errors.append(f"{kid}: Abschlussprüfung mit {len(k['abschluss'])} Übungen (erwartet 20–30)")
+            # 20–30, plus nachträglich angehängte Wiederholung (IDs dürfen nicht verschoben werden)
+            if not 20 <= len(k["abschluss"]) <= 32:
+                errors.append(f"{kid}: Abschlussprüfung mit {len(k['abschluss'])} Übungen (erwartet 20–32)")
             for g in sorted(earlier | own):
                 if not any(g in s["gram"] for s in k["abschluss"]):
                     errors.append(f"{kid}: Abschlussprüfung ohne Übung zu {g}")
-        # 5–10, plus bis zu 4 nachträglich angehängte Übungen (IDs dürfen nicht verschoben werden)
-        elif not 5 <= len(k["abschluss"]) <= 12:
-            errors.append(f"{kid}: Abschluss mit {len(k['abschluss'])} Übungen (erwartet 5–12)")
+        # 5–10, plus bis zu 6 nachträglich angehängte Übungen (IDs dürfen nicht verschoben werden)
+        elif not 5 <= len(k["abschluss"]) <= 16:
+            errors.append(f"{kid}: Abschluss mit {len(k['abschluss'])} Übungen (erwartet 5–16)")
         # Kapitel ohne eigene Regeln (reine Wiederholung) haben nur Wiederholung
         if k["nr"] > 1 and own and not ({s["neu"] for s in k["abschluss"]} == {True, False}):
             errors.append(f"{kid}: Abschluss braucht Neues und Wiederholung")

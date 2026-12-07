@@ -50,24 +50,24 @@
   {
    "id": "k-temporal",
    "titel": "seitdem, während, bis: Nebensätze der Zeit",
-   "muster": "SEITDEM = desde que (empezó y sigue)    Seitdem es regnet, FÄHRT Carlos mit der Straßenbahn.\nWÄHREND = mientras (a la vez)          Während Carlos die Werte KONTROLLIERT, prüft Mehmet die Kabel.\nBIS     = hasta que                    Bis der Urlaub KOMMT, sind es noch fünf Monate.\nVerbo al final; si la subordinada va primero, la principal empieza por el verbo.",
+   "muster": "SEITDEM = desde que (empezó y sigue)    Seitdem es regnet, FÄHRT Ariel mit der Straßenbahn.\nWÄHREND = mientras (a la vez)          Während Ariel die Werte KONTROLLIERT, prüft Neo die Kabel.\nBIS     = hasta que                    Bis der Urlaub KOMMT, sind es noch fünf Monate.\nVerbo al final; si la subordinada va primero, la principal empieza por el verbo.",
    "erklaerung_es": "Las tres son conjunciones subordinantes: el verbo conjugado va al final. seitdem (también seit) dice desde cuándo pasa algo que todavía sigue; por eso se usa normalmente el presente, aunque empezara en el pasado: «Seitdem es regnet, fährt er mit der Straßenbahn» (desde que llueve va en tranvía). während une dos acciones que pasan al mismo tiempo. bis marca el final de un periodo: «Bis der Urlaub kommt, …». Ojo: en español «hasta que» pide subjuntivo («hasta que lleguen»); en alemán va en indicativo. seit, bis y während también son preposiciones (seit drei Wochen, bis Ende März, während der Pause); während + Genitiv lo verás en el capítulo 9.",
    "beispiele": [
-    "Seitdem es so viel regnet, fährt Carlos nicht mehr mit dem Fahrrad",
-    "Während die anderen Leute auf ihre Handys schauen, liest Carlos die Nachrichten von Lucía.",
-    "Während Carlos die Werte am Tablet kontrolliert, prüft Mehmet die Kabel.",
+    "Seitdem es so viel regnet, fährt Ariel nicht mehr mit dem Fahrrad",
+    "Während die anderen Leute auf ihre Handys schauen, liest Ariel die Nachrichten von Lucía.",
+    "Während Ariel die Werte am Tablet kontrolliert, prüft Neo die Kabel.",
     "Seitdem Elif da ist, fahren wir nicht mehr in Urlaub.",
     "Bis der Urlaub kommt, sind es noch fünf Monate."
    ],
    "fehler": [
     {
-     "falsch": "Seitdem es regnet, Carlos fährt mit der Straßenbahn.",
-     "richtig": "Seitdem es regnet, fährt Carlos mit der Straßenbahn.",
+     "falsch": "Seitdem es regnet, Ariel fährt mit der Straßenbahn.",
+     "richtig": "Seitdem es regnet, fährt Ariel mit der Straßenbahn.",
      "warum": "Tras la subordinada viene directamente el verbo de la principal."
     },
     {
-     "falsch": "Während Mehmet prüft die Kabel, …",
-     "richtig": "Während Mehmet die Kabel prüft, …",
+     "falsch": "Während Neo prüft die Kabel, …",
+     "richtig": "Während Neo die Kabel prüft, …",
      "warum": "während manda el verbo conjugado al final."
     },
     {
@@ -114,16 +114,16 @@
    "titel": "Regen",
    "absaetze": [
     {
-     "de": "Seit drei Wochen regnet es in Stuttgart fast jeden Tag. Der Himmel ist grau, die Straßen sind nass. Seitdem es so viel regnet, fährt Carlos nicht mehr mit dem Fahrrad, sondern mit der Straßenbahn.",
-     "es": "Desde hace tres semanas llueve casi todos los días en Stuttgart. El cielo está gris y las calles, mojadas. Desde que llueve tanto, Carlos ya no va en bici, sino en tranvía."
+     "de": "Seit drei Wochen regnet es in Stuttgart fast jeden Tag. Der Himmel ist grau, die Straßen sind nass. Seitdem es so viel regnet, fährt Ariel nicht mehr mit dem Fahrrad, sondern mit der Straßenbahn.",
+     "es": "Desde hace tres semanas llueve casi todos los días en Stuttgart. El cielo está gris y las calles, mojadas. Desde que llueve tanto, Ariel ya no va en bici, sino en tranvía."
     },
     {
-     "de": "In der Straßenbahn ist es voll und warm. Während die anderen Leute auf ihre Handys schauen, liest Carlos die Nachrichten von Lucía. Sie hat ein Foto vom Strand geschickt. In Valencia sind es heute zweiundzwanzig Grad.",
-     "es": "En el tranvía va lleno y hace calor. Mientras los demás miran el móvil, Carlos lee los mensajes de Lucía. Le ha mandado una foto de la playa. Hoy en Valencia hay veintidós grados."
+     "de": "In der Straßenbahn ist es voll und warm. Während die anderen Leute auf ihre Handys schauen, liest Ariel die Nachrichten von Lucía. Sie hat ein Foto vom Strand geschickt. In Valencia sind es heute zweiundzwanzig Grad.",
+     "es": "En el tranvía va lleno y hace calor. Mientras los demás miran el móvil, Ariel lee los mensajes de Lucía. Le ha mandado una foto de la playa. Hoy en Valencia hay veintidós grados."
     },
     {
-     "de": "In der Werkstatt ist die Stimmung schlecht. Jonas schaut aus dem Fenster und seufzt. „Seitdem es so viel regnet, habe ich auf gar nichts mehr Lust.“ Frau Krüger, die sonst immer gute Laune hat, versucht es optimistisch: „Im April wird die Sonne bestimmt wieder scheinen.“ Mehmet lacht. „Das sagen Sie jedes Jahr. Es wird noch drei Wochen regnen, Sie werden sehen.“",
-     "es": "En el taller el ambiente está decaído. Jonas mira por la ventana y suspira. —Desde que llueve tanto, no tengo ganas de nada. La señora Krüger, que normalmente siempre está de buen humor, intenta ser optimista: —Seguro que en abril vuelve a salir el sol. Mehmet se ríe. —Eso lo dice todos los años. Seguirá lloviendo tres semanas más, ya lo verá."
+     "de": "In der Werkstatt ist die Stimmung schlecht. Jonas schaut aus dem Fenster und seufzt. „Seitdem es so viel regnet, habe ich auf gar nichts mehr Lust.“ Frau Krüger, die sonst immer gute Laune hat, versucht es optimistisch: „Im April wird die Sonne bestimmt wieder scheinen.“ Neo lacht. „Das sagen Sie jedes Jahr. Es wird noch drei Wochen regnen, Sie werden sehen.“",
+     "es": "En el taller el ambiente está decaído. Jonas mira por la ventana y suspira. —Desde que llueve tanto, no tengo ganas de nada. La señora Krüger, que normalmente siempre está de buen humor, intenta ser optimista: —Seguro que en abril vuelve a salir el sol. Neo se ríe. —Eso lo dice todos los años. Seguirá lloviendo tres semanas más, ya lo verá."
     },
     {
      "de": "Mittags hängt Jonas einen großen Kalender an das Whiteboard, direkt neben die Tabelle des Tippspiels. „Urlaubsplanung!“, ruft er. „Bis Ende März muss jeder seine Wünsche eintragen. Bis der Sommer kommt, dauert es noch lange. Aber träumen darf man schon jetzt.“",
@@ -133,10 +133,10 @@
    "saetze": [
     {
      "id": "k08-01",
-     "es": "Desde que llueve tanto, Carlos va en tranvía.",
+     "es": "Desde que llueve tanto, Ariel va en tranvía.",
      "chunks": [
       "Seitdem",
-      "es so viel regnet, fährt Carlos mit der Straßenbahn"
+      "es so viel regnet, fährt Ariel mit der Straßenbahn"
      ],
      "konnektor": {
       "i": 0,
@@ -154,10 +154,10 @@
     },
     {
      "id": "k08-02",
-     "es": "Mientras la gente mira el móvil, Carlos lee mensajes.",
+     "es": "Mientras la gente mira el móvil, Ariel lee mensajes.",
      "chunks": [
       "Während",
-      "die Leute auf ihre Handys schauen, liest Carlos Nachrichten"
+      "die Leute auf ihre Handys schauen, liest Ariel Nachrichten"
      ],
      "konnektor": {
       "i": 0,
@@ -261,16 +261,16 @@
      "es": "En la pausa, todos están delante del calendario. Jonas quiere ir a Noruega en julio. Les enseña a todos fotos de fiordos y montañas. —Mi novia y yo podríamos ir en coche a Noruega y dormir allí en cabañas pequeñas. O podríamos volar y alquilar un coche."
     },
     {
-     "de": "Carlos trägt den August ein. „Im August ist es in Spanien aber sehr heiß“, sagt Frau Krüger. „Sie sollten lieber im Juni fliegen.“ – „Das geht nicht. Meine Mutter hat im August Geburtstag. Sie wird sechzig.“ Und er erzählt: Letzten Sommer hatte er schon alles für eine Reise nach Portugal geplant. Dann kam das Angebot aus Stuttgart, und er sagte die Reise ab.",
-     "es": "Carlos apunta agosto. —Pero en agosto en España hace mucho calor —dice la señora Krüger—. Debería volar mejor en junio. —No puede ser. Mi madre cumple años en agosto. Cumple sesenta. Y cuenta que el verano pasado ya lo tenía todo planeado para un viaje a Portugal. Entonces llegó la oferta de Stuttgart y canceló el viaje."
+     "de": "Ariel trägt den August ein. „Im August ist es in Spanien aber sehr heiß“, sagt Frau Krüger. „Sie sollten lieber im Juni fliegen.“ – „Das geht nicht. Meine Mutter hat im August Geburtstag. Sie wird sechzig.“ Und er erzählt: Letzten Sommer hatte er schon alles für eine Reise nach Portugal geplant. Dann kam das Angebot aus Stuttgart, und er sagte die Reise ab.",
+     "es": "Ariel apunta agosto. —Pero en agosto en España hace mucho calor —dice la señora Krüger—. Debería volar mejor en junio. —No puede ser. Mi madre cumple años en agosto. Cumple sesenta. Y cuenta que el verano pasado ya lo tenía todo planeado para un viaje a Portugal. Entonces llegó la oferta de Stuttgart y canceló el viaje."
     },
     {
-     "de": "Tim schaut im Handy nach. „Ein Flug im August kostet jetzt etwa dreihundert Euro. Du müsstest jetzt buchen. Später werden die Preise noch steigen.“ Carlos nickt. „Ich müsste eigentlich auch sparen. Das Fahrrad von Frau Haas braucht neue Bremsen.“",
-     "es": "Tim lo mira en el móvil. —Un vuelo en agosto cuesta ahora unos trescientos euros. Tendrías que reservar ya. Más adelante los precios subirán todavía más. Carlos asiente. —En realidad yo también tendría que ahorrar. La bici de la señora Haas necesita frenos nuevos."
+     "de": "Ole schaut im Handy nach. „Ein Flug im August kostet jetzt etwa dreihundert Euro. Du müsstest jetzt buchen. Später werden die Preise noch steigen.“ Ariel nickt. „Ich müsste eigentlich auch sparen. Das Fahrrad von Frau Haas braucht neue Bremsen.“",
+     "es": "Ole lo mira en el móvil. —Un vuelo en agosto cuesta ahora unos trescientos euros. Tendrías que reservar ya. Más adelante los precios subirán todavía más. Ariel asiente. —En realidad yo también tendría que ahorrar. La bici de la señora Haas necesita frenos nuevos."
     },
     {
-     "de": "Nur Mehmet sitzt still daneben und trinkt seinen Kaffee. „Und du, Mehmet?“, fragt Jonas. „Wohin fährst du?“ – „Nirgendwohin“, sagt Mehmet. „Wie jedes Jahr.“ Jonas will noch etwas fragen, aber Frau Krüger schüttelt leicht den Kopf.",
-     "es": "Solo Mehmet está sentado al lado, callado, tomándose el café. —¿Y tú, Mehmet? —pregunta Jonas—. ¿Adónde vas? —A ninguna parte —dice Mehmet—. Como todos los años. Jonas quiere preguntar algo más, pero la señora Krüger niega levemente con la cabeza."
+     "de": "Nur Neo sitzt still daneben und trinkt seinen Kaffee. „Und du, Neo?“, fragt Jonas. „Wohin fährst du?“ – „Nirgendwohin“, sagt Neo. „Wie jedes Jahr.“ Jonas will noch etwas fragen, aber Frau Krüger schüttelt leicht den Kopf.",
+     "es": "Solo Neo está sentado al lado, callado, tomándose el café. —¿Y tú, Neo? —pregunta Jonas—. ¿Adónde vas? —A ninguna parte —dice Neo—. Como todos los años. Jonas quiere preguntar algo más, pero la señora Krüger niega levemente con la cabeza."
     }
    ],
    "saetze": [
@@ -383,10 +383,10 @@
     },
     {
      "id": "k08-12",
-     "es": "El verano pasado Carlos ya lo tenía todo planeado.",
+     "es": "El verano pasado Ariel ya lo tenía todo planeado.",
      "chunks": [
       "Letzten Sommer",
-      "hatte Carlos schon alles geplant"
+      "hatte Ariel schon alles geplant"
      ],
      "luecke": {
       "i": 1,
@@ -406,36 +406,36 @@
    ]
   },
   {
-   "titel": "Mehmets Geschichte",
+   "titel": "Neos Geschichte",
    "absaetze": [
     {
-     "de": "Am Nachmittag werden die neuen Sensoren an der Linie 3 kalibriert. Carlos und Mehmet machen das zusammen. Während Carlos die Werte am Tablet kontrolliert, prüft Mehmet die Kabel. Lange sprechen sie nicht.",
-     "es": "Por la tarde se calibran los sensores nuevos de la línea 3. Carlos y Mehmet lo hacen juntos. Mientras Carlos controla los valores en la tableta, Mehmet revisa los cables. Durante un buen rato no hablan."
+     "de": "Am Nachmittag werden die neuen Sensoren an der Linie 3 kalibriert. Ariel und Neo machen das zusammen. Während Ariel die Werte am Tablet kontrolliert, prüft Neo die Kabel. Lange sprechen sie nicht.",
+     "es": "Por la tarde se calibran los sensores nuevos de la línea 3. Ariel y Neo lo hacen juntos. Mientras Ariel controla los valores en la tableta, Neo revisa los cables. Durante un buen rato no hablan."
     },
     {
-     "de": "Dann sagt Mehmet leise: „Ich habe eine Tochter. Sie heißt Elif und ist sieben. Sie ist zu früh auf die Welt gekommen, und ihr Herz ist nicht stark. Sie muss oft ins Krankenhaus.“",
-     "es": "Luego Mehmet dice en voz baja: —Tengo una hija. Se llama Elif y tiene siete años. Nació antes de tiempo y su corazón no es fuerte. Tiene que ir al hospital a menudo."
+     "de": "Dann sagt Neo leise: „Ich habe eine Tochter. Sie heißt Elif und ist sieben. Sie ist zu früh auf die Welt gekommen, und ihr Herz ist nicht stark. Sie muss oft ins Krankenhaus.“",
+     "es": "Luego Neo dice en voz baja: —Tengo una hija. Se llama Elif y tiene siete años. Nació antes de tiempo y su corazón no es fuerte. Tiene que ir al hospital a menudo."
     },
     {
      "de": "Er macht eine Pause. „Vor sieben Jahren hatten wir eine Reise in die Türkei geplant. Wir hatten schon alles gebucht. Dann ist Elif gekommen, zwei Monate zu früh. Seitdem Elif da ist, fahren wir nicht mehr in Urlaub. Wir könnten schon fahren, aber wir haben Angst. Wir bleiben lieber in der Nähe ihrer Ärzte.“",
      "es": "Hace una pausa. —Hace siete años habíamos planeado un viaje a Turquía. Ya lo habíamos reservado todo. Entonces llegó Elif, dos meses antes de tiempo. Desde que nació Elif, ya no nos vamos de vacaciones. Podríamos ir, pero tenemos miedo. Preferimos quedarnos cerca de sus médicos."
     },
     {
-     "de": "Carlos weiß nicht, was er sagen soll. Jetzt versteht er vieles: Mehmets Schweigen, seine Ruhe, seine Sorgen. „Das tut mir leid“, sagt er. „Du solltest das den anderen erzählen. Alle mögen dich.“ Mehmet schüttelt den Kopf. „Noch nicht.“",
-     "es": "Carlos no sabe qué decir. Ahora entiende muchas cosas: los silencios de Mehmet, su calma, sus preocupaciones. —Lo siento —dice—. Deberías contárselo a los demás. Todos te aprecian. Mehmet niega con la cabeza. —Todavía no."
+     "de": "Ariel weiß nicht, was er sagen soll. Jetzt versteht er vieles: Neos Schweigen, seine Ruhe, seine Sorgen. „Das tut mir leid“, sagt er. „Du solltest das den anderen erzählen. Alle mögen dich.“ Neo schüttelt den Kopf. „Noch nicht.“",
+     "es": "Ariel no sabe qué decir. Ahora entiende muchas cosas: los silencios de Neo, su calma, sus preocupaciones. —Lo siento —dice—. Deberías contárselo a los demás. Todos te aprecian. Neo niega con la cabeza. —Todavía no."
     },
     {
-     "de": "Bis die Schicht zu Ende ist, sprechen die beiden nicht mehr viel. Aber es ist ein gutes Schweigen. Auf dem Parkplatz sagt Mehmet nur: „Danke fürs Zuhören.“",
-     "es": "Hasta que termina el turno, los dos ya no hablan mucho. Pero es un silencio bueno. En el aparcamiento, Mehmet solo dice: —Gracias por escucharme."
+     "de": "Bis die Schicht zu Ende ist, sprechen die beiden nicht mehr viel. Aber es ist ein gutes Schweigen. Auf dem Parkplatz sagt Neo nur: „Danke fürs Zuhören.“",
+     "es": "Hasta que termina el turno, los dos ya no hablan mucho. Pero es un silencio bueno. En el aparcamiento, Neo solo dice: —Gracias por escucharme."
     }
    ],
    "saetze": [
     {
      "id": "k08-13",
-     "es": "Mientras Carlos controla los valores, Mehmet revisa los cables.",
+     "es": "Mientras Ariel controla los valores, Neo revisa los cables.",
      "chunks": [
       "Während",
-      "Carlos die Werte kontrolliert, prüft Mehmet die Kabel"
+      "Ariel die Werte kontrolliert, prüft Neo die Kabel"
      ],
      "konnektor": {
       "i": 0,
@@ -453,12 +453,12 @@
     },
     {
      "id": "k08-14",
-     "es": "Desde que nació Elif, Mehmet ya no se va de viaje.",
+     "es": "Desde que nació Elif, Neo ya no se va de viaje.",
      "chunks": [
       "seitdem",
       "Elif",
       "da ist,",
-      "fährt Mehmet",
+      "fährt Neo",
       "nicht mehr weg"
      ],
      "loesungen": [
@@ -537,9 +537,9 @@
     },
     {
      "id": "k08-18",
-     "es": "Mehmet había planeado un viaje a Turquía.",
+     "es": "Neo había planeado un viaje a Turquía.",
      "chunks": [
-      "Mehmet",
+      "Neo",
       "hatte",
       "eine Reise",
       "in die Türkei",
@@ -559,24 +559,24 @@
    "titel": "Ein Plan für August",
    "absaetze": [
     {
-     "de": "Am Abend sitzt Carlos in seinem Zimmer bei Frau Haas. Draußen regnet es immer noch. Er öffnet den Laptop und sucht Flüge nach Valencia. Während er sucht, ruft Lucía an.",
-     "es": "Por la noche, Carlos está sentado en su habitación en casa de la señora Haas. Fuera sigue lloviendo. Abre el portátil y busca vuelos a Valencia. Mientras busca, llama Lucía."
+     "de": "Am Abend sitzt Ariel in seinem Zimmer bei Frau Haas. Draußen regnet es immer noch. Er öffnet den Laptop und sucht Flüge nach Valencia. Während er sucht, ruft Lucía an.",
+     "es": "Por la noche, Ariel está sentado en su habitación en casa de la señora Haas. Fuera sigue lloviendo. Abre el portátil y busca vuelos a Valencia. Mientras busca, llama Lucía."
     },
     {
-     "de": "„Mama fragt jeden Tag, wann du kommst“, sagt sie. Carlos denkt an den September zurück. Als er nach Stuttgart ging, hatte er seiner Mutter versprochen: Im Sommer komme ich nach Hause. „Am zehnten August“, sagt er. „Versprochen: Ich werde da sein.“",
-     "es": "—Mamá pregunta todos los días cuándo vienes —dice ella. Carlos recuerda septiembre. Cuando se fue a Stuttgart, le había prometido a su madre: en verano vuelvo a casa. —El diez de agosto —dice—. Prometido: estaré allí."
+     "de": "„Mama fragt jeden Tag, wann du kommst“, sagt sie. Ariel denkt an den September zurück. Als er nach Stuttgart ging, hatte er seiner Mutter versprochen: Im Sommer komme ich nach Hause. „Am zehnten August“, sagt er. „Versprochen: Ich werde da sein.“",
+     "es": "—Mamá pregunta todos los días cuándo vienes —dice ella. Ariel recuerda septiembre. Cuando se fue a Stuttgart, le había prometido a su madre: en verano vuelvo a casa. —El diez de agosto —dice—. Prometido: estaré allí."
     },
     {
-     "de": "„Wir könnten zusammen ans Meer fahren, wie früher“, schlägt Lucía vor. „Und ich bringe Mama einen Kuchen aus Stuttgart mit“, sagt Carlos. Lucía lacht. „Einen Kuchen im Flugzeug? Das solltest du dir noch überlegen.“",
-     "es": "—Podríamos ir juntos a la playa, como antes —propone Lucía. —Y yo le llevo a mamá una tarta de Stuttgart —dice Carlos. Lucía se ríe. —¿Una tarta en el avión? Eso deberías pensártelo."
+     "de": "„Wir könnten zusammen ans Meer fahren, wie früher“, schlägt Lucía vor. „Und ich bringe Mama einen Kuchen aus Stuttgart mit“, sagt Ariel. Lucía lacht. „Einen Kuchen im Flugzeug? Das solltest du dir noch überlegen.“",
+     "es": "—Podríamos ir juntos a la playa, como antes —propone Lucía. —Y yo le llevo a mamá una tarta de Stuttgart —dice Ariel. Lucía se ríe. —¿Una tarta en el avión? Eso deberías pensártelo."
     },
     {
-     "de": "Dann fragt sie nach Mehmet. Carlos hat ihr schon viel von ihm erzählt. „Er kann nicht weg“, sagt Carlos nur. „Aber Elif wird größer, und irgendwann wird sie stärker sein. Dann werden sie bestimmt wieder fahren.“",
-     "es": "Luego ella le pregunta por Mehmet. Carlos ya le ha contado mucho de él. —No puede irse —dice Carlos simplemente—. Pero Elif se hace mayor y algún día será más fuerte. Entonces seguro que volverán a viajar."
+     "de": "Dann fragt sie nach Neo. Ariel hat ihr schon viel von ihm erzählt. „Er kann nicht weg“, sagt Ariel nur. „Aber Elif wird größer, und irgendwann wird sie stärker sein. Dann werden sie bestimmt wieder fahren.“",
+     "es": "Luego ella le pregunta por Neo. Ariel ya le ha contado mucho de él. —No puede irse —dice Ariel simplemente—. Pero Elif se hace mayor y algún día será más fuerte. Entonces seguro que volverán a viajar."
     },
     {
-     "de": "Bis der Urlaub kommt, sind es noch fünf Monate. Carlos bucht den Flug, klappt den Laptop zu und hört dem Regen zu. Zum ersten Mal stört er ihn nicht.",
-     "es": "Para las vacaciones faltan todavía cinco meses. Carlos reserva el vuelo, cierra el portátil y escucha la lluvia. Por primera vez no le molesta."
+     "de": "Bis der Urlaub kommt, sind es noch fünf Monate. Ariel bucht den Flug, klappt den Laptop zu und hört dem Regen zu. Zum ersten Mal stört er ihn nicht.",
+     "es": "Para las vacaciones faltan todavía cinco meses. Ariel reserva el vuelo, cierra el portátil y escucha la lluvia. Por primera vez no le molesta."
     }
    ],
    "saetze": [
@@ -603,9 +603,9 @@
     },
     {
      "id": "k08-20",
-     "es": "Mientras Carlos busca vuelos, llama Lucía.",
+     "es": "Mientras Ariel busca vuelos, llama Lucía.",
      "chunks": [
-      "Während Carlos Flüge",
+      "Während Ariel Flüge",
       "sucht, ruft Lucía an"
      ],
      "luecke": {
@@ -647,11 +647,11 @@
     },
     {
      "id": "k08-22",
-     "es": "En verano Carlos podría ir a la playa con Lucía.",
+     "es": "En verano Ariel podría ir a la playa con Lucía.",
      "chunks": [
       "im Sommer",
       "könnte",
-      "Carlos",
+      "Ariel",
       "mit Lucía",
       "ans Meer fahren"
      ],
@@ -666,9 +666,9 @@
     },
     {
      "id": "k08-23",
-     "es": "Carlos le había prometido algo a su madre.",
+     "es": "Ariel le había prometido algo a su madre.",
      "chunks": [
-      "Carlos",
+      "Ariel",
       "hatte seiner Mutter etwas versprochen"
      ],
      "luecke": {
@@ -736,9 +736,9 @@
   },
   {
    "id": "k08-26",
-   "es": "Carlos lee hasta que deja de llover.",
+   "es": "Ariel lee hasta que deja de llover.",
    "chunks": [
-    "Carlos liest,",
+    "Ariel liest,",
     "bis",
     "der Regen aufhört"
    ],
@@ -758,10 +758,10 @@
   },
   {
    "id": "k08-27",
-   "es": "Desde que vive en Stuttgart, Carlos aprende alemán cada día.",
+   "es": "Desde que vive en Stuttgart, Ariel aprende alemán cada día.",
    "chunks": [
     "seitdem",
-    "Carlos",
+    "Ariel",
     "in Stuttgart wohnt,",
     "lernt er",
     "jeden Tag Deutsch"
@@ -820,11 +820,11 @@
   },
   {
    "id": "k08-30",
-   "es": "En verano Carlos visitará a su familia.",
+   "es": "En verano Ariel visitará a su familia.",
    "chunks": [
     "im Sommer",
     "wird",
-    "Carlos",
+    "Ariel",
     "seine Familie",
     "besuchen"
    ],
@@ -839,9 +839,9 @@
   },
   {
    "id": "k08-31",
-   "es": "Después de reservar el vuelo, Carlos cerró el portátil.",
+   "es": "Después de reservar el vuelo, Ariel cerró el portátil.",
    "chunks": [
-    "Nachdem Carlos den Flug gebucht",
+    "Nachdem Ariel den Flug gebucht",
     "hatte, klappte er den Laptop zu"
    ],
    "luecke": {
@@ -977,7 +977,7 @@
    "de": "Regen",
    "pl": "",
    "es": "lluvia",
-   "bsp": "Draußen regnet es immer noch. Carlos hört dem Regen zu."
+   "bsp": "Draußen regnet es immer noch. Ariel hört dem Regen zu."
   },
   {
    "id": "k08-w02",
@@ -985,7 +985,7 @@
    "de": "Straßenbahn",
    "pl": "Straßenbahnen",
    "es": "tranvía",
-   "bsp": "Carlos fährt mit der Straßenbahn."
+   "bsp": "Ariel fährt mit der Straßenbahn."
   },
   {
    "id": "k08-w03",
@@ -1065,7 +1065,7 @@
    "de": "nirgendwohin",
    "pl": "",
    "es": "a ninguna parte",
-   "bsp": "„Nirgendwohin“, sagt Mehmet."
+   "bsp": "„Nirgendwohin“, sagt Neo."
   },
   {
    "id": "k08-w13",
@@ -1081,7 +1081,7 @@
    "de": "Sorge",
    "pl": "Sorgen",
    "es": "preocupación",
-   "bsp": "Jetzt versteht er Mehmets Sorgen."
+   "bsp": "Jetzt versteht er Neos Sorgen."
   },
   {
    "id": "k08-w15",

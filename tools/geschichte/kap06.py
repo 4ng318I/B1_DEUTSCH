@@ -49,7 +49,7 @@ KAPITEL = dict(
             id="k-bevor-nachdem",
             titel="bevor und nachdem: zuerst, dann",
             muster=("NACHDEM = después de (que): lo de la subordinada pasa PRIMERO\n"
-                    "   Nachdem Carlos den Fehler erklärt HAT, IST es still.          Perfekt → principal en presente\n"
+                    "   Nachdem Ariel den Fehler erklärt HAT, IST es still.          Perfekt → principal en presente\n"
                     "   Nachdem ich den Fehler erklärt HATTE, WAR es ganz still.       Plusquamperfekt → principal en Präteritum\n"
                     "BEVOR = antes de (que): lo de la subordinada pasa DESPUÉS\n"
                     "   Bevor sie zurückFAHREN, ESSEN sie zusammen.                    mismo tiempo en las dos partes\n"
@@ -58,7 +58,7 @@ KAPITEL = dict(
                 "bevor y nachdem son conjunciones subordinantes, como weil: el verbo conjugado va al final. "
                 "bevor = antes de (que); nachdem = después de (que). "
                 "Con nachdem, la subordinada va un paso atrás en el tiempo: si la principal está en presente, nachdem va con Perfekt "
-                "(«Nachdem Carlos den Fehler erklärt hat, ist es still»); si la principal está en pasado, nachdem va con "
+                "(«Nachdem Ariel den Fehler erklärt hat, ist es still»); si la principal está en pasado, nachdem va con "
                 "Plusquamperfekt y la principal, en Präteritum («Nachdem ich den Fehler erklärt hatte, war es ganz still», "
                 "«Nachdem wir angekommen waren, gingen wir essen»). Al hablar también se oye la principal en Perfekt "
                 "(«…, sind wir essen gegangen»); por escrito, mejor Präteritum. "
@@ -66,7 +66,7 @@ KAPITEL = dict(
                 "Ojo: «antes de comer» no se dice con bevor + infinitivo, sino «bevor wir essen» o «vor dem Essen»; "
                 "y «después de comer», «nachdem wir gegessen haben» o «nach dem Essen»."),
             beispiele=[
-                "Nachdem Carlos den Fehler erklärt hat, ist es ganz still im Raum.",
+                "Nachdem Ariel den Fehler erklärt hat, ist es ganz still im Raum.",
                 "Nachdem Herr Wagner ihnen die Halle gezeigt hat, sitzen sie noch eine Stunde zusammen.",
                 "Bevor sie zurückfahren, essen sie zusammen",
                 "Nachdem ich den Fehler erklärt hatte, war es ganz still.",
@@ -85,29 +85,29 @@ KAPITEL = dict(
         dict(
             titel="Im Zug nach München",
             absaetze=[
-                P("Mitte Januar liegt in Stuttgart viel Schnee. Um sieben Uhr morgens sitzen Carlos und Lena im ICE nach München. "
+                P("Mitte Januar liegt in Stuttgart viel Schnee. Um sieben Uhr morgens sitzen Ariel und Lena im ICE nach München. "
                   "Frau Krüger schickt sie zum Hersteller von KIRA. Dort sollen sie den Fehler vom Dezember erklären.",
-                  "A mediados de enero hay mucha nieve en Stuttgart. A las siete de la mañana, Carlos y Lena van sentados en el ICE "
+                  "A mediados de enero hay mucha nieve en Stuttgart. A las siete de la mañana, Ariel y Lena van sentados en el ICE "
                   "a Múnich. La señora Krüger los envía al fabricante de KIRA. Allí tienen que explicar el fallo de diciembre."),
                 P("Kurz hinter Ulm bleibt der Zug stehen. „Wegen des Schnees haben wir eine Verspätung von etwa zwanzig Minuten“, "
                   "sagt eine Stimme durch den Lautsprecher. Lena seufzt und holt für beide einen heißen Tee aus dem Bordrestaurant.",
                   "Poco después de Ulm, el tren se para. —Por la nieve llevamos un retraso de unos veinte minutos —dice una voz "
                   "por megafonía. Lena suspira y va a buscar un té caliente para cada uno al vagón restaurante."),
-                P("„Wie hat das mit KIRA eigentlich angefangen?“, fragt Carlos. „Letzten Sommer“, erzählt Lena. "
+                P("„Wie hat das mit KIRA eigentlich angefangen?“, fragt Ariel. „Letzten Sommer“, erzählt Lena. "
                   "„Herr Brenner hatte auf einer Messe einen Vortrag über KI gehört. Am nächsten Tag hat er mich in sein Büro gerufen. "
                   "Er war ganz begeistert.“",
-                  "—¿Y cómo empezó lo de KIRA? —pregunta Carlos. —El verano pasado —cuenta Lena—. "
+                  "—¿Y cómo empezó lo de KIRA? —pregunta Ariel. —El verano pasado —cuenta Lena—. "
                   "El señor Brenner había oído una charla sobre IA en una feria. Al día siguiente me llamó a su despacho. "
                   "Estaba entusiasmado."),
                 P("„Und die Sensoren?“ – „Die hat der Hersteller geliefert. Er hatte uns versprochen: Alles wird vorher getestet.“ "
                   "Lena schaut aus dem Fenster. „Das war unser Fehler. Niemand hatte die Stecker vor dem Einbau geprüft. "
-                  "Auch ich nicht.“ – „Ich auch nicht“, sagt Carlos leise.",
+                  "Auch ich nicht.“ – „Ich auch nicht“, sagt Ariel leise.",
                   "—¿Y los sensores? —Los suministró el fabricante. Nos había prometido que todo se probaba antes. "
                   "Lena mira por la ventana—. Ese fue nuestro error. Nadie había revisado los conectores antes de la instalación. "
-                  "Yo tampoco. —Ni yo —dice Carlos en voz baja."),
-                P("Draußen ist alles weiß. Carlos übt im Kopf seine Sätze für die Besprechung. Lena merkt, dass er nervös ist. "
+                  "Yo tampoco. —Ni yo —dice Ariel en voz baja."),
+                P("Draußen ist alles weiß. Ariel übt im Kopf seine Sätze für die Besprechung. Lena merkt, dass er nervös ist. "
                   "„Keine Sorge“, sagt sie. „Sie erklären die Technik, und ich mache den Rest.“",
-                  "Fuera todo está blanco. Carlos repasa mentalmente sus frases para la reunión. Lena nota que está nervioso. "
+                  "Fuera todo está blanco. Ariel repasa mentalmente sus frases para la reunión. Lena nota que está nervioso. "
                   "—No se preocupe —dice—. Usted explica la parte técnica y yo me encargo del resto."),
             ],
             saetze=[
@@ -140,28 +140,28 @@ KAPITEL = dict(
                   "Llegan a Múnich con una hora de retraso. La empresa está en un edificio moderno con grandes ventanales. "
                   "Un hombre joven con un jersey gris los recibe: el señor Wagner, el jefe de proyecto. Es amable, "
                   "pero está algo nervioso."),
-                P("Im Besprechungsraum zeigt Carlos Fotos vom Stecker. Er spricht langsam, aber sicher. „Zwei Kabel waren vertauscht. "
+                P("Im Besprechungsraum zeigt Ariel Fotos vom Stecker. Er spricht langsam, aber sicher. „Zwei Kabel waren vertauscht. "
                   "Deshalb hat der Sensor immer denselben Wert geschickt, und KIRA hat nichts gemerkt.“",
-                  "En la sala de reuniones, Carlos enseña fotos del conector. Habla despacio, pero con seguridad. —Había dos cables "
+                  "En la sala de reuniones, Ariel enseña fotos del conector. Habla despacio, pero con seguridad. —Había dos cables "
                   "intercambiados. Por eso el sensor enviaba siempre el mismo valor, y KIRA no se dio cuenta de nada."),
-                P("Nachdem Carlos den Fehler erklärt hat, ist es ganz still im Raum. Herr Wagner sieht sich die Fotos lange an. "
-                  "Dann telefoniert er mit einer Kollegin aus der Produktion. Carlos und Lena warten.",
-                  "Cuando Carlos termina de explicar el fallo, en la sala se hace un silencio total. El señor Wagner mira las fotos "
-                  "largo rato. Luego llama por teléfono a una compañera de producción. Carlos y Lena esperan."),
+                P("Nachdem Ariel den Fehler erklärt hat, ist es ganz still im Raum. Herr Wagner sieht sich die Fotos lange an. "
+                  "Dann telefoniert er mit einer Kollegin aus der Produktion. Ariel und Lena warten.",
+                  "Cuando Ariel termina de explicar el fallo, en la sala se hace un silencio total. El señor Wagner mira las fotos "
+                  "largo rato. Luego llama por teléfono a una compañera de producción. Ariel y Lena esperan."),
                 P("Nach einer halben Stunde ist alles klar. Herr Wagner erklärt: „Im September hat ein neuer Kollege Ihre Sensoren "
                   "montiert. Man hatte ihm leider eine alte Anleitung gegeben. Und danach hat niemand die Stecker getestet.“",
                   "Al cabo de media hora todo está claro. El señor Wagner explica: —En septiembre, un compañero nuevo montó sus "
                   "sensores. Por desgracia, le habían dado unas instrucciones antiguas. Y después nadie probó los conectores."),
                 P("Herr Wagner ist ehrlich. „Das ist unser Fehler, und es tut mir leid. Wir übernehmen die Kosten für den Ausfall.“ "
-                  "Lena schaut zu Carlos. Unter dem Tisch hebt sie kurz den Daumen.",
+                  "Lena schaut zu Ariel. Unter dem Tisch hebt sie kurz den Daumen.",
                   "El señor Wagner es sincero. —La culpa es nuestra y lo siento. Nos hacemos cargo de los costes de la avería. "
-                  "Lena mira a Carlos. Debajo de la mesa levanta un momento el pulgar."),
+                  "Lena mira a Ariel. Debajo de la mesa levanta un momento el pulgar."),
             ],
             saetze=[
-                K("[Nachdem] Carlos den Fehler erklärt hat, ist es ganz still.", falsch=["bevor", "obwohl", "trotzdem"],
+                K("[Nachdem] Ariel den Fehler erklärt hat, ist es ganz still.", falsch=["bevor", "obwohl", "trotzdem"],
                   warum="Primero explica y después se hace el silencio → nachdem. La principal está en presente, "
                         "así que nachdem va con Perfekt (erklärt hat).",
-                  es="Cuando Carlos termina de explicar el fallo, se hace un silencio total.", gram=BN, neu=True),
+                  es="Cuando Ariel termina de explicar el fallo, se hace un silencio total.", gram=BN, neu=True),
                 L("Man [hatte] ihm eine alte Anleitung gegeben.", falsch=["war", "ist", "wird"],
                   hinweis="geben hace el Perfekt con haben → hatte gegeben.",
                   es="Le habían dado unas instrucciones antiguas.", gram=PQP, neu=True),
@@ -187,9 +187,9 @@ KAPITEL = dict(
                   "Después de comer, el señor Wagner les enseña la producción. En una nave luminosa y tranquila se montan y se prueban "
                   "pequeños sensores. —A partir de ahora, cada conector se revisa dos veces antes de salir de nuestra empresa —explica—. "
                   "Primero lo revisa un empleado y después una máquina."),
-                P("„Und die anderen Sensoren in Stuttgart?“, fragt Carlos. „Die werden alle ausgetauscht. Nächste Woche schicken wir "
+                P("„Und die anderen Sensoren in Stuttgart?“, fragt Ariel. „Die werden alle ausgetauscht. Nächste Woche schicken wir "
                   "Ihnen neue. Ein Techniker kommt mit und hilft Ihnen beim Einbau.“",
-                  "—¿Y los demás sensores de Stuttgart? —pregunta Carlos. —Se cambian todos. La semana que viene les enviamos unos "
+                  "—¿Y los demás sensores de Stuttgart? —pregunta Ariel. —Se cambian todos. La semana que viene les enviamos unos "
                   "nuevos. Irá un técnico y les ayudará con la instalación."),
                 P("Nachdem Herr Wagner ihnen die Halle gezeigt hat, sitzen sie noch eine Stunde zusammen. Lena hat eine Idee. "
                   "„KIRA soll auch merken, wenn ein Wert zu lange gleich bleibt. Kein Motor hat wochenlang genau 40 Grad.“ "
@@ -197,11 +197,11 @@ KAPITEL = dict(
                   "Después de que el señor Wagner les enseñe la nave, se quedan una hora más reunidos. Lena tiene una idea. "
                   "—KIRA también debería darse cuenta cuando un valor se queda igual demasiado tiempo. Ningún motor está semanas "
                   "a exactamente 40 grados. El señor Wagner asiente. —Buena idea. Adaptaremos el software para febrero."),
-                P("Am Ende gibt Herr Wagner Carlos die Hand. „Sie haben uns sehr geholfen. Und Ihr Deutsch ist wirklich gut.“ "
-                  "Carlos wird rot. „Danke. Bevor ich nach Stuttgart gekommen bin, habe ich nur ein paar Monate Deutsch gelernt. "
+                P("Am Ende gibt Herr Wagner Ariel die Hand. „Sie haben uns sehr geholfen. Und Ihr Deutsch ist wirklich gut.“ "
+                  "Ariel wird rot. „Danke. Bevor ich nach Stuttgart gekommen bin, habe ich nur ein paar Monate Deutsch gelernt. "
                   "Den Rest lerne ich hier: im Kurs, bei meinen Kollegen und im Tippspiel.“",
-                  "Al final, el señor Wagner le da la mano a Carlos. —Nos ha ayudado mucho. Y su alemán es muy bueno de verdad. "
-                  "Carlos se pone rojo. —Gracias. Antes de venir a Stuttgart solo estudié alemán unos meses. "
+                  "Al final, el señor Wagner le da la mano a Ariel. —Nos ha ayudado mucho. Y su alemán es muy bueno de verdad. "
+                  "Ariel se pone rojo. —Gracias. Antes de venir a Stuttgart solo estudié alemán unos meses. "
                   "El resto lo aprendo aquí: en el curso, con mis compañeros y en la porra."),
             ],
             saetze=[
@@ -227,28 +227,28 @@ KAPITEL = dict(
             titel="Ein Abend in München",
             absaetze=[
                 P("Ihr Zug fährt erst um neun Uhr abends. Bevor sie zurückfahren, essen sie zusammen in einem kleinen, gemütlichen "
-                  "Restaurant in der Altstadt. Lena bestellt Käsespätzle, Carlos probiert einen bayerischen Schweinsbraten mit Knödeln.",
+                  "Restaurant in der Altstadt. Lena bestellt Käsespätzle, Ariel probiert einen bayerischen Schweinsbraten mit Knödeln.",
                   "Su tren no sale hasta las nueve de la noche. Antes de volver, cenan juntos en un restaurante pequeño y acogedor "
-                  "del casco antiguo. Lena pide Käsespätzle; Carlos prueba un asado de cerdo bávaro con Knödel."),
-                P("Lena erzählt von ihrem Studium in Berlin, von ihrer Familie und von ihrem alten Hund. Carlos hört zu und merkt "
+                  "del casco antiguo. Lena pide Käsespätzle; Ariel prueba un asado de cerdo bávaro con Knödel."),
+                P("Lena erzählt von ihrem Studium in Berlin, von ihrer Familie und von ihrem alten Hund. Ariel hört zu und merkt "
                   "plötzlich etwas: Er versteht fast alles. Er übersetzt nicht mehr im Kopf. Er antwortet einfach.",
-                  "Lena habla de sus estudios en Berlín, de su familia y de su perro, que ya es mayor. Carlos escucha y de repente "
+                  "Lena habla de sus estudios en Berlín, de su familia y de su perro, que ya es mayor. Ariel escucha y de repente "
                   "se da cuenta de algo: lo entiende casi todo. Ya no traduce mentalmente. Simplemente contesta."),
                 P("Beim Nachtisch hebt Lena ihr Glas. „Nach so einem Tag … wollen wir uns duzen? Ich bin Lena.“ "
-                  "Carlos lacht. „Gern. Ich bin Carlos.“",
+                  "Ariel lacht. „Gern. Ich bin Ariel.“",
                   "Con el postre, Lena levanta su copa. —Después de un día así… ¿nos tuteamos? Yo soy Lena. "
-                  "Carlos se ríe. —Encantado. Yo soy Carlos."),
-                P("Im Zug schreibt Carlos eine Nachricht an Lucía: „Heute war ein guter Tag! Nachdem wir in München angekommen waren, "
+                  "Ariel se ríe. —Encantado. Yo soy Ariel."),
+                P("Im Zug schreibt Ariel eine Nachricht an Lucía: „Heute war ein guter Tag! Nachdem wir in München angekommen waren, "
                   "gingen wir direkt zum Hersteller. Nachdem ich den Fehler erklärt hatte, war es ganz still. "
                   "Aber dann gab der Hersteller alles zu. Lena und ich duzen uns jetzt. Und weißt du was? "
                   "Ich habe den ganzen Tag fast alles verstanden!“",
-                  "En el tren, Carlos le escribe un mensaje a Lucía: «¡Hoy ha sido un buen día! Después de llegar a Múnich, "
+                  "En el tren, Ariel le escribe un mensaje a Lucía: «¡Hoy ha sido un buen día! Después de llegar a Múnich, "
                   "fuimos directamente al fabricante. Cuando terminé de explicar el fallo, se hizo un silencio total. "
                   "Pero luego el fabricante lo reconoció todo. Lena y yo ya nos tuteamos. ¿Y sabes qué? "
                   "¡Me he enterado de casi todo durante todo el día!»"),
-                P("Lucía antwortet sofort: „Siehst du? Dein Deutsch ist besser, als du denkst.“ Carlos lächelt und schaut aus dem "
+                P("Lucía antwortet sofort: „Siehst du? Dein Deutsch ist besser, als du denkst.“ Ariel lächelt und schaut aus dem "
                   "Fenster. Draußen fällt wieder Schnee.",
-                  "Lucía contesta enseguida: «¿Lo ves? Tu alemán es mejor de lo que crees». Carlos sonríe y mira por la "
+                  "Lucía contesta enseguida: «¿Lo ves? Tu alemán es mejor de lo que crees». Ariel sonríe y mira por la "
                   "ventana. Fuera vuelve a nevar."),
             ],
             saetze=[
@@ -266,9 +266,9 @@ KAPITEL = dict(
                 L("Sie essen in einem [kleinen] Restaurant.", falsch=["kleines", "kleiner", "kleine"],
                   hinweis="in + Dativ; einem + neutro → -en.",
                   es="Cenan en un restaurante pequeño.", gram=ADJ, neu=False),
-                L("Carlos probiert einen [bayerischen] Schweinsbraten.", falsch=["bayerische", "bayerischer", "bayerisches"],
+                L("Ariel probiert einen [bayerischen] Schweinsbraten.", falsch=["bayerische", "bayerischer", "bayerisches"],
                   hinweis="einen + masculino en Akkusativ → -en.",
-                  es="Carlos prueba un asado de cerdo bávaro.", gram=ADJ, neu=False),
+                  es="Ariel prueba un asado de cerdo bávaro.", gram=ADJ, neu=False),
             ],
         ),
     ],
@@ -276,15 +276,15 @@ KAPITEL = dict(
         L("Lena [hatte] die Stecker nicht geprüft.", falsch=["war", "ist", "wird"],
           hinweis="prüfen hace el Perfekt con haben → hatte geprüft.",
           es="Lena no había revisado los conectores.", gram=PQP, neu=True),
-        S("Carlos | war | um sieben Uhr | in den Zug | gestiegen.",
-          "Um sieben Uhr war Carlos in den Zug gestiegen.",
-          es="Carlos había subido al tren a las siete.", gram=PQP, neu=True),
+        S("Ariel | war | um sieben Uhr | in den Zug | gestiegen.",
+          "Um sieben Uhr war Ariel in den Zug gestiegen.",
+          es="Ariel había subido al tren a las siete.", gram=PQP, neu=True),
         L("Der Zug [war] wegen des Schnees stehen geblieben.", falsch=["hatte", "hat", "wurde"],
           hinweis="stehen bleiben hace el Perfekt con sein → war … stehen geblieben.",
           es="El tren se había quedado parado por la nieve.", gram=PQP, neu=True),
-        K("[Bevor] Carlos nach München fährt, übt er seine Sätze.", falsch=["nachdem", "obwohl", "trotzdem"],
+        K("[Bevor] Ariel nach München fährt, übt er seine Sätze.", falsch=["nachdem", "obwohl", "trotzdem"],
           warum="Primero practica y después viaja: lo de la subordinada pasa después → bevor.",
-          es="Antes de ir a Múnich, Carlos practica sus frases.", gram=BN, neu=True),
+          es="Antes de ir a Múnich, Ariel practica sus frases.", gram=BN, neu=True),
         L("Nachdem sie gegessen [haben], gehen sie zum Bahnhof.", falsch=["hatten", "sind", "waren"],
           hinweis="La principal está en presente (gehen) → nachdem + Perfekt: gegessen haben.",
           es="Después de cenar, van a la estación.", gram=BN, neu=True),

@@ -44,16 +44,16 @@
      "es": "El lunes después de la tormenta, medio taller está delante de la pizarra. El sábado es la última jornada de la temporada: la final de la porra. Jonas ha vuelto a escribir la clasificación, con flechas rojas y verdes."
     },
     {
-     "de": "Ganz oben steht Herr Brenner, nur einen Punkt vor Mehmet. Dahinter folgt Carlos, der im November ganz unten angefangen hat. Seitdem er nach der Tabelle der Bundesliga tippt, ist er immer weiter nach oben gekommen. Aber ohne die drei Sonderpunkte von Jonas wäre er nur Vierter.",
-     "es": "Arriba del todo está el señor Brenner, solo un punto por delante de Mehmet. Detrás viene Carlos, que en noviembre empezó el último. Desde que apuesta según la clasificación de la Bundesliga, ha ido subiendo cada vez más. Pero sin los tres puntos extra de Jonas solo sería cuarto."
+     "de": "Ganz oben steht Herr Brenner, nur einen Punkt vor Neo. Dahinter folgt Ariel, der im November ganz unten angefangen hat. Seitdem er nach der Tabelle der Bundesliga tippt, ist er immer weiter nach oben gekommen. Aber ohne die drei Sonderpunkte von Jonas wäre er nur Vierter.",
+     "es": "Arriba del todo está el señor Brenner, solo un punto por delante de Neo. Detrás viene Ariel, que en noviembre empezó el último. Desde que apuesta según la clasificación de la Bundesliga, ha ido subiendo cada vez más. Pero sin los tres puntos extra de Jonas solo sería cuarto."
     },
     {
-     "de": "Ganz unten steht ein Name, den niemand erwartet hatte: Jonas. Er hat die ganze Saison auf Bayern getippt, und Bayern hat seit dem Winter oft verloren. Mehmet grinst. „Am Ende wird Bayern wieder Meister werden, wie immer – das hast du im November gesagt.“ Ein Punkt vor Jonas steht Tim. „Dann solltest du schon mal Würstchen kaufen“, sagt er.",
-     "es": "Abajo del todo hay un nombre que nadie esperaba: Jonas. Toda la temporada ha apostado por el Bayern, y el Bayern ha perdido a menudo desde el invierno. Mehmet sonríe. —Al final el Bayern volverá a ser campeón, como siempre: eso dijiste en noviembre. Un punto por delante de Jonas está Tim. —Pues ya puedes ir comprando salchichas —dice."
+     "de": "Ganz unten steht ein Name, den niemand erwartet hatte: Jonas. Er hat die ganze Saison auf Bayern getippt, und Bayern hat seit dem Winter oft verloren. Neo grinst. „Am Ende wird Bayern wieder Meister werden, wie immer – das hast du im November gesagt.“ Ein Punkt vor Jonas steht Ole. „Dann solltest du schon mal Würstchen kaufen“, sagt er.",
+     "es": "Abajo del todo hay un nombre que nadie esperaba: Jonas. Toda la temporada ha apostado por el Bayern, y el Bayern ha perdido a menudo desde el invierno. Neo sonríe. —Al final el Bayern volverá a ser campeón, como siempre: eso dijiste en noviembre. Un punto por delante de Jonas está Ole. —Pues ya puedes ir comprando salchichas —dice."
     },
     {
-     "de": "Da nimmt Carlos den roten Stift. „Bitte streich meine Sonderpunkte. Ich habe sie für die Präsentation bekommen, nicht für meine Tipps.“ Jonas sieht ihn ungläubig an. „Bist du sicher? Dann wird es sehr schwer, Mehmet noch zu überholen.“ – „Ich weiß.“ Mehmet sagt nichts. Aber er nickt langsam.",
-     "es": "Entonces Carlos coge el rotulador rojo. —Por favor, tacha mis puntos extra. Me los dieron por la presentación, no por mis pronósticos. Jonas lo mira sin creérselo. —¿Estás seguro? Entonces va a ser muy difícil adelantar todavía a Mehmet. —Lo sé. Mehmet no dice nada. Pero asiente despacio."
+     "de": "Da nimmt Ariel den roten Stift. „Bitte streich meine Sonderpunkte. Ich habe sie für die Präsentation bekommen, nicht für meine Tipps.“ Jonas sieht ihn ungläubig an. „Bist du sicher? Dann wird es sehr schwer, Neo noch zu überholen.“ – „Ich weiß.“ Neo sagt nichts. Aber er nickt langsam.",
+     "es": "Entonces Ariel coge el rotulador rojo. —Por favor, tacha mis puntos extra. Me los dieron por la presentación, no por mis pronósticos. Jonas lo mira sin creérselo. —¿Estás seguro? Entonces va a ser muy difícil adelantar todavía a Neo. —Lo sé. Neo no dice nada. Pero asiente despacio."
     }
    ],
    "saetze": [
@@ -122,10 +122,10 @@
     },
     {
      "id": "k11-04",
-     "es": "Sin los puntos extra, Carlos solo sería cuarto.",
+     "es": "Sin los puntos extra, Ariel solo sería cuarto.",
      "chunks": [
       "Ohne die Sonderpunkte",
-      "wäre Carlos nur Vierter"
+      "wäre Ariel nur Vierter"
      ],
      "luecke": {
       "i": 1,
@@ -215,29 +215,29 @@
    "titel": "Die letzten Tipps",
    "absaetze": [
     {
-     "de": "Am Donnerstagabend sitzt Carlos wieder vor dem Laptop, wie im November. Damals hatte er nur zwei Mannschaften gekannt. Heute kennt er fast alle Spieler, und jeden Montag liest er nicht nur die Ergebnisse, sondern auch die Berichte über die Spiele.",
-     "es": "El jueves por la noche, Carlos vuelve a estar delante del portátil, como en noviembre. Entonces solo conocía dos equipos. Hoy conoce a casi todos los jugadores, y cada lunes no solo lee los resultados, sino también las crónicas de los partidos."
+     "de": "Am Donnerstagabend sitzt Ariel wieder vor dem Laptop, wie im November. Damals hatte er nur zwei Mannschaften gekannt. Heute kennt er fast alle Spieler, und jeden Montag liest er nicht nur die Ergebnisse, sondern auch die Berichte über die Spiele.",
+     "es": "El jueves por la noche, Ariel vuelve a estar delante del portátil, como en noviembre. Entonces solo conocía dos equipos. Hoy conoce a casi todos los jugadores, y cada lunes no solo lee los resultados, sino también las crónicas de los partidos."
     },
     {
      "de": "Diesmal ist es schwierig. Am letzten Spieltag spielen viele Mannschaften um alles: um Europa oder gegen den Abstieg. Leverkusen ist schon Meister. Dortmund spielt zu Hause gegen Bremen. Wenn der BVB gewinnt, spielt er nächstes Jahr in der Champions League.",
      "es": "Esta vez es difícil. En la última jornada muchos equipos se lo juegan todo: Europa o el descenso. El Leverkusen ya es campeón. El Dortmund juega en casa contra el Bremen. Si el BVB gana, el año que viene juega la Champions League."
     },
     {
-     "de": "Dann ruft Tim an. „Hilfst du mir? Ich will auf keinen Fall Letzter werden.“ Carlos erklärt dem Praktikanten seine Methode: die Tabelle lesen, die letzten Spiele vergleichen, logisch bleiben. „Und bei Dortmund?“, fragt Tim. Carlos lacht. „Bei Dortmund bin ich nicht logisch. Ich tippe 2:1, wie im November.“",
-     "es": "Entonces llama Tim. —¿Me ayudas? No quiero quedar último de ninguna manera. Carlos le explica al becario su método: leer la clasificación, comparar los últimos partidos, ser lógico. —¿Y con el Dortmund? —pregunta Tim. Carlos se ríe. —Con el Dortmund no soy lógico. Pongo 2:1, como en noviembre."
+     "de": "Dann ruft Ole an. „Hilfst du mir? Ich will auf keinen Fall Letzter werden.“ Ariel erklärt dem Praktikanten seine Methode: die Tabelle lesen, die letzten Spiele vergleichen, logisch bleiben. „Und bei Dortmund?“, fragt Ole. Ariel lacht. „Bei Dortmund bin ich nicht logisch. Ich tippe 2:1, wie im November.“",
+     "es": "Entonces llama Ole. —¿Me ayudas? No quiero quedar último de ninguna manera. Ariel le explica al becario su método: leer la clasificación, comparar los últimos partidos, ser lógico. —¿Y con el Dortmund? —pregunta Ole. Ariel se ríe. —Con el Dortmund no soy lógico. Pongo 2:1, como en noviembre."
     },
     {
-     "de": "Am Freitag gibt jeder seinen Zettel ab. Jonas hat wie immer auf Bayern getippt, diesmal 4:0 in Mainz. Mehmet hat seine Tipps mit dem grünen Stift geschrieben. Herr Brenner hat seinen Zettel schon am Mittwoch abgegeben, weil er am Wochenende auf einer Messe ist.",
-     "es": "El viernes cada uno entrega su papel. Jonas ha apostado por el Bayern como siempre, esta vez 4:0 en Maguncia. Mehmet ha escrito sus pronósticos con el rotulador verde. El señor Brenner entregó su papel ya el miércoles, porque el fin de semana está en una feria."
+     "de": "Am Freitag gibt jeder seinen Zettel ab. Jonas hat wie immer auf Bayern getippt, diesmal 4:0 in Mainz. Neo hat seine Tipps mit dem grünen Stift geschrieben. Herr Brenner hat seinen Zettel schon am Mittwoch abgegeben, weil er am Wochenende auf einer Messe ist.",
+     "es": "El viernes cada uno entrega su papel. Jonas ha apostado por el Bayern como siempre, esta vez 4:0 en Maguncia. Neo ha escrito sus pronósticos con el rotulador verde. El señor Brenner entregó su papel ya el miércoles, porque el fin de semana está en una feria."
     }
    ],
    "saetze": [
     {
      "id": "k11-08",
-     "es": "En noviembre Carlos solo conocía dos equipos.",
+     "es": "En noviembre Ariel solo conocía dos equipos.",
      "chunks": [
       "Im November",
-      "hatte Carlos nur zwei Mannschaften gekannt"
+      "hatte Ariel nur zwei Mannschaften gekannt"
      ],
      "luecke": {
       "i": 1,
@@ -256,9 +256,9 @@
     },
     {
      "id": "k11-09",
-     "es": "Carlos no solo lee los resultados, sino también las crónicas.",
+     "es": "Ariel no solo lee los resultados, sino también las crónicas.",
      "chunks": [
-      "Carlos liest nicht nur die Ergebnisse,",
+      "Ariel liest nicht nur die Ergebnisse,",
       "sondern",
       "auch die Berichte"
      ],
@@ -299,9 +299,9 @@
     },
     {
      "id": "k11-11",
-     "es": "Carlos le explica su método al becario.",
+     "es": "Ariel le explica su método al becario.",
      "chunks": [
-      "Carlos",
+      "Ariel",
       "erklärt",
       "dem Praktikanten",
       "seine Methode"
@@ -371,20 +371,20 @@
      "es": "El sábado los compañeros quedan en el bar que hay al lado de la empresa. Encima de la barra hay una tele grande. Todos los partidos empiezan a la vez, a las tres y media."
     },
     {
-     "de": "Kurz vor dem Anpfiff geht die Tür auf. Mehmet kommt herein, aber nicht allein: Neben ihm stehen seine Frau und Elif in ihrem gelben Trikot. Elif läuft sofort zu Carlos, denn er war am Sonntag nach dem Gewitter bei ihnen zum Essen. „Sie wollte endlich sehen, mit wem ich arbeite“, sagt Mehmet. Jonas ist zum ersten Mal sprachlos.",
-     "es": "Poco antes del pitido inicial se abre la puerta. Mehmet entra, pero no solo: a su lado están su mujer y Elif con su camiseta amarilla. Elif corre enseguida hacia Carlos, porque el domingo después de la tormenta él comió en su casa. —Quería ver por fin con quién trabajo —dice Mehmet. Jonas se queda sin palabras por primera vez."
+     "de": "Kurz vor dem Anpfiff geht die Tür auf. Neo kommt herein, aber nicht allein: Neben ihm stehen seine Frau und Elif in ihrem gelben Trikot. Elif läuft sofort zu Ariel, denn er war am Sonntag nach dem Gewitter bei ihnen zum Essen. „Sie wollte endlich sehen, mit wem ich arbeite“, sagt Neo. Jonas ist zum ersten Mal sprachlos.",
+     "es": "Poco antes del pitido inicial se abre la puerta. Neo entra, pero no solo: a su lado están su mujer y Elif con su camiseta amarilla. Elif corre enseguida hacia Ariel, porque el domingo después de la tormenta él comió en su casa. —Quería ver por fin con quién trabajo —dice Neo. Jonas se queda sin palabras por primera vez."
     },
     {
-     "de": "Nach zwanzig Minuten führt Dortmund 1:0, und Elif jubelt am lautesten. Aber kurz nach der Pause schießt Bremen den Ausgleich. Je länger das Spiel dauert, desto stiller wird Mehmet. Auch Bayern verliert, und Jonas legt den Kopf auf den Tisch.",
-     "es": "A los veinte minutos el Dortmund gana 1:0, y Elif es la que más lo celebra. Pero poco después del descanso el Bremen marca el empate. Cuanto más dura el partido, más callado se queda Mehmet. El Bayern también pierde, y Jonas apoya la cabeza en la mesa."
+     "de": "Nach zwanzig Minuten führt Dortmund 1:0, und Elif jubelt am lautesten. Aber kurz nach der Pause schießt Bremen den Ausgleich. Je länger das Spiel dauert, desto stiller wird Neo. Auch Bayern verliert, und Jonas legt den Kopf auf den Tisch.",
+     "es": "A los veinte minutos el Dortmund gana 1:0, y Elif es la que más lo celebra. Pero poco después del descanso el Bremen marca el empate. Cuanto más dura el partido, más callado se queda Neo. El Bayern también pierde, y Jonas apoya la cabeza en la mesa."
     },
     {
-     "de": "In der Nachspielzeit bekommt Dortmund einen Freistoß. Der Ball fliegt über die Mauer – Tor! 2:1! Die ganze Kneipe springt auf. Mehmet hebt Elif hoch und lacht lauter als alle anderen.",
-     "es": "En el tiempo de descuento, el Dortmund tiene un tiro libre. El balón pasa por encima de la barrera… ¡gol! ¡2:1! (die Mauer = la barrera de jugadores en un tiro libre; normalmente, «muro») Todo el bar se levanta de un salto. Mehmet levanta a Elif en brazos y se ríe más fuerte que nadie."
+     "de": "In der Nachspielzeit bekommt Dortmund einen Freistoß. Der Ball fliegt über die Mauer – Tor! 2:1! Die ganze Kneipe springt auf. Neo hebt Elif hoch und lacht lauter als alle anderen.",
+     "es": "En el tiempo de descuento, el Dortmund tiene un tiro libre. El balón pasa por encima de la barrera… ¡gol! ¡2:1! (die Mauer = la barrera de jugadores en un tiro libre; normalmente, «muro») Todo el bar se levanta de un salto. Neo levanta a Elif en brazos y se ríe más fuerte que nadie."
     },
     {
-     "de": "Später schläft Elif auf seinem Schoß. Da erzählt Mehmet den anderen leise von ihrem Herzen und von den vielen Wochen im Krankenhaus. Niemand sagt etwas. Dann legt Jonas ihm die Hand auf die Schulter.",
-     "es": "Más tarde, Elif se duerme en su regazo. Entonces Mehmet les cuenta a los demás en voz baja lo de su corazón y las muchas semanas en el hospital. Nadie dice nada. Luego Jonas le pone la mano en el hombro."
+     "de": "Später schläft Elif auf seinem Schoß. Da erzählt Neo den anderen leise von ihrem Herzen und von den vielen Wochen im Krankenhaus. Niemand sagt etwas. Dann legt Jonas ihm die Hand auf die Schulter.",
+     "es": "Más tarde, Elif se duerme en su regazo. Entonces Neo les cuenta a los demás en voz baja lo de su corazón y las muchas semanas en el hospital. Nadie dice nada. Luego Jonas le pone la mano en el hombro."
     }
    ],
    "saetze": [
@@ -412,9 +412,9 @@
     },
     {
      "id": "k11-15",
-     "es": "Elif corre hacia Carlos, porque el domingo estuvo comiendo en su casa.",
+     "es": "Elif corre hacia Ariel, porque el domingo estuvo comiendo en su casa.",
      "chunks": [
-      "Elif läuft zu Carlos,",
+      "Elif läuft zu Ariel,",
       "denn",
       "er war am Sonntag bei ihnen zum Essen"
      ],
@@ -457,14 +457,14 @@
     },
     {
      "id": "k11-17",
-     "es": "Cuanto más dura el partido, más callado se queda Mehmet.",
+     "es": "Cuanto más dura el partido, más callado se queda Neo.",
      "chunks": [
       "je länger",
       "das Spiel",
       "dauert,",
       "desto stiller",
       "wird",
-      "Mehmet"
+      "Neo"
      ],
      "loesungen": [
       "012345"
@@ -498,9 +498,9 @@
     },
     {
      "id": "k11-19",
-     "es": "Mehmet se ríe más fuerte que todos los demás.",
+     "es": "Neo se ríe más fuerte que todos los demás.",
      "chunks": [
-      "Mehmet lacht lauter",
+      "Neo lacht lauter",
       "als alle anderen"
      ],
      "luecke": {
@@ -546,20 +546,20 @@
    "titel": "Die Siegerehrung",
    "absaetze": [
     {
-     "de": "Am Montag trägt Jonas die letzten Punkte ein. Herr Brenner hatte das Dortmund-Spiel 1:1 getippt. Mehmet und Carlos haben beide genau 2:1 getippt. Damit ist Mehmet Erster, zwei Punkte vor dem Chef. Carlos wird Dritter, ganz ohne Sonderpunkte. Und ganz unten? Tim hat mit Carlos' Methode sechs Punkte geholt, Jonas nur zwei. Er muss im Juni für alle grillen.",
-     "es": "El lunes Jonas apunta los últimos puntos. El señor Brenner había puesto 1:1 en el partido del Dortmund. Mehmet y Carlos pusieron los dos exactamente 2:1. Así, Mehmet queda primero, dos puntos por delante del jefe. Carlos queda tercero, sin ningún punto extra. ¿Y abajo del todo? Tim ha sacado seis puntos con el método de Carlos; Jonas, solo dos. En junio le toca hacer la barbacoa para todos."
+     "de": "Am Montag trägt Jonas die letzten Punkte ein. Herr Brenner hatte das Dortmund-Spiel 1:1 getippt. Neo und Ariel haben beide genau 2:1 getippt. Damit ist Neo Erster, zwei Punkte vor dem Chef. Ariel wird Dritter, ganz ohne Sonderpunkte. Und ganz unten? Ole hat mit Ariels Methode sechs Punkte geholt, Jonas nur zwei. Er muss im Juni für alle grillen.",
+     "es": "El lunes Jonas apunta los últimos puntos. El señor Brenner había puesto 1:1 en el partido del Dortmund. Neo y Ariel pusieron los dos exactamente 2:1. Así, Neo queda primero, dos puntos por delante del jefe. Ariel queda tercero, sin ningún punto extra. ¿Y abajo del todo? Ole ha sacado seis puntos con el método de Ariel; Jonas, solo dos. En junio le toca hacer la barbacoa para todos."
     },
     {
-     "de": "In der Mittagspause kommt Herr Brenner mit dem Pokal in die Werkstatt. „Der Sieger ist ein Kollege, dem wir alle vertrauen – sogar beim Tippen“, sagt er und gibt Mehmet den Pokal. Alle gratulieren dem Sieger.",
-     "es": "En la pausa del mediodía, el señor Brenner llega al taller con la copa. —El ganador es un compañero en el que todos confiamos, incluso cuando apuesta —dice, y le da la copa a Mehmet. Todos felicitan al ganador."
+     "de": "In der Mittagspause kommt Herr Brenner mit dem Pokal in die Werkstatt. „Der Sieger ist ein Kollege, dem wir alle vertrauen – sogar beim Tippen“, sagt er und gibt Neo den Pokal. Alle gratulieren dem Sieger.",
+     "es": "En la pausa del mediodía, el señor Brenner llega al taller con la copa. —El ganador es un compañero en el que todos confiamos, incluso cuando apuesta —dice, y le da la copa a Neo. Todos felicitan al ganador."
     },
     {
-     "de": "Mehmet muss eine kleine Rede halten. „Danke. Und ich habe noch eine Neuigkeit: Im August fahren wir in Urlaub, zum ersten Mal seit sieben Jahren. Nur an den Bodensee, nicht weit. Elifs Ärztin sagt, sie ist jetzt stark genug.“ Am lautesten klatscht Carlos.",
-     "es": "Mehmet tiene que dar un pequeño discurso. —Gracias. Y tengo otra noticia: en agosto nos vamos de vacaciones, por primera vez en siete años. Solo al lago de Constanza, no muy lejos. La médica de Elif dice que ahora está lo bastante fuerte. Carlos es el que más aplaude."
+     "de": "Neo muss eine kleine Rede halten. „Danke. Und ich habe noch eine Neuigkeit: Im August fahren wir in Urlaub, zum ersten Mal seit sieben Jahren. Nur an den Bodensee, nicht weit. Elifs Ärztin sagt, sie ist jetzt stark genug.“ Am lautesten klatscht Ariel.",
+     "es": "Neo tiene que dar un pequeño discurso. —Gracias. Y tengo otra noticia: en agosto nos vamos de vacaciones, por primera vez en siete años. Solo al lago de Constanza, no muy lejos. La médica de Elif dice que ahora está lo bastante fuerte. Ariel es el que más aplaude."
     },
     {
-     "de": "Dann macht Carlos ein Foto für das Whiteboard. Er stellt sich mit dem Handy direkt vor Mehmet. Mehmet grinst. „Im November hast du gesagt: Am Ende der Saison werde ich vor dir stehen.“ – „Siehst du?“, sagt Carlos. „Jetzt stehe ich vor dir.“ – „Das zählt nicht. Nächste Saison.“ – „Nächste Saison.“",
-     "es": "Luego Carlos hace una foto para la pizarra. Se pone con el móvil justo delante de Mehmet. Mehmet sonríe. —En noviembre dijiste: al final de la temporada estaré por delante de ti. —¿Lo ves? —dice Carlos—. Ahora estoy delante de ti. —Eso no cuenta. La próxima temporada. —La próxima temporada."
+     "de": "Dann macht Ariel ein Foto für das Whiteboard. Er stellt sich mit dem Handy direkt vor Neo. Neo grinst. „Im November hast du gesagt: Am Ende der Saison werde ich vor dir stehen.“ – „Siehst du?“, sagt Ariel. „Jetzt stehe ich vor dir.“ – „Das zählt nicht. Nächste Saison.“ – „Nächste Saison.“",
+     "es": "Luego Ariel hace una foto para la pizarra. Se pone con el móvil justo delante de Neo. Neo sonríe. —En noviembre dijiste: al final de la temporada estaré por delante de ti. —¿Lo ves? —dice Ariel—. Ahora estoy delante de ti. —Eso no cuenta. La próxima temporada. —La próxima temporada."
     }
    ],
    "saetze": [
@@ -687,7 +687,7 @@
        "werdet",
        "worden"
       ],
-      "hinweis": "Futur I: werden + infinitivo; ich → werde. Es la promesa de Carlos en el Kap. 4."
+      "hinweis": "Futur I: werden + infinitivo; ich → werde. Es la promesa de Ariel en el Kap. 4."
      },
      "gram": [
       "k-futur"
@@ -720,9 +720,9 @@
   },
   {
    "id": "k11-28",
-   "es": "Carlos tacha sus puntos extra, aunque así ya no puede ganar.",
+   "es": "Ariel tacha sus puntos extra, aunque así ya no puede ganar.",
    "chunks": [
-    "Carlos streicht seine Sonderpunkte,",
+    "Ariel streicht seine Sonderpunkte,",
     "obwohl",
     "er dann nicht mehr gewinnen kann"
    ],
@@ -742,9 +742,9 @@
   },
   {
    "id": "k11-29",
-   "es": "Tim apostó con el método de Carlos; por eso no es el último.",
+   "es": "Ole apostó con el método de Ariel; por eso no es el último.",
    "chunks": [
-    "Tim hat mit Carlos' Methode getippt,",
+    "Ole hat mit Ariels Methode getippt,",
     "deshalb",
     "ist er nicht Letzter"
    ],
@@ -764,9 +764,9 @@
   },
   {
    "id": "k11-30",
-   "es": "Tim acierta más que Jonas.",
+   "es": "Ole acierta más que Jonas.",
    "chunks": [
-    "Tim tippt",
+    "Ole tippt",
     "besser als Jonas"
    ],
    "luecke": {
@@ -808,10 +808,10 @@
   },
   {
    "id": "k11-32",
-   "es": "Con más suerte, Carlos podría ganar la próxima temporada.",
+   "es": "Con más suerte, Ariel podría ganar la próxima temporada.",
    "chunks": [
     "Mit mehr Glück",
-    "könnte Carlos nächste Saison gewinnen"
+    "könnte Ariel nächste Saison gewinnen"
    ],
    "luecke": {
     "i": 1,
@@ -916,6 +916,136 @@
     "k-partizip-adj"
    ],
    "neu": false
+  },
+  {
+   "id": "k11-37",
+   "es": "Durante el partido, Neo está muy nervioso.",
+   "chunks": [
+    "Während",
+    "des Spiels ist Neo sehr nervös"
+   ],
+   "luecke": {
+    "i": 1,
+    "wort": "des",
+    "falsch": [
+     "dem",
+     "den",
+     "der"
+    ],
+    "hinweis": "während + Genitiv; das Spiel → des Spiels."
+   },
+   "gram": [
+    "k-waehrend-dank"
+   ],
+   "neu": false
+  },
+  {
+   "id": "k11-38",
+   "es": "Nadie se va a casa hasta que se acaba el partido.",
+   "chunks": [
+    "Niemand geht nach Hause,",
+    "bis",
+    "das Spiel vorbei ist"
+   ],
+   "konnektor": {
+    "i": 1,
+    "falsch": [
+     "seitdem",
+     "während",
+     "als"
+    ],
+    "warum": "bis: hasta que (hasta el final de algo); el verbo va al final."
+   },
+   "gram": [
+    "k-temporal"
+   ],
+   "neu": false
+  },
+  {
+   "id": "k11-39",
+   "es": "Neo no cree en la victoria hasta que el balón entra en la portería.",
+   "chunks": [
+    "Neo",
+    "glaubt",
+    "nicht an den Sieg,",
+    "bis",
+    "der Ball",
+    "ins Tor",
+    "fliegt"
+   ],
+   "loesungen": [
+    "0123456"
+   ],
+   "gram": [
+    "k-temporal"
+   ],
+   "neu": false
+  },
+  {
+   "id": "k11-40",
+   "es": "El señor Brenner entrega su papel antes de irse a la feria.",
+   "chunks": [
+    "Herr Brenner gibt seinen Zettel ab,",
+    "bevor",
+    "er zur Messe fährt"
+   ],
+   "konnektor": {
+    "i": 1,
+    "falsch": [
+     "nachdem",
+     "seitdem",
+     "bis"
+    ],
+    "warum": "bevor: primero entrega el papel y después se va. Con nachdem haría falta un tiempo anterior (gefahren ist)."
+   },
+   "gram": [
+    "k-bevor-nachdem"
+   ],
+   "neu": false
+  },
+  {
+   "id": "k11-41",
+   "es": "Al final, ni Jonas ni Ole ganan la copa.",
+   "chunks": [
+    "Am Ende gewinnt",
+    "weder",
+    "Jonas noch Ole den Pokal"
+   ],
+   "konnektor": {
+    "i": 1,
+    "falsch": [
+     "nicht",
+     "kein",
+     "entweder"
+    ],
+    "warum": "weder … noch: ni … ni."
+   },
+   "gram": [
+    "k-doppelkonj"
+   ],
+   "neu": false
+  },
+  {
+   "id": "k11-42",
+   "es": "Por el empate, Neo se queda muy callado.",
+   "chunks": [
+    "Wegen",
+    "des Ausgleichs wird Neo ganz still"
+   ],
+   "luecke": {
+    "i": 1,
+    "wort": "des",
+    "falsch": [
+     "dem",
+     "den",
+     "der"
+    ],
+    "hinweis": "wegen + Genitiv; der Ausgleich → des Ausgleichs."
+   },
+   "gram": [
+    "k-wegen-trotz"
+   ],
+   "neu": false
   }
  ],
  "wortschatz": [
@@ -949,7 +1079,7 @@
    "de": "überholen",
    "pl": "",
    "es": "adelantar (a alguien)",
-   "bsp": "Dann wird es sehr schwer, Mehmet noch zu überholen."
+   "bsp": "Dann wird es sehr schwer, Neo noch zu überholen."
   },
   {
    "id": "k11-w05",
@@ -1037,7 +1167,7 @@
    "de": "eine Rede halten",
    "pl": "",
    "es": "dar un discurso",
-   "bsp": "Mehmet muss eine kleine Rede halten."
+   "bsp": "Neo muss eine kleine Rede halten."
   }
  ]
 }

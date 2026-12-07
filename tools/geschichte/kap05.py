@@ -17,14 +17,14 @@ KAPITEL = dict(
                     "Pasivo:   Die Produktion WIRD GESTOPPT.         (lo importante es la acción)\n"
                     "werden conjugado en posición 2 · Partizip II al final\n"
                     "singular: … wird geprüft · plural: … werden geprüft\n"
-                    "Con quién lo hace: von + Dativ   Der Sensor wird von Carlos geprüft.\n"
+                    "Con quién lo hace: von + Dativ   Der Sensor wird von Ariel geprüft.\n"
                     "Compara:  werden + INFINITIVO = Futur (Kap. 3) · werden + PARTIZIP II = Passiv"),
             erklaerung_es=(
                 "El pasivo pone en primer plano lo que se hace, no quién lo hace. Es muy normal en la fábrica, "
                 "en instrucciones y en noticias: «Der Sensor wird ausgetauscht» (se cambia el sensor). "
                 "Se forma con werden conjugado en posición 2 y el Partizip II al final (el mismo del Perfekt). "
                 "El objeto en Akkusativ de la frase activa pasa a ser el sujeto en Nominativ: "
-                "«Carlos prüft den Motor» → «Der Motor wird geprüft». "
+                "«Ariel prüft den Motor» → «Der Motor wird geprüft». "
                 "Si hace falta decir quién lo hace, se añade von + Dativ, pero casi siempre se omite. "
                 "En español suele traducirse con «se»: «Die Produktion wird gestoppt» = «se detiene la producción». "
                 "Ojo con werden: con infinitivo es futuro (Kap. 3), con Partizip II es pasivo."),
@@ -100,9 +100,9 @@ KAPITEL = dict(
                   "Wegen des Ausfalls arbeiten wir alle am Samstag. Die Kunden warten auf ihre Teile.“",
                   "Una hora después, el señor Brenner entra en la nave. Parece cansado. —Lo siento. "
                   "Por la avería, el sábado trabajamos todos. Los clientes esperan sus piezas."),
-                P("Mehmet steht neben Carlos und schaut auf Lenas grünes Tablet. „Trotz des teuren Systems steht die Linie“, "
+                P("Neo steht neben Ariel und schaut auf Lenas grünes Tablet. „Trotz des teuren Systems steht die Linie“, "
                   "sagt er leise. „Und niemand weiß, warum.“",
-                  "Mehmet está al lado de Carlos y mira la tableta en verde de Lena. —Con un sistema tan caro, y la línea parada "
+                  "Neo está al lado de Ariel y mira la tableta en verde de Lena. —Con un sistema tan caro, y la línea parada "
                   "—dice en voz baja—. Y nadie sabe por qué."),
             ],
             saetze=[
@@ -129,27 +129,27 @@ KAPITEL = dict(
             titel="Die Fehlersuche",
             absaetze=[
                 P("Am Nachmittag beginnt die Fehlersuche. Frau Krüger verteilt die Aufgaben. „Zuerst wird die Stromversorgung "
-                  "geprüft. Das machen Sie, Herr García. Dann werden die Motoren kontrolliert. Das machen Jonas und Mehmet.“",
+                  "geprüft. Das machen Sie, Herr García. Dann werden die Motoren kontrolliert. Das machen Jonas und Neo.“",
                   "Por la tarde empieza la búsqueda de la avería. La señora Krüger reparte las tareas. —Primero se revisa la "
-                  "alimentación eléctrica. Eso lo hace usted, señor García. Después se controlan los motores. Eso lo hacen Jonas y Mehmet."),
-                P("Carlos misst die Spannung in jedem Schaltschrank. Alles ist in Ordnung. Jonas und Mehmet kontrollieren die Motoren, "
+                  "alimentación eléctrica. Eso lo hace usted, señor García. Después se controlan los motores. Eso lo hacen Jonas y Neo."),
+                P("Ariel misst die Spannung in jedem Schaltschrank. Alles ist in Ordnung. Jonas und Neo kontrollieren die Motoren, "
                   "einen nach dem anderen. Auch dort finden sie nichts. Trotz der vielen Tests wissen sie am Abend immer noch nicht, "
                   "warum die Linie steht.",
-                  "Carlos mide la tensión en cada armario eléctrico. Todo está en orden. Jonas y Mehmet controlan los motores, "
+                  "Ariel mide la tensión en cada armario eléctrico. Todo está en orden. Jonas y Neo controlan los motores, "
                   "uno tras otro. Tampoco ahí encuentran nada. A pesar de tantas pruebas, por la noche siguen sin saber "
                   "por qué está parada la línea."),
                 P("Lena sitzt mit ihrem Laptop in der Werkstatt. Auf dem Bildschirm werden die Daten der letzten Wochen angezeigt. "
                   "„Das verstehe ich nicht“, sagt sie. „Alle Werte sind normal. Deshalb hat KIRA keinen Alarm gegeben.“",
                   "Lena está sentada con su portátil en el taller. En la pantalla aparecen los datos de las últimas semanas. "
                   "—No lo entiendo —dice—. Todos los valores son normales. Por eso KIRA no ha dado la alarma."),
-                P("Mehmet trinkt einen Schluck aus seiner gelben Tasse. „Letzte Woche hat Motor 4 anders geklungen“, sagt er. "
+                P("Neo trinkt einen Schluck aus seiner gelben Tasse. „Letzte Woche hat Motor 4 anders geklungen“, sagt er. "
                   "„Ich habe es gehört. Aber das steht ja nicht in Ihren Daten.“",
-                  "Mehmet bebe un sorbo de su taza amarilla. —La semana pasada el motor 4 sonaba distinto —dice—. "
+                  "Neo bebe un sorbo de su taza amarilla. —La semana pasada el motor 4 sonaba distinto —dice—. "
                   "Lo oí. Pero eso no sale en sus datos, claro."),
-                P("Lena sieht ihn lange an. Carlos denkt an ihre Worte vom Oktober: Eine Maschine merkt nicht, wenn ein Motor "
-                  "anders klingt. „Morgen früh prüfe ich den Sensor an Motor 4“, sagt er. Mehmet nickt nur.",
-                  "Lena lo mira largo rato. Carlos piensa en lo que ella dijo en octubre: una máquina no se da cuenta de que un motor "
-                  "suena distinto. —Mañana temprano reviso el sensor del motor 4 —dice. Mehmet solo asiente."),
+                P("Lena sieht ihn lange an. Ariel denkt an ihre Worte vom Oktober: Eine Maschine merkt nicht, wenn ein Motor "
+                  "anders klingt. „Morgen früh prüfe ich den Sensor an Motor 4“, sagt er. Neo nickt nur.",
+                  "Lena lo mira largo rato. Ariel piensa en lo que ella dijo en octubre: una máquina no se da cuenta de que un motor "
+                  "suena distinto. —Mañana temprano reviso el sensor del motor 4 —dice. Neo solo asiente."),
             ],
             saetze=[
                 S("zuerst | wird | die Stromversorgung | geprüft.",
@@ -174,33 +174,33 @@ KAPITEL = dict(
         dict(
             titel="Motor 4",
             absaetze=[
-                P("Am Mittwoch ist Carlos schon um sechs Uhr in der Halle. Draußen ist es noch dunkel und kalt. "
+                P("Am Mittwoch ist Ariel schon um sechs Uhr in der Halle. Draußen ist es noch dunkel und kalt. "
                   "Er öffnet das kleine Gehäuse an Motor 4 und sieht sich den Sensor genau an. "
                   "Im Oktober hat er ihn selbst eingebaut. Hat er einen Fehler gemacht?",
-                  "El miércoles, Carlos ya está en la nave a las seis. Fuera todavía está oscuro y hace frío. "
+                  "El miércoles, Ariel ya está en la nave a las seis. Fuera todavía está oscuro y hace frío. "
                   "Abre la pequeña carcasa del motor 4 y examina el sensor con atención. "
                   "En octubre lo instaló él mismo. ¿Se equivocó?"),
                 P("Dann sieht er es: Im Stecker des Sensors sind zwei Kabel vertauscht. Der Stecker kommt so vom Hersteller, "
-                  "Carlos hat ihn nur eingesteckt. Deshalb misst der Sensor gar nicht die Temperatur des Motors. "
+                  "Ariel hat ihn nur eingesteckt. Deshalb misst der Sensor gar nicht die Temperatur des Motors. "
                   "Er schickt seit Wochen immer denselben Wert: 40 Grad.",
                   "Entonces lo ve: en el conector del sensor hay dos cables intercambiados. El conector viene así del fabricante; "
-                  "Carlos solo lo enchufó. Por eso el sensor no mide en absoluto la temperatura del motor. "
+                  "Ariel solo lo enchufó. Por eso el sensor no mide en absoluto la temperatura del motor. "
                   "Desde hace semanas envía siempre el mismo valor: 40 grados."),
                 P("Aber der Motor ist immer heißer geworden. Am Dienstag war er zu heiß, und er hat sich automatisch abgeschaltet. "
                   "KIRA hat davon nichts gemerkt.",
                   "Pero el motor se ha ido calentando cada vez más. El martes estaba demasiado caliente y se apagó automáticamente. "
                   "KIRA no se enteró de nada."),
-                P("Carlos ruft Frau Krüger und Lena. Lena wird blass. „KIRA ist nur so gut wie ihre Daten“, sagt sie leise.",
-                  "Carlos llama a la señora Krüger y a Lena. Lena se pone pálida. —KIRA solo es tan buena como sus datos "
+                P("Ariel ruft Frau Krüger und Lena. Lena wird blass. „KIRA ist nur so gut wie ihre Daten“, sagt sie leise.",
+                  "Ariel llama a la señora Krüger y a Lena. Lena se pone pálida. —KIRA solo es tan buena como sus datos "
                   "—dice en voz baja."),
                 P("Jetzt geht alles schnell. Der Sensor wird ausgetauscht, und die Kabel werden richtig angeschlossen. "
                   "Der Motor wird gereinigt und getestet. Um elf Uhr wird die Linie wieder gestartet.",
                   "Ahora todo va rápido. Se cambia el sensor y los cables se conectan bien. "
                   "Se limpia y se prueba el motor. A las once se vuelve a poner en marcha la línea."),
-                P("Mehmet steht neben Motor 4 und hört eine Minute lang zu. Dann nickt er. „Jetzt klingt er wieder richtig.“ "
-                  "Carlos lächelt. Er weiß: Den Fehler haben sie zusammen gefunden.",
-                  "Mehmet está junto al motor 4 y escucha durante un minuto. Luego asiente. —Ahora vuelve a sonar bien. "
-                  "Carlos sonríe. Sabe que el fallo lo han encontrado entre los dos."),
+                P("Neo steht neben Motor 4 und hört eine Minute lang zu. Dann nickt er. „Jetzt klingt er wieder richtig.“ "
+                  "Ariel lächelt. Er weiß: Den Fehler haben sie zusammen gefunden.",
+                  "Neo está junto al motor 4 y escucha durante un minuto. Luego asiente. —Ahora vuelve a sonar bien. "
+                  "Ariel sonríe. Sabe que el fallo lo han encontrado entre los dos."),
             ],
             saetze=[
                 L("Der Sensor [wird] ausgetauscht.", falsch=["werden", "ist", "hat"],
@@ -229,26 +229,26 @@ KAPITEL = dict(
                   "Trotz des Stresses bleibt Frau Krüger ruhig. Sie hat sogar zwei Bleche Apfelkuchen für alle mitgebracht.",
                   "El sábado, aunque es fin de semana, la nave está llena. Ahora se fabrican y se embalan las piezas del martes. "
                   "A pesar del estrés, la señora Krüger sigue tranquila. Hasta ha traído dos bandejas de tarta de manzana para todos."),
-                P("Am Mittag kommt Herr Brenner vorbei. Er gibt jedem die Hand und bleibt bei Carlos stehen. "
-                  "„Ich habe gehört, wer den Fehler gefunden hat. Danke.“ – „Das war Teamarbeit“, sagt Carlos. "
-                  "„Mehmet hat den Motor gehört.“",
-                  "A mediodía pasa el señor Brenner. Da la mano a todos y se para junto a Carlos. "
-                  "—Me he enterado de quién encontró el fallo. Gracias. —Ha sido trabajo en equipo —dice Carlos—. "
-                  "Mehmet oyó el motor."),
-                P("Am Abend ruft Carlos seine Schwester an. „Was für eine Woche!“, erzählt er. „Am Dienstag ist die Linie "
+                P("Am Mittag kommt Herr Brenner vorbei. Er gibt jedem die Hand und bleibt bei Ariel stehen. "
+                  "„Ich habe gehört, wer den Fehler gefunden hat. Danke.“ – „Das war Teamarbeit“, sagt Ariel. "
+                  "„Neo hat den Motor gehört.“",
+                  "A mediodía pasa el señor Brenner. Da la mano a todos y se para junto a Ariel. "
+                  "—Me he enterado de quién encontró el fallo. Gracias. —Ha sido trabajo en equipo —dice Ariel—. "
+                  "Neo oyó el motor."),
+                P("Am Abend ruft Ariel seine Schwester an. „Was für eine Woche!“, erzählt er. „Am Dienstag ist die Linie "
                   "stehen geblieben. Wir haben einen ganzen Tag gesucht. Am Mittwoch habe ich dann den Fehler gefunden: "
                   "Im Stecker eines Sensors waren zwei Kabel vertauscht.“",
-                  "Por la noche, Carlos llama a su hermana. —¡Vaya semana! —le cuenta—. El martes se paró la línea. "
+                  "Por la noche, Ariel llama a su hermana. —¡Vaya semana! —le cuenta—. El martes se paró la línea. "
                   "Estuvimos buscando un día entero. Y el miércoles encontré el fallo: "
                   "en el conector de un sensor había dos cables intercambiados."),
-                P("„Und eure KI hat nichts gemerkt?“, fragt Lucía. „Nein. Aber Mehmet hat mir den richtigen Tipp gegeben. "
+                P("„Und eure KI hat nichts gemerkt?“, fragt Lucía. „Nein. Aber Neo hat mir den richtigen Tipp gegeben. "
                   "Diesmal nicht für das Tippspiel.“ Lucía lacht.",
-                  "—¿Y vuestra IA no se dio cuenta de nada? —pregunta Lucía. —No. Pero Mehmet me dio la pista buena. "
+                  "—¿Y vuestra IA no se dio cuenta de nada? —pregunta Lucía. —No. Pero Neo me dio la pista buena. "
                   "Esta vez no para la porra. Lucía se ríe."),
-                P("Zum Schluss erzählt Carlos noch eine Neuigkeit. Wegen des Fehlers will Herr Brenner mit dem Hersteller von KIRA "
-                  "sprechen. Im Januar fährt Carlos deshalb mit Lena nach München.",
-                  "Al final, Carlos le cuenta una novedad. Por el fallo, el señor Brenner quiere hablar con el fabricante de KIRA. "
-                  "Por eso, en enero Carlos va a Múnich con Lena."),
+                P("Zum Schluss erzählt Ariel noch eine Neuigkeit. Wegen des Fehlers will Herr Brenner mit dem Hersteller von KIRA "
+                  "sprechen. Im Januar fährt Ariel deshalb mit Lena nach München.",
+                  "Al final, Ariel le cuenta una novedad. Por el fallo, el señor Brenner quiere hablar con el fabricante de KIRA. "
+                  "Por eso, en enero Ariel va a Múnich con Lena."),
             ],
             saetze=[
                 L("[trotz] des Stresses bleibt Frau Krüger ruhig.", falsch=["wegen", "obwohl", "weil"],
@@ -266,9 +266,9 @@ KAPITEL = dict(
                 S("am Dienstag | ist | die Linie | stehen geblieben.",
                   "Die Linie ist am Dienstag stehen geblieben.",
                   es="El martes se paró la línea.", gram=PERF, neu=False),
-                L("Mehmet hat mir den richtigen Tipp [gegeben].", falsch=["gegebt", "geben", "gibt"],
+                L("Neo hat mir den richtigen Tipp [gegeben].", falsch=["gegebt", "geben", "gibt"],
                   hinweis="geben es irregular: hat gegeben.",
-                  es="Mehmet me ha dado la pista buena.", gram=PERF, neu=False),
+                  es="Neo me ha dado la pista buena.", gram=PERF, neu=False),
             ],
         ),
     ],
@@ -279,20 +279,20 @@ KAPITEL = dict(
         S("jeden Morgen | wird | die Linie | kontrolliert.",
           "Die Linie wird jeden Morgen kontrolliert.",
           es="Cada mañana se controla la línea.", gram=PAS, neu=True),
-        L("Der Sensor wird von Carlos [geprüft].", falsch=["prüfen", "geprüfen", "prüft"],
+        L("Der Sensor wird von Ariel [geprüft].", falsch=["prüfen", "geprüfen", "prüft"],
           hinweis="Pasivo con la persona que lo hace: von + Dativ; el Partizip II (geprüft) al final.",
-          es="El sensor es revisado por Carlos.", gram=PAS, neu=True),
-        L("Trotz [des] Schnees fährt Carlos mit dem Fahrrad zur Arbeit.", falsch=["dem", "der", "den"],
+          es="El sensor es revisado por Ariel.", gram=PAS, neu=True),
+        L("Trotz [des] Schnees fährt Ariel mit dem Fahrrad zur Arbeit.", falsch=["dem", "der", "den"],
           hinweis="trotz + Genitiv; der Schnee (masculino) → des Schnees.",
-          es="A pesar de la nieve, Carlos va en bici al trabajo.", gram=WT, neu=True),
+          es="A pesar de la nieve, Ariel va en bici al trabajo.", gram=WT, neu=True),
         L("Lena kennt die Daten [der] Maschinen.", falsch=["den", "des", "die"],
           hinweis="die Maschinen (plural) en Genitiv → der Maschinen.",
           es="Lena conoce los datos de las máquinas.", gram=GEN, neu=False),
         S("das | ist | der Schaltschrank | der Linie 3.",
           es="Ese es el armario eléctrico de la línea 3.", gram=GEN, neu=False),
-        L("Carlos [hat] den Fehler gefunden.", falsch=["ist", "wird", "haben"],
+        L("Ariel [hat] den Fehler gefunden.", falsch=["ist", "wird", "haben"],
           hinweis="finden forma el Perfekt con haben: hat gefunden.",
-          es="Carlos ha encontrado el fallo.", gram=PERF, neu=False),
+          es="Ariel ha encontrado el fallo.", gram=PERF, neu=False),
         L("Frau Krüger hat Apfelkuchen [mitgebracht].", falsch=["mitbringt", "mitgebringt", "gebracht mit"],
           hinweis="Verbo separable: mit- + ge- + bracht → mitgebracht.",
           es="La señora Krüger ha traído tarta de manzana.", gram=PERF, neu=False),
@@ -304,7 +304,7 @@ KAPITEL = dict(
         W("", "ausschalten", "", "apagar", "Die Maschinen werden ausgeschaltet und gesichert."),
         W("die", "Fehlersuche", "", "búsqueda de averías", "Am Nachmittag beginnt die Fehlersuche."),
         W("die", "Stromversorgung", "", "alimentación eléctrica", "Zuerst wird die Stromversorgung geprüft."),
-        W("die", "Spannung", "Spannungen", "tensión (eléctrica)", "Carlos misst die Spannung in jedem Schaltschrank."),
+        W("die", "Spannung", "Spannungen", "tensión (eléctrica)", "Ariel misst die Spannung in jedem Schaltschrank."),
         W("der", "Wert", "Werte", "valor", "Alle Werte sind normal."),
         W("", "klingen", "", "sonar", "Letzte Woche hat Motor 4 anders geklungen."),
         W("der", "Stecker", "Stecker", "conector, enchufe", "Der Stecker kommt so vom Hersteller."),

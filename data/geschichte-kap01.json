@@ -19,18 +19,18 @@
    "id": "k-kasus",
    "titel": "Nominativ, Akkusativ, Dativ: die Artikel",
    "muster": "            mask.          fem.           neutro         plural\nNom. wer?   der / ein      die / eine     das / ein      die\nAkk. wen?   den / einen    die / eine     das / ein      die\nDat. wem?   dem / einem    der / einer    dem / einem    den (+n)\nPronombres: er → ihn → ihm · sie → sie → ihr · Sie → Sie → Ihnen",
-   "erklaerung_es": "El alemán marca la función de cada sustantivo en el artículo. Nominativ = sujeto (¿quién?): «Die Vermieterin wartet». Akkusativ = complemento directo (¿qué?, ¿a quién?): «Carlos trägt den Koffer». En Akkusativ solo cambia el masculino: der → den, ein → einen. Dativ = la persona que recibe algo (¿a quién?): con geben, zeigen, schreiben, schicken o leihen la persona va en Dativ y la cosa en Akkusativ: «Sie gibt ihm den Schlüssel». Además, mit, bei, nach, von, zu, aus y seit siempre llevan Dativ: mit dem Zug, von meinem Sohn. Los posesivos (mein, sein, ihr…) llevan las mismas terminaciones que ein: seiner Schwester, seinen Rucksack.",
+   "erklaerung_es": "El alemán marca la función de cada sustantivo en el artículo. Nominativ = sujeto (¿quién?): «Die Vermieterin wartet». Akkusativ = complemento directo (¿qué?, ¿a quién?): «Ariel trägt den Koffer». En Akkusativ solo cambia el masculino: der → den, ein → einen. Dativ = la persona que recibe algo (¿a quién?): con geben, zeigen, schreiben, schicken o leihen la persona va en Dativ y la cosa en Akkusativ: «Sie gibt ihm den Schlüssel». Además, mit, bei, nach, von, zu, aus y seit siempre llevan Dativ: mit dem Zug, von meinem Sohn. Los posesivos (mein, sein, ihr…) llevan las mismas terminaciones que ein: seiner Schwester, seinen Rucksack.",
    "beispiele": [
-    "Sie nimmt die Sporttasche, und Carlos trägt den Koffer zum Auto.",
+    "Sie nimmt die Sporttasche, und Ariel trägt den Koffer zum Auto.",
     "Frau Haas zeigt ihm die Küche und das Bad.",
     "Im Keller steht das Fahrrad von meinem Sohn.",
-    "Carlos bezahlt mit der Karte und packt alles in seinen Rucksack.",
-    "Zu Hause schreibt Carlos seiner neuen Chefin eine kurze Nachricht."
+    "Ariel bezahlt mit der Karte und packt alles in seinen Rucksack.",
+    "Zu Hause schreibt Ariel seiner neuen Chefin eine kurze Nachricht."
    ],
    "fehler": [
     {
-     "falsch": "Carlos trägt der Koffer zum Auto.",
-     "richtig": "Carlos trägt den Koffer zum Auto.",
+     "falsch": "Ariel trägt der Koffer zum Auto.",
+     "richtig": "Ariel trägt den Koffer zum Auto.",
      "warum": "El maletín es el complemento directo y es masculino: der → den."
     },
     {
@@ -83,8 +83,8 @@
    "titel": "Am Bahnhof",
    "absaetze": [
     {
-     "de": "Es ist Freitagabend, kurz nach acht. Der Regionalzug hält in einer kleinen Stadt bei Stuttgart. Carlos García steigt mit einem großen Koffer und einer Sporttasche aus. Auf dem Bahnsteig ist es schon kühl.",
-     "es": "Es viernes por la noche, poco después de las ocho. El tren regional para en una pequeña ciudad cerca de Stuttgart. Carlos García se baja con una maleta grande y una bolsa de deporte. En el andén ya hace fresco."
+     "de": "Es ist Freitagabend, kurz nach acht. Der Regionalzug hält in einer kleinen Stadt bei Stuttgart. Ariel García steigt mit einem großen Koffer und einer Sporttasche aus. Auf dem Bahnsteig ist es schon kühl.",
+     "es": "Es viernes por la noche, poco después de las ocho. El tren regional para en una pequeña ciudad cerca de Stuttgart. Ariel García se baja con una maleta grande y una bolsa de deporte. En el andén ya hace fresco."
     },
     {
      "de": "Vor dem Bahnhof wartet eine ältere Frau mit Brille. Sie hält ein Schild in der Hand: „Herr García“. Das ist Frau Haas, die Vermieterin.",
@@ -111,8 +111,8 @@
      "es": "La señora Haas se ríe. —Eso le pasa a mucha gente. La estación de Stuttgart es muy grande."
     },
     {
-     "de": "Sie nimmt die Sporttasche, und Carlos trägt den Koffer zum Auto. Die Fahrt dauert nur fünf Minuten.",
-     "es": "Ella coge la bolsa de deporte y Carlos lleva la maleta al coche. El trayecto dura solo cinco minutos."
+     "de": "Sie nimmt die Sporttasche, und Ariel trägt den Koffer zum Auto. Die Fahrt dauert nur fünf Minuten.",
+     "es": "Ella coge la bolsa de deporte y Ariel lleva la maleta al coche. El trayecto dura solo cinco minutos."
     },
     {
      "de": "Im Auto fragt Frau Haas: „Haben Sie heute schon etwas gegessen?“ – „Ja, ich habe am Flughafen ein Sandwich gekauft. Aber jetzt habe ich wieder Hunger.“ – „Kein Problem. Ich habe Ihnen Brot und Käse in den Kühlschrank gestellt.“",
@@ -122,9 +122,9 @@
    "saetze": [
     {
      "id": "k01-01",
-     "es": "Carlos se ha levantado a las cinco.",
+     "es": "Ariel se ha levantado a las cinco.",
      "chunks": [
-      "Carlos",
+      "Ariel",
       "ist um fünf Uhr aufgestanden"
      ],
      "luecke": {
@@ -166,11 +166,11 @@
     },
     {
      "id": "k01-03",
-     "es": "En la estación central, Carlos ha esperado casi una hora.",
+     "es": "En la estación central, Ariel ha esperado casi una hora.",
      "chunks": [
       "am Hauptbahnhof",
       "hat",
-      "Carlos",
+      "Ariel",
       "fast eine Stunde",
       "gewartet"
      ],
@@ -185,9 +185,9 @@
     },
     {
      "id": "k01-04",
-     "es": "Carlos lleva la maleta al coche.",
+     "es": "Ariel lleva la maleta al coche.",
      "chunks": [
-      "Carlos trägt",
+      "Ariel trägt",
       "den Koffer zum Auto"
      ],
      "luecke": {
@@ -250,16 +250,16 @@
    "titel": "Das Zimmer",
    "absaetze": [
     {
-     "de": "Das Haus von Frau Haas ist alt, aber sehr gepflegt. Das Zimmer von Carlos liegt im ersten Stock. Es ist klein, aber hell, und es hat einen Balkon. Frau Haas zeigt ihm die Küche und das Bad.",
-     "es": "La casa de la señora Haas es antigua, pero está muy cuidada. La habitación de Carlos está en el primer piso. Es pequeña pero luminosa, y tiene balcón. La señora Haas le enseña la cocina y el baño."
+     "de": "Das Haus von Frau Haas ist alt, aber sehr gepflegt. Das Zimmer von Ariel liegt im ersten Stock. Es ist klein, aber hell, und es hat einen Balkon. Frau Haas zeigt ihm die Küche und das Bad.",
+     "es": "La casa de la señora Haas es antigua, pero está muy cuidada. La habitación de Ariel está en el primer piso. Es pequeña pero luminosa, y tiene balcón. La señora Haas le enseña la cocina y el baño."
     },
     {
      "de": "„Die Küche teilen Sie mit Herrn Novak. Er ist Student und wohnt im Zimmer nebenan. Und hier hinten stehen die Mülltonnen: Papier, Plastik, Bio und Restmüll.“",
      "es": "—La cocina la comparte con el señor Novak. Es estudiante y vive en la habitación de al lado. Y aquí detrás están los cubos de basura: papel, plástico, orgánico y resto."
     },
     {
-     "de": "„Vier Tonnen? Das muss ich erst lernen“, sagt Carlos.",
-     "es": "—¿Cuatro cubos? Eso tengo que aprenderlo primero —dice Carlos."
+     "de": "„Vier Tonnen? Das muss ich erst lernen“, sagt Ariel.",
+     "es": "—¿Cuatro cubos? Eso tengo que aprenderlo primero —dice Ariel."
     },
     {
      "de": "„Das lernen Sie schnell.“ Dann gibt sie ihm zwei Schlüssel. „Der große Schlüssel ist für die Haustür, der kleine für Ihr Zimmer.“",
@@ -278,8 +278,8 @@
      "es": "—¡Muchas gracias! Es usted muy amable."
     },
     {
-     "de": "Am Abend ruft Carlos seine Schwester Lucía an. „Ich bin gut angekommen. Das Zimmer ist schön, und die Vermieterin hat mir sogar ein Fahrrad geliehen.“",
-     "es": "Por la noche, Carlos llama a su hermana Lucía. —He llegado bien. La habitación es bonita, y la casera hasta me ha prestado una bicicleta."
+     "de": "Am Abend ruft Ariel seine Schwester Lucía an. „Ich bin gut angekommen. Das Zimmer ist schön, und die Vermieterin hat mir sogar ein Fahrrad geliehen.“",
+     "es": "Por la noche, Ariel llama a su hermana Lucía. —He llegado bien. La habitación es bonita, y la casera hasta me ha prestado una bicicleta."
     }
    ],
    "saetze": [
@@ -373,11 +373,11 @@
     },
     {
      "id": "k01-11",
-     "es": "Por la noche, Carlos llama a su hermana.",
+     "es": "Por la noche, Ariel llama a su hermana.",
      "chunks": [
       "am Abend",
       "ruft",
-      "Carlos",
+      "Ariel",
       "seine Schwester",
       "an"
      ],
@@ -393,11 +393,11 @@
     },
     {
      "id": "k01-12",
-     "es": "Eso Carlos tiene que aprenderlo primero.",
+     "es": "Eso Ariel tiene que aprenderlo primero.",
      "chunks": [
       "das",
       "muss",
-      "Carlos",
+      "Ariel",
       "erst",
       "lernen"
      ],
@@ -416,8 +416,8 @@
    "titel": "Im Supermarkt",
    "absaetze": [
     {
-     "de": "Am Samstagmorgen fährt Carlos mit dem Fahrrad in die Stadt. Er braucht Brot, Milch, Käse und Kaffee. Der Supermarkt ist groß und voll. Carlos sucht lange den Kaffee, aber er findet ihn nicht. Am Ende fragt er einen jungen Mann im roten Fußballtrikot.",
-     "es": "El sábado por la mañana, Carlos va en bici al centro. Necesita pan, leche, queso y café. El supermercado es grande y está lleno. Carlos busca el café mucho rato, pero no lo encuentra. Al final le pregunta a un chico con una camiseta de fútbol roja."
+     "de": "Am Samstagmorgen fährt Ariel mit dem Fahrrad in die Stadt. Er braucht Brot, Milch, Käse und Kaffee. Der Supermarkt ist groß und voll. Ariel sucht lange den Kaffee, aber er findet ihn nicht. Am Ende fragt er einen jungen Mann im roten Fußballtrikot.",
+     "es": "El sábado por la mañana, Ariel va en bici al centro. Necesita pan, leche, queso y café. El supermercado es grande y está lleno. Ariel busca el café mucho rato, pero no lo encuentra. Al final le pregunta a un chico con una camiseta de fútbol roja."
     },
     {
      "de": "„Entschuldigung, wo finde ich den Kaffee?“",
@@ -436,24 +436,24 @@
      "es": "—¡Genial! ¡Pues mucha suerte! —Sonríe y sigue su camino."
     },
     {
-     "de": "An der Kasse sagt die Kassiererin etwas. Carlos versteht es nicht. „Wie bitte?“ – „Haben Sie eine Kundenkarte?“, wiederholt sie langsam. „Nein, leider nicht.“ Carlos bezahlt mit der Karte und packt alles in seinen Rucksack.",
-     "es": "En la caja, la cajera dice algo. Carlos no lo entiende. —¿Perdón? —¿Tiene tarjeta de cliente? —repite ella despacio. —No, lo siento. Carlos paga con tarjeta y lo mete todo en la mochila."
+     "de": "An der Kasse sagt die Kassiererin etwas. Ariel versteht es nicht. „Wie bitte?“ – „Haben Sie eine Kundenkarte?“, wiederholt sie langsam. „Nein, leider nicht.“ Ariel bezahlt mit der Karte und packt alles in seinen Rucksack.",
+     "es": "En la caja, la cajera dice algo. Ariel no lo entiende. —¿Perdón? —¿Tiene tarjeta de cliente? —repite ella despacio. —No, lo siento. Ariel paga con tarjeta y lo mete todo en la mochila."
     },
     {
-     "de": "Am Ausgang steht ein Automat für leere Flaschen. Eine Frau steckt eine Flasche nach der anderen hinein. Carlos schaut neugierig zu. „Das ist Pfand“, erklärt sie ihm freundlich. „Für diese Flaschen bekommen Sie Geld zurück.“",
-     "es": "En la salida hay una máquina para botellas vacías. Una mujer mete una botella tras otra. Carlos mira con curiosidad. —Es el depósito —le explica ella amablemente—. Por estas botellas le devuelven dinero."
+     "de": "Am Ausgang steht ein Automat für leere Flaschen. Eine Frau steckt eine Flasche nach der anderen hinein. Ariel schaut neugierig zu. „Das ist Pfand“, erklärt sie ihm freundlich. „Für diese Flaschen bekommen Sie Geld zurück.“",
+     "es": "En la salida hay una máquina para botellas vacías. Una mujer mete una botella tras otra. Ariel mira con curiosidad. —Es el depósito —le explica ella amablemente—. Por estas botellas le devuelven dinero."
     },
     {
-     "de": "Danach geht er durch die Altstadt. Die Häuser sind alt und bunt. Auf dem Marktplatz sitzen viele Leute in der Sonne und trinken Kaffee. Carlos kauft sich ein Eis und schickt Lucía ein Foto vom Marktplatz.",
-     "es": "Después pasea por el casco antiguo. Las casas son antiguas y de colores. En la plaza del mercado hay mucha gente sentada al sol tomando café. Carlos se compra un helado y le manda a Lucía una foto de la plaza."
+     "de": "Danach geht er durch die Altstadt. Die Häuser sind alt und bunt. Auf dem Marktplatz sitzen viele Leute in der Sonne und trinken Kaffee. Ariel kauft sich ein Eis und schickt Lucía ein Foto vom Marktplatz.",
+     "es": "Después pasea por el casco antiguo. Las casas son antiguas y de colores. En la plaza del mercado hay mucha gente sentada al sol tomando café. Ariel se compra un helado y le manda a Lucía una foto de la plaza."
     }
    ],
    "saetze": [
     {
      "id": "k01-13",
-     "es": "Carlos le pregunta a un chico por el café.",
+     "es": "Ariel le pregunta a un chico por el café.",
      "chunks": [
-      "Carlos fragt einen jungen Mann nach",
+      "Ariel fragt einen jungen Mann nach",
       "dem Kaffee"
      ],
      "luecke": {
@@ -539,11 +539,11 @@
     },
     {
      "id": "k01-17",
-     "es": "El sábado por la mañana, Carlos va al centro.",
+     "es": "El sábado por la mañana, Ariel va al centro.",
      "chunks": [
       "am Samstagmorgen",
       "fährt",
-      "Carlos",
+      "Ariel",
       "in die Stadt"
      ],
      "loesungen": [
@@ -557,9 +557,9 @@
     },
     {
      "id": "k01-18",
-     "es": "Carlos no paga en efectivo, sino con tarjeta.",
+     "es": "Ariel no paga en efectivo, sino con tarjeta.",
      "chunks": [
-      "Carlos bezahlt nicht bar,",
+      "Ariel bezahlt nicht bar,",
       "sondern",
       "mit der Karte"
      ],
@@ -583,28 +583,28 @@
    "titel": "Der Weg zur Firma",
    "absaetze": [
     {
-     "de": "Am Sonntag will Carlos den Weg zur Firma ausprobieren. Er fährt mit dem Fahrrad durch den Park und dann eine lange Straße entlang. Nach zehn Minuten sieht er das Schild: Brenner Technik. Die Firma liegt im Gewerbegebiet am Stadtrand. Das Bürogebäude ist modern, und dahinter steht eine große Halle. Heute ist alles ruhig.",
-     "es": "El domingo, Carlos quiere probar el camino a la empresa. Va en bici por el parque y luego a lo largo de una calle larga. A los diez minutos ve el letrero: Brenner Technik. La empresa está en el polígono industrial, a las afueras. El edificio de oficinas es moderno y detrás hay una nave grande. Hoy está todo tranquilo."
+     "de": "Am Sonntag will Ariel den Weg zur Firma ausprobieren. Er fährt mit dem Fahrrad durch den Park und dann eine lange Straße entlang. Nach zehn Minuten sieht er das Schild: Brenner Technik. Die Firma liegt im Gewerbegebiet am Stadtrand. Das Bürogebäude ist modern, und dahinter steht eine große Halle. Heute ist alles ruhig.",
+     "es": "El domingo, Ariel quiere probar el camino a la empresa. Va en bici por el parque y luego a lo largo de una calle larga. A los diez minutos ve el letrero: Brenner Technik. La empresa está en el polígono industrial, a las afueras. El edificio de oficinas es moderno y detrás hay una nave grande. Hoy está todo tranquilo."
     },
     {
-     "de": "Zu Hause schreibt Carlos seiner neuen Chefin eine kurze Nachricht: „Guten Tag, Frau Krüger, ich bin gut angekommen und freue mich auf Montag. Viele Grüße, Carlos García.“ Schon nach zehn Minuten antwortet sie: „Herzlich willkommen! Wir sehen uns um sieben Uhr am Empfang.“",
-     "es": "En casa, Carlos le escribe un mensaje corto a su nueva jefa: «Buenos días, señora Krüger: he llegado bien y tengo ganas de que llegue el lunes. Saludos, Carlos García». A los diez minutos ella contesta: «¡Bienvenido! Nos vemos a las siete en la recepción»."
+     "de": "Zu Hause schreibt Ariel seiner neuen Chefin eine kurze Nachricht: „Guten Tag, Frau Krüger, ich bin gut angekommen und freue mich auf Montag. Viele Grüße, Ariel García.“ Schon nach zehn Minuten antwortet sie: „Herzlich willkommen! Wir sehen uns um sieben Uhr am Empfang.“",
+     "es": "En casa, Ariel le escribe un mensaje corto a su nueva jefa: «Buenos días, señora Krüger: he llegado bien y tengo ganas de que llegue el lunes. Saludos, Ariel García». A los diez minutos ella contesta: «¡Bienvenido! Nos vemos a las siete en la recepción»."
     },
     {
      "de": "Am Abend schreibt er Lucía eine E-Mail:",
      "es": "Por la noche le escribe a Lucía un correo:"
     },
     {
-     "de": "„Liebe Lucía, die ersten Tage sind vorbei! Gestern habe ich im Supermarkt eingekauft. Dort habe ich auch einen netten jungen Mann im Fußballtrikot getroffen. Heute bin ich zur Firma gefahren. Sie ist nicht sehr groß, aber modern. Und Frau Haas hat mir heute Mittag eine Suppe gekocht! Morgen beginnt die Arbeit. Ich bin ein bisschen nervös, aber ich freue mich auch. Liebe Grüße, dein Carlos“",
-     "es": "«Querida Lucía: ¡ya han pasado los primeros días! Ayer hice la compra en el supermercado. Allí también conocí a un chico muy majo con una camiseta de fútbol. Hoy he ido a la empresa. No es muy grande, pero es moderna. ¡Y la señora Haas me ha hecho una sopa al mediodía! Mañana empieza el trabajo. Estoy un poco nervioso, pero también tengo ganas. Un abrazo, Carlos»"
+     "de": "„Liebe Lucía, die ersten Tage sind vorbei! Gestern habe ich im Supermarkt eingekauft. Dort habe ich auch einen netten jungen Mann im Fußballtrikot getroffen. Heute bin ich zur Firma gefahren. Sie ist nicht sehr groß, aber modern. Und Frau Haas hat mir heute Mittag eine Suppe gekocht! Morgen beginnt die Arbeit. Ich bin ein bisschen nervös, aber ich freue mich auch. Liebe Grüße, dein Ariel“",
+     "es": "«Querida Lucía: ¡ya han pasado los primeros días! Ayer hice la compra en el supermercado. Allí también conocí a un chico muy majo con una camiseta de fútbol. Hoy he ido a la empresa. No es muy grande, pero es moderna. ¡Y la señora Haas me ha hecho una sopa al mediodía! Mañana empieza el trabajo. Estoy un poco nervioso, pero también tengo ganas. Un abrazo, Ariel»"
     }
    ],
    "saetze": [
     {
      "id": "k01-19",
-     "es": "Carlos le escribe un mensaje a su jefa.",
+     "es": "Ariel le escribe un mensaje a su jefa.",
      "chunks": [
-      "Carlos schreibt",
+      "Ariel schreibt",
       "seiner Chefin eine Nachricht"
      ],
      "luecke": {
@@ -687,11 +687,11 @@
     },
     {
      "id": "k01-23",
-     "es": "A los diez minutos, Carlos ve el letrero.",
+     "es": "A los diez minutos, Ariel ve el letrero.",
      "chunks": [
       "nach zehn Minuten",
       "sieht",
-      "Carlos",
+      "Ariel",
       "das Schild"
      ],
      "loesungen": [
@@ -705,9 +705,9 @@
     },
     {
      "id": "k01-24",
-     "es": "Carlos se acuesta pronto, porque mañana empieza el trabajo.",
+     "es": "Ariel se acuesta pronto, porque mañana empieza el trabajo.",
      "chunks": [
-      "Carlos geht früh ins Bett,",
+      "Ariel geht früh ins Bett,",
       "denn",
       "morgen beginnt die Arbeit"
      ],
@@ -753,9 +753,9 @@
   },
   {
    "id": "k01-26",
-   "es": "Carlos le manda una foto a su hermana.",
+   "es": "Ariel le manda una foto a su hermana.",
    "chunks": [
-    "Carlos schickt seiner Schwester",
+    "Ariel schickt seiner Schwester",
     "ein Foto"
    ],
    "luecke": {
@@ -775,9 +775,9 @@
   },
   {
    "id": "k01-27",
-   "es": "Carlos no ha encontrado el andén correcto.",
+   "es": "Ariel no ha encontrado el andén correcto.",
    "chunks": [
-    "Carlos hat den richtigen Bahnsteig nicht",
+    "Ariel hat den richtigen Bahnsteig nicht",
     "gefunden"
    ],
    "luecke": {
@@ -797,11 +797,11 @@
   },
   {
    "id": "k01-28",
-   "es": "El domingo, Carlos ha ido en bici a la empresa.",
+   "es": "El domingo, Ariel ha ido en bici a la empresa.",
    "chunks": [
     "am Sonntag",
     "ist",
-    "Carlos",
+    "Ariel",
     "zur Firma",
     "gefahren"
    ],
@@ -875,11 +875,11 @@
   },
   {
    "id": "k01-32",
-   "es": "El lunes, Carlos quiere ser puntual.",
+   "es": "El lunes, Ariel quiere ser puntual.",
    "chunks": [
     "am Montag",
     "möchte",
-    "Carlos",
+    "Ariel",
     "pünktlich",
     "sein"
    ],
@@ -916,7 +916,7 @@
    "de": "Koffer",
    "pl": "Koffer",
    "es": "maleta",
-   "bsp": "Carlos trägt den Koffer zum Auto."
+   "bsp": "Ariel trägt den Koffer zum Auto."
   },
   {
    "id": "k01-w04",
@@ -988,7 +988,7 @@
    "de": "bezahlen",
    "pl": "",
    "es": "pagar",
-   "bsp": "Carlos bezahlt mit der Karte."
+   "bsp": "Ariel bezahlt mit der Karte."
   },
   {
    "id": "k01-w13",

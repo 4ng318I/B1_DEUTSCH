@@ -55,7 +55,7 @@
    "erklaerung_es": "obwohl significa «aunque» y presenta algo que normalmente impediría lo que pasa en la oración principal. Es una conjunción subordinante, como weil: el verbo conjugado va al final de su frase. Si la frase con obwohl va primero, ocupa la posición 1 y la principal empieza por el verbo: «Obwohl er müde ist, fährt er zum Kurs». La misma idea se puede decir con trotzdem en la oración principal («Er ist müde. Trotzdem fährt er zum Kurs»); trotzdem no manda el verbo al final, sino que va seguido de él. No confundas obwohl con weil: weil da la causa, obwohl da lo contrario de lo esperado.",
    "beispiele": [
     "Obwohl sie erst um neun beginnt, ist die Kantine schon um Viertel vor voll.",
-    "Obwohl er sonst kaum mit Carlos spricht, sagt er heute plötzlich",
+    "Obwohl er sonst kaum mit Ariel spricht, sagt er heute plötzlich",
     "Obwohl ich jede Maschine kenne, hat mich niemand nach meiner Meinung gefragt.",
     "Obwohl er lieber auf dem Sofa liegen möchte, fährt er mit dem Fahrrad zur Volkshochschule."
    ],
@@ -100,8 +100,8 @@
      "es": "Luego presenta a una mujer joven con el pelo corto y negro. —Esta es la señora Vogt, de informática. Ella dirigirá el proyecto. Lena Vogt sonríe. —El sistema se llama KIRA. En los próximos días se lo enseñaré junto a las máquinas."
     },
     {
-     "de": "Carlos schaut zu Mehmet. Er sitzt mit verschränkten Armen in der letzten Reihe und sagt kein Wort.",
-     "es": "Carlos mira a Mehmet. Está sentado con los brazos cruzados en la última fila y no dice ni una palabra."
+     "de": "Ariel schaut zu Neo. Er sitzt mit verschränkten Armen in der letzten Reihe und sagt kein Wort.",
+     "es": "Ariel mira a Neo. Está sentado con los brazos cruzados en la última fila y no dice ni una palabra."
     }
    ],
    "saetze": [
@@ -213,11 +213,11 @@
     },
     {
      "id": "k03-06",
-     "es": "El señor Brenner habla despacio, por eso Carlos lo entiende todo.",
+     "es": "El señor Brenner habla despacio, por eso Ariel lo entiende todo.",
      "chunks": [
       "Herr Brenner spricht langsam,",
       "deshalb",
-      "versteht Carlos alles"
+      "versteht Ariel alles"
      ],
      "konnektor": {
       "i": 1,
@@ -239,8 +239,8 @@
    "titel": "KIRA an der Linie 3",
    "absaetze": [
     {
-     "de": "Am Mittwoch steht Lena mit einem Tablet an der Linie 3. Carlos, Jonas und Mehmet stehen um sie herum. „An jeder Maschine werden wir kleine Sensoren anbringen“, erklärt sie. „Sie messen die Temperatur, den Strom und die Vibrationen. KIRA wird diese Daten Tag und Nacht analysieren.“",
-     "es": "El miércoles, Lena está junto a la línea 3 con una tableta. Carlos, Jonas y Mehmet la rodean. —En cada máquina colocaremos pequeños sensores —explica—. Miden la temperatura, la corriente y las vibraciones. KIRA analizará esos datos día y noche."
+     "de": "Am Mittwoch steht Lena mit einem Tablet an der Linie 3. Ariel, Jonas und Neo stehen um sie herum. „An jeder Maschine werden wir kleine Sensoren anbringen“, erklärt sie. „Sie messen die Temperatur, den Strom und die Vibrationen. KIRA wird diese Daten Tag und Nacht analysieren.“",
+     "es": "El miércoles, Lena está junto a la línea 3 con una tableta. Ariel, Jonas y Neo la rodean. —En cada máquina colocaremos pequeños sensores —explica—. Miden la temperatura, la corriente y las vibraciones. KIRA analizará esos datos día y noche."
     },
     {
      "de": "„Und was passiert dann?“, fragt Jonas.",
@@ -251,20 +251,20 @@
      "es": "—Si un valor es raro, KIRA nos avisará enseguida. Detectaremos los problemas antes. Por eso la línea se parará menos."
     },
     {
-     "de": "„Und wer bringt die Sensoren an?“, fragt Carlos. „Sie, Herr García. Sie sind Elektriker, deshalb brauche ich Sie für die Installation. Jonas wird Ihnen helfen.“",
-     "es": "—¿Y quién coloca los sensores? —pregunta Carlos. —Usted, señor García. Usted es electricista, por eso le necesito para la instalación. Jonas le ayudará."
+     "de": "„Und wer bringt die Sensoren an?“, fragt Ariel. „Sie, Herr García. Sie sind Elektriker, deshalb brauche ich Sie für die Installation. Jonas wird Ihnen helfen.“",
+     "es": "—¿Y quién coloca los sensores? —pregunta Ariel. —Usted, señor García. Usted es electricista, por eso le necesito para la instalación. Jonas le ayudará."
     },
     {
-     "de": "Jonas grinst. „Super. Dann werden wir bald berühmt.“ Mehmet schüttelt den Kopf. „Eine Maschine, die auf Maschinen aufpasst“, murmelt er. „Was für eine Idee.“",
-     "es": "Jonas sonríe de oreja a oreja. —Genial. Entonces pronto seremos famosos. Mehmet niega con la cabeza. —Una máquina que vigila máquinas —murmura—. Vaya idea."
+     "de": "Jonas grinst. „Super. Dann werden wir bald berühmt.“ Neo schüttelt den Kopf. „Eine Maschine, die auf Maschinen aufpasst“, murmelt er. „Was für eine Idee.“",
+     "es": "Jonas sonríe de oreja a oreja. —Genial. Entonces pronto seremos famosos. Neo niega con la cabeza. —Una máquina que vigila máquinas —murmura—. Vaya idea."
     },
     {
-     "de": "Lena hat ihn gehört. „Sie sind skeptisch? Das verstehe ich. Aber KIRA wird nie so gut zuhören wie Sie. Eine Maschine merkt nicht, wenn ein Motor plötzlich anders klingt.“ Mehmet sagt nichts, aber er schaut sie überrascht an.",
-     "es": "Lena lo ha oído. —¿Es usted escéptico? Lo entiendo. Pero KIRA nunca escuchará tan bien como usted. Una máquina no se da cuenta de que un motor de repente suena distinto. Mehmet no dice nada, pero la mira sorprendido."
+     "de": "Lena hat ihn gehört. „Sie sind skeptisch? Das verstehe ich. Aber KIRA wird nie so gut zuhören wie Sie. Eine Maschine merkt nicht, wenn ein Motor plötzlich anders klingt.“ Neo sagt nichts, aber er schaut sie überrascht an.",
+     "es": "Lena lo ha oído. —¿Es usted escéptico? Lo entiendo. Pero KIRA nunca escuchará tan bien como usted. Una máquina no se da cuenta de que un motor de repente suena distinto. Neo no dice nada, pero la mira sorprendido."
     },
     {
-     "de": "Carlos findet die Idee spannend. Da er die Sensoren selbst einbauen wird, will er alles genau verstehen. Am Abend liest er noch lange die technische Anleitung, mit einem dicken Wörterbuch neben sich.",
-     "es": "A Carlos la idea le parece emocionante. Como va a instalar él mismo los sensores, quiere entenderlo todo bien. Por la noche se queda mucho rato leyendo las instrucciones técnicas, con un diccionario gordo al lado."
+     "de": "Ariel findet die Idee spannend. Da er die Sensoren selbst einbauen wird, will er alles genau verstehen. Am Abend liest er noch lange die technische Anleitung, mit einem dicken Wörterbuch neben sich.",
+     "es": "A Ariel la idea le parece emocionante. Como va a instalar él mismo los sensores, quiere entenderlo todo bien. Por la noche se queda mucho rato leyendo las instrucciones técnicas, con un diccionario gordo al lado."
     }
    ],
    "saetze": [
@@ -329,9 +329,9 @@
     },
     {
      "id": "k03-10",
-     "es": "Jonas ayudará a Carlos.",
+     "es": "Jonas ayudará a Ariel.",
      "chunks": [
-      "Jonas wird Carlos",
+      "Jonas wird Ariel",
       "helfen"
      ],
      "luecke": {
@@ -369,9 +369,9 @@
     },
     {
      "id": "k03-12",
-     "es": "Carlos lee las instrucciones técnicas.",
+     "es": "Ariel lee las instrucciones técnicas.",
      "chunks": [
-      "Carlos liest die",
+      "Ariel liest die",
       "technische Anleitung"
      ],
      "luecke": {
@@ -395,44 +395,44 @@
    "titel": "In der Pause",
    "absaetze": [
     {
-     "de": "In der Mittagspause sitzt Carlos neben Mehmet in der Kantine. Mehmet isst schweigend seine Suppe. Obwohl er sonst kaum mit Carlos spricht, sagt er heute plötzlich: „Und? Was denkst du über diese KI?“",
-     "es": "En la pausa del mediodía, Carlos se sienta al lado de Mehmet en el comedor. Mehmet se toma la sopa en silencio. Aunque normalmente casi no habla con Carlos, hoy de repente le dice: —¿Y? ¿Qué piensas de esa IA?"
+     "de": "In der Mittagspause sitzt Ariel neben Neo in der Kantine. Neo isst schweigend seine Suppe. Obwohl er sonst kaum mit Ariel spricht, sagt er heute plötzlich: „Und? Was denkst du über diese KI?“",
+     "es": "En la pausa del mediodía, Ariel se sienta al lado de Neo en el comedor. Neo se toma la sopa en silencio. Aunque normalmente casi no habla con Ariel, hoy de repente le dice: —¿Y? ¿Qué piensas de esa IA?"
     },
     {
-     "de": "Carlos überlegt. „Ich finde sie interessant. Sie wird uns viel Arbeit abnehmen.“",
-     "es": "Carlos lo piensa. —Me parece interesante. Nos va a quitar mucho trabajo."
+     "de": "Ariel überlegt. „Ich finde sie interessant. Sie wird uns viel Arbeit abnehmen.“",
+     "es": "Ariel lo piensa. —Me parece interesante. Nos va a quitar mucho trabajo."
     },
     {
-     "de": "„Genau das ist das Problem“, sagt Mehmet. „Heute nimmt sie uns die Arbeit ab. Und in zehn Jahren wird sie uns ganz ersetzen.“",
-     "es": "—Ese es justo el problema —dice Mehmet—. Hoy nos quita el trabajo. Y dentro de diez años nos sustituirá del todo."
+     "de": "„Genau das ist das Problem“, sagt Neo. „Heute nimmt sie uns die Arbeit ab. Und in zehn Jahren wird sie uns ganz ersetzen.“",
+     "es": "—Ese es justo el problema —dice Neo—. Hoy nos quita el trabajo. Y dentro de diez años nos sustituirá del todo."
     },
     {
      "de": "„Aber Herr Brenner hat gesagt, dass niemand seinen Arbeitsplatz verlieren wird.“",
      "es": "—Pero el señor Brenner ha dicho que nadie va a perder su puesto de trabajo."
     },
     {
-     "de": "Mehmet lacht kurz. „Das sagen Chefs immer. Ich arbeite seit zwanzig Jahren hier. Obwohl ich jede Maschine kenne, hat mich niemand nach meiner Meinung gefragt.“",
-     "es": "Mehmet suelta una risa breve. —Eso lo dicen siempre los jefes. Llevo veinte años trabajando aquí. Aunque conozco cada máquina, nadie me ha pedido mi opinión."
+     "de": "Neo lacht kurz. „Das sagen Chefs immer. Ich arbeite seit zwanzig Jahren hier. Obwohl ich jede Maschine kenne, hat mich niemand nach meiner Meinung gefragt.“",
+     "es": "Neo suelta una risa breve. —Eso lo dicen siempre los jefes. Llevo veinte años trabajando aquí. Aunque conozco cada máquina, nadie me ha pedido mi opinión."
     },
     {
-     "de": "Jetzt versteht Carlos ihn besser. Mehmet hat keine Angst vor der Technik. Er ist enttäuscht, weil ihn niemand gefragt hat. „Sprich doch mit Lena“, sagt Carlos vorsichtig. „Sie wird dir bestimmt zuhören.“",
-     "es": "Ahora Carlos lo entiende mejor. Mehmet no tiene miedo a la tecnología. Está decepcionado porque nadie le ha preguntado. —Habla con Lena —dice Carlos con cuidado—. Seguro que te escuchará."
+     "de": "Jetzt versteht Ariel ihn besser. Neo hat keine Angst vor der Technik. Er ist enttäuscht, weil ihn niemand gefragt hat. „Sprich doch mit Lena“, sagt Ariel vorsichtig. „Sie wird dir bestimmt zuhören.“",
+     "es": "Ahora Ariel lo entiende mejor. Neo no tiene miedo a la tecnología. Está decepcionado porque nadie le ha preguntado. —Habla con Lena —dice Ariel con cuidado—. Seguro que te escuchará."
     },
     {
-     "de": "Mehmet steht auf und bringt sein Tablett weg. „Mal sehen“, sagt er nur.",
-     "es": "Mehmet se levanta y lleva su bandeja. —Ya veremos —dice solamente."
+     "de": "Neo steht auf und bringt sein Tablett weg. „Mal sehen“, sagt er nur.",
+     "es": "Neo se levanta y lleva su bandeja. —Ya veremos —dice solamente."
     },
     {
-     "de": "Am Nachmittag sieht Carlos, wie Mehmet vor Lenas Büro steht. Er hebt die Hand, aber er klopft nicht an. Nach einer Minute geht er zurück in die Halle.",
-     "es": "Por la tarde, Carlos ve a Mehmet delante del despacho de Lena. Levanta la mano, pero no llama a la puerta. Al cabo de un minuto vuelve a la nave."
+     "de": "Am Nachmittag sieht Ariel, wie Neo vor Lenas Büro steht. Er hebt die Hand, aber er klopft nicht an. Nach einer Minute geht er zurück in die Halle.",
+     "es": "Por la tarde, Ariel ve a Neo delante del despacho de Lena. Levanta la mano, pero no llama a la puerta. Al cabo de un minuto vuelve a la nave."
     }
    ],
    "saetze": [
     {
      "id": "k03-13",
-     "es": "Mehmet no se fía de KIRA, aunque es útil.",
+     "es": "Neo no se fía de KIRA, aunque es útil.",
      "chunks": [
-      "Mehmet traut KIRA nicht,",
+      "Neo traut KIRA nicht,",
       "obwohl",
       "sie nützlich ist"
      ],
@@ -452,10 +452,10 @@
     },
     {
      "id": "k03-14",
-     "es": "Aunque Mehmet conoce cada máquina, nadie le ha preguntado.",
+     "es": "Aunque Neo conoce cada máquina, nadie le ha preguntado.",
      "chunks": [
       "obwohl",
-      "Mehmet",
+      "Neo",
       "jede Maschine",
       "kennt,",
       "hat ihn niemand gefragt"
@@ -514,10 +514,10 @@
     },
     {
      "id": "k03-17",
-     "es": "Como Mehmet lleva mucho tiempo trabajando aquí, conoce todos los problemas.",
+     "es": "Como Neo lleva mucho tiempo trabajando aquí, conoce todos los problemas.",
      "chunks": [
       "Da",
-      "Mehmet schon lange hier arbeitet, kennt er alle Probleme"
+      "Neo schon lange hier arbeitet, kennt er alle Probleme"
      ],
      "konnektor": {
       "i": 0,
@@ -535,9 +535,9 @@
     },
     {
      "id": "k03-18",
-     "es": "Mehmet se toma una sopa caliente.",
+     "es": "Neo se toma una sopa caliente.",
      "chunks": [
-      "Mehmet isst eine",
+      "Neo isst eine",
       "warme Suppe"
      ],
      "luecke": {
@@ -561,37 +561,37 @@
    "titel": "Im Deutschkurs",
    "absaetze": [
     {
-     "de": "Am Donnerstagabend ist Carlos sehr müde. Er hat den ganzen Tag Kabel verlegt. Obwohl er lieber auf dem Sofa liegen möchte, fährt er mit dem Fahrrad zur Volkshochschule.",
-     "es": "El jueves por la noche, Carlos está muy cansado. Se ha pasado el día tendiendo cables. Aunque preferiría quedarse tumbado en el sofá, va en bici a la escuela de adultos."
+     "de": "Am Donnerstagabend ist Ariel sehr müde. Er hat den ganzen Tag Kabel verlegt. Obwohl er lieber auf dem Sofa liegen möchte, fährt er mit dem Fahrrad zur Volkshochschule.",
+     "es": "El jueves por la noche, Ariel está muy cansado. Se ha pasado el día tendiendo cables. Aunque preferiría quedarse tumbado en el sofá, va en bici a la escuela de adultos."
     },
     {
-     "de": "Im Kurs sind zwölf Leute aus acht Ländern. Neben Carlos sitzt Olena, eine Krankenschwester aus der Ukraine. Die Lehrerin, Frau Petersen, schreibt das Thema an die Tafel: „Pläne für die Zukunft“.",
-     "es": "En el curso hay doce personas de ocho países. Al lado de Carlos se sienta Olena, una enfermera de Ucrania. La profesora, la señora Petersen, escribe el tema en la pizarra: «Planes para el futuro»."
+     "de": "Im Kurs sind zwölf Leute aus acht Ländern. Neben Ariel sitzt Olena, eine Krankenschwester aus der Ukraine. Die Lehrerin, Frau Petersen, schreibt das Thema an die Tafel: „Pläne für die Zukunft“.",
+     "es": "En el curso hay doce personas de ocho países. Al lado de Ariel se sienta Olena, una enfermera de Ucrania. La profesora, la señora Petersen, escribe el tema en la pizarra: «Planes para el futuro»."
     },
     {
      "de": "„Was werden Sie in fünf Jahren machen?“, fragt sie. Olena antwortet zuerst: „Ich werde in einem großen Krankenhaus arbeiten. Und ich werde endlich den Führerschein machen.“",
      "es": "—¿Qué harán ustedes dentro de cinco años? —pregunta. Olena contesta la primera: —Trabajaré en un hospital grande. Y por fin me sacaré el carné de conducir."
     },
     {
-     "de": "Dann ist Carlos dran. Er wird ein bisschen rot. „In fünf Jahren werde ich besser Deutsch sprechen. Ich werde in Besprechungen nicht mehr schweigen. Und vielleicht werde ich ein Projekt leiten, wie Lena.“",
-     "es": "Luego le toca a Carlos. Se pone un poco rojo. —Dentro de cinco años hablaré mejor alemán. Ya no me quedaré callado en las reuniones. Y a lo mejor dirigiré un proyecto, como Lena."
+     "de": "Dann ist Ariel dran. Er wird ein bisschen rot. „In fünf Jahren werde ich besser Deutsch sprechen. Ich werde in Besprechungen nicht mehr schweigen. Und vielleicht werde ich ein Projekt leiten, wie Lena.“",
+     "es": "Luego le toca a Ariel. Se pone un poco rojo. —Dentro de cinco años hablaré mejor alemán. Ya no me quedaré callado en las reuniones. Y a lo mejor dirigiré un proyecto, como Lena."
     },
     {
-     "de": "In der Pause fragt Olena: „Wer ist Lena?“ Carlos erzählt ihr von KIRA. „Eine künstliche Intelligenz in der Fabrik? So etwas wird es bei uns im Krankenhaus bestimmt auch bald geben“, sagt sie. „Ich weiß noch nicht, ob ich mich freuen soll.“",
-     "es": "En la pausa, Olena pregunta: —¿Quién es Lena? Carlos le habla de KIRA. —¿Una inteligencia artificial en la fábrica? Seguro que pronto también habrá algo así en nuestro hospital —dice ella—. Todavía no sé si alegrarme."
+     "de": "In der Pause fragt Olena: „Wer ist Lena?“ Ariel erzählt ihr von KIRA. „Eine künstliche Intelligenz in der Fabrik? So etwas wird es bei uns im Krankenhaus bestimmt auch bald geben“, sagt sie. „Ich weiß noch nicht, ob ich mich freuen soll.“",
+     "es": "En la pausa, Olena pregunta: —¿Quién es Lena? Ariel le habla de KIRA. —¿Una inteligencia artificial en la fábrica? Seguro que pronto también habrá algo así en nuestro hospital —dice ella—. Todavía no sé si alegrarme."
     },
     {
-     "de": "Frau Petersen nickt zufrieden. „Sehr gut, Herr García. Das sind große Pläne.“ Am Ende der Stunde sagt sie: „Nächste Woche schreiben wir einen Test. Keine Angst, Sie werden ihn bestimmt schaffen.“ Auf dem Heimweg denkt Carlos an Mehmet. Obwohl Mehmet so viel Erfahrung hat, spricht er nie über seine Pläne. Vielleicht hat er keine mehr.",
-     "es": "La señora Petersen asiente satisfecha. —Muy bien, señor García. Son grandes planes. Al final de la clase dice: —La semana que viene hacemos un examen. No se preocupen, seguro que lo aprobarán. De camino a casa, Carlos piensa en Mehmet. Aunque Mehmet tiene tanta experiencia, nunca habla de sus planes. Quizá ya no tiene ninguno."
+     "de": "Frau Petersen nickt zufrieden. „Sehr gut, Herr García. Das sind große Pläne.“ Am Ende der Stunde sagt sie: „Nächste Woche schreiben wir einen Test. Keine Angst, Sie werden ihn bestimmt schaffen.“ Auf dem Heimweg denkt Ariel an Neo. Obwohl Neo so viel Erfahrung hat, spricht er nie über seine Pläne. Vielleicht hat er keine mehr.",
+     "es": "La señora Petersen asiente satisfecha. —Muy bien, señor García. Son grandes planes. Al final de la clase dice: —La semana que viene hacemos un examen. No se preocupen, seguro que lo aprobarán. De camino a casa, Ariel piensa en Neo. Aunque Neo tiene tanta experiencia, nunca habla de sus planes. Quizá ya no tiene ninguno."
     }
    ],
    "saetze": [
     {
      "id": "k03-19",
-     "es": "Aunque Carlos está cansado, va al curso.",
+     "es": "Aunque Ariel está cansado, va al curso.",
      "chunks": [
       "Obwohl",
-      "Carlos müde ist, fährt er zum Kurs"
+      "Ariel müde ist, fährt er zum Kurs"
      ],
      "konnektor": {
       "i": 0,
@@ -691,11 +691,11 @@
     },
     {
      "id": "k03-24",
-     "es": "Por eso Carlos aprende palabras nuevas cada noche.",
+     "es": "Por eso Ariel aprende palabras nuevas cada noche.",
      "chunks": [
       "deshalb",
       "lernt",
-      "Carlos",
+      "Ariel",
       "jeden Abend",
       "neue Wörter"
      ],
@@ -737,9 +737,9 @@
   },
   {
    "id": "k03-26",
-   "es": "Carlos va al curso, aunque preferiría quedarse en el sofá.",
+   "es": "Ariel va al curso, aunque preferiría quedarse en el sofá.",
    "chunks": [
-    "Carlos geht zum Kurs,",
+    "Ariel geht zum Kurs,",
     "obwohl",
     "er lieber auf dem Sofa liegen möchte"
    ],
@@ -777,10 +777,10 @@
   },
   {
    "id": "k03-28",
-   "es": "Aunque Carlos está cansado, todavía aprende palabras nuevas.",
+   "es": "Aunque Ariel está cansado, todavía aprende palabras nuevas.",
    "chunks": [
     "obwohl",
-    "Carlos",
+    "Ariel",
     "müde",
     "ist,",
     "lernt er",
@@ -840,9 +840,9 @@
   },
   {
    "id": "k03-31",
-   "es": "Carlos es electricista, por eso Lena lo necesita.",
+   "es": "Ariel es electricista, por eso Lena lo necesita.",
    "chunks": [
-    "Carlos ist Elektriker,",
+    "Ariel ist Elektriker,",
     "deshalb",
     "braucht Lena ihn"
    ],
@@ -1035,7 +1035,7 @@
    "de": "Erfahrung",
    "pl": "Erfahrungen",
    "es": "experiencia",
-   "bsp": "Mehmet hat so viel Erfahrung."
+   "bsp": "Neo hat so viel Erfahrung."
   },
   {
    "id": "k03-w15",

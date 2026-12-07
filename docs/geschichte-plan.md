@@ -5,22 +5,22 @@ en 3–4 escenas de 150–250 palabras. Después de cada escena hay 5–8 ejerci
 con lo nuevo y lo anterior (en torno a un 60 % nuevo y un 40 % repaso). Se aprueba con un 70 %.
 
 **Personajes:**
-- **Carlos García:** electricista de Valencia.
+- **Ariel García:** electricista de Valencia.
 - **Sabine Krüger:** jefa de Instandhaltung.
 - **Jonas:** mecatrónico, del Bayern, organiza el Tippspiel.
-- **Mehmet:** veterano, del Dortmund, desconfía de la IA.
+- **Neo:** veterano, del Dortmund, desconfía de la IA.
 - **Lena Vogt:** IT, jefa del proyecto de IA.
 - **Herr Brenner:** Geschäftsführer.
 - **Frau Haas:** la casera.
-- **Lucía:** hermana de Carlos.
+- **Lucía:** hermana de Ariel.
 - **KIRA:** el sistema de IA.
 
 **Hilos que se cierran más adelante:**
 
 | Hilo | Empieza | Se cierra |
 |---|---|---|
-| Carlos no se atreve a hablar en las reuniones | Kap. 2 | Kap. 9 |
-| Mehmet desconfía de la IA (y de Carlos) | Kap. 2–3 | Kap. 10 |
+| Ariel no se atreve a hablar en las reuniones | Kap. 2 | Kap. 9 |
+| Neo desconfía de la IA (y de Ariel) | Kap. 2–3 | Kap. 10 |
 | El Tippspiel | Kap. 2 (Jonas lo menciona) | Kap. 11 |
 | La habitación provisional en casa de Frau Haas | Kap. 1 | Kap. 12 |
 
@@ -30,42 +30,42 @@ N = nuevo · R = repaso. ✅ = escrito; el resto es el plan y puede cambiar alg�
 
 | Gramática | Kap. | Escena concreta |
 |---|---|---|
-| Deklination Nom/Akk/Dat, artículos y pronombres (N) | 1 ✅ | Esc. 1–2: Frau Haas recoge a Carlos y le enseña la casa («Carlos trägt den Koffer zum Auto», «Frau Haas zeigt ihm die Küche», «das Fahrrad von meinem Sohn») |
+| Deklination Nom/Akk/Dat, artículos y pronombres (N) | 1 ✅ | Esc. 1–2: Frau Haas recoge a Ariel y le enseña la casa («Ariel trägt den Koffer zum Auto», «Frau Haas zeigt ihm die Küche», «das Fahrrad von meinem Sohn») |
 | Perfekt con haben/sein (N) | 1 ✅ | Esc. 1: «Ich bin um fünf Uhr aufgestanden … nach Stuttgart geflogen». Esc. 4: correo a Lucía («Gestern habe ich eingekauft») |
 | Verbo en posición 2, Satzklammer, und/aber/denn/sondern (R, base A2) | 1 ✅ | Ejercicios de las 4 escenas |
-| Adjektivdeklination (N) | 2 ✅ | Esc. 1: retrato de Frau Krüger y la ropa de trabajo. Esc. 2: la nave. Esc. 3: Jonas y Mehmet |
+| Adjektivdeklination (N) | 2 ✅ | Esc. 1: retrato de Frau Krüger y la ropa de trabajo. Esc. 2: la nave. Esc. 3: Jonas y Neo |
 | deshalb / da (N) | 2 ✅ | Esc. 2: «Deshalb passen wir hier besonders gut auf». Esc. 4: «Da er keinen Fehler machen will, sagt er nur …», «Deshalb sucht er einen Deutschkurs» |
 | Deklination, Perfekt (R) | 2 ✅ | Ejercicios de repaso en cada escena y en el Abschluss |
 | Futur I (N) | 3 ✅ | Esc. 1: asamblea, Herr Brenner: «Niemand wird seinen Arbeitsplatz verlieren». Esc. 2: Lena en la línea 3: «KIRA wird uns sofort warnen». Esc. 4: curso de alemán: «In fünf Jahren werde ich besser Deutsch sprechen»; contraste con el presente: «Nächste Woche schreiben wir einen Test» frente a «Sie werden ihn bestimmt schaffen» (ejercicios k03-33 y k03-34) |
-| obwohl (N) | 3 ✅ | Esc. 1: «Obwohl sie erst um neun beginnt, ist die Kantine schon voll». Esc. 3: Mehmet: «Obwohl ich jede Maschine kenne, hat mich niemand gefragt». Esc. 4: Carlos va al curso aunque está cansado |
+| obwohl (N) | 3 ✅ | Esc. 1: «Obwohl sie erst um neun beginnt, ist die Kantine schon voll». Esc. 3: Neo: «Obwohl ich jede Maschine kenne, hat mich niemand gefragt». Esc. 4: Ariel va al curso aunque está cansado |
 | Adjektive, deshalb/da (R) | 3 ✅ | Retratos de Herr Brenner y Lena; «Da er die Sensoren selbst einbauen wird, …»; ejercicios de repaso |
-| Genitiv, Wessen …? (N) | 4 ✅ | Esc. 1: la tabla del Tippspiel: «Wessen Name steht ganz oben?» – «Der Name unseres Chefs», «Mehmets Tipps». Esc. 4: «Genau Carlos' Tipp!», «der beste Tipp des Wochenendes» |
-| Komparativ + sustantivo declinado (N) | 4 ✅ | Esc. 2: Jonas y Mehmet discuten: «die bessere Mannschaft», «das größere Stadion», «die treueren Fans». Esc. 3: «die Mannschaft mit mehr Punkten» |
+| Genitiv, Wessen …? (N) | 4 ✅ | Esc. 1: la tabla del Tippspiel: «Wessen Name steht ganz oben?» – «Der Name unseres Chefs», «Neos Tipps». Esc. 4: «Genau Ariels Tipp!», «der beste Tipp des Wochenendes» |
+| Komparativ + sustantivo declinado (N) | 4 ✅ | Esc. 2: Jonas y Neo discuten: «die bessere Mannschaft», «das größere Stadion», «die treueren Fans». Esc. 3: «die Mannschaft mit mehr Punkten» |
 | Futur I, obwohl (R) | 4 ✅ | Esc. 3: «Obwohl Leverkusen vorne steht, …». Esc. 4: «Am Ende der Saison werde ich vor dir stehen» |
 | Passiv Präsens: werden + Partizip II (N) | 5 ✅ | Esc. 1: «Die Produktion wird gestoppt», «Die Maschinen werden ausgeschaltet». Esc. 2: «Zuerst wird die Stromversorgung geprüft». Esc. 3: «Der Sensor wird ausgetauscht», «Um elf Uhr wird die Linie wieder gestartet» |
 | wegen / trotz + Genitiv (N) | 5 ✅ | Esc. 1: «Wegen des Ausfalls arbeiten wir alle am Samstag», «Trotz des teuren Systems steht die Linie». Esc. 2: «Trotz der vielen Tests …». Esc. 4: «Trotz des Stresses bleibt Frau Krüger ruhig», «Wegen des Fehlers …»; contraste trotz / obwohl |
-| Genitiv, Perfekt (R) | 5 ✅ | Esc. 3: «Im Stecker des Sensors …». Esc. 4: Carlos le cuenta a Lucía la semana por teléfono («Am Dienstag ist die Linie stehen geblieben …») |
+| Genitiv, Perfekt (R) | 5 ✅ | Esc. 3: «Im Stecker des Sensors …». Esc. 4: Ariel le cuenta a Lucía la semana por teléfono («Am Dienstag ist die Linie stehen geblieben …») |
 | Plusquamperfekt (N) | 6 ✅ | Esc. 1: en el tren, Lena: «Herr Brenner hatte auf einer Messe einen Vortrag über KI gehört», «Niemand hatte die Stecker vor dem Einbau geprüft». Esc. 2: «Man hatte ihm leider eine alte Anleitung gegeben». Esc. 4: mensaje a Lucía: «Nachdem wir in München angekommen waren, …» |
-| bevor / nachdem (N) | 6 ✅ | Esc. 2: «Nachdem Carlos den Fehler erklärt hat, ist es ganz still im Raum». Esc. 3: «… bevor er unsere Firma verlässt». Esc. 4: «Bevor sie zurückfahren, essen sie zusammen», «Nachdem ich den Fehler erklärt hatte, war es ganz still» |
+| bevor / nachdem (N) | 6 ✅ | Esc. 2: «Nachdem Ariel den Fehler erklärt hat, ist es ganz still im Raum». Esc. 3: «… bevor er unsere Firma verlässt». Esc. 4: «Bevor sie zurückfahren, essen sie zusammen», «Nachdem ich den Fehler erklärt hatte, war es ganz still» |
 | Passiv, Adjektive (R) | 6 ✅ | Esc. 3: el fabricante explica la solución («Ab jetzt wird jeder Stecker zweimal geprüft», «Die Software wird bis Februar angepasst»); retratos y la cena |
 | Relativsätze im Dativ (N) | 7 ✅ | Esc. 1: «die Kollegen, mit denen er jeden Tag arbeitet». Esc. 2: «eine Ingenieurin, der KIRA sehr gut gefällt», «Die Kollegin, der du das System erklärt hast». Esc. 4: «der Kollege, dem ich am meisten vertraue», «der Kollege, von dem du alles über Fußball gelernt hast» |
 | Verben mit Dativ (N) | 7 ✅ | Esc. 1: «Jetzt helfe ich dir». Esc. 3: discusión en la línea 3: gehören, glauben, vertrauen, widersprechen, fehlen, danken («Ich glaube dem Tablet nicht», «Ich muss Ihnen widersprechen»). Esc. 4: «Wem vertraust du hier am meisten?» |
-| N-Deklination (N) | 7 ✅ | Esc. 1: llega el Praktikant Tim: «dem Praktikanten die Halle zeigen», «zu Herrn Brenner», «mit einem wichtigen Kunden», «dem Studenten». Esc. 4: «einem Praktikanten» |
-| Deklination, Komparativ (R) | 7 ✅ | «Die neuen Sensoren sind viel genauer als die alten», «Mehmets Ohren sind manchmal besser als jeder Sensor», «bessere Fragen»; ejercicios de repaso |
+| N-Deklination (N) | 7 ✅ | Esc. 1: llega el Praktikant Ole: «dem Praktikanten die Halle zeigen», «zu Herrn Brenner», «mit einem wichtigen Kunden», «dem Studenten». Esc. 4: «einem Praktikanten» |
+| Deklination, Komparativ (R) | 7 ✅ | «Die neuen Sensoren sind viel genauer als die alten», «Neos Ohren sind manchmal besser als jeder Sensor», «bessere Fragen»; ejercicios de repaso |
 | Konjunktiv II de los Modalverben (N) | 8 ✅ | Esc. 2: planes en la pausa: «Meine Freundin und ich könnten … fahren», «Sie sollten lieber im Juni fliegen», «Du müsstest jetzt buchen», «Ich müsste eigentlich auch sparen». Esc. 3: «Wir könnten schon fahren, aber wir haben Angst». Esc. 4: «Das solltest du dir noch überlegen» |
-| seitdem / während / bis, temporales (N) | 8 ✅ | Esc. 1: «Seitdem es so viel regnet, …», «Während die anderen Leute auf ihre Handys schauen, …», «Bis der Sommer kommt, …». Esc. 3: «Während Carlos die Werte … kontrolliert, …», «Seitdem Elif da ist, …». Esc. 4: «Bis der Urlaub kommt, …» |
-| Futur I, Plusquamperfekt (R) | 8 ✅ | Esc. 1: «Im April wird die Sonne bestimmt wieder scheinen». Esc. 2: «Letzten Sommer hatte er schon alles … geplant». Esc. 3: Mehmet: «Wir hatten schon alles gebucht». Esc. 4: «Als er nach Stuttgart ging, hatte er seiner Mutter versprochen …», «Ich werde da sein» |
+| seitdem / während / bis, temporales (N) | 8 ✅ | Esc. 1: «Seitdem es so viel regnet, …», «Während die anderen Leute auf ihre Handys schauen, …», «Bis der Sommer kommt, …». Esc. 3: «Während Ariel die Werte … kontrolliert, …», «Seitdem Elif da ist, …». Esc. 4: «Bis der Urlaub kommt, …» |
+| Futur I, Plusquamperfekt (R) | 8 ✅ | Esc. 1: «Im April wird die Sonne bestimmt wieder scheinen». Esc. 2: «Letzten Sommer hatte er schon alles … geplant». Esc. 3: Neo: «Wir hatten schon alles gebucht». Esc. 4: «Als er nach Stuttgart ging, hatte er seiner Mutter versprochen …», «Ich werde da sein» |
 | Los tres usos de werden (N, añadido) | 8 ✅ | Verbo principal «Sie wird sechzig», «Elif wird größer»; Futur I «Im April wird die Sonne … scheinen»; Passiv «Am Nachmittag werden die neuen Sensoren … kalibriert». Ejercicios k08-33 a k08-36 con frases de los capítulos 3, 5, 6 y 8 |
 | nicht nur … sondern auch (N) | 9 ✅ | Esc. 1: «Sie kennen nicht nur die Technik, sondern auch die Probleme». Esc. 2: «KIRA spart nicht nur Zeit, sondern auch Energie», «nicht nur über Erfolge …, sondern auch über Fehler». Esc. 3: «nicht nur gute Daten, sondern auch Menschen …». Esc. 4: «nicht nur die Linie …, sondern auch eine Freundschaft» (Kap. 10) |
-| weder … noch (N) | 9 ✅ | Esc. 1: «Er denkt weder an das Tippspiel noch an seinen Urlaub». Esc. 3: «KIRA kann weder ein Kabel prüfen noch einen Sensor tauschen», «weder einen kranken Motor noch ein trockenes Lager». Esc. 4: Mehmet: «weder Zeit für das Tippspiel noch für einen Kaffee» |
-| während + Genitiv frente a während conjunción (N) | 9 ✅ | Esc. 1: «Während des Abendessens ist er sehr still». Esc. 3: «Während der Präsentation spricht er langsam und klar» frente a «Während Carlos spricht, hört Herr Brenner genau zu». Esc. 4: «Während Carlos erzählt, …» |
+| weder … noch (N) | 9 ✅ | Esc. 1: «Er denkt weder an das Tippspiel noch an seinen Urlaub». Esc. 3: «KIRA kann weder ein Kabel prüfen noch einen Sensor tauschen», «weder einen kranken Motor noch ein trockenes Lager». Esc. 4: Neo: «weder Zeit für das Tippspiel noch für einen Kaffee» |
+| während + Genitiv frente a während conjunción (N) | 9 ✅ | Esc. 1: «Während des Abendessens ist er sehr still». Esc. 3: «Während der Präsentation spricht er langsam und klar» frente a «Während Ariel spricht, hört Herr Brenner genau zu». Esc. 4: «Während Ariel erzählt, …» |
 | dank + Genitiv (N) | 9 ✅ | Esc. 2: «Dank der Hilfe von Lena sind die Folien schnell fertig». Esc. 3: «Dank des neuen Systems gibt es weniger Stillstände», «dank KIRA … Personal sparen?» |
-| Passiv, Relativsätze (R) | 9 ✅ | «Der Bericht wird … vorgestellt», «Die Motoren werden jetzt besser eingestellt», «Im Herbst werden auch die Linien 1 und 2 … ausgestattet»; «Mehmet, dem die alte Taschenlampe gehört», «Menschen, die diese Daten kontrollieren», «das Whiteboard, auf dem …» |
-| je … desto (N) | 10 ✅ | Esc. 1: Tim: «Je länger das dauert, desto teurer wird es». Esc. 2: «Je länger der Strom weg ist, desto nervöser werden alle», «Je mehr Zeit vergeht, desto lauter wird seine Stimme». Esc. 3: «Je mehr Motoren laufen, …». Esc. 4: Mehmet: «Je besser ich dich kenne, desto mehr vertraue ich dir» |
+| Passiv, Relativsätze (R) | 9 ✅ | «Der Bericht wird … vorgestellt», «Die Motoren werden jetzt besser eingestellt», «Im Herbst werden auch die Linien 1 und 2 … ausgestattet»; «Neo, dem die alte Taschenlampe gehört», «Menschen, die diese Daten kontrollieren», «das Whiteboard, auf dem …» |
+| je … desto (N) | 10 ✅ | Esc. 1: Ole: «Je länger das dauert, desto teurer wird es». Esc. 2: «Je länger der Strom weg ist, desto nervöser werden alle», «Je mehr Zeit vergeht, desto lauter wird seine Stimme». Esc. 3: «Je mehr Motoren laufen, …». Esc. 4: Neo: «Je besser ich dich kenne, desto mehr vertraue ich dir» |
 | Partizip als Adjektiv, declinado (N) | 10 ✅ | Esc. 1: «die laufenden Maschinen», «die ausgefallene Anlage», «einer blinkenden Lampe». Esc. 2: «ein wartender Lkw». Esc. 3: «ein verbranntes Kabel», «das reparierte Kabel». Esc. 4: «der beladene Lkw», «den erschöpften Kollegen» |
 | wegen/trotz, N-Deklination, Konjunktiv II (R) | 10 ✅ | «Wegen des Gewitters …», «Trotz des Gewitters …», «Trotz der Hitze …»; «mit dem Kunden», «den Kollegen kennenlernen»; «Wir könnten …», «Wir müssten …», «Du solltest zuerst die Schaltschränke prüfen», «Am Sonntag könntest du …» |
-| Repaso mezclado de todo, sin gramática nueva (R) | 11 ✅ | Esc. 1: la tabla antes de la última jornada («ein Name, den niemand erwartet hatte», «Seitdem er nach der Tabelle tippt, …», «ohne die Sonderpunkte wäre er nur Vierter», «Am Ende wird Bayern wieder Meister werden»). Esc. 2: los últimos pronósticos («Damals hatte er nur zwei Mannschaften gekannt», «nicht nur die Ergebnisse, sondern auch die Berichte», «Wenn der BVB gewinnt, …»). Esc. 3: el partido en la Kneipe («Je länger das Spiel dauert, desto stiller wird Mehmet», «lauter als alle anderen»). Esc. 4: la entrega del premio («ein Kollege, dem wir alle vertrauen», «Alle gratulieren dem Sieger», «Nachdem Jonas die Punkte eingetragen hatte, kam Herr Brenner …»). 26 reglas de repaso |
-| Final de la historia (R) | 12 ✅ | Espejo de los capítulos 1 y 2: Carlos recibe en la estación a Ana Ferreira, la nueva electricista, que vivirá en su antigua habitación. Esc. 2: el verano en Präteritum con nachdem + Plusquamperfekt («Nachdem er die Prüfung bestanden hatte, suchte er …»); du/Sie entre Carlos y Ana. Esc. 3–4: primer día de Ana, la reunión («Nein, danke. Alles klar») y el correo a Lucía |
+| Repaso mezclado de todo, sin gramática nueva (R) | 11 ✅ | Esc. 1: la tabla antes de la última jornada («ein Name, den niemand erwartet hatte», «Seitdem er nach der Tabelle tippt, …», «ohne die Sonderpunkte wäre er nur Vierter», «Am Ende wird Bayern wieder Meister werden»). Esc. 2: los últimos pronósticos («Damals hatte er nur zwei Mannschaften gekannt», «nicht nur die Ergebnisse, sondern auch die Berichte», «Wenn der BVB gewinnt, …»). Esc. 3: el partido en la Kneipe («Je länger das Spiel dauert, desto stiller wird Neo», «lauter als alle anderen»). Esc. 4: la entrega del premio («ein Kollege, dem wir alle vertrauen», «Alle gratulieren dem Sieger», «Nachdem Jonas die Punkte eingetragen hatte, kam Herr Brenner …»). 26 reglas de repaso |
+| Final de la historia (R) | 12 ✅ | Espejo de los capítulos 1 y 2: Ariel recibe en la estación a Ana Ferreira, la nueva electricista, que vivirá en su antigua habitación. Esc. 2: el verano en Präteritum con nachdem + Plusquamperfekt («Nachdem er die Prüfung bestanden hatte, suchte er …»); du/Sie entre Ariel y Ana. Esc. 3–4: primer día de Ana, la reunión («Nein, danke. Alles klar») y el correo a Lucía |
 | Examen final (Abschlussprüfung) | 12 ✅ | 26 ejercicios; cada una de las 22 reglas de la historia sale al menos una vez (lo comprueba validate.py). Incluye los tres usos de werden (k12-28 a k12-30: Vollverb, Futur, Passiv) y nachdem + Plusquamperfekt con la principal en Präteritum (k12-37, k12-38) |
 
 ## Frases que conviene revisar
@@ -92,7 +92,7 @@ Ninguna es incorrecta en mi opinión, pero son las que más dudas me generan.
 | «… mit dem Logo des BVB» / «einen Sieg des BVB» (Kap. 4) | Con siglas el Genitiv suele ir sin -s («des BVB»); también se ve «des BVBs». |
 | «Der VfB hat zwar nicht die teureren Spieler, aber die schönere Stadt.» (Kap. 4, esc. 2) | Es una broma de Frau Krüger: correcta, aunque comparar un club con una ciudad es intencionadamente ilógico. |
 | «„Respekt“, sagt der Chef.» (Kap. 4, esc. 4) | Coloquial (= «enhorabuena, chapó»). |
-| «Mehmet bringt zwei Kaffee in die Werkstatt.» (Kap. 4, esc. 4) | «zwei Kaffee» (= dos tazas) es lo normal al hablar; «zwei Kaffees» también se oye. |
+| «Neo bringt zwei Kaffee in die Werkstatt.» (Kap. 4, esc. 4) | «zwei Kaffee» (= dos tazas) es lo normal al hablar; «zwei Kaffees» también se oye. |
 | «Wessen Tipp war das 2:1?» (Kap. 4, esc. 4) | Correcta. Resuelto: al leer en voz alta, los resultados se convierten en palabras («zwei zu eins»); en pantalla sigue «2:1». |
 
 ### Capítulos 5 y 6 (revisadas: se quedan)
@@ -113,11 +113,11 @@ Cambios tras la revisión: «Schweinsbraten»; nachdem + Plusquamperfekt con la 
 |---|---|
 | «Ich glaube dem Tablet nicht.» (Kap. 7, esc. 3) | glauben + Dativ con una cosa: se entiende como «no me creo lo que dice la tableta»; es coloquial pero natural. |
 | «Ein Lager ist fast trocken: Ihm fehlt Fett.» (Kap. 7, esc. 3) | «Lager» = rodamiento (en el vocabulario base es «almacén»); «Ihm fehlt Fett» con pronombre delante es correcto, aunque suena algo escrito. |
-| «Tim bestellt eine Apfelschorle» (Kap. 7, esc. 4) | Bebida muy alemana (zumo de manzana con agua con gas); en la traducción puse «mosto con gas». |
+| «Ole bestellt eine Apfelschorle» (Kap. 7, esc. 4) | Bebida muy alemana (zumo de manzana con agua con gas); en la traducción puse «mosto con gas». |
 | «Aber träumen darf man schon jetzt.» (Kap. 8, esc. 1) | Infinitivo delante para dar énfasis: correcto y natural, pero no es el orden básico. |
 | «Meine Mutter hat im August Geburtstag. Sie wird sechzig.» (Kap. 8, esc. 2) | «werden» = cumplir (años), no es Futur I. Puede confundir justo en un capítulo con repaso del Futur. |
 | «Sie ist zu früh auf die Welt gekommen.» (Kap. 8, esc. 3) | Correcto (= nació prematura); también se dice «Sie ist ein Frühchen». |
-| «Wir bleiben lieber in der Nähe ihrer Ärzte.» (Kap. 8, esc. 3) | Genitiv en el habla de Mehmet; algo más formal que «in der Nähe von ihren Ärzten», pero normal. |
+| «Wir bleiben lieber in der Nähe ihrer Ärzte.» (Kap. 8, esc. 3) | Genitiv en el habla de Neo; algo más formal que «in der Nähe von ihren Ärzten», pero normal. |
 | «Danke fürs Zuhören.» (Kap. 8, esc. 3) | Coloquial (fürs = für das); correcta. |
 
 Añadidos tras la revisión: regla «Los tres usos de werden» en el capítulo 8 con 4 ejercicios al final del repaso (k08-33 a k08-36; el repaso del capítulo 8 tiene ahora 12 ejercicios); «das Lager» con los dos significados (almacén y rodamiento = Kugellager) en el capítulo 7 y en el vocabulario base.
@@ -129,12 +129,12 @@ Añadidos tras la revisión: regla «Los tres usos de werden» en el capítulo 8
 | «Davon hat sogar Herr Brenner gehört.» (Kap. 9, esc. 1) | Correcta; «von etwas hören» = enterarse de algo. |
 | «Wer etwas weiß, sollte es auch sagen.» (Kap. 9, esc. 1) | Relativa con «wer» sin antecedente (quien…): correcta, pero es una estructura que no se ha explicado. |
 | «Seit November ist die Linie 3 nur zweimal ungeplant stehen geblieben.» (Kap. 9, esc. 2) | «ungeplant» como adverbio es algo técnico; alternativa: «… nur zweimal ohne Plan stehen geblieben» suena peor, por eso lo dejé. |
-| «Mehmet, dem die alte Taschenlampe gehört» (Kap. 9, esc. 2) | Correcta (gehören + Dativ); en español queda mejor «el dueño de la linterna». |
+| «Neo, dem die alte Taschenlampe gehört» (Kap. 9, esc. 2) | Correcta (gehören + Dativ); en español queda mejor «el dueño de la linterna». |
 | «Das war die ehrlichste Präsentation, die ich seit Langem gehört habe.» (Kap. 9, esc. 4) | Superlativo declinado + relativa: correcto, algo por encima del nivel del capítulo. |
-| «„Sonderpunkte für Carlos: 3“» (Kap. 9, esc. 4) | Broma con el Tippspiel; «Sonderpunkte» es una palabra compuesta inventada pero transparente. |
+| «„Sonderpunkte für Ariel: 3“» (Kap. 9, esc. 4) | Broma con el Tippspiel; «Sonderpunkte» es una palabra compuesta inventada pero transparente. |
 | «Dann schlägt ganz in der Nähe ein Blitz ein.» (Kap. 10, esc. 1) | «einschlagen» (caer un rayo) es separable; correcto. |
 | «Noch ein junger Mann, der nur an Computer glaubt.» (Kap. 10, esc. 4) | Frase sin verbo principal (habla). «an Computer» en plural sin artículo; también se oye «an Computer und Daten». |
-| «Gestern ist nicht nur die Linie wieder angelaufen, sondern auch eine Freundschaft.» (Kap. 10, esc. 4) | Cambiada a «Heute ist nicht nur die Linie wieder angelaufen, sondern auch eine Freundschaft entstanden.» (Carlos lo piensa de camino a casa). |
+| «Gestern ist nicht nur die Linie wieder angelaufen, sondern auch eine Freundschaft.» (Kap. 10, esc. 4) | Cambiada a «Heute ist nicht nur die Linie wieder angelaufen, sondern auch eine Freundschaft entstanden.» (Ariel lo piensa de camino a casa). |
 | «Sie bekommt einen eigenen Notstrom.» (Kap. 10, esc. 4) | Cambiada a «Sie bekommt eine eigene USV.»; «die USV (unterbrechungsfreie Stromversorgung)» entra en el vocabulario en lugar de «der Server». |
 
 Cambio tras la revisión: en la traducción de «Wer etwas weiß, sollte es auch sagen» (Kap. 9, esc. 1) hay una nota corta: wer = quien / el que (relativo general).
@@ -152,7 +152,7 @@ Cambio tras la revisión: en la traducción de «Wer etwas weiß, sollte es auch
 | «Auch Olena bestand.» (Kap. 12, esc. 2) | «bestehen» sin complemento (= aprobar) es correcto pero escueto; también «Auch Olena hat bestanden». |
 | «Den Kuchen aus Stuttgart hatte er dann doch nicht mitgenommen.» (Kap. 12, esc. 2) | Plusquamperfekt en la narración en Präteritum: correcto; es la respuesta a la broma de Lucía del capítulo 8. |
 | «„Du ist gut. Ich bin Ana.“» (Kap. 12, esc. 2) | Cambiada a «Gern, wir können uns duzen. Ich bin Ana.» |
-| «Frag mich einfach.» / «Frag ruhig, wenn du etwas nicht weißt.» (Kap. 12) | Repiten a propósito las frases de Jonas (Kap. 2) y de Mehmet (Kap. 7). |
+| «Frag mich einfach.» / «Frag ruhig, wenn du etwas nicht weißt.» (Kap. 12) | Repiten a propósito las frases de Jonas (Kap. 2) y de Neo (Kap. 7). |
 
 ## Revisión de continuidad (toda la novela)
 
@@ -164,8 +164,13 @@ Revisados nombres, du/Sie, fechas y hechos que se repiten en los 12 capítulos. 
 | Kap. 8, esc. 2 | «Mein Fahrrad braucht neue Bremsen.» | «Das Fahrrad von Frau Haas braucht neue Bremsen.» | La bici es prestada (del hijo de Frau Haas, Kap. 1). También el ejemplo de «die Bremse». |
 | Kap. 10, esc. 1 | «Ende Mai» | «Mitte Mai» | La última jornada de la liga (Kap. 11) tiene que ser después de la tormenta. |
 | Kap. 10, esc. 1 | «Industriegebiet» | «Gewerbegebiet» | En el Kap. 1 la empresa está en el Gewerbegebiet (también en su vocabulario). |
-| Kap. 11, esc. 1 | «als Fünfzehnter angefangen» | «ganz unten angefangen» | En el Kap. 4 Carlos empieza el último y pasa a 15.º tras su primera jornada. |
+| Kap. 11, esc. 1 | «als Fünfzehnter angefangen» | «ganz unten angefangen» | En el Kap. 4 Ariel empieza el último y pasa a 15.º tras su primera jornada. |
 | Kap. 11–12 | barbacoa en julio | barbacoa en junio | En julio Jonas está en Noruega (Kap. 8). El párrafo del verano del Kap. 12 va ahora en orden: barbacoa (junio), examen y piso (julio), Valencia (agosto). |
 | Kap. 11 y 12 | dos traducciones repetidas con k04-23 y k09-15 | traducciones distintas | El español de cada ejercicio es ahora único en toda la historia (validate.py lo comprueba). |
 
-Comprobado sin cambios: du/Sie (Carlos–Frau Haas, Frau Krüger, Herr Brenner, Frau Berger: Sie; Carlos–Jonas, Mehmet, Tim: du; Carlos–Lena: Sie hasta el Kap. 6, luego du; Mehmet–Lena y Mehmet–Frau Krüger: Sie; Ana: Sie con Frau Haas y Frau Krüger, du con los compañeros), los 20 años de Mehmet en la empresa, los 7 años de Elif y de su último viaje, los meses (septiembre → septiembre) y los cálculos de tiempo («vor sieben Monaten» en abril, «noch fünf Monate» en marzo, «zehn Monate» en casa de Frau Haas). Se queda a propósito: en el Kap. 6 anuncian 20 minutos de retraso y llegan con una hora (el retraso crece).
+Comprobado sin cambios: du/Sie (Ariel–Frau Haas, Frau Krüger, Herr Brenner, Frau Berger: Sie; Ariel–Jonas, Neo, Ole: du; Ariel–Lena: Sie hasta el Kap. 6, luego du; Neo–Lena y Neo–Frau Krüger: Sie; Ana: Sie con Frau Haas y Frau Krüger, du con los compañeros), los 20 años de Neo en la empresa, los 7 años de Elif y de su último viaje, los meses (septiembre → septiembre) y los cálculos de tiempo («vor sieben Monaten» en abril, «noch fünf Monate» en marzo, «zehn Monate» en casa de Frau Haas). Se queda a propósito: en el Kap. 6 anuncian 20 minutos de retraso y llegan con una hora (el retraso crece).
+
+## Cambios posteriores
+
+- **Más repaso** (añadido al final, sin mover ID): k11-37 a k11-42 en el repaso del capítulo 11 (während + Gen, bis ×2, bevor, weder … noch, wegen) y k12-49 a k12-54 en el examen final (trotz, nicht nur … sondern auch, während + Gen, während conjunción, bis, dank). Ahora cada tema tiene al menos 6 ejercicios y al menos uno de repaso fuera de su capítulo.
+- **Nombres** (con `tools/namen_tauschen.py` y `tools/geschichte/namen.txt`): Carlos → Ariel, Mehmet → Neo, Tim → Ole. La regla del Genitiv (Kap. 4) usa ahora «Jonas'» como ejemplo de nombre acabado en -s.

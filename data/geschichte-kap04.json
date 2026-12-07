@@ -17,14 +17,14 @@
   {
    "id": "k-genitiv",
    "titel": "Genitiv: Wessen …? – des Chefs, der Saison",
-   "muster": "Wessen Name steht oben? – Der Name DES CHEFS.\n             mask. / neutro                 fem. / plural\nartículo     des Chefs, des Spiels          der Saison, der Spiele\nein / mein   eines Elektrikers, unseres Chefs   einer Mannschaft, unserer Firma\nadjetivo     des letzten Spieltags (-en)    der letzten Spiele (-en)\nnombres      Mehmets Tipps · Carlos' Tipp (acaba en -s → apóstrofo)",
-   "erklaerung_es": "El Genitiv expresa de quién es algo o a qué pertenece: «der Name des Chefs» (el nombre del jefe). Se pregunta con wessen + sustantivo: «Wessen Name steht oben?». Masculino y neutro: des / eines y el sustantivo añade -s (des Chefs) o -es si es corto (des Spiels o des Spieles). Femenino y plural: der / einer y el sustantivo no cambia (der Saison, der Spiele). El adjetivo siempre termina en -en. Con nombres de persona basta una -s sin apóstrofo (Mehmets Tipps); si el nombre acaba en -s, -x o -z, solo se pone un apóstrofo (Carlos' Tipp). Al hablar se usa mucho von + Dativ (der Tipp von Carlos), pero el Genitiv es normal por escrito y en expresiones fijas.",
+   "muster": "Wessen Name steht oben? – Der Name DES CHEFS.\n             mask. / neutro                 fem. / plural\nartículo     des Chefs, des Spiels          der Saison, der Spiele\nein / mein   eines Elektrikers, unseres Chefs   einer Mannschaft, unserer Firma\nadjetivo     des letzten Spieltags (-en)    der letzten Spiele (-en)\nnombres      Neos Tipps · Jonas' Auto (acaba en -s → apóstrofo)",
+   "erklaerung_es": "El Genitiv expresa de quién es algo o a qué pertenece: «der Name des Chefs» (el nombre del jefe). Se pregunta con wessen + sustantivo: «Wessen Name steht oben?». Masculino y neutro: des / eines y el sustantivo añade -s (des Chefs) o -es si es corto (des Spiels o des Spieles). Femenino y plural: der / einer y el sustantivo no cambia (der Saison, der Spiele). El adjetivo siempre termina en -en. Con nombres de persona basta una -s sin apóstrofo (Neos Tipps); si el nombre acaba en -s, -x o -z, solo se pone un apóstrofo (Jonas' Auto). Al hablar se usa mucho von + Dativ (der Tipp von Ariel), pero el Genitiv es normal por escrito y en expresiones fijas.",
    "beispiele": [
     "Der Sieger der Saison bekommt einen Pokal.",
     "Wessen Name steht ganz oben?",
     "Das ist der Name unseres Chefs.",
-    "Das sind Mehmets Tipps.",
-    "Genau Carlos' Tipp!",
+    "Das sind Neos Tipps.",
+    "Genau Ariels Tipp!",
     "Das war der beste Tipp des Wochenendes."
    ],
    "fehler": [
@@ -34,9 +34,9 @@
      "warum": "Genitiv masculino: unseres + -s en el sustantivo."
     },
     {
-     "falsch": "Das sind Mehmet's Tipps.",
-     "richtig": "Das sind Mehmets Tipps.",
-     "warum": "En alemán el Genitiv de un nombre va sin apóstrofo (salvo si acaba en -s: Carlos')."
+     "falsch": "Das sind Neo's Tipps.",
+     "richtig": "Das sind Neos Tipps.",
+     "warum": "En alemán el Genitiv de un nombre va sin apóstrofo (salvo si acaba en -s, -x o -z: Jonas')."
     },
     {
      "falsch": "Wer Name steht oben?",
@@ -83,8 +83,8 @@
    "titel": "Die Tabelle",
    "absaetze": [
     {
-     "de": "Anfang November hängt in der Werkstatt ein großes Whiteboard mit einer langen Tabelle. Oben steht in roter Schrift: „Tippspiel Brenner Technik“. Daneben hängt ein Foto vom letzten Sommer: Kollegen mit Würstchen am Grill. Carlos bleibt davor stehen. „Das ist also ein Tippspiel!“",
-     "es": "A principios de noviembre, en el taller hay colgada una pizarra blanca grande con una tabla larga. Arriba pone en letras rojas: «Porra Brenner Technik». Al lado hay una foto del verano pasado: compañeros con salchichas junto a la barbacoa. Carlos se para delante. —¡Así que esto es una porra!"
+     "de": "Anfang November hängt in der Werkstatt ein großes Whiteboard mit einer langen Tabelle. Oben steht in roter Schrift: „Tippspiel Brenner Technik“. Daneben hängt ein Foto vom letzten Sommer: Kollegen mit Würstchen am Grill. Ariel bleibt davor stehen. „Das ist also ein Tippspiel!“",
+     "es": "A principios de noviembre, en el taller hay colgada una pizarra blanca grande con una tabla larga. Arriba pone en letras rojas: «Porra Brenner Technik». Al lado hay una foto del verano pasado: compañeros con salchichas junto a la barbacoa. Ariel se para delante. —¡Así que esto es una porra!"
     },
     {
      "de": "Jonas erklärt ihm die Regeln. Vor jedem Spieltag tippt jeder die Ergebnisse der neun Bundesligaspiele. Für ein genaues Ergebnis gibt es drei Punkte, für den richtigen Sieger einen Punkt.",
@@ -95,12 +95,12 @@
      "es": "—¿Y qué se gana? —El ganador de la temporada se lleva una copa. Y el último de la tabla tiene que hacer una barbacoa para todos en verano. —Jonas se ríe—. Ya han pasado diez jornadas. Así que empiezas desde abajo del todo."
     },
     {
-     "de": "Carlos schaut auf die Tabelle. „Wessen Name steht ganz oben?“ – „Das ist der Name unseres Chefs. Herr Brenner spielt auch mit, und er tippt leider sehr gut.“",
-     "es": "Carlos mira la tabla. —¿De quién es el nombre que está arriba del todo? —Es el nombre de nuestro jefe. El señor Brenner también juega, y por desgracia acierta mucho."
+     "de": "Ariel schaut auf die Tabelle. „Wessen Name steht ganz oben?“ – „Das ist der Name unseres Chefs. Herr Brenner spielt auch mit, und er tippt leider sehr gut.“",
+     "es": "Ariel mira la tabla. —¿De quién es el nombre que está arriba del todo? —Es el nombre de nuestro jefe. El señor Brenner también juega, y por desgracia acierta mucho."
     },
     {
-     "de": "„Und wessen Tipps sind das hier, mit dem grünen Stift?“ – „Das sind Mehmets Tipps. Er ist Zweiter.“ Carlos ist überrascht. Der ruhige Mehmet, ein Fußballfan? „Mehmet ist seit dreißig Jahren Dortmund-Fan“, sagt Jonas leise. „Sprich nie schlecht über den BVB, wenn er in der Nähe ist.“",
-     "es": "—¿Y de quién son estos pronósticos, los del rotulador verde? —Son los de Mehmet. Va segundo. Carlos se sorprende. ¿El tranquilo de Mehmet, aficionado al fútbol? —Mehmet es del Dortmund desde hace treinta años —dice Jonas en voz baja—. Nunca hables mal del BVB si él está cerca."
+     "de": "„Und wessen Tipps sind das hier, mit dem grünen Stift?“ – „Das sind Neos Tipps. Er ist Zweiter.“ Ariel ist überrascht. Der ruhige Neo, ein Fußballfan? „Neo ist seit dreißig Jahren Dortmund-Fan“, sagt Jonas leise. „Sprich nie schlecht über den BVB, wenn er in der Nähe ist.“",
+     "es": "—¿Y de quién son estos pronósticos, los del rotulador verde? —Son los de Neo. Va segundo. Ariel se sorprende. ¿El tranquilo de Neo, aficionado al fútbol? —Neo es del Dortmund desde hace treinta años —dice Jonas en voz baja—. Nunca hables mal del BVB si él está cerca."
     }
    ],
    "saetze": [
@@ -172,11 +172,11 @@
     },
     {
      "id": "k04-04",
-     "es": "Jonas le explica a Carlos las reglas de la porra.",
+     "es": "Jonas le explica a Ariel las reglas de la porra.",
      "chunks": [
       "Jonas",
       "erklärt",
-      "Carlos",
+      "Ariel",
       "die Regeln",
       "des Tippspiels"
      ],
@@ -190,9 +190,9 @@
     },
     {
      "id": "k04-05",
-     "es": "Carlos empezará desde abajo del todo.",
+     "es": "Ariel empezará desde abajo del todo.",
      "chunks": [
-      "Carlos",
+      "Ariel",
       "wird",
       "ganz unten",
       "starten"
@@ -207,10 +207,10 @@
     },
     {
      "id": "k04-06",
-     "es": "Aunque Carlos no entiende nada de fútbol, participa.",
+     "es": "Aunque Ariel no entiende nada de fútbol, participa.",
      "chunks": [
       "Obwohl",
-      "Carlos nichts von Fußball versteht, macht er mit"
+      "Ariel nichts von Fußball versteht, macht er mit"
      ],
      "konnektor": {
       "i": 0,
@@ -232,32 +232,32 @@
    "titel": "Bayern oder Dortmund?",
    "absaetze": [
     {
-     "de": "In der Mittagspause beginnt die Diskussion. Jonas trägt seine rote Mütze, und Mehmet hat eine gelbe Tasse mit dem Logo des BVB in der Hand.",
-     "es": "En la pausa del mediodía empieza la discusión. Jonas lleva su gorra roja y Mehmet tiene en la mano una taza amarilla con el escudo del BVB."
+     "de": "In der Mittagspause beginnt die Diskussion. Jonas trägt seine rote Mütze, und Neo hat eine gelbe Tasse mit dem Logo des BVB in der Hand.",
+     "es": "En la pausa del mediodía empieza la discusión. Jonas lleva su gorra roja y Neo tiene en la mano una taza amarilla con el escudo del BVB."
     },
     {
      "de": "„Bayern hat einfach die bessere Mannschaft“, sagt Jonas. „Wir haben die teureren Spieler und mehr Titel. Am Ende wird Bayern wieder Meister werden, wie immer.“",
      "es": "—El Bayern tiene sencillamente el mejor equipo —dice Jonas—. Tenemos los jugadores más caros y más títulos. Al final el Bayern volverá a ser campeón, como siempre."
     },
     {
-     "de": "„Teurer heißt nicht besser“, antwortet Mehmet ruhig. „Dortmund hat das größere Stadion und die lautere Südtribüne. Und unsere Fans sind treuer.“",
-     "es": "—Más caro no quiere decir mejor —contesta Mehmet con calma—. El Dortmund tiene el estadio más grande y la grada sur más ruidosa. Y nuestros aficionados son más fieles."
+     "de": "„Teurer heißt nicht besser“, antwortet Neo ruhig. „Dortmund hat das größere Stadion und die lautere Südtribüne. Und unsere Fans sind treuer.“",
+     "es": "—Más caro no quiere decir mejor —contesta Neo con calma—. El Dortmund tiene el estadio más grande y la grada sur más ruidosa. Y nuestros aficionados son más fieles."
     },
     {
      "de": "„Treuer?“ Jonas lacht. „Wir haben die treueren Fans! Und das werden wir dir im Rückspiel zeigen.“",
      "es": "—¿Más fieles? —Jonas se ríe—. ¡Los más fieles son los nuestros! Y te lo vamos a demostrar en el partido de vuelta."
     },
     {
-     "de": "Carlos hört zu und versteht nur die Hälfte. Plötzlich fragt Mehmet ihn: „Und du, Carlos? Für welchen Verein bist du?“ Carlos denkt an Valencia. „In Spanien bin ich für den FC Valencia. In Deutschland weiß ich es noch nicht.“",
-     "es": "Carlos escucha y solo entiende la mitad. De repente Mehmet le pregunta: —¿Y tú, Carlos? ¿De qué equipo eres? Carlos piensa en Valencia. —En España soy del Valencia. En Alemania todavía no lo sé."
+     "de": "Ariel hört zu und versteht nur die Hälfte. Plötzlich fragt Neo ihn: „Und du, Ariel? Für welchen Verein bist du?“ Ariel denkt an Valencia. „In Spanien bin ich für den FC Valencia. In Deutschland weiß ich es noch nicht.“",
+     "es": "Ariel escucha y solo entiende la mitad. De repente Neo le pregunta: —¿Y tú, Ariel? ¿De qué equipo eres? Ariel piensa en Valencia. —En España soy del Valencia. En Alemania todavía no lo sé."
     },
     {
-     "de": "„Eine klügere Antwort habe ich heute noch nicht gehört“, sagt Frau Krüger, die gerade vorbeikommt. Alle lachen, sogar Mehmet.",
-     "es": "—Hoy no he oído una respuesta más inteligente —dice la señora Krüger, que justo pasa por allí. Todos se ríen, incluso Mehmet."
+     "de": "„Eine klügere Antwort habe ich heute noch nicht gehört“, sagt Frau Krüger, die gerade vorbeikommt. Alle lachen, sogar Neo.",
+     "es": "—Hoy no he oído una respuesta más inteligente —dice la señora Krüger, que justo pasa por allí. Todos se ríen, incluso Neo."
     },
     {
-     "de": "„Und Sie, Frau Krüger?“, fragt Jonas. „Ich bin für den VfB Stuttgart“, sagt sie. „Der VfB hat zwar nicht die teureren Spieler, aber die schönere Stadt.“ Da sind Jonas und Mehmet zum ersten Mal einer Meinung: „Nein!“",
-     "es": "—¿Y usted, señora Krüger? —pregunta Jonas. —Yo soy del VfB Stuttgart —dice ella—. Es verdad que el VfB no tiene los jugadores más caros, pero sí la ciudad más bonita. Y ahí Jonas y Mehmet están de acuerdo por primera vez: —¡No!"
+     "de": "„Und Sie, Frau Krüger?“, fragt Jonas. „Ich bin für den VfB Stuttgart“, sagt sie. „Der VfB hat zwar nicht die teureren Spieler, aber die schönere Stadt.“ Da sind Jonas und Neo zum ersten Mal einer Meinung: „Nein!“",
+     "es": "—¿Y usted, señora Krüger? —pregunta Jonas. —Yo soy del VfB Stuttgart —dice ella—. Es verdad que el VfB no tiene los jugadores más caros, pero sí la ciudad más bonita. Y ahí Jonas y Neo están de acuerdo por primera vez: —¡No!"
     }
    ],
    "saetze": [
@@ -392,35 +392,35 @@
    ]
   },
   {
-   "titel": "Carlos tippt",
+   "titel": "Ariel tippt",
    "absaetze": [
     {
-     "de": "Am Donnerstagabend sitzt Carlos vor dem Laptop. Bis Freitag muss er seine Tipps für den elften Spieltag abgeben. Er kennt nur wenige Mannschaften: Bayern, Dortmund … und dann wird es schwierig.",
-     "es": "El jueves por la noche, Carlos está sentado delante del portátil. Tiene que entregar sus pronósticos de la jornada once antes del viernes. Solo conoce unos pocos equipos: el Bayern, el Dortmund… y a partir de ahí se complica."
+     "de": "Am Donnerstagabend sitzt Ariel vor dem Laptop. Bis Freitag muss er seine Tipps für den elften Spieltag abgeben. Er kennt nur wenige Mannschaften: Bayern, Dortmund … und dann wird es schwierig.",
+     "es": "El jueves por la noche, Ariel está sentado delante del portátil. Tiene que entregar sus pronósticos de la jornada once antes del viernes. Solo conoce unos pocos equipos: el Bayern, el Dortmund… y a partir de ahí se complica."
     },
     {
-     "de": "Er ruft Lucía an. „Tipp doch nach den Farben der Trikots“, schlägt sie vor. „Oder nach den Namen der Städte.“ Carlos lacht. „Das ist keine bessere Methode als Würfeln.“",
-     "es": "Llama a Lucía. —Pues elige por los colores de las camisetas —le propone ella—. O por los nombres de las ciudades. Carlos se ríe. —Eso no es mejor método que tirar un dado."
+     "de": "Er ruft Lucía an. „Tipp doch nach den Farben der Trikots“, schlägt sie vor. „Oder nach den Namen der Städte.“ Ariel lacht. „Das ist keine bessere Methode als Würfeln.“",
+     "es": "Llama a Lucía. —Pues elige por los colores de las camisetas —le propone ella—. O por los nombres de las ciudades. Ariel se ríe. —Eso no es mejor método que tirar un dado."
     },
     {
      "de": "Dann hat er eine Idee. Er liest im Internet die Tabelle der Bundesliga und die Ergebnisse der letzten Spiele. Er tippt einfach immer auf die Mannschaft mit mehr Punkten. Wenn zwei Mannschaften fast gleich stark sind, tippt er ein Unentschieden. Das dauert eine Stunde, aber am Ende ist er zufrieden. Seine Tipps sehen logischer aus als die von Jonas.",
      "es": "Entonces se le ocurre una idea. Mira en internet la clasificación de la Bundesliga y los resultados de los últimos partidos. Siempre apuesta por el equipo con más puntos. Si dos equipos están casi igualados, pone empate. Tarda una hora, pero al final está satisfecho. Sus pronósticos parecen más lógicos que los de Jonas."
     },
     {
-     "de": "Nur bei einem Spiel macht er eine Ausnahme: Dortmund gegen Leverkusen. Obwohl Leverkusen in der Tabelle vorne steht, tippt er einen Sieg des BVB, 2:1. „Für Mehmet“, denkt er.",
-     "es": "Solo en un partido hace una excepción: Dortmund contra Leverkusen. Aunque el Leverkusen va por delante en la tabla, pone una victoria del BVB, 2-1. «Por Mehmet», piensa."
+     "de": "Nur bei einem Spiel macht er eine Ausnahme: Dortmund gegen Leverkusen. Obwohl Leverkusen in der Tabelle vorne steht, tippt er einen Sieg des BVB, 2:1. „Für Neo“, denkt er.",
+     "es": "Solo en un partido hace una excepción: Dortmund contra Leverkusen. Aunque el Leverkusen va por delante en la tabla, pone una victoria del BVB, 2-1. «Por Neo», piensa."
     },
     {
-     "de": "Am Freitagmorgen gibt er Jonas den Zettel. Jonas liest ihn und hebt die Augenbrauen. „Interessant. Wessen Methode ist das? Die eines Fußballprofis?“ – „Nein“, sagt Carlos. „Die eines Elektrikers: ganz logisch.“",
-     "es": "El viernes por la mañana le da a Jonas el papel. Jonas lo lee y levanta las cejas. —Interesante. ¿De quién es este método? ¿De un futbolista profesional? —No —dice Carlos—. De un electricista: pura lógica."
+     "de": "Am Freitagmorgen gibt er Jonas den Zettel. Jonas liest ihn und hebt die Augenbrauen. „Interessant. Wessen Methode ist das? Die eines Fußballprofis?“ – „Nein“, sagt Ariel. „Die eines Elektrikers: ganz logisch.“",
+     "es": "El viernes por la mañana le da a Jonas el papel. Jonas lo lee y levanta las cejas. —Interesante. ¿De quién es este método? ¿De un futbolista profesional? —No —dice Ariel—. De un electricista: pura lógica."
     }
    ],
    "saetze": [
     {
      "id": "k04-13",
-     "es": "Carlos apuesta por el equipo con más puntos.",
+     "es": "Ariel apuesta por el equipo con más puntos.",
      "chunks": [
-      "Carlos tippt auf die Mannschaft mit",
+      "Ariel tippt auf die Mannschaft mit",
       "mehr Punkten"
      ],
      "luecke": {
@@ -440,9 +440,9 @@
     },
     {
      "id": "k04-14",
-     "es": "Carlos pronostica una victoria del BVB.",
+     "es": "Ariel pronostica una victoria del BVB.",
      "chunks": [
-      "Carlos",
+      "Ariel",
       "tippt",
       "einen Sieg",
       "des BVB"
@@ -457,9 +457,9 @@
     },
     {
      "id": "k04-15",
-     "es": "Carlos lee los resultados de los últimos partidos.",
+     "es": "Ariel lee los resultados de los últimos partidos.",
      "chunks": [
-      "Carlos",
+      "Ariel",
       "liest",
       "die Ergebnisse",
       "der letzten Spiele"
@@ -496,9 +496,9 @@
     },
     {
      "id": "k04-17",
-     "es": "Carlos apuesta por el Dortmund, aunque el Leverkusen va por delante.",
+     "es": "Ariel apuesta por el Dortmund, aunque el Leverkusen va por delante.",
      "chunks": [
-      "Carlos tippt auf Dortmund,",
+      "Ariel tippt auf Dortmund,",
       "obwohl",
       "Leverkusen vorne steht"
      ],
@@ -518,11 +518,11 @@
     },
     {
      "id": "k04-18",
-     "es": "Antes del viernes, Carlos entregará sus pronósticos.",
+     "es": "Antes del viernes, Ariel entregará sus pronósticos.",
      "chunks": [
       "bis Freitag",
       "wird",
-      "Carlos",
+      "Ariel",
       "seine Tipps",
       "abgeben"
      ],
@@ -541,32 +541,32 @@
    "titel": "Der Spieltag",
    "absaetze": [
     {
-     "de": "Am Montag stehen alle vor dem Whiteboard. Jonas trägt die Punkte des Wochenendes ein. Bayern hat gewonnen, Dortmund auch: 2:1 gegen Leverkusen. Genau Carlos' Tipp!",
-     "es": "El lunes, todos están delante de la pizarra. Jonas apunta los puntos del fin de semana. El Bayern ha ganado, el Dortmund también: 2-1 contra el Leverkusen. ¡Justo el pronóstico de Carlos!"
+     "de": "Am Montag stehen alle vor dem Whiteboard. Jonas trägt die Punkte des Wochenendes ein. Bayern hat gewonnen, Dortmund auch: 2:1 gegen Leverkusen. Genau Ariels Tipp!",
+     "es": "El lunes, todos están delante de la pizarra. Jonas apunta los puntos del fin de semana. El Bayern ha ganado, el Dortmund también: 2-1 contra el Leverkusen. ¡Justo el pronóstico de Ariel!"
     },
     {
-     "de": "„Drei Punkte für Carlos!“, ruft Jonas. „Und noch vier richtige Sieger.“ Mit sieben Punkten hat Carlos an diesem Spieltag mehr Punkte als alle anderen. Er ist nicht mehr Letzter, sondern Fünfzehnter.",
-     "es": "—¡Tres puntos para Carlos! —exclama Jonas—. Y otros cuatro ganadores acertados. Con siete puntos, Carlos ha sacado en esta jornada más puntos que nadie. Ya no es el último, sino el decimoquinto."
+     "de": "„Drei Punkte für Ariel!“, ruft Jonas. „Und noch vier richtige Sieger.“ Mit sieben Punkten hat Ariel an diesem Spieltag mehr Punkte als alle anderen. Er ist nicht mehr Letzter, sondern Fünfzehnter.",
+     "es": "—¡Tres puntos para Ariel! —exclama Jonas—. Y otros cuatro ganadores acertados. Con siete puntos, Ariel ha sacado en esta jornada más puntos que nadie. Ya no es el último, sino el decimoquinto."
     },
     {
-     "de": "Kurz darauf kommt Herr Brenner in die Werkstatt und schaut auf die Tabelle. „Wessen Tipp war das 2:1?“ – „Meiner“, sagt Carlos. „Respekt“, sagt der Chef. „Dann muss ich nächste Woche besser aufpassen.“",
-     "es": "Poco después, el señor Brenner entra en el taller y mira la tabla. —¿De quién era el 2-1? —Mío —dice Carlos. —Enhorabuena —dice el jefe—. Entonces la semana que viene tendré que andarme con más cuidado."
+     "de": "Kurz darauf kommt Herr Brenner in die Werkstatt und schaut auf die Tabelle. „Wessen Tipp war das 2:1?“ – „Meiner“, sagt Ariel. „Respekt“, sagt der Chef. „Dann muss ich nächste Woche besser aufpassen.“",
+     "es": "Poco después, el señor Brenner entra en el taller y mira la tabla. —¿De quién era el 2-1? —Mío —dice Ariel. —Enhorabuena —dice el jefe—. Entonces la semana que viene tendré que andarme con más cuidado."
     },
     {
-     "de": "Mehmet steht mit seiner gelben Tasse daneben. „Anfängerglück“, sagt er. Aber dann lächelt er ein bisschen. „Wer hat dir den Tipp für das Dortmund-Spiel gegeben?“",
-     "es": "Mehmet está al lado con su taza amarilla. —Suerte del principiante —dice. Pero luego sonríe un poco. —¿Quién te ha dado el pronóstico del partido del Dortmund?"
+     "de": "Neo steht mit seiner gelben Tasse daneben. „Anfängerglück“, sagt er. Aber dann lächelt er ein bisschen. „Wer hat dir den Tipp für das Dortmund-Spiel gegeben?“",
+     "es": "Neo está al lado con su taza amarilla. —Suerte del principiante —dice. Pero luego sonríe un poco. —¿Quién te ha dado el pronóstico del partido del Dortmund?"
     },
     {
-     "de": "„Niemand“, sagt Carlos. „Ich habe an dich gedacht.“",
-     "es": "—Nadie —dice Carlos—. He pensado en ti."
+     "de": "„Niemand“, sagt Ariel. „Ich habe an dich gedacht.“",
+     "es": "—Nadie —dice Ariel—. He pensado en ti."
     },
     {
-     "de": "Mehmet schweigt einen Moment. Dann klopft er Carlos auf die Schulter. „Das war der beste Tipp des Wochenendes.“ Carlos grinst. „Am Ende der Saison werde ich vor dir stehen.“ – „Das werden wir sehen“, sagt Mehmet.",
-     "es": "Mehmet se queda callado un momento. Luego le da una palmada en el hombro a Carlos. —Ha sido el mejor pronóstico del fin de semana. Carlos sonríe. —Al final de la temporada estaré por delante de ti. —Eso ya lo veremos —dice Mehmet."
+     "de": "Neo schweigt einen Moment. Dann klopft er Ariel auf die Schulter. „Das war der beste Tipp des Wochenendes.“ Ariel grinst. „Am Ende der Saison werde ich vor dir stehen.“ – „Das werden wir sehen“, sagt Neo.",
+     "es": "Neo se queda callado un momento. Luego le da una palmada en el hombro a Ariel. —Ha sido el mejor pronóstico del fin de semana. Ariel sonríe. —Al final de la temporada estaré por delante de ti. —Eso ya lo veremos —dice Neo."
     },
     {
-     "de": "Am Nachmittag bringt Mehmet zwei Kaffee in die Werkstatt, einen für sich und einen für Carlos. Jonas sieht es und flüstert: „Wow. Das hat er noch nie für einen Kollegen gemacht.“",
-     "es": "Por la tarde, Mehmet trae dos cafés al taller, uno para él y otro para Carlos. Jonas lo ve y susurra: —Vaya. Eso nunca lo había hecho por ningún compañero."
+     "de": "Am Nachmittag bringt Neo zwei Kaffee in die Werkstatt, einen für sich und einen für Ariel. Jonas sieht es und flüstert: „Wow. Das hat er noch nie für einen Kollegen gemacht.“",
+     "es": "Por la tarde, Neo trae dos cafés al taller, uno para él y otro para Ariel. Jonas lo ve y susurra: —Vaya. Eso nunca lo había hecho por ningún compañero."
     }
    ],
    "saetze": [
@@ -594,18 +594,18 @@
     },
     {
      "id": "k04-20",
-     "es": "Son los pronósticos de Mehmet.",
+     "es": "Son los pronósticos de Neo.",
      "chunks": [
       "Das sind",
-      "Mehmets Tipps"
+      "Neos Tipps"
      ],
      "luecke": {
       "i": 1,
-      "wort": "Mehmets",
+      "wort": "Neos",
       "falsch": [
-       "Mehmet's",
-       "Mehmet",
-       "Mehmetes"
+       "Neo's",
+       "Neo",
+       "des Neo"
       ],
       "hinweis": "Nombres de persona en Genitiv: -s sin apóstrofo."
      },
@@ -616,11 +616,11 @@
     },
     {
      "id": "k04-21",
-     "es": "En esta jornada Carlos ha sacado más puntos que nadie.",
+     "es": "En esta jornada Ariel ha sacado más puntos que nadie.",
      "chunks": [
       "an diesem Spieltag",
       "hat",
-      "Carlos",
+      "Ariel",
       "mehr Punkte",
       "als alle anderen"
      ],
@@ -675,10 +675,10 @@
     },
     {
      "id": "k04-24",
-     "es": "Aunque Mehmet habla poco, le trae un café a Carlos.",
+     "es": "Aunque Neo habla poco, le trae un café a Ariel.",
      "chunks": [
       "Obwohl",
-      "Mehmet wenig spricht, bringt er Carlos einen Kaffee"
+      "Neo wenig spricht, bringt er Ariel einen Kaffee"
      ],
      "konnektor": {
       "i": 0,
@@ -766,9 +766,9 @@
   },
   {
    "id": "k04-28",
-   "es": "A Mehmet le parecen más fieles los aficionados del Dortmund.",
+   "es": "A Neo le parecen más fieles los aficionados del Dortmund.",
    "chunks": [
-    "Mehmet",
+    "Neo",
     "findet",
     "die Dortmunder Fans",
     "treuer"
@@ -805,11 +805,11 @@
   },
   {
    "id": "k04-30",
-   "es": "La semana que viene Carlos volverá a pronosticar.",
+   "es": "La semana que viene Ariel volverá a pronosticar.",
    "chunks": [
     "nächste Woche",
     "wird",
-    "Carlos",
+    "Ariel",
     "wieder",
     "tippen"
    ],
@@ -824,9 +824,9 @@
   },
   {
    "id": "k04-31",
-   "es": "Carlos se ríe, aunque va el último.",
+   "es": "Ariel se ríe, aunque va el último.",
    "chunks": [
-    "Carlos lacht,",
+    "Ariel lacht,",
     "obwohl",
     "er Letzter ist"
    ],
@@ -978,7 +978,7 @@
    "de": "Anfängerglück",
    "pl": "",
    "es": "suerte del principiante",
-   "bsp": "„Anfängerglück“, sagt Mehmet."
+   "bsp": "„Anfängerglück“, sagt Neo."
   },
   {
    "id": "k04-w15",
@@ -986,7 +986,7 @@
    "de": "auf die Schulter klopfen",
    "pl": "",
    "es": "dar una palmada en el hombro",
-   "bsp": "Dann klopft er Carlos auf die Schulter."
+   "bsp": "Dann klopft er Ariel auf die Schulter."
   }
  ]
 }

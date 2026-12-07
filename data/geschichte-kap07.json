@@ -49,11 +49,11 @@
   {
    "id": "k-verben-dativ",
    "titel": "Verben mit Dativ: helfen, gefallen, vertrauen …",
-   "muster": "jemandem: helfen · danken · antworten · gefallen · gehören · glauben · vertrauen · widersprechen · zuhören · fehlen\nCarlos hilft DEM Praktikanten.          Wem hilft Carlos? – Dem Praktikanten.\nDie Taschenlampe gehört IHM.            KIRA gefällt IHR.\nmir · dir · ihm · ihr · uns · euch · ihnen / Ihnen",
+   "muster": "jemandem: helfen · danken · antworten · gefallen · gehören · glauben · vertrauen · widersprechen · zuhören · fehlen\nAriel hilft DEM Praktikanten.          Wem hilft Ariel? – Dem Praktikanten.\nDie Taschenlampe gehört IHM.            KIRA gefällt IHR.\nmir · dir · ihm · ihr · uns · euch · ihnen / Ihnen",
    "erklaerung_es": "Algunos verbos llevan el complemento en Dativ aunque en español parezca un complemento directo: «Jetzt helfe ich dir» (te ayudo), «Ich danke Ihnen» (le doy las gracias). Se pregunta con wem. Con gefallen, gehören y fehlen, la cosa es el sujeto y la persona va en Dativ: «KIRA gefällt ihr» (a ella le gusta KIRA), «Die Taschenlampe gehört ihm» (la linterna es suya), «Dem Lager fehlt Fett» (al rodamiento le falta grasa). glauben lleva Dativ con personas o fuentes («Ich glaube dem Tablet nicht»), pero Akkusativ con lo que se dice («Das glaube ich nicht»). Apréndelos siempre con «jemandem»: jemandem helfen, jemandem vertrauen.",
    "beispiele": [
     "Jetzt helfe ich dir.",
-    "Die gehört Mehmet.",
+    "Die gehört Neo.",
     "Ich glaube dem Tablet nicht",
     "Ich vertraue den Daten.",
     "Entschuldigung, aber ich muss Ihnen widersprechen.",
@@ -82,18 +82,18 @@
    "id": "k-n-dekl",
    "titel": "N-Deklination: der Praktikant → dem Praktikanten",
    "muster": "            Nom.              Akk.                Dat.                Gen.\nsingular    der Praktikant    den PraktikantEN    dem PraktikantEN    des PraktikantEN\n            der Kollege       den KollegeN        dem KollegeN        des KollegeN\n            der Herr          den HerrN           dem HerrN           des HerrN\n¿Cuáles? masculinos de persona en -e (Kollege, Kunde, Junge) y en -ant, -ent, -ist\n(Praktikant, Student, Polizist); además Mensch, Herr, Nachbar.",
-   "erklaerung_es": "Un grupo de sustantivos masculinos añade -n o -en en todos los casos menos en el Nominativ singular: «Carlos zeigt dem Praktikanten die Halle», «Ich muss zu Herrn Brenner». Son sobre todo nombres de persona que acaban en -e (der Kollege, der Kunde, der Junge) o en -ant, -ent, -ist (der Praktikant, der Student, der Polizist), y unos pocos más: der Mensch, der Herr, der Nachbar. Herr añade solo -n en singular (Herrn) y -en en plural (Herren). Por eso en una carta se escribe «Sehr geehrter Herr Brenner», pero el sobre va «an Herrn Brenner». Truco: si el artículo ya no es der (den, dem, des), el sustantivo lleva -(e)n.",
+   "erklaerung_es": "Un grupo de sustantivos masculinos añade -n o -en en todos los casos menos en el Nominativ singular: «Ariel zeigt dem Praktikanten die Halle», «Ich muss zu Herrn Brenner». Son sobre todo nombres de persona que acaban en -e (der Kollege, der Kunde, der Junge) o en -ant, -ent, -ist (der Praktikant, der Student, der Polizist), y unos pocos más: der Mensch, der Herr, der Nachbar. Herr añade solo -n en singular (Herrn) y -en en plural (Herren). Por eso en una carta se escribe «Sehr geehrter Herr Brenner», pero el sobre va «an Herrn Brenner». Truco: si el artículo ya no es der (den, dem, des), el sustantivo lleva -(e)n.",
    "beispiele": [
     "können Sie dem Praktikanten heute die Halle zeigen?",
     "Ich muss gleich zu Herrn Brenner.",
     "Wir haben einen Termin mit einem wichtigen Kunden.",
-    "In der Pause stellt Carlos dem Studenten die Kollegen vor",
+    "In der Pause stellt Ariel dem Studenten die Kollegen vor",
     "Heute erklärt er einem Praktikanten die Halle"
    ],
    "fehler": [
     {
-     "falsch": "Carlos zeigt dem Praktikant die Halle.",
-     "richtig": "Carlos zeigt dem Praktikanten die Halle.",
+     "falsch": "Ariel zeigt dem Praktikant die Halle.",
+     "richtig": "Ariel zeigt dem Praktikanten die Halle.",
      "warum": "Praktikant es de la N-Deklination: dem Praktikanten."
     },
     {
@@ -115,24 +115,24 @@
    "titel": "Der Praktikant",
    "absaetze": [
     {
-     "de": "Anfang Februar ist es in Stuttgart grau und kalt. An einem Montagmorgen steht ein junger Mann vor der Werkstatt. Er ist sehr groß, trägt eine Brille und hält einen Helm in der Hand. „Hallo, ich bin Tim. Ich bin der neue Praktikant.“",
-     "es": "A principios de febrero, en Stuttgart está gris y hace frío. Un lunes por la mañana hay un joven delante del taller. Es muy alto, lleva gafas y tiene un casco en la mano. —Hola, soy Tim. Soy el nuevo becario."
+     "de": "Anfang Februar ist es in Stuttgart grau und kalt. An einem Montagmorgen steht ein junger Mann vor der Werkstatt. Er ist sehr groß, trägt eine Brille und hält einen Helm in der Hand. „Hallo, ich bin Ole. Ich bin der neue Praktikant.“",
+     "es": "A principios de febrero, en Stuttgart está gris y hace frío. Un lunes por la mañana hay un joven delante del taller. Es muy alto, lleva gafas y tiene un casco en la mano. —Hola, soy Ole. Soy el nuevo becario."
     },
     {
-     "de": "Frau Krüger begrüßt ihn und dreht sich dann zu Carlos. „Herr García, können Sie dem Praktikanten heute die Halle zeigen? Ich muss gleich zu Herrn Brenner. Wir haben einen Termin mit einem wichtigen Kunden.“ Carlos nickt.",
-     "es": "La señora Krüger lo saluda y luego se vuelve hacia Carlos. —Señor García, ¿puede enseñarle hoy la nave al becario? Ahora mismo tengo que ir a ver al señor Brenner. Tenemos una cita con un cliente importante. Carlos asiente."
+     "de": "Frau Krüger begrüßt ihn und dreht sich dann zu Ariel. „Herr García, können Sie dem Praktikanten heute die Halle zeigen? Ich muss gleich zu Herrn Brenner. Wir haben einen Termin mit einem wichtigen Kunden.“ Ariel nickt.",
+     "es": "La señora Krüger lo saluda y luego se vuelve hacia Ariel. —Señor García, ¿puede enseñarle hoy la nave al becario? Ahora mismo tengo que ir a ver al señor Brenner. Tenemos una cita con un cliente importante. Ariel asiente."
     },
     {
-     "de": "Tim studiert Elektrotechnik an der Hochschule in Esslingen. Er ist neugierig, hört Carlos genau zu. Carlos antwortet ihm geduldig. Er erinnert sich gut an seinen eigenen ersten Tag.",
-     "es": "Tim estudia Ingeniería Eléctrica en la universidad de ciencias aplicadas de Esslingen. Es curioso, escucha a Carlos con atención. Carlos le contesta con paciencia. Se acuerda bien de su propio primer día."
+     "de": "Ole studiert Elektrotechnik an der Hochschule in Esslingen. Er ist neugierig, hört Ariel genau zu. Ariel antwortet ihm geduldig. Er erinnert sich gut an seinen eigenen ersten Tag.",
+     "es": "Ole estudia Ingeniería Eléctrica en la universidad de ciencias aplicadas de Esslingen. Es curioso, escucha a Ariel con atención. Ariel le contesta con paciencia. Se acuerda bien de su propio primer día."
     },
     {
-     "de": "In der Pause stellt Carlos dem Studenten die Kollegen vor, mit denen er jeden Tag arbeitet. Mehmet gibt dem jungen Mann die Hand. „Willkommen. Frag ruhig, wenn du etwas nicht weißt.“ Jonas will sofort wissen: „Für welchen Verein bist du?“ – „Für den VfB.“ Jonas stöhnt. „Noch einer!“",
-     "es": "En la pausa, Carlos le presenta al estudiante los compañeros con los que trabaja cada día. Mehmet le da la mano al joven. —Bienvenido. Pregunta tranquilo si no sabes algo. Jonas quiere saber enseguida: —¿De qué equipo eres? —Del VfB. Jonas resopla. —¡Otro más!"
+     "de": "In der Pause stellt Ariel dem Studenten die Kollegen vor, mit denen er jeden Tag arbeitet. Neo gibt dem jungen Mann die Hand. „Willkommen. Frag ruhig, wenn du etwas nicht weißt.“ Jonas will sofort wissen: „Für welchen Verein bist du?“ – „Für den VfB.“ Jonas stöhnt. „Noch einer!“",
+     "es": "En la pausa, Ariel le presenta al estudiante los compañeros con los que trabaja cada día. Neo le da la mano al joven. —Bienvenido. Pregunta tranquilo si no sabes algo. Jonas quiere saber enseguida: —¿De qué equipo eres? —Del VfB. Jonas resopla. —¡Otro más!"
     },
     {
-     "de": "Am Nachmittag erklärt Carlos dem Praktikanten den großen Schaltschrank der Linie 3. Tim ist begeistert. „Danke, dass du mir so viel zeigst.“ Carlos lacht. „Mir haben am Anfang auch alle geholfen. Jetzt helfe ich dir.“",
-     "es": "Por la tarde, Carlos le explica al becario el gran armario eléctrico de la línea 3. Tim está entusiasmado. —Gracias por enseñarme tanto. Carlos se ríe. —Al principio a mí también me ayudaron todos. Ahora te ayudo yo."
+     "de": "Am Nachmittag erklärt Ariel dem Praktikanten den großen Schaltschrank der Linie 3. Ole ist begeistert. „Danke, dass du mir so viel zeigst.“ Ariel lacht. „Mir haben am Anfang auch alle geholfen. Jetzt helfe ich dir.“",
+     "es": "Por la tarde, Ariel le explica al becario el gran armario eléctrico de la línea 3. Ole está entusiasmado. —Gracias por enseñarme tanto. Ariel se ríe. —Al principio a mí también me ayudaron todos. Ahora te ayudo yo."
     }
    ],
    "saetze": [
@@ -183,9 +183,9 @@
     },
     {
      "id": "k07-03",
-     "es": "Carlos le presenta los compañeros al estudiante.",
+     "es": "Ariel le presenta los compañeros al estudiante.",
      "chunks": [
-      "Carlos",
+      "Ariel",
       "stellt",
       "dem Studenten",
       "die Kollegen",
@@ -223,9 +223,9 @@
     },
     {
      "id": "k07-05",
-     "es": "Tim tiene un casco en la mano.",
+     "es": "Ole tiene un casco en la mano.",
      "chunks": [
-      "Tim hält einen Helm in",
+      "Ole hält einen Helm in",
       "der Hand"
      ],
      "luecke": {
@@ -245,9 +245,9 @@
     },
     {
      "id": "k07-06",
-     "es": "Mehmet le da la mano al joven.",
+     "es": "Neo le da la mano al joven.",
      "chunks": [
-      "Mehmet",
+      "Neo",
       "gibt",
       "dem jungen Mann",
       "die Hand"
@@ -266,8 +266,8 @@
    "titel": "Die neue Ingenieurin",
    "absaetze": [
     {
-     "de": "Am Mittwoch gibt es eine kurze Besprechung in Frau Krügers Büro. Neben Lena sitzt eine Frau, die Carlos noch nicht kennt. Sie ist etwa dreißig, hat rote Locken und spricht sehr schnell. „Das ist Frau Berger“, sagt Frau Krüger. „Sie kommt aus Hamburg und ist unsere neue Ingenieurin für die Produktion.“",
-     "es": "El miércoles hay una reunión corta en el despacho de la señora Krüger. Al lado de Lena hay una mujer a la que Carlos todavía no conoce. Tiene unos treinta años, el pelo rojo y rizado y habla muy deprisa. —Esta es la señora Berger —dice la señora Krüger—. Viene de Hamburgo y es nuestra nueva ingeniera de producción."
+     "de": "Am Mittwoch gibt es eine kurze Besprechung in Frau Krügers Büro. Neben Lena sitzt eine Frau, die Ariel noch nicht kennt. Sie ist etwa dreißig, hat rote Locken und spricht sehr schnell. „Das ist Frau Berger“, sagt Frau Krüger. „Sie kommt aus Hamburg und ist unsere neue Ingenieurin für die Produktion.“",
+     "es": "El miércoles hay una reunión corta en el despacho de la señora Krüger. Al lado de Lena hay una mujer a la que Ariel todavía no conoce. Tiene unos treinta años, el pelo rojo y rizado y habla muy deprisa. —Esta es la señora Berger —dice la señora Krüger—. Viene de Hamburgo y es nuestra nueva ingeniera de producción."
     },
     {
      "de": "Lena erklärt die Neuigkeiten. Seit letzter Woche laufen die neuen Sensoren aus München, und die Software ist angepasst. KIRA merkt jetzt auch, wenn ein Wert zu lange gleich bleibt.",
@@ -278,8 +278,8 @@
      "es": "A los diez minutos ya está claro: la señora Berger es una ingeniera a la que le gusta mucho KIRA. —Un sistema estupendo —dice—. Los sensores nuevos son mucho más precisos que los antiguos. Con estos datos ya no necesitamos la ronda de control de los viernes. Eso ahorra cuatro horas cada semana."
     },
     {
-     "de": "Carlos schaut zu Lena, aber Lena sagt nichts. Carlos möchte etwas sagen. Er sucht die richtigen Wörter, doch dann ist die Besprechung schon vorbei.",
-     "es": "Carlos mira a Lena, pero Lena no dice nada. Carlos quiere decir algo. Busca las palabras adecuadas, pero entonces la reunión ya ha terminado."
+     "de": "Ariel schaut zu Lena, aber Lena sagt nichts. Ariel möchte etwas sagen. Er sucht die richtigen Wörter, doch dann ist die Besprechung schon vorbei.",
+     "es": "Ariel mira a Lena, pero Lena no dice nada. Ariel quiere decir algo. Busca las palabras adecuadas, pero entonces la reunión ya ha terminado."
     },
     {
      "de": "Auf dem Flur sagt er zu Lena: „Die Kollegin, der du das System erklärt hast, will die Kontrollrunde abschaffen. Gefällt dir das?“ Lena seufzt. „Nein. Aber sie ist neu und voller Ideen. Gib ihr ein bisschen Zeit.“",
@@ -423,24 +423,24 @@
    "titel": "Streit an der Linie 3",
    "absaetze": [
     {
-     "de": "Am Freitag ist die Kontrollrunde. Carlos, Mehmet und Tim gehen mit Taschenlampen von Maschine zu Maschine. Tim findet eine alte Lampe auf einem Regal. „Wem gehört die?“ – „Die gehört Mehmet“, sagt Carlos. „Er benutzt sie seit fünfzehn Jahren.“",
-     "es": "El viernes toca la ronda de control. Carlos, Mehmet y Tim van con linternas de máquina en máquina. Tim encuentra una linterna vieja en una estantería. —¿De quién es? —Es de Mehmet —dice Carlos—. La usa desde hace quince años."
+     "de": "Am Freitag ist die Kontrollrunde. Ariel, Neo und Ole gehen mit Taschenlampen von Maschine zu Maschine. Ole findet eine alte Lampe auf einem Regal. „Wem gehört die?“ – „Die gehört Neo“, sagt Ariel. „Er benutzt sie seit fünfzehn Jahren.“",
+     "es": "El viernes toca la ronda de control. Ariel, Neo y Ole van con linternas de máquina en máquina. Ole encuentra una linterna vieja en una estantería. —¿De quién es? —Es de Neo —dice Ariel—. La usa desde hace quince años."
     },
     {
-     "de": "Da kommt Frau Berger mit ihrem Tablet. „Sehen Sie? Alles grün. Die Runde können Sie sich sparen.“ Mehmet bleibt bei Motor 2 stehen und hört genau hin. „Ich glaube dem Tablet nicht“, sagt er ruhig. „Der Motor klingt nicht gut.“ Frau Berger lächelt. „Ich vertraue den Daten. Daten lügen nicht.“",
-     "es": "En ese momento llega la señora Berger con su tableta. —¿Lo ven? Todo en verde. Pueden ahorrarse la ronda. Mehmet se para junto al motor 2 y escucha con atención. —No me creo lo que dice la tableta —dice tranquilo—. El motor no suena bien. La señora Berger sonríe. —Yo me fío de los datos. Los datos no mienten."
+     "de": "Da kommt Frau Berger mit ihrem Tablet. „Sehen Sie? Alles grün. Die Runde können Sie sich sparen.“ Neo bleibt bei Motor 2 stehen und hört genau hin. „Ich glaube dem Tablet nicht“, sagt er ruhig. „Der Motor klingt nicht gut.“ Frau Berger lächelt. „Ich vertraue den Daten. Daten lügen nicht.“",
+     "es": "En ese momento llega la señora Berger con su tableta. —¿Lo ven? Todo en verde. Pueden ahorrarse la ronda. Neo se para junto al motor 2 y escucha con atención. —No me creo lo que dice la tableta —dice tranquilo—. El motor no suena bien. La señora Berger sonríe. —Yo me fío de los datos. Los datos no mienten."
     },
     {
-     "de": "Jetzt kann Carlos nicht mehr schweigen. „Entschuldigung, aber ich muss Ihnen widersprechen. Im Dezember hat KIRA uns auch nicht gewarnt. Die Daten waren falsch, aber Mehmet hat den Fehler gehört.“",
-     "es": "Ahora Carlos ya no puede quedarse callado. —Perdone, pero tengo que llevarle la contraria. En diciembre KIRA tampoco nos avisó. Los datos estaban mal, pero Mehmet oyó el fallo."
+     "de": "Jetzt kann Ariel nicht mehr schweigen. „Entschuldigung, aber ich muss Ihnen widersprechen. Im Dezember hat KIRA uns auch nicht gewarnt. Die Daten waren falsch, aber Neo hat den Fehler gehört.“",
+     "es": "Ahora Ariel ya no puede quedarse callado. —Perdone, pero tengo que llevarle la contraria. En diciembre KIRA tampoco nos avisó. Los datos estaban mal, pero Neo oyó el fallo."
     },
     {
-     "de": "Frau Berger sieht ihn überrascht an. Tim öffnet das Gehäuse, und Carlos leuchtet mit der Lampe hinein. Ein Lager ist fast trocken: Ihm fehlt Fett. Das kann KIRA noch nicht messen.",
-     "es": "La señora Berger lo mira sorprendida. Tim abre la carcasa y Carlos alumbra dentro con la linterna. Un rodamiento está casi seco: le falta grasa. Eso KIRA todavía no lo puede medir."
+     "de": "Frau Berger sieht ihn überrascht an. Ole öffnet das Gehäuse, und Ariel leuchtet mit der Lampe hinein. Ein Lager ist fast trocken: Ihm fehlt Fett. Das kann KIRA noch nicht messen.",
+     "es": "La señora Berger lo mira sorprendida. Ole abre la carcasa y Ariel alumbra dentro con la linterna. Un rodamiento está casi seco: le falta grasa. Eso KIRA todavía no lo puede medir."
     },
     {
-     "de": "Frau Berger ist eine Weile still. Dann sagt sie: „Okay. Da haben Sie recht. Ich danke Ihnen.“ Am Nachmittag entscheidet Frau Krüger: Die Kontrollrunde bleibt. „Mehmets Ohren sind manchmal besser als jeder Sensor“, sagt sie. Mehmet sagt nichts, aber er klopft Carlos auf die Schulter.",
-     "es": "La señora Berger se queda un rato callada. Luego dice: —Vale. En eso tiene razón. Se lo agradezco. Por la tarde decide la señora Krüger: la ronda de control se queda. —Los oídos de Mehmet a veces son mejores que cualquier sensor —dice. Mehmet no dice nada, pero le da una palmada en el hombro a Carlos."
+     "de": "Frau Berger ist eine Weile still. Dann sagt sie: „Okay. Da haben Sie recht. Ich danke Ihnen.“ Am Nachmittag entscheidet Frau Krüger: Die Kontrollrunde bleibt. „Neos Ohren sind manchmal besser als jeder Sensor“, sagt sie. Neo sagt nichts, aber er klopft Ariel auf die Schulter.",
+     "es": "La señora Berger se queda un rato callada. Luego dice: —Vale. En eso tiene razón. Se lo agradezco. Por la tarde decide la señora Krüger: la ronda de control se queda. —Los oídos de Neo a veces son mejores que cualquier sensor —dice. Neo no dice nada, pero le da una palmada en el hombro a Ariel."
     }
    ],
    "saetze": [
@@ -530,9 +530,9 @@
     },
     {
      "id": "k07-17",
-     "es": "Los oídos de Mehmet son mejores que cualquier sensor.",
+     "es": "Los oídos de Neo son mejores que cualquier sensor.",
      "chunks": [
-      "Mehmets Ohren sind",
+      "Neos Ohren sind",
       "besser als jeder Sensor"
      ],
      "luecke": {
@@ -552,11 +552,11 @@
     },
     {
      "id": "k07-18",
-     "es": "Mehmet le da una palmada en el hombro a Carlos.",
+     "es": "Neo le da una palmada en el hombro a Ariel.",
      "chunks": [
-      "Mehmet",
+      "Neo",
       "klopft",
-      "Carlos",
+      "Ariel",
       "auf die Schulter"
      ],
      "loesungen": [
@@ -573,24 +573,24 @@
    "titel": "Feierabend",
    "absaetze": [
     {
-     "de": "Nach der Arbeit gehen Carlos, Jonas und Tim noch in die Kneipe neben der Firma. Tim bestellt eine Apfelschorle, die anderen ein Bier. Draußen regnet es, aber drinnen ist es warm und laut.",
-     "es": "Después del trabajo, Carlos, Jonas y Tim van todavía al bar de al lado de la empresa. Tim pide un mosto con gas; los otros, una cerveza. Fuera llueve, pero dentro hace calor y hay ruido."
+     "de": "Nach der Arbeit gehen Ariel, Jonas und Ole noch in die Kneipe neben der Firma. Ole bestellt eine Apfelschorle, die anderen ein Bier. Draußen regnet es, aber drinnen ist es warm und laut.",
+     "es": "Después del trabajo, Ariel, Jonas y Ole van todavía al bar de al lado de la empresa. Ole pide un mosto con gas; los otros, una cerveza. Fuera llueve, pero dentro hace calor y hay ruido."
     },
     {
-     "de": "„Darf ich dich etwas fragen?“, sagt Tim zu Carlos. „Wem vertraust du hier am meisten?“ Carlos überlegt nicht lange. „Mehmet. Er ist der Kollege, dem ich am meisten vertraue. Am Anfang hat er kaum mit mir gesprochen. Heute ist er mein bester Lehrer.“",
-     "es": "—¿Puedo preguntarte algo? —le dice Tim a Carlos—. ¿En quién confías más aquí? Carlos no se lo piensa mucho. —En Mehmet. Es el compañero en quien más confío. Al principio casi no hablaba conmigo. Hoy es mi mejor profesor."
+     "de": "„Darf ich dich etwas fragen?“, sagt Ole zu Ariel. „Wem vertraust du hier am meisten?“ Ariel überlegt nicht lange. „Neo. Er ist der Kollege, dem ich am meisten vertraue. Am Anfang hat er kaum mit mir gesprochen. Heute ist er mein bester Lehrer.“",
+     "es": "—¿Puedo preguntarte algo? —le dice Ole a Ariel—. ¿En quién confías más aquí? Ariel no se lo piensa mucho. —En Neo. Es el compañero en quien más confío. Al principio casi no hablaba conmigo. Hoy es mi mejor profesor."
     },
     {
      "de": "Jonas tut beleidigt. „Und ich? Ich bin der Kollege, von dem du alles über Fußball gelernt hast!“ Alle lachen.",
      "es": "Jonas se hace el ofendido. —¿Y yo qué? ¡Soy el compañero del que lo has aprendido todo sobre fútbol! Todos se ríen."
     },
     {
-     "de": "Dann erzählt Tim von seinem Studium. Er ist oft unsicher. „Manchmal glaube ich, Ingenieure wie Frau Berger sind klüger als wir alle.“ Carlos schüttelt den Kopf. „Sie weiß mehr über Software. Mehmet weiß mehr über Motoren. Und du stellst bessere Fragen als wir. Wir brauchen alle.“",
-     "es": "Luego Tim habla de sus estudios. A menudo se siente inseguro. —A veces creo que los ingenieros como la señora Berger son más listos que todos nosotros. Carlos niega con la cabeza. —Ella sabe más de software. Mehmet sabe más de motores. Y tú haces mejores preguntas que nosotros. Los necesitamos a todos."
+     "de": "Dann erzählt Ole von seinem Studium. Er ist oft unsicher. „Manchmal glaube ich, Ingenieure wie Frau Berger sind klüger als wir alle.“ Ariel schüttelt den Kopf. „Sie weiß mehr über Software. Neo weiß mehr über Motoren. Und du stellst bessere Fragen als wir. Wir brauchen alle.“",
+     "es": "Luego Ole habla de sus estudios. A menudo se siente inseguro. —A veces creo que los ingenieros como la señora Berger son más listos que todos nosotros. Ariel niega con la cabeza. —Ella sabe más de software. Neo sabe más de motores. Y tú haces mejores preguntas que nosotros. Los necesitamos a todos."
     },
     {
-     "de": "Auf dem Heimweg denkt Carlos an den September. Damals hat er niemanden gekannt, und in Besprechungen hat er geschwiegen. Heute erklärt er einem Praktikanten die Halle und widerspricht sogar einer Ingenieurin. Er lächelt im Regen.",
-     "es": "De camino a casa, Carlos piensa en septiembre. Entonces no conocía a nadie y en las reuniones se quedaba callado. Hoy le explica la nave a un becario e incluso le lleva la contraria a una ingeniera. Sonríe bajo la lluvia."
+     "de": "Auf dem Heimweg denkt Ariel an den September. Damals hat er niemanden gekannt, und in Besprechungen hat er geschwiegen. Heute erklärt er einem Praktikanten die Halle und widerspricht sogar einer Ingenieurin. Er lächelt im Regen.",
+     "es": "De camino a casa, Ariel piensa en septiembre. Entonces no conocía a nadie y en las reuniones se quedaba callado. Hoy le explica la nave a un becario e incluso le lleva la contraria a una ingeniera. Sonríe bajo la lluvia."
     }
    ],
    "saetze": [
@@ -730,10 +730,10 @@
  "abschluss": [
   {
    "id": "k07-25",
-   "es": "Los compañeros con los que trabaja Carlos son simpáticos.",
+   "es": "Los compañeros con los que trabaja Ariel son simpáticos.",
    "chunks": [
     "Die Kollegen, mit",
-    "denen Carlos arbeitet, sind nett"
+    "denen Ariel arbeitet, sind nett"
    ],
    "luecke": {
     "i": 1,
@@ -774,11 +774,11 @@
   },
   {
    "id": "k07-27",
-   "es": "Tim escucha con atención a Carlos.",
+   "es": "Ole escucha con atención a Ariel.",
    "chunks": [
-    "Tim",
+    "Ole",
     "hört",
-    "Carlos",
+    "Ariel",
     "genau",
     "zu"
    ],
@@ -792,9 +792,9 @@
   },
   {
    "id": "k07-28",
-   "es": "Carlos le contesta al becario con paciencia.",
+   "es": "Ariel le contesta al becario con paciencia.",
    "chunks": [
-    "Carlos antwortet",
+    "Ariel antwortet",
     "dem Praktikanten geduldig"
    ],
    "luecke": {
@@ -815,9 +815,9 @@
   },
   {
    "id": "k07-29",
-   "es": "Carlos le enseña a Tim el armario eléctrico.",
+   "es": "Ariel le enseña a Ole el armario eléctrico.",
    "chunks": [
-    "Carlos zeigt Tim",
+    "Ariel zeigt Ole",
     "den Schaltschrank"
    ],
    "luecke": {
@@ -859,10 +859,10 @@
   },
   {
    "id": "k07-31",
-   "es": "Tim es más alto que Carlos.",
+   "es": "Ole es más alto que Ariel.",
    "chunks": [
-    "Tim ist",
-    "größer als Carlos"
+    "Ole ist",
+    "größer als Ariel"
    ],
    "luecke": {
     "i": 1,
@@ -881,13 +881,13 @@
   },
   {
    "id": "k07-32",
-   "es": "La señora Berger tiene más experiencia con IA que Tim.",
+   "es": "La señora Berger tiene más experiencia con IA que Ole.",
    "chunks": [
     "Frau Berger",
     "hat",
     "mehr Erfahrung",
     "mit KI",
-    "als Tim"
+    "als Ole"
    ],
    "loesungen": [
     "01234"
@@ -913,7 +913,7 @@
    "de": "Hochschule",
    "pl": "Hochschulen",
    "es": "universidad (de ciencias aplicadas)",
-   "bsp": "Tim studiert an der Hochschule in Esslingen."
+   "bsp": "Ole studiert an der Hochschule in Esslingen."
   },
   {
    "id": "k07-w03",
@@ -921,7 +921,7 @@
    "de": "neugierig",
    "pl": "",
    "es": "curioso",
-   "bsp": "Er ist neugierig und hört Carlos genau zu."
+   "bsp": "Er ist neugierig und hört Ariel genau zu."
   },
   {
    "id": "k07-w04",
@@ -929,7 +929,7 @@
    "de": "geduldig",
    "pl": "",
    "es": "paciente; con paciencia",
-   "bsp": "Carlos antwortet ihm geduldig."
+   "bsp": "Ariel antwortet ihm geduldig."
   },
   {
    "id": "k07-w05",

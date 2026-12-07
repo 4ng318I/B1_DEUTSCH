@@ -48,10 +48,10 @@
   {
    "id": "k-bevor-nachdem",
    "titel": "bevor und nachdem: zuerst, dann",
-   "muster": "NACHDEM = después de (que): lo de la subordinada pasa PRIMERO\n   Nachdem Carlos den Fehler erklärt HAT, IST es still.          Perfekt → principal en presente\n   Nachdem ich den Fehler erklärt HATTE, WAR es ganz still.       Plusquamperfekt → principal en Präteritum\nBEVOR = antes de (que): lo de la subordinada pasa DESPUÉS\n   Bevor sie zurückFAHREN, ESSEN sie zusammen.                    mismo tiempo en las dos partes\nVerbo al final; si la subordinada va primero, la principal empieza por el verbo.",
-   "erklaerung_es": "bevor y nachdem son conjunciones subordinantes, como weil: el verbo conjugado va al final. bevor = antes de (que); nachdem = después de (que). Con nachdem, la subordinada va un paso atrás en el tiempo: si la principal está en presente, nachdem va con Perfekt («Nachdem Carlos den Fehler erklärt hat, ist es still»); si la principal está en pasado, nachdem va con Plusquamperfekt y la principal, en Präteritum («Nachdem ich den Fehler erklärt hatte, war es ganz still», «Nachdem wir angekommen waren, gingen wir essen»). Al hablar también se oye la principal en Perfekt («…, sind wir essen gegangen»); por escrito, mejor Präteritum. Con bevor no hace falta cambiar de tiempo: las dos partes van en el mismo. Ojo: «antes de comer» no se dice con bevor + infinitivo, sino «bevor wir essen» o «vor dem Essen»; y «después de comer», «nachdem wir gegessen haben» o «nach dem Essen».",
+   "muster": "NACHDEM = después de (que): lo de la subordinada pasa PRIMERO\n   Nachdem Ariel den Fehler erklärt HAT, IST es still.          Perfekt → principal en presente\n   Nachdem ich den Fehler erklärt HATTE, WAR es ganz still.       Plusquamperfekt → principal en Präteritum\nBEVOR = antes de (que): lo de la subordinada pasa DESPUÉS\n   Bevor sie zurückFAHREN, ESSEN sie zusammen.                    mismo tiempo en las dos partes\nVerbo al final; si la subordinada va primero, la principal empieza por el verbo.",
+   "erklaerung_es": "bevor y nachdem son conjunciones subordinantes, como weil: el verbo conjugado va al final. bevor = antes de (que); nachdem = después de (que). Con nachdem, la subordinada va un paso atrás en el tiempo: si la principal está en presente, nachdem va con Perfekt («Nachdem Ariel den Fehler erklärt hat, ist es still»); si la principal está en pasado, nachdem va con Plusquamperfekt y la principal, en Präteritum («Nachdem ich den Fehler erklärt hatte, war es ganz still», «Nachdem wir angekommen waren, gingen wir essen»). Al hablar también se oye la principal en Perfekt («…, sind wir essen gegangen»); por escrito, mejor Präteritum. Con bevor no hace falta cambiar de tiempo: las dos partes van en el mismo. Ojo: «antes de comer» no se dice con bevor + infinitivo, sino «bevor wir essen» o «vor dem Essen»; y «después de comer», «nachdem wir gegessen haben» o «nach dem Essen».",
    "beispiele": [
-    "Nachdem Carlos den Fehler erklärt hat, ist es ganz still im Raum.",
+    "Nachdem Ariel den Fehler erklärt hat, ist es ganz still im Raum.",
     "Nachdem Herr Wagner ihnen die Halle gezeigt hat, sitzen sie noch eine Stunde zusammen.",
     "Bevor sie zurückfahren, essen sie zusammen",
     "Nachdem ich den Fehler erklärt hatte, war es ganz still."
@@ -81,24 +81,24 @@
    "titel": "Im Zug nach München",
    "absaetze": [
     {
-     "de": "Mitte Januar liegt in Stuttgart viel Schnee. Um sieben Uhr morgens sitzen Carlos und Lena im ICE nach München. Frau Krüger schickt sie zum Hersteller von KIRA. Dort sollen sie den Fehler vom Dezember erklären.",
-     "es": "A mediados de enero hay mucha nieve en Stuttgart. A las siete de la mañana, Carlos y Lena van sentados en el ICE a Múnich. La señora Krüger los envía al fabricante de KIRA. Allí tienen que explicar el fallo de diciembre."
+     "de": "Mitte Januar liegt in Stuttgart viel Schnee. Um sieben Uhr morgens sitzen Ariel und Lena im ICE nach München. Frau Krüger schickt sie zum Hersteller von KIRA. Dort sollen sie den Fehler vom Dezember erklären.",
+     "es": "A mediados de enero hay mucha nieve en Stuttgart. A las siete de la mañana, Ariel y Lena van sentados en el ICE a Múnich. La señora Krüger los envía al fabricante de KIRA. Allí tienen que explicar el fallo de diciembre."
     },
     {
      "de": "Kurz hinter Ulm bleibt der Zug stehen. „Wegen des Schnees haben wir eine Verspätung von etwa zwanzig Minuten“, sagt eine Stimme durch den Lautsprecher. Lena seufzt und holt für beide einen heißen Tee aus dem Bordrestaurant.",
      "es": "Poco después de Ulm, el tren se para. —Por la nieve llevamos un retraso de unos veinte minutos —dice una voz por megafonía. Lena suspira y va a buscar un té caliente para cada uno al vagón restaurante."
     },
     {
-     "de": "„Wie hat das mit KIRA eigentlich angefangen?“, fragt Carlos. „Letzten Sommer“, erzählt Lena. „Herr Brenner hatte auf einer Messe einen Vortrag über KI gehört. Am nächsten Tag hat er mich in sein Büro gerufen. Er war ganz begeistert.“",
-     "es": "—¿Y cómo empezó lo de KIRA? —pregunta Carlos. —El verano pasado —cuenta Lena—. El señor Brenner había oído una charla sobre IA en una feria. Al día siguiente me llamó a su despacho. Estaba entusiasmado."
+     "de": "„Wie hat das mit KIRA eigentlich angefangen?“, fragt Ariel. „Letzten Sommer“, erzählt Lena. „Herr Brenner hatte auf einer Messe einen Vortrag über KI gehört. Am nächsten Tag hat er mich in sein Büro gerufen. Er war ganz begeistert.“",
+     "es": "—¿Y cómo empezó lo de KIRA? —pregunta Ariel. —El verano pasado —cuenta Lena—. El señor Brenner había oído una charla sobre IA en una feria. Al día siguiente me llamó a su despacho. Estaba entusiasmado."
     },
     {
-     "de": "„Und die Sensoren?“ – „Die hat der Hersteller geliefert. Er hatte uns versprochen: Alles wird vorher getestet.“ Lena schaut aus dem Fenster. „Das war unser Fehler. Niemand hatte die Stecker vor dem Einbau geprüft. Auch ich nicht.“ – „Ich auch nicht“, sagt Carlos leise.",
-     "es": "—¿Y los sensores? —Los suministró el fabricante. Nos había prometido que todo se probaba antes. Lena mira por la ventana—. Ese fue nuestro error. Nadie había revisado los conectores antes de la instalación. Yo tampoco. —Ni yo —dice Carlos en voz baja."
+     "de": "„Und die Sensoren?“ – „Die hat der Hersteller geliefert. Er hatte uns versprochen: Alles wird vorher getestet.“ Lena schaut aus dem Fenster. „Das war unser Fehler. Niemand hatte die Stecker vor dem Einbau geprüft. Auch ich nicht.“ – „Ich auch nicht“, sagt Ariel leise.",
+     "es": "—¿Y los sensores? —Los suministró el fabricante. Nos había prometido que todo se probaba antes. Lena mira por la ventana—. Ese fue nuestro error. Nadie había revisado los conectores antes de la instalación. Yo tampoco. —Ni yo —dice Ariel en voz baja."
     },
     {
-     "de": "Draußen ist alles weiß. Carlos übt im Kopf seine Sätze für die Besprechung. Lena merkt, dass er nervös ist. „Keine Sorge“, sagt sie. „Sie erklären die Technik, und ich mache den Rest.“",
-     "es": "Fuera todo está blanco. Carlos repasa mentalmente sus frases para la reunión. Lena nota que está nervioso. —No se preocupe —dice—. Usted explica la parte técnica y yo me encargo del resto."
+     "de": "Draußen ist alles weiß. Ariel übt im Kopf seine Sätze für die Besprechung. Lena merkt, dass er nervös ist. „Keine Sorge“, sagt sie. „Sie erklären die Technik, und ich mache den Rest.“",
+     "es": "Fuera todo está blanco. Ariel repasa mentalmente sus frases para la reunión. Lena nota que está nervioso. —No se preocupe —dice—. Usted explica la parte técnica y yo me encargo del resto."
     }
    ],
    "saetze": [
@@ -241,29 +241,29 @@
      "es": "Llegan a Múnich con una hora de retraso. La empresa está en un edificio moderno con grandes ventanales. Un hombre joven con un jersey gris los recibe: el señor Wagner, el jefe de proyecto. Es amable, pero está algo nervioso."
     },
     {
-     "de": "Im Besprechungsraum zeigt Carlos Fotos vom Stecker. Er spricht langsam, aber sicher. „Zwei Kabel waren vertauscht. Deshalb hat der Sensor immer denselben Wert geschickt, und KIRA hat nichts gemerkt.“",
-     "es": "En la sala de reuniones, Carlos enseña fotos del conector. Habla despacio, pero con seguridad. —Había dos cables intercambiados. Por eso el sensor enviaba siempre el mismo valor, y KIRA no se dio cuenta de nada."
+     "de": "Im Besprechungsraum zeigt Ariel Fotos vom Stecker. Er spricht langsam, aber sicher. „Zwei Kabel waren vertauscht. Deshalb hat der Sensor immer denselben Wert geschickt, und KIRA hat nichts gemerkt.“",
+     "es": "En la sala de reuniones, Ariel enseña fotos del conector. Habla despacio, pero con seguridad. —Había dos cables intercambiados. Por eso el sensor enviaba siempre el mismo valor, y KIRA no se dio cuenta de nada."
     },
     {
-     "de": "Nachdem Carlos den Fehler erklärt hat, ist es ganz still im Raum. Herr Wagner sieht sich die Fotos lange an. Dann telefoniert er mit einer Kollegin aus der Produktion. Carlos und Lena warten.",
-     "es": "Cuando Carlos termina de explicar el fallo, en la sala se hace un silencio total. El señor Wagner mira las fotos largo rato. Luego llama por teléfono a una compañera de producción. Carlos y Lena esperan."
+     "de": "Nachdem Ariel den Fehler erklärt hat, ist es ganz still im Raum. Herr Wagner sieht sich die Fotos lange an. Dann telefoniert er mit einer Kollegin aus der Produktion. Ariel und Lena warten.",
+     "es": "Cuando Ariel termina de explicar el fallo, en la sala se hace un silencio total. El señor Wagner mira las fotos largo rato. Luego llama por teléfono a una compañera de producción. Ariel y Lena esperan."
     },
     {
      "de": "Nach einer halben Stunde ist alles klar. Herr Wagner erklärt: „Im September hat ein neuer Kollege Ihre Sensoren montiert. Man hatte ihm leider eine alte Anleitung gegeben. Und danach hat niemand die Stecker getestet.“",
      "es": "Al cabo de media hora todo está claro. El señor Wagner explica: —En septiembre, un compañero nuevo montó sus sensores. Por desgracia, le habían dado unas instrucciones antiguas. Y después nadie probó los conectores."
     },
     {
-     "de": "Herr Wagner ist ehrlich. „Das ist unser Fehler, und es tut mir leid. Wir übernehmen die Kosten für den Ausfall.“ Lena schaut zu Carlos. Unter dem Tisch hebt sie kurz den Daumen.",
-     "es": "El señor Wagner es sincero. —La culpa es nuestra y lo siento. Nos hacemos cargo de los costes de la avería. Lena mira a Carlos. Debajo de la mesa levanta un momento el pulgar."
+     "de": "Herr Wagner ist ehrlich. „Das ist unser Fehler, und es tut mir leid. Wir übernehmen die Kosten für den Ausfall.“ Lena schaut zu Ariel. Unter dem Tisch hebt sie kurz den Daumen.",
+     "es": "El señor Wagner es sincero. —La culpa es nuestra y lo siento. Nos hacemos cargo de los costes de la avería. Lena mira a Ariel. Debajo de la mesa levanta un momento el pulgar."
     }
    ],
    "saetze": [
     {
      "id": "k06-07",
-     "es": "Cuando Carlos termina de explicar el fallo, se hace un silencio total.",
+     "es": "Cuando Ariel termina de explicar el fallo, se hace un silencio total.",
      "chunks": [
       "Nachdem",
-      "Carlos den Fehler erklärt hat, ist es ganz still"
+      "Ariel den Fehler erklärt hat, ist es ganz still"
      ],
      "konnektor": {
       "i": 0,
@@ -396,16 +396,16 @@
      "es": "Después de comer, el señor Wagner les enseña la producción. En una nave luminosa y tranquila se montan y se prueban pequeños sensores. —A partir de ahora, cada conector se revisa dos veces antes de salir de nuestra empresa —explica—. Primero lo revisa un empleado y después una máquina."
     },
     {
-     "de": "„Und die anderen Sensoren in Stuttgart?“, fragt Carlos. „Die werden alle ausgetauscht. Nächste Woche schicken wir Ihnen neue. Ein Techniker kommt mit und hilft Ihnen beim Einbau.“",
-     "es": "—¿Y los demás sensores de Stuttgart? —pregunta Carlos. —Se cambian todos. La semana que viene les enviamos unos nuevos. Irá un técnico y les ayudará con la instalación."
+     "de": "„Und die anderen Sensoren in Stuttgart?“, fragt Ariel. „Die werden alle ausgetauscht. Nächste Woche schicken wir Ihnen neue. Ein Techniker kommt mit und hilft Ihnen beim Einbau.“",
+     "es": "—¿Y los demás sensores de Stuttgart? —pregunta Ariel. —Se cambian todos. La semana que viene les enviamos unos nuevos. Irá un técnico y les ayudará con la instalación."
     },
     {
      "de": "Nachdem Herr Wagner ihnen die Halle gezeigt hat, sitzen sie noch eine Stunde zusammen. Lena hat eine Idee. „KIRA soll auch merken, wenn ein Wert zu lange gleich bleibt. Kein Motor hat wochenlang genau 40 Grad.“ Herr Wagner nickt. „Gute Idee. Die Software wird bis Februar angepasst.“",
      "es": "Después de que el señor Wagner les enseñe la nave, se quedan una hora más reunidos. Lena tiene una idea. —KIRA también debería darse cuenta cuando un valor se queda igual demasiado tiempo. Ningún motor está semanas a exactamente 40 grados. El señor Wagner asiente. —Buena idea. Adaptaremos el software para febrero."
     },
     {
-     "de": "Am Ende gibt Herr Wagner Carlos die Hand. „Sie haben uns sehr geholfen. Und Ihr Deutsch ist wirklich gut.“ Carlos wird rot. „Danke. Bevor ich nach Stuttgart gekommen bin, habe ich nur ein paar Monate Deutsch gelernt. Den Rest lerne ich hier: im Kurs, bei meinen Kollegen und im Tippspiel.“",
-     "es": "Al final, el señor Wagner le da la mano a Carlos. —Nos ha ayudado mucho. Y su alemán es muy bueno de verdad. Carlos se pone rojo. —Gracias. Antes de venir a Stuttgart solo estudié alemán unos meses. El resto lo aprendo aquí: en el curso, con mis compañeros y en la porra."
+     "de": "Am Ende gibt Herr Wagner Ariel die Hand. „Sie haben uns sehr geholfen. Und Ihr Deutsch ist wirklich gut.“ Ariel wird rot. „Danke. Bevor ich nach Stuttgart gekommen bin, habe ich nur ein paar Monate Deutsch gelernt. Den Rest lerne ich hier: im Kurs, bei meinen Kollegen und im Tippspiel.“",
+     "es": "Al final, el señor Wagner le da la mano a Ariel. —Nos ha ayudado mucho. Y su alemán es muy bueno de verdad. Ariel se pone rojo. —Gracias. Antes de venir a Stuttgart solo estudié alemán unos meses. El resto lo aprendo aquí: en el curso, con mis compañeros y en la porra."
     }
    ],
    "saetze": [
@@ -538,24 +538,24 @@
    "titel": "Ein Abend in München",
    "absaetze": [
     {
-     "de": "Ihr Zug fährt erst um neun Uhr abends. Bevor sie zurückfahren, essen sie zusammen in einem kleinen, gemütlichen Restaurant in der Altstadt. Lena bestellt Käsespätzle, Carlos probiert einen bayerischen Schweinsbraten mit Knödeln.",
-     "es": "Su tren no sale hasta las nueve de la noche. Antes de volver, cenan juntos en un restaurante pequeño y acogedor del casco antiguo. Lena pide Käsespätzle; Carlos prueba un asado de cerdo bávaro con Knödel."
+     "de": "Ihr Zug fährt erst um neun Uhr abends. Bevor sie zurückfahren, essen sie zusammen in einem kleinen, gemütlichen Restaurant in der Altstadt. Lena bestellt Käsespätzle, Ariel probiert einen bayerischen Schweinsbraten mit Knödeln.",
+     "es": "Su tren no sale hasta las nueve de la noche. Antes de volver, cenan juntos en un restaurante pequeño y acogedor del casco antiguo. Lena pide Käsespätzle; Ariel prueba un asado de cerdo bávaro con Knödel."
     },
     {
-     "de": "Lena erzählt von ihrem Studium in Berlin, von ihrer Familie und von ihrem alten Hund. Carlos hört zu und merkt plötzlich etwas: Er versteht fast alles. Er übersetzt nicht mehr im Kopf. Er antwortet einfach.",
-     "es": "Lena habla de sus estudios en Berlín, de su familia y de su perro, que ya es mayor. Carlos escucha y de repente se da cuenta de algo: lo entiende casi todo. Ya no traduce mentalmente. Simplemente contesta."
+     "de": "Lena erzählt von ihrem Studium in Berlin, von ihrer Familie und von ihrem alten Hund. Ariel hört zu und merkt plötzlich etwas: Er versteht fast alles. Er übersetzt nicht mehr im Kopf. Er antwortet einfach.",
+     "es": "Lena habla de sus estudios en Berlín, de su familia y de su perro, que ya es mayor. Ariel escucha y de repente se da cuenta de algo: lo entiende casi todo. Ya no traduce mentalmente. Simplemente contesta."
     },
     {
-     "de": "Beim Nachtisch hebt Lena ihr Glas. „Nach so einem Tag … wollen wir uns duzen? Ich bin Lena.“ Carlos lacht. „Gern. Ich bin Carlos.“",
-     "es": "Con el postre, Lena levanta su copa. —Después de un día así… ¿nos tuteamos? Yo soy Lena. Carlos se ríe. —Encantado. Yo soy Carlos."
+     "de": "Beim Nachtisch hebt Lena ihr Glas. „Nach so einem Tag … wollen wir uns duzen? Ich bin Lena.“ Ariel lacht. „Gern. Ich bin Ariel.“",
+     "es": "Con el postre, Lena levanta su copa. —Después de un día así… ¿nos tuteamos? Yo soy Lena. Ariel se ríe. —Encantado. Yo soy Ariel."
     },
     {
-     "de": "Im Zug schreibt Carlos eine Nachricht an Lucía: „Heute war ein guter Tag! Nachdem wir in München angekommen waren, gingen wir direkt zum Hersteller. Nachdem ich den Fehler erklärt hatte, war es ganz still. Aber dann gab der Hersteller alles zu. Lena und ich duzen uns jetzt. Und weißt du was? Ich habe den ganzen Tag fast alles verstanden!“",
-     "es": "En el tren, Carlos le escribe un mensaje a Lucía: «¡Hoy ha sido un buen día! Después de llegar a Múnich, fuimos directamente al fabricante. Cuando terminé de explicar el fallo, se hizo un silencio total. Pero luego el fabricante lo reconoció todo. Lena y yo ya nos tuteamos. ¿Y sabes qué? ¡Me he enterado de casi todo durante todo el día!»"
+     "de": "Im Zug schreibt Ariel eine Nachricht an Lucía: „Heute war ein guter Tag! Nachdem wir in München angekommen waren, gingen wir direkt zum Hersteller. Nachdem ich den Fehler erklärt hatte, war es ganz still. Aber dann gab der Hersteller alles zu. Lena und ich duzen uns jetzt. Und weißt du was? Ich habe den ganzen Tag fast alles verstanden!“",
+     "es": "En el tren, Ariel le escribe un mensaje a Lucía: «¡Hoy ha sido un buen día! Después de llegar a Múnich, fuimos directamente al fabricante. Cuando terminé de explicar el fallo, se hizo un silencio total. Pero luego el fabricante lo reconoció todo. Lena y yo ya nos tuteamos. ¿Y sabes qué? ¡Me he enterado de casi todo durante todo el día!»"
     },
     {
-     "de": "Lucía antwortet sofort: „Siehst du? Dein Deutsch ist besser, als du denkst.“ Carlos lächelt und schaut aus dem Fenster. Draußen fällt wieder Schnee.",
-     "es": "Lucía contesta enseguida: «¿Lo ves? Tu alemán es mejor de lo que crees». Carlos sonríe y mira por la ventana. Fuera vuelve a nevar."
+     "de": "Lucía antwortet sofort: „Siehst du? Dein Deutsch ist besser, als du denkst.“ Ariel lächelt und schaut aus dem Fenster. Draußen fällt wieder Schnee.",
+     "es": "Lucía contesta enseguida: «¿Lo ves? Tu alemán es mejor de lo que crees». Ariel sonríe y mira por la ventana. Fuera vuelve a nevar."
     }
    ],
    "saetze": [
@@ -668,9 +668,9 @@
     },
     {
      "id": "k06-24",
-     "es": "Carlos prueba un asado de cerdo bávaro.",
+     "es": "Ariel prueba un asado de cerdo bávaro.",
      "chunks": [
-      "Carlos probiert einen",
+      "Ariel probiert einen",
       "bayerischen Schweinsbraten"
      ],
      "luecke": {
@@ -716,9 +716,9 @@
   },
   {
    "id": "k06-26",
-   "es": "Carlos había subido al tren a las siete.",
+   "es": "Ariel había subido al tren a las siete.",
    "chunks": [
-    "Carlos",
+    "Ariel",
     "war",
     "um sieben Uhr",
     "in den Zug",
@@ -757,10 +757,10 @@
   },
   {
    "id": "k06-28",
-   "es": "Antes de ir a Múnich, Carlos practica sus frases.",
+   "es": "Antes de ir a Múnich, Ariel practica sus frases.",
    "chunks": [
     "Bevor",
-    "Carlos nach München fährt, übt er seine Sätze"
+    "Ariel nach München fährt, übt er seine Sätze"
    ],
    "konnektor": {
     "i": 0,

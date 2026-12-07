@@ -65,7 +65,7 @@ KAPITEL = dict(
                 "No confundas obwohl con weil: weil da la causa, obwohl da lo contrario de lo esperado."),
             beispiele=[
                 "Obwohl sie erst um neun beginnt, ist die Kantine schon um Viertel vor voll.",
-                "Obwohl er sonst kaum mit Carlos spricht, sagt er heute plötzlich",
+                "Obwohl er sonst kaum mit Ariel spricht, sagt er heute plötzlich",
                 "Obwohl ich jede Maschine kenne, hat mich niemand nach meiner Meinung gefragt.",
                 "Obwohl er lieber auf dem Sofa liegen möchte, fährt er mit dem Fahrrad zur Volkshochschule.",
             ],
@@ -105,8 +105,8 @@ KAPITEL = dict(
                   "Luego presenta a una mujer joven con el pelo corto y negro. —Esta es la señora Vogt, de informática. "
                   "Ella dirigirá el proyecto. Lena Vogt sonríe. —El sistema se llama KIRA. "
                   "En los próximos días se lo enseñaré junto a las máquinas."),
-                P("Carlos schaut zu Mehmet. Er sitzt mit verschränkten Armen in der letzten Reihe und sagt kein Wort.",
-                  "Carlos mira a Mehmet. Está sentado con los brazos cruzados en la última fila y no dice ni una palabra."),
+                P("Ariel schaut zu Neo. Er sitzt mit verschränkten Armen in der letzten Reihe und sagt kein Wort.",
+                  "Ariel mira a Neo. Está sentado con los brazos cruzados en la última fila y no dice ni una palabra."),
             ],
             saetze=[
                 L("Die Firma [wird] einen großen Schritt machen.", falsch=["werden", "wirst", "werde"],
@@ -125,18 +125,18 @@ KAPITEL = dict(
                 L("Herr Brenner ist ein [großer] Mann.", falsch=["große", "großen", "großes"],
                   hinweis="ein + masculino en Nominativ → el adjetivo muestra el género: -er.",
                   es="El señor Brenner es un hombre alto.", gram=ADJ, neu=False),
-                K("Herr Brenner spricht langsam, [deshalb] versteht Carlos alles.", falsch=["weil", "obwohl", "denn"],
+                K("Herr Brenner spricht langsam, [deshalb] versteht Ariel alles.", falsch=["weil", "obwohl", "denn"],
                   warum="Consecuencia → deshalb, y justo detrás el verbo (versteht).",
-                  es="El señor Brenner habla despacio, por eso Carlos lo entiende todo.", gram=DD, neu=False),
+                  es="El señor Brenner habla despacio, por eso Ariel lo entiende todo.", gram=DD, neu=False),
             ],
         ),
         dict(
             titel="KIRA an der Linie 3",
             absaetze=[
-                P("Am Mittwoch steht Lena mit einem Tablet an der Linie 3. Carlos, Jonas und Mehmet stehen um sie herum. "
+                P("Am Mittwoch steht Lena mit einem Tablet an der Linie 3. Ariel, Jonas und Neo stehen um sie herum. "
                   "„An jeder Maschine werden wir kleine Sensoren anbringen“, erklärt sie. „Sie messen die Temperatur, den Strom "
                   "und die Vibrationen. KIRA wird diese Daten Tag und Nacht analysieren.“",
-                  "El miércoles, Lena está junto a la línea 3 con una tableta. Carlos, Jonas y Mehmet la rodean. "
+                  "El miércoles, Lena está junto a la línea 3 con una tableta. Ariel, Jonas y Neo la rodean. "
                   "—En cada máquina colocaremos pequeños sensores —explica—. Miden la temperatura, la corriente "
                   "y las vibraciones. KIRA analizará esos datos día y noche."),
                 P("„Und was passiert dann?“, fragt Jonas.",
@@ -145,21 +145,21 @@ KAPITEL = dict(
                   "Deshalb wird die Linie seltener stehen.“",
                   "—Si un valor es raro, KIRA nos avisará enseguida. Detectaremos los problemas antes. "
                   "Por eso la línea se parará menos."),
-                P("„Und wer bringt die Sensoren an?“, fragt Carlos. „Sie, Herr García. Sie sind Elektriker, "
+                P("„Und wer bringt die Sensoren an?“, fragt Ariel. „Sie, Herr García. Sie sind Elektriker, "
                   "deshalb brauche ich Sie für die Installation. Jonas wird Ihnen helfen.“",
-                  "—¿Y quién coloca los sensores? —pregunta Carlos. —Usted, señor García. Usted es electricista, "
+                  "—¿Y quién coloca los sensores? —pregunta Ariel. —Usted, señor García. Usted es electricista, "
                   "por eso le necesito para la instalación. Jonas le ayudará."),
-                P("Jonas grinst. „Super. Dann werden wir bald berühmt.“ Mehmet schüttelt den Kopf. "
+                P("Jonas grinst. „Super. Dann werden wir bald berühmt.“ Neo schüttelt den Kopf. "
                   "„Eine Maschine, die auf Maschinen aufpasst“, murmelt er. „Was für eine Idee.“",
-                  "Jonas sonríe de oreja a oreja. —Genial. Entonces pronto seremos famosos. Mehmet niega con la cabeza. "
+                  "Jonas sonríe de oreja a oreja. —Genial. Entonces pronto seremos famosos. Neo niega con la cabeza. "
                   "—Una máquina que vigila máquinas —murmura—. Vaya idea."),
                 P("Lena hat ihn gehört. „Sie sind skeptisch? Das verstehe ich. Aber KIRA wird nie so gut zuhören wie Sie. "
-                  "Eine Maschine merkt nicht, wenn ein Motor plötzlich anders klingt.“ Mehmet sagt nichts, aber er schaut sie überrascht an.",
+                  "Eine Maschine merkt nicht, wenn ein Motor plötzlich anders klingt.“ Neo sagt nichts, aber er schaut sie überrascht an.",
                   "Lena lo ha oído. —¿Es usted escéptico? Lo entiendo. Pero KIRA nunca escuchará tan bien como usted. "
-                  "Una máquina no se da cuenta de que un motor de repente suena distinto. Mehmet no dice nada, pero la mira sorprendido."),
-                P("Carlos findet die Idee spannend. Da er die Sensoren selbst einbauen wird, will er alles genau verstehen. "
+                  "Una máquina no se da cuenta de que un motor de repente suena distinto. Neo no dice nada, pero la mira sorprendido."),
+                P("Ariel findet die Idee spannend. Da er die Sensoren selbst einbauen wird, will er alles genau verstehen. "
                   "Am Abend liest er noch lange die technische Anleitung, mit einem dicken Wörterbuch neben sich.",
-                  "A Carlos la idea le parece emocionante. Como va a instalar él mismo los sensores, quiere entenderlo todo bien. "
+                  "A Ariel la idea le parece emocionante. Como va a instalar él mismo los sensores, quiere entenderlo todo bien. "
                   "Por la noche se queda mucho rato leyendo las instrucciones técnicas, con un diccionario gordo al lado."),
             ],
             saetze=[
@@ -171,100 +171,100 @@ KAPITEL = dict(
                 S("an jeder Maschine | werden | wir | kleine Sensoren | anbringen.",
                   "Wir werden an jeder Maschine kleine Sensoren anbringen.",
                   es="En cada máquina colocaremos pequeños sensores.", gram=FUT, neu=True),
-                L("Jonas wird Carlos [helfen].", falsch=["hilft", "geholfen", "hilfst"],
+                L("Jonas wird Ariel [helfen].", falsch=["hilft", "geholfen", "hilfst"],
                   hinweis="Con werden, el otro verbo va en infinitivo: helfen.",
-                  es="Jonas ayudará a Carlos.", gram=FUT, neu=True),
+                  es="Jonas ayudará a Ariel.", gram=FUT, neu=True),
                 S("da | er | die Sensoren | selbst einbauen wird, | will er alles verstehen.",
                   es="Como va a instalar él mismo los sensores, quiere entenderlo todo.", gram=DD, neu=False),
-                L("Carlos liest die [technische] Anleitung.", falsch=["technischen", "technischer", "technisches"],
+                L("Ariel liest die [technische] Anleitung.", falsch=["technischen", "technischer", "technisches"],
                   hinweis="die + femenino en Akkusativ → -e.",
-                  es="Carlos lee las instrucciones técnicas.", gram=ADJ, neu=False),
+                  es="Ariel lee las instrucciones técnicas.", gram=ADJ, neu=False),
             ],
         ),
         dict(
             titel="In der Pause",
             absaetze=[
-                P("In der Mittagspause sitzt Carlos neben Mehmet in der Kantine. Mehmet isst schweigend seine Suppe. "
-                  "Obwohl er sonst kaum mit Carlos spricht, sagt er heute plötzlich: „Und? Was denkst du über diese KI?“",
-                  "En la pausa del mediodía, Carlos se sienta al lado de Mehmet en el comedor. Mehmet se toma la sopa en silencio. "
-                  "Aunque normalmente casi no habla con Carlos, hoy de repente le dice: —¿Y? ¿Qué piensas de esa IA?"),
-                P("Carlos überlegt. „Ich finde sie interessant. Sie wird uns viel Arbeit abnehmen.“",
-                  "Carlos lo piensa. —Me parece interesante. Nos va a quitar mucho trabajo."),
-                P("„Genau das ist das Problem“, sagt Mehmet. „Heute nimmt sie uns die Arbeit ab. "
+                P("In der Mittagspause sitzt Ariel neben Neo in der Kantine. Neo isst schweigend seine Suppe. "
+                  "Obwohl er sonst kaum mit Ariel spricht, sagt er heute plötzlich: „Und? Was denkst du über diese KI?“",
+                  "En la pausa del mediodía, Ariel se sienta al lado de Neo en el comedor. Neo se toma la sopa en silencio. "
+                  "Aunque normalmente casi no habla con Ariel, hoy de repente le dice: —¿Y? ¿Qué piensas de esa IA?"),
+                P("Ariel überlegt. „Ich finde sie interessant. Sie wird uns viel Arbeit abnehmen.“",
+                  "Ariel lo piensa. —Me parece interesante. Nos va a quitar mucho trabajo."),
+                P("„Genau das ist das Problem“, sagt Neo. „Heute nimmt sie uns die Arbeit ab. "
                   "Und in zehn Jahren wird sie uns ganz ersetzen.“",
-                  "—Ese es justo el problema —dice Mehmet—. Hoy nos quita el trabajo. "
+                  "—Ese es justo el problema —dice Neo—. Hoy nos quita el trabajo. "
                   "Y dentro de diez años nos sustituirá del todo."),
                 P("„Aber Herr Brenner hat gesagt, dass niemand seinen Arbeitsplatz verlieren wird.“",
                   "—Pero el señor Brenner ha dicho que nadie va a perder su puesto de trabajo."),
-                P("Mehmet lacht kurz. „Das sagen Chefs immer. Ich arbeite seit zwanzig Jahren hier. "
+                P("Neo lacht kurz. „Das sagen Chefs immer. Ich arbeite seit zwanzig Jahren hier. "
                   "Obwohl ich jede Maschine kenne, hat mich niemand nach meiner Meinung gefragt.“",
-                  "Mehmet suelta una risa breve. —Eso lo dicen siempre los jefes. Llevo veinte años trabajando aquí. "
+                  "Neo suelta una risa breve. —Eso lo dicen siempre los jefes. Llevo veinte años trabajando aquí. "
                   "Aunque conozco cada máquina, nadie me ha pedido mi opinión."),
-                P("Jetzt versteht Carlos ihn besser. Mehmet hat keine Angst vor der Technik. Er ist enttäuscht, "
-                  "weil ihn niemand gefragt hat. „Sprich doch mit Lena“, sagt Carlos vorsichtig. „Sie wird dir bestimmt zuhören.“",
-                  "Ahora Carlos lo entiende mejor. Mehmet no tiene miedo a la tecnología. Está decepcionado "
-                  "porque nadie le ha preguntado. —Habla con Lena —dice Carlos con cuidado—. Seguro que te escuchará."),
-                P("Mehmet steht auf und bringt sein Tablett weg. „Mal sehen“, sagt er nur.",
-                  "Mehmet se levanta y lleva su bandeja. —Ya veremos —dice solamente."),
-                P("Am Nachmittag sieht Carlos, wie Mehmet vor Lenas Büro steht. Er hebt die Hand, aber er klopft nicht an. "
+                P("Jetzt versteht Ariel ihn besser. Neo hat keine Angst vor der Technik. Er ist enttäuscht, "
+                  "weil ihn niemand gefragt hat. „Sprich doch mit Lena“, sagt Ariel vorsichtig. „Sie wird dir bestimmt zuhören.“",
+                  "Ahora Ariel lo entiende mejor. Neo no tiene miedo a la tecnología. Está decepcionado "
+                  "porque nadie le ha preguntado. —Habla con Lena —dice Ariel con cuidado—. Seguro que te escuchará."),
+                P("Neo steht auf und bringt sein Tablett weg. „Mal sehen“, sagt er nur.",
+                  "Neo se levanta y lleva su bandeja. —Ya veremos —dice solamente."),
+                P("Am Nachmittag sieht Ariel, wie Neo vor Lenas Büro steht. Er hebt die Hand, aber er klopft nicht an. "
                   "Nach einer Minute geht er zurück in die Halle.",
-                  "Por la tarde, Carlos ve a Mehmet delante del despacho de Lena. Levanta la mano, pero no llama a la puerta. "
+                  "Por la tarde, Ariel ve a Neo delante del despacho de Lena. Levanta la mano, pero no llama a la puerta. "
                   "Al cabo de un minuto vuelve a la nave."),
             ],
             saetze=[
-                K("Mehmet traut KIRA nicht, [obwohl] sie nützlich ist.", falsch=["weil", "deshalb", "denn"],
+                K("Neo traut KIRA nicht, [obwohl] sie nützlich ist.", falsch=["weil", "deshalb", "denn"],
                   warum="Lo contrario de lo esperado, con el verbo al final (ist) → obwohl. Con denn y deshalb el orden sería otro.",
-                  es="Mehmet no se fía de KIRA, aunque es útil.", gram=OBW, neu=True),
-                S("obwohl | Mehmet | jede Maschine | kennt, | hat ihn niemand gefragt.",
-                  es="Aunque Mehmet conoce cada máquina, nadie le ha preguntado.", gram=OBW, neu=True),
+                  es="Neo no se fía de KIRA, aunque es útil.", gram=OBW, neu=True),
+                S("obwohl | Neo | jede Maschine | kennt, | hat ihn niemand gefragt.",
+                  es="Aunque Neo conoce cada máquina, nadie le ha preguntado.", gram=OBW, neu=True),
                 L("Herr Brenner hat gesagt, dass niemand seinen Arbeitsplatz verlieren [wird].", falsch=["werden", "wurde", "wirst"],
                   hinweis="En la subordinada con dass, werden conjugado va al final, detrás del infinitivo: verlieren wird.",
                   es="El señor Brenner ha dicho que nadie va a perder su puesto de trabajo.", gram=FUT, neu=True),
                 L("In zehn Jahren wird die KI uns [ersetzen].", falsch=["ersetzt", "ersetzte", "ersetzend"],
                   hinweis="Futur I: el segundo verbo va en infinitivo y al final.",
                   es="Dentro de diez años la IA nos sustituirá.", gram=FUT, neu=True),
-                K("[Da] Mehmet schon lange hier arbeitet, kennt er alle Probleme.", falsch=["deshalb", "denn", "obwohl"],
+                K("[Da] Neo schon lange hier arbeitet, kennt er alle Probleme.", falsch=["deshalb", "denn", "obwohl"],
                   warum="Causa al principio y verbo al final (arbeitet) → da. obwohl expresaría lo contrario de lo esperado.",
-                  es="Como Mehmet lleva mucho tiempo trabajando aquí, conoce todos los problemas.", gram=DD, neu=False),
-                L("Mehmet isst eine [warme] Suppe.", falsch=["warmen", "warmer", "warmes"],
+                  es="Como Neo lleva mucho tiempo trabajando aquí, conoce todos los problemas.", gram=DD, neu=False),
+                L("Neo isst eine [warme] Suppe.", falsch=["warmen", "warmer", "warmes"],
                   hinweis="eine + femenino en Akkusativ → -e.",
-                  es="Mehmet se toma una sopa caliente.", gram=ADJ, neu=False),
+                  es="Neo se toma una sopa caliente.", gram=ADJ, neu=False),
             ],
         ),
         dict(
             titel="Im Deutschkurs",
             absaetze=[
-                P("Am Donnerstagabend ist Carlos sehr müde. Er hat den ganzen Tag Kabel verlegt. Obwohl er lieber auf dem Sofa "
+                P("Am Donnerstagabend ist Ariel sehr müde. Er hat den ganzen Tag Kabel verlegt. Obwohl er lieber auf dem Sofa "
                   "liegen möchte, fährt er mit dem Fahrrad zur Volkshochschule.",
-                  "El jueves por la noche, Carlos está muy cansado. Se ha pasado el día tendiendo cables. Aunque preferiría "
+                  "El jueves por la noche, Ariel está muy cansado. Se ha pasado el día tendiendo cables. Aunque preferiría "
                   "quedarse tumbado en el sofá, va en bici a la escuela de adultos."),
-                P("Im Kurs sind zwölf Leute aus acht Ländern. Neben Carlos sitzt Olena, eine Krankenschwester aus der Ukraine. "
+                P("Im Kurs sind zwölf Leute aus acht Ländern. Neben Ariel sitzt Olena, eine Krankenschwester aus der Ukraine. "
                   "Die Lehrerin, Frau Petersen, schreibt das Thema an die Tafel: „Pläne für die Zukunft“.",
-                  "En el curso hay doce personas de ocho países. Al lado de Carlos se sienta Olena, una enfermera de Ucrania. "
+                  "En el curso hay doce personas de ocho países. Al lado de Ariel se sienta Olena, una enfermera de Ucrania. "
                   "La profesora, la señora Petersen, escribe el tema en la pizarra: «Planes para el futuro»."),
                 P("„Was werden Sie in fünf Jahren machen?“, fragt sie. Olena antwortet zuerst: „Ich werde in einem großen "
                   "Krankenhaus arbeiten. Und ich werde endlich den Führerschein machen.“",
                   "—¿Qué harán ustedes dentro de cinco años? —pregunta. Olena contesta la primera: —Trabajaré en un hospital "
                   "grande. Y por fin me sacaré el carné de conducir."),
-                P("Dann ist Carlos dran. Er wird ein bisschen rot. „In fünf Jahren werde ich besser Deutsch sprechen. "
+                P("Dann ist Ariel dran. Er wird ein bisschen rot. „In fünf Jahren werde ich besser Deutsch sprechen. "
                   "Ich werde in Besprechungen nicht mehr schweigen. Und vielleicht werde ich ein Projekt leiten, wie Lena.“",
-                  "Luego le toca a Carlos. Se pone un poco rojo. —Dentro de cinco años hablaré mejor alemán. "
+                  "Luego le toca a Ariel. Se pone un poco rojo. —Dentro de cinco años hablaré mejor alemán. "
                   "Ya no me quedaré callado en las reuniones. Y a lo mejor dirigiré un proyecto, como Lena."),
-                P("In der Pause fragt Olena: „Wer ist Lena?“ Carlos erzählt ihr von KIRA. „Eine künstliche Intelligenz in der Fabrik? "
+                P("In der Pause fragt Olena: „Wer ist Lena?“ Ariel erzählt ihr von KIRA. „Eine künstliche Intelligenz in der Fabrik? "
                   "So etwas wird es bei uns im Krankenhaus bestimmt auch bald geben“, sagt sie. „Ich weiß noch nicht, ob ich mich freuen soll.“",
-                  "En la pausa, Olena pregunta: —¿Quién es Lena? Carlos le habla de KIRA. —¿Una inteligencia artificial en la fábrica? "
+                  "En la pausa, Olena pregunta: —¿Quién es Lena? Ariel le habla de KIRA. —¿Una inteligencia artificial en la fábrica? "
                   "Seguro que pronto también habrá algo así en nuestro hospital —dice ella—. Todavía no sé si alegrarme."),
                 P("Frau Petersen nickt zufrieden. „Sehr gut, Herr García. Das sind große Pläne.“ Am Ende der Stunde sagt sie: "
-                  "„Nächste Woche schreiben wir einen Test. Keine Angst, Sie werden ihn bestimmt schaffen.“ Auf dem Heimweg denkt Carlos "
-                  "an Mehmet. Obwohl Mehmet so viel Erfahrung hat, spricht er nie über seine Pläne. Vielleicht hat er keine mehr.",
+                  "„Nächste Woche schreiben wir einen Test. Keine Angst, Sie werden ihn bestimmt schaffen.“ Auf dem Heimweg denkt Ariel "
+                  "an Neo. Obwohl Neo so viel Erfahrung hat, spricht er nie über seine Pläne. Vielleicht hat er keine mehr.",
                   "La señora Petersen asiente satisfecha. —Muy bien, señor García. Son grandes planes. Al final de la clase dice: "
-                  "—La semana que viene hacemos un examen. No se preocupen, seguro que lo aprobarán. De camino a casa, Carlos piensa "
-                  "en Mehmet. Aunque Mehmet tiene tanta experiencia, nunca habla de sus planes. Quizá ya no tiene ninguno."),
+                  "—La semana que viene hacemos un examen. No se preocupen, seguro que lo aprobarán. De camino a casa, Ariel piensa "
+                  "en Neo. Aunque Neo tiene tanta experiencia, nunca habla de sus planes. Quizá ya no tiene ninguno."),
             ],
             saetze=[
-                K("[Obwohl] Carlos müde ist, fährt er zum Kurs.", falsch=["weil", "deshalb", "trotzdem"],
+                K("[Obwohl] Ariel müde ist, fährt er zum Kurs.", falsch=["weil", "deshalb", "trotzdem"],
                   warum="Contra lo esperado y verbo al final (ist) → obwohl.",
-                  es="Aunque Carlos está cansado, va al curso.", gram=OBW, neu=True),
+                  es="Aunque Ariel está cansado, va al curso.", gram=OBW, neu=True),
                 S("in fünf Jahren | werde | ich | besser Deutsch | sprechen.",
                   "Ich werde in fünf Jahren besser Deutsch sprechen.",
                   es="Dentro de cinco años hablaré mejor alemán.", gram=FUT, neu=True),
@@ -277,9 +277,9 @@ KAPITEL = dict(
                 L("Im Kurs sind Leute aus [vielen] Ländern.", falsch=["viele", "vieler", "vieles"],
                   hinweis="aus + Dativ plural sin artículo → -en.",
                   es="En el curso hay gente de muchos países.", gram=ADJ, neu=False),
-                S("deshalb | lernt | Carlos | jeden Abend | neue Wörter.",
-                  "Carlos lernt deshalb jeden Abend neue Wörter.", "Jeden Abend lernt Carlos deshalb neue Wörter.",
-                  es="Por eso Carlos aprende palabras nuevas cada noche.", gram=DD, neu=False),
+                S("deshalb | lernt | Ariel | jeden Abend | neue Wörter.",
+                  "Ariel lernt deshalb jeden Abend neue Wörter.", "Jeden Abend lernt Ariel deshalb neue Wörter.",
+                  es="Por eso Ariel aprende palabras nuevas cada noche.", gram=DD, neu=False),
             ],
         ),
     ],
@@ -287,22 +287,22 @@ KAPITEL = dict(
         L("Lena [wird] das Projekt leiten.", falsch=["werden", "wirst", "hat"],
           hinweis="Lena = sie → wird + infinitivo al final.",
           es="Lena dirigirá el proyecto.", gram=FUT, neu=True),
-        K("Carlos geht zum Kurs, [obwohl] er lieber auf dem Sofa liegen möchte.", falsch=["weil", "deshalb", "denn"],
+        K("Ariel geht zum Kurs, [obwohl] er lieber auf dem Sofa liegen möchte.", falsch=["weil", "deshalb", "denn"],
           warum="Lo contrario de lo esperado, con el verbo al final (möchte) → obwohl.",
-          es="Carlos va al curso, aunque preferiría quedarse en el sofá.", gram=OBW, neu=True),
+          es="Ariel va al curso, aunque preferiría quedarse en el sofá.", gram=OBW, neu=True),
         S("KIRA | wird | uns | sofort | warnen.",
           es="KIRA nos avisará enseguida.", gram=FUT, neu=True),
-        S("obwohl | Carlos | müde | ist, | lernt er | noch neue Wörter.",
-          es="Aunque Carlos está cansado, todavía aprende palabras nuevas.", gram=OBW, neu=True),
+        S("obwohl | Ariel | müde | ist, | lernt er | noch neue Wörter.",
+          es="Aunque Ariel está cansado, todavía aprende palabras nuevas.", gram=OBW, neu=True),
         L("Lena ist eine [junge] Frau mit kurzen Haaren.", falsch=["jungen", "junger", "junges"],
           hinweis="eine + femenino en Nominativ → -e.",
           es="Lena es una mujer joven con el pelo corto.", gram=ADJ, neu=False),
         L("Die Blätter sind schon [gelb].", falsch=["gelbe", "gelben", "gelbes"],
           hinweis="Detrás de sein el adjetivo no lleva terminación.",
           es="Las hojas ya están amarillas.", gram=ADJ, neu=False),
-        K("Carlos ist Elektriker, [deshalb] braucht Lena ihn.", falsch=["weil", "obwohl", "denn"],
+        K("Ariel ist Elektriker, [deshalb] braucht Lena ihn.", falsch=["weil", "obwohl", "denn"],
           warum="Consecuencia → deshalb + verbo (braucht).",
-          es="Carlos es electricista, por eso Lena lo necesita.", gram=DD, neu=False),
+          es="Ariel es electricista, por eso Lena lo necesita.", gram=DD, neu=False),
         S("da | die Kantine | voll | ist, | stehen | viele Kollegen.",
           es="Como el comedor está lleno, muchos compañeros están de pie.", gram=DD, neu=False),
         # Präsens + Zeitangabe gegenüber Futur I (nachträglich angehängt, IDs nicht verschieben)
@@ -329,7 +329,7 @@ KAPITEL = dict(
         W("die", "Anleitung", "Anleitungen", "instrucciones", "Am Abend liest er die technische Anleitung."),
         W("", "jemandem Arbeit abnehmen", "", "quitarle trabajo a alguien", "Sie wird uns viel Arbeit abnehmen."),
         W("", "enttäuscht", "", "decepcionado", "Er ist enttäuscht, weil ihn niemand gefragt hat."),
-        W("die", "Erfahrung", "Erfahrungen", "experiencia", "Mehmet hat so viel Erfahrung."),
+        W("die", "Erfahrung", "Erfahrungen", "experiencia", "Neo hat so viel Erfahrung."),
         W("die", "Zukunft", "", "futuro", "Das Thema heißt „Pläne für die Zukunft“."),
     ],
 )

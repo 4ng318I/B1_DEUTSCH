@@ -1,0 +1,37 @@
+# Cambio de nombres de la novela «Ein Jahr bei Brenner Technik».
+# Aplicado: Carlos → Ariel, Mehmet → Neo, Tim → Ole. A la izquierda están siempre los nombres actuales.
+#
+# Una línea por nombre:   nombre_viejo -> nombre_nuevo | sexo
+#   - Cambia solo lo que va a la derecha de «->». Si una línea se queda igual, ese nombre no cambia.
+#   - «sexo» (m / f) solo está en las personas. Si lo cambias, se revisan a mano pronombres, artículos,
+#     Frau/Herr(n), señora/señor y terminaciones (Chefin/Chef, Ingenieurin/Ingenieur, -in, er/sie, ihm/ihr …).
+#   - Nombre y apellido van por separado porque el texto los usa por separado («Ariel», «Herr García»).
+#   - El genitivo se ajusta solo: Neos, Ariels; si el nombre nuevo acaba en s, ß, x o z, solo apóstrofo (Jonas', Felix').
+#   - Lo que va detrás de «#» es un comentario.
+# Se aplica a texto, traducciones, ejercicios, reglas, vocabulario y, por tanto, a la voz.
+# No toca los diálogos telefónicos (data/anrufe.json), que tienen sus propios personajes.
+
+# --- Personas ---
+Ariel    -> Ariel    | m   # protagonista, electricista de Valencia
+García   -> García         # apellido de Ariel («Herr García»)
+Lucía    -> Lucía    | f   # hermana de Ariel
+Haas     -> Haas     | f   # Frau Haas, la casera
+Novak    -> Novak    | m   # Herr Novak, estudiante vecino de habitación (solo se nombra)
+Krüger   -> Krüger   | f   # Frau Krüger, jefa de Ariel
+Jonas    -> Jonas    | m   # mecatrónico, fan del Bayern
+Neo      -> Neo      | m   # veterano, fan del Dortmund
+Elif     -> Elif     | f   # hija de Neo
+Brenner  -> Brenner  | m   # Herr Brenner, gerente (la empresa se cambia aparte, abajo)
+Lena     -> Lena     | f   # Lena Vogt, informática, jefa del proyecto de IA
+Vogt     -> Vogt           # apellido de Lena («Frau Vogt»)
+Olena    -> Olena    | f   # compañera del curso de alemán, enfermera ucraniana
+Petersen -> Petersen | f   # Frau Petersen, profesora del curso
+Wagner   -> Wagner   | m   # Herr Wagner, jefe de proyecto del fabricante de KIRA
+Ole      -> Ole      | m   # becario
+Berger   -> Berger   | f   # Frau Berger, ingeniera de producción
+Ana      -> Ana      | f   # Ana Ferreira, la electricista nueva del capítulo 12
+Ferreira -> Ferreira       # apellido de Ana
+
+# --- Empresa y sistema ---
+Brenner Technik -> Brenner Technik       # la empresa
+KIRA     -> KIRA           # el sistema de IA (en el texto es femenino: «die KI» → «sie»)

@@ -22,7 +22,7 @@
   ],
   "geschichte": {
     "titel": "Ein Jahr bei Brenner Technik",
-    "es": "Carlos, electricista español, empieza a trabajar en una empresa alemana que introduce un sistema de IA en la producción. Un curso de gramática B1 contado como una novela en 12 capítulos.",
+    "es": "Ariel, electricista español, empieza a trabajar en una empresa alemana que introduce un sistema de IA en la producción. Un curso de gramática B1 contado como una novela en 12 capítulos.",
     "schwelle": 0.7,
     "kapitel": [
       { "id": "kap01", "nr": 1, "titel": "Ankunft", "es": "Llegada", "zeit": "September", "emoji": "🧳", "bereit": true },
