@@ -13,12 +13,12 @@ import { runRound, roundEnd, fehlerListe } from './session.js';
 import { L, T, cue } from '../i18n.js';
 import {
   kapById, schwelle, teilItems, teilStand, teilFertig, durchgangFertig, quote, kapOffen,
-  szeneOffen, abschlussOffen, naechster, href, schrittText, aktuellesKapitel
+  szeneOffen, abschlussOffen, naechster, href, schrittText, aktuellesKapitel, abschlussName
 } from '../kapitel.js';
 
 const kapTag = it => {
   const k = kapById(it.s.kap);
-  return h('span', { class: 'tag c-geschichte' }, `📖 Kap. ${k.nr}` + (it.s.teil === 'a' ? ' · Abschluss' : ` · Szene ${it.s.teil}`));
+  return h('span', { class: 'tag c-geschichte' }, `📖 Kap. ${k.nr}` + (it.s.teil === 'a' ? (k.pruefung ? ' · Prüfung' : ' · Abschluss') : ` · Szene ${it.s.teil}`));
 };
 const kapTitel = k => `${k.emoji} Kapitel ${k.nr}: ${k.titel}`;
 const prozent = q => Math.round(q * 100) + ' %';
@@ -129,10 +129,14 @@ function kapitelStart(root, k) {
     h('h2', {}, '🎬 Szenen'),
     h('div', { class: 'steps' },
       k.szenen.map(sz => teilZeile(sz.nr, `Szene ${sz.nr} · ${sz.titel}`, szeneOffen(k, sz.nr), href(k, { s: sz.nr }))),
-      teilZeile('a', '✍️ Abschluss: Wiederholung', abschlussOffen(k), href(k, { s: 'a' }))),
-    h('h2', {}, '🧠 Grammatik in diesem Kapitel'),
+      teilZeile('a', abschlussName(k), abschlussOffen(k), href(k, { s: 'a' }))),
+    h('h2', {}, neu.length ? '🧠 Grammatik in diesem Kapitel' : '🧠 Grammatik: alles Gelernte wiederholen'),
     neu.map(g => regel(g)),
-    wdh.length ? h('p', { class: 'small muted' }, 'Wiederholung: ', wdh.map(g => h('span', { class: 'tag' }, g.titel))) : null,
+    // Kapitel ohne neue Regeln (Wiederholung, Abschlussprüfung): die Regeln selbst zum Nachlesen zeigen
+    !neu.length ? [h('p', { class: 'small muted' }, k.pruefung
+        ? 'Keine neue Grammatik. Die Abschlussprüfung fragt Regeln aus allen Kapiteln ab – hier kannst du sie nachlesen:'
+        : 'Keine neue Grammatik: In diesem Kapitel wiederholst du diese Regeln.'), wdh.map(g => regel(g))]
+      : wdh.length ? h('p', { class: 'small muted' }, 'Wiederholung: ', wdh.map(g => h('span', { class: 'tag' }, g.titel))) : null,
     h('h2', {}, '📝 Neue Wörter'),
     h('div', {}, k.wortschatz.map(w => h('div', { class: 'entry' }, speakBtn(w.bsp),
       h('div', {},
@@ -182,7 +186,7 @@ function szeneLesen(root, k, sz) {
       t.done < t.n
         ? h('a', { class: 'btn primary', href: href(k, { s: sz.nr, ueben: true }) }, `✍️ Übungen zur Szene (${t.n - t.done})`)
         : [h('a', { class: 'btn primary', href: next ? href(k, { s: next.nr }) : href(k, { s: 'a' }) },
-             next ? `▶ Weiter: Szene ${next.nr}` : '✍️ Abschluss'),
+             next ? `▶ Weiter: Szene ${next.nr}` : abschlussName(k).replace(/: .*/, '')),
            h('a', { class: 'btn', href: href(k, { s: sz.nr, ueben: true }) }, '🔁 Übungen noch einmal')],
       h('a', { class: 'btn', href: '#/kapitel/' + k.id }, 'Zum Kapitel')));
 }
@@ -206,7 +210,7 @@ function szeneUeben(root, k, sz) {
         fehlerListe(results.filter(r => !r.ok), 'Falsche Antworten kommen bei „Wiederholen“ zuerst wieder.'),
         h('div', { class: 'row', style: 'margin-top:16px' },
           h('a', { class: 'btn primary', href: next ? href(k, { s: next.nr }) : href(k, { s: 'a' }) },
-            next ? `▶ Weiter: Szene ${next.nr}` : '✍️ Abschluss'),
+            next ? `▶ Weiter: Szene ${next.nr}` : abschlussName(k).replace(/: .*/, '')),
           h('a', { class: 'btn', href: href(k, { s: sz.nr }) }, 'Szene noch einmal lesen'),
           h('a', { class: 'btn', href: '#/kapitel/' + k.id }, 'Zum Kapitel')));
     }
@@ -216,8 +220,8 @@ function szeneUeben(root, k, sz) {
 // ---------- Abschluss und Wertung ----------
 function abschluss(root, k) {
   if (!abschlussOffen(k)) {
-    add(root, back('#/kapitel/' + k.id, kapTitel(k)), h('h1', {}, 'Abschluss: Wiederholung'),
-      h('p', { class: 'note' }, '🔒 Der Abschluss öffnet sich, wenn alle Szenen geübt sind.'));
+    add(root, back('#/kapitel/' + k.id, kapTitel(k)), h('h1', {}, abschlussName(k).replace(/^\S+ /, '')),
+      h('p', { class: 'note' }, `🔒 ${k.pruefung ? 'Die Prüfung' : 'Der Abschluss'} öffnet sich, wenn alle Szenen geübt sind.`));
     return;
   }
   setKapPos(k.id, 'a', 'ueben');
@@ -243,10 +247,11 @@ function ergebnis(k, q) {
   const nextMeta = C.index.geschichte.kapitel.find(m => m.nr === k.nr + 1);
   const next = nextMeta && kapById(nextMeta.id);
   return h('div', { class: 'card result c-geschichte' },
-    h('div', { class: 'result-emo' }, ok ? (q >= 0.9 ? '🏆' : '✅') : '🔁'),
-    h('h2', { style: 'margin-top:.3em' }, `Kapitel ${k.nr}: ${prozent(q)} richtig`),
+    h('div', { class: 'result-emo' }, ok ? (!nextMeta ? '🎓' : q >= 0.9 ? '🏆' : '✅') : '🔁'),
+    h('h2', { style: 'margin-top:.3em' }, `${k.pruefung ? 'Abschlussprüfung' : 'Kapitel ' + k.nr}: ${prozent(q)} richtig`),
     ok ? h('p', {}, next ? `Bestanden! Kapitel ${next.nr} „${next.titel}“ ist jetzt offen.`
-                         : nextMeta ? `Bestanden! Kapitel ${nextMeta.nr} „${nextMeta.titel}“ folgt bald.` : 'Bestanden! Das war das letzte Kapitel.')
+                         : nextMeta ? `Bestanden! Kapitel ${nextMeta.nr} „${nextMeta.titel}“ folgt bald.`
+                         : `Bestanden! Du hast den ganzen Roman „${C.index.geschichte.titel}“ geschafft – herzlichen Glückwunsch!`)
        : h('p', {}, `Zum Bestehen brauchst du ${prozent(schwelle())}. Lies die Szenen noch einmal und starte einen neuen Durchgang.`),
     h('div', { class: 'row', style: 'margin-top:10px' },
       ok && next ? h('a', { class: 'btn primary', href: '#/kapitel/' + next.id }, `▶ Kapitel ${next.nr}`) : null,

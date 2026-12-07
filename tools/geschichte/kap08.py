@@ -177,10 +177,10 @@ KAPITEL = dict(
                   "de Stuttgart y canceló el viaje."),
                 P("Tim schaut im Handy nach. „Ein Flug im August kostet jetzt etwa dreihundert Euro. Du müsstest jetzt buchen. "
                   "Später werden die Preise noch steigen.“ Carlos nickt. „Ich müsste eigentlich auch sparen. "
-                  "Mein Fahrrad braucht neue Bremsen.“",
+                  "Das Fahrrad von Frau Haas braucht neue Bremsen.“",
                   "Tim lo mira en el móvil. —Un vuelo en agosto cuesta ahora unos trescientos euros. Tendrías que reservar ya. "
                   "Más adelante los precios subirán todavía más. Carlos asiente. —En realidad yo también tendría que ahorrar. "
-                  "Mi bici necesita frenos nuevos."),
+                  "La bici de la señora Haas necesita frenos nuevos."),
                 P("Nur Mehmet sitzt still daneben und trinkt seinen Kaffee. „Und du, Mehmet?“, fragt Jonas. „Wohin fährst du?“ – "
                   "„Nirgendwohin“, sagt Mehmet. „Wie jedes Jahr.“ Jonas will noch etwas fragen, aber Frau Krüger schüttelt leicht den Kopf.",
                   "Solo Mehmet está sentado al lado, callado, tomándose el café. —¿Y tú, Mehmet? —pregunta Jonas—. ¿Adónde vas? "
@@ -352,7 +352,7 @@ KAPITEL = dict(
         W("", "mieten", "", "alquilar", "Wir könnten fliegen und ein Auto mieten."),
         W("", "buchen", "", "reservar", "Du müsstest jetzt buchen."),
         W("", "sparen", "", "ahorrar", "Ich müsste eigentlich auch sparen."),
-        W("die", "Bremse", "Bremsen", "freno", "Mein Fahrrad braucht neue Bremsen."),
+        W("die", "Bremse", "Bremsen", "freno", "Das Fahrrad von Frau Haas braucht neue Bremsen."),
         W("", "nirgendwohin", "", "a ninguna parte", "„Nirgendwohin“, sagt Mehmet."),
         W("", "auf die Welt kommen", "", "nacer", "Sie ist zu früh auf die Welt gekommen."),
         W("die", "Sorge", "Sorgen", "preocupación", "Jetzt versteht er Mehmets Sorgen."),

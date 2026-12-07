@@ -7,7 +7,7 @@
 // Der Ursprung (4ng318i.github.io) wird von allen Pages-Projekten geteilt. Deshalb
 // trägt der Cache ein eigenes Präfix und es werden NUR eigene Caches gelöscht.
 const PREFIX = 'deutschb1-';
-const VERSION = 6;
+const VERSION = 7;
 const CACHE = PREFIX + 'v' + VERSION;
 const LEGACY_CACHES = []; // Cache-Namen früherer Veröffentlichungen (für B1 keine)
 const ASSETS = [
@@ -28,7 +28,7 @@ const ASSETS = [
   'data/geschichte-kap03.json', 'data/geschichte-kap04.json',
   'data/geschichte-kap05.json', 'data/geschichte-kap06.json',
   'data/geschichte-kap07.json', 'data/geschichte-kap08.json',
-  'data/geschichte-kap09.json', 'data/geschichte-kap10.json'
+  'data/geschichte-kap09.json', 'data/geschichte-kap10.json', 'data/geschichte-kap11.json', 'data/geschichte-kap12.json'
 ];
 
 // Kein skipWaiting bei der Installation: Eine neue Version wartet, bis die App

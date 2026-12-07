@@ -80,15 +80,15 @@ KAPITEL = dict(
         dict(
             titel="Das Gewitter",
             absaetze=[
-                P("Ende Mai ist es plötzlich heiß wie im Sommer. An einem Mittwochnachmittag werden die Wolken über Stuttgart "
+                P("Mitte Mai ist es plötzlich heiß wie im Sommer. An einem Mittwochnachmittag werden die Wolken über Stuttgart "
                   "immer dunkler. Um drei Uhr beginnt ein heftiges Gewitter. Der Regen schlägt laut gegen die Fenster der Halle.",
-                  "A finales de mayo, de repente hace un calor de verano. Un miércoles por la tarde, las nubes sobre Stuttgart "
+                  "A mediados de mayo, de repente hace un calor de verano. Un miércoles por la tarde, las nubes sobre Stuttgart "
                   "se van poniendo cada vez más oscuras. A las tres empieza una tormenta fuerte. La lluvia golpea con ruido contra las ventanas de la nave."),
                 P("Dann schlägt ganz in der Nähe ein Blitz ein. Ein lauter Knall – und es ist dunkel. Die laufenden Maschinen "
                   "bleiben mit einem langen Brummen stehen. Nur die grünen Notlampen über den Türen leuchten noch.",
                   "Entonces cae un rayo muy cerca. Un estallido fuerte… y todo queda a oscuras. Las máquinas que estaban en marcha "
                   "se paran con un zumbido largo. Solo siguen encendidas las luces verdes de emergencia sobre las puertas."),
-                P("Lena kommt mit ihrem Laptop in die Halle gerannt. „Wegen des Gewitters ist der Strom im ganzen Industriegebiet weg“, "
+                P("Lena kommt mit ihrem Laptop in die Halle gerannt. „Wegen des Gewitters ist der Strom im ganzen Gewerbegebiet weg“, "
                   "ruft sie. „Und KIRA ist komplett ausgefallen. Der Server hat keinen Strom mehr.“",
                   "Lena entra corriendo en la nave con su portátil. —Por la tormenta no hay luz en todo el polígono —grita—. "
                   "Y KIRA se ha caído por completo. El servidor se ha quedado sin corriente."),
@@ -234,10 +234,10 @@ KAPITEL = dict(
                   "Mehmet se levanta. —El domingo podrías venir a comer a casa. Mi mujer cocina, y Elif por fin quiere "
                   "conocer al compañero del que tanto hablo. Más te vale venir con hambre. Le enseña una foto en el móvil: "
                   "una niña pequeña de ojos grandes y marrones con una camiseta amarilla del Dortmund."),
-                P("Am nächsten Morgen kommt der Techniker aus München, und um zehn läuft auch KIRA wieder. Sie bekommt einen eigenen Notstrom. "
-                  "Carlos denkt an den Abend auf der Bank: Gestern ist nicht nur die Linie wieder angelaufen, sondern auch eine Freundschaft.",
-                  "A la mañana siguiente llega el técnico de Múnich y a las diez KIRA también vuelve a funcionar. Le ponen un suministro de emergencia propio. "
-                  "Carlos piensa en la noche del banco: ayer no solo volvió a arrancar la línea, sino también una amistad."),
+                P("Auf dem Heimweg denkt Carlos: Heute ist nicht nur die Linie wieder angelaufen, sondern auch eine Freundschaft entstanden. "
+                  "Am nächsten Morgen kommt der Techniker aus München, und um zehn läuft auch KIRA wieder. Sie bekommt eine eigene USV.",
+                  "De camino a casa, Carlos piensa: hoy no solo ha vuelto a arrancar la línea, sino que también ha nacido una amistad. "
+                  "A la mañana siguiente llega el técnico de Múnich y a las diez KIRA también vuelve a funcionar. Le ponen un SAI propio."),
             ],
             saetze=[
                 L("Der [beladene] Lkw fährt vom Hof.", falsch=["beladende", "beladen", "beladenen"],
@@ -292,7 +292,6 @@ KAPITEL = dict(
         W("der", "Knall", "Knalle", "estallido, estruendo", "Ein lauter Knall – und es ist dunkel."),
         W("der", "Stromausfall", "Stromausfälle", "apagón", "Trotz des Stromausfalls bekommt der Kunde seine Teile."),
         W("die", "Notlampe", "Notlampen", "luz de emergencia", "Nur die grünen Notlampen leuchten noch."),
-        W("der", "Server", "Server", "servidor", "Der Server hat keinen Strom mehr."),
         W("das", "Umspannwerk", "Umspannwerke", "subestación eléctrica", "Ein Blitz hat das Umspannwerk getroffen."),
         W("der", "Lkw", "Lkw / Lkws", "camión", "Vor dem Tor steht ein wartender Lkw."),
         W("der", "Rabatt", "Rabatte", "descuento", "Dann müssten wir über einen Rabatt sprechen."),
@@ -302,5 +301,7 @@ KAPITEL = dict(
         W("", "verbrannt", "", "quemado", "Carlos findet ein verbranntes Kabel."),
         W("", "erschöpft", "", "agotado", "Herr Brenner bedankt sich bei den erschöpften Kollegen."),
         W("", "sich irren", "", "equivocarse", "Ich habe mich geirrt."),
+        W("die", "USV (unterbrechungsfreie Stromversorgung)", "USVs", "SAI (sistema de alimentación ininterrumpida)",
+          "Sie bekommt eine eigene USV."),
     ],
 )

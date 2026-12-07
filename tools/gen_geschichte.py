@@ -165,7 +165,7 @@ def build(mod):
         "id": k["id"], "nr": nr, "titel": k["titel"], "es": k["es"], "zeit": k["zeit"], "emoji": k["emoji"],
         "neu": [r["id"] for r in k["regeln"]], "wiederholung": k["wiederholung"],
         "regeln": [{**r, "kap": k["id"]} for r in k["regeln"]],
-        "szenen": szenen, "abschluss": abschluss,
+        "szenen": szenen, "abschluss": abschluss, **({"pruefung": True} if k.get("pruefung") else {}),
         "wortschatz": [{"id": f"k{nr:02d}-w{i:02d}", **w} for i, w in enumerate(k["wortschatz"], 1)],
     }
 

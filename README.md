@@ -216,7 +216,7 @@ y en 📖 Geschichte te lleva directamente allí. Los fallos entran en el sistem
 | Redemittel | 100 frases hechas en 10 funciones: presentarse al teléfono, pedir, pedir aclaración, acordar citas, cancelar y aplazar, disculparse, proponer, confirmar, empezar y cerrar correos, despedirse |
 | Gramática | 20 reglas B1 explicadas en español, con ejemplos de oficina y errores típicos de hispanohablantes |
 | Llamadas | 8 guiones completos (47 turnos propios) |
-| Geschichte | Capítulos 1–10 de 12 (unas 700 palabras cada uno, 4 escenas, 32 ejercicios, 15 palabras nuevas). Plan completo en [docs/geschichte-plan.md](docs/geschichte-plan.md) |
+| Geschichte | Los 12 capítulos (unas 700 palabras cada uno, 4 escenas, unos 32 ejercicios, 10–15 palabras nuevas; el 11 es repaso mixto y el 12 termina con un examen final de todo el temario). Plan completo en [docs/geschichte-plan.md](docs/geschichte-plan.md) |
 
 Reglas de gramática: verbo en posición 2 · Satzklammer · TeKaMoLo · und/aber/oder/denn/sondern ·
 deshalb/trotzdem/außerdem/dann · weil/dass · ob y preguntas indirectas · wenn/als · obwohl/trotzdem ·

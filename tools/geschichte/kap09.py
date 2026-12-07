@@ -101,7 +101,7 @@ KAPITEL = dict(
                   "„Mein Vater hat immer gesagt: Wer etwas weiß, sollte es auch sagen.“",
                   "Por la noche, Carlos se lo cuenta a la señora Haas. Durante la cena está muy callado. —Tengo miedo —dice "
                   "al final—. En las reuniones casi nunca digo nada. La señora Haas deja el tenedor en el plato. "
-                  "—Mi padre siempre decía: quien sabe algo, debería decirlo."),
+                  "—Mi padre siempre decía: quien sabe algo, debería decirlo. (wer = quien / el que: relativo general)"),
                 P("In der Nacht schläft Carlos schlecht. Er denkt weder an das Tippspiel noch an seinen Urlaub. "
                   "Er denkt nur an Donnerstag.",
                   "Esa noche, Carlos duerme mal. No piensa ni en la porra ni en sus vacaciones. "

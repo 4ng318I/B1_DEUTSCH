@@ -265,8 +265,8 @@
      "es": "Carlos apunta agosto. —Pero en agosto en España hace mucho calor —dice la señora Krüger—. Debería volar mejor en junio. —No puede ser. Mi madre cumple años en agosto. Cumple sesenta. Y cuenta que el verano pasado ya lo tenía todo planeado para un viaje a Portugal. Entonces llegó la oferta de Stuttgart y canceló el viaje."
     },
     {
-     "de": "Tim schaut im Handy nach. „Ein Flug im August kostet jetzt etwa dreihundert Euro. Du müsstest jetzt buchen. Später werden die Preise noch steigen.“ Carlos nickt. „Ich müsste eigentlich auch sparen. Mein Fahrrad braucht neue Bremsen.“",
-     "es": "Tim lo mira en el móvil. —Un vuelo en agosto cuesta ahora unos trescientos euros. Tendrías que reservar ya. Más adelante los precios subirán todavía más. Carlos asiente. —En realidad yo también tendría que ahorrar. Mi bici necesita frenos nuevos."
+     "de": "Tim schaut im Handy nach. „Ein Flug im August kostet jetzt etwa dreihundert Euro. Du müsstest jetzt buchen. Später werden die Preise noch steigen.“ Carlos nickt. „Ich müsste eigentlich auch sparen. Das Fahrrad von Frau Haas braucht neue Bremsen.“",
+     "es": "Tim lo mira en el móvil. —Un vuelo en agosto cuesta ahora unos trescientos euros. Tendrías que reservar ya. Más adelante los precios subirán todavía más. Carlos asiente. —En realidad yo también tendría que ahorrar. La bici de la señora Haas necesita frenos nuevos."
     },
     {
      "de": "Nur Mehmet sitzt still daneben und trinkt seinen Kaffee. „Und du, Mehmet?“, fragt Jonas. „Wohin fährst du?“ – „Nirgendwohin“, sagt Mehmet. „Wie jedes Jahr.“ Jonas will noch etwas fragen, aber Frau Krüger schüttelt leicht den Kopf.",
@@ -1057,7 +1057,7 @@
    "de": "Bremse",
    "pl": "Bremsen",
    "es": "freno",
-   "bsp": "Mein Fahrrad braucht neue Bremsen."
+   "bsp": "Das Fahrrad von Frau Haas braucht neue Bremsen."
   },
   {
    "id": "k08-w12",

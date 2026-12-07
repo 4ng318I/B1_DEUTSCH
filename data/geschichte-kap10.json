@@ -84,15 +84,15 @@
    "titel": "Das Gewitter",
    "absaetze": [
     {
-     "de": "Ende Mai ist es plötzlich heiß wie im Sommer. An einem Mittwochnachmittag werden die Wolken über Stuttgart immer dunkler. Um drei Uhr beginnt ein heftiges Gewitter. Der Regen schlägt laut gegen die Fenster der Halle.",
-     "es": "A finales de mayo, de repente hace un calor de verano. Un miércoles por la tarde, las nubes sobre Stuttgart se van poniendo cada vez más oscuras. A las tres empieza una tormenta fuerte. La lluvia golpea con ruido contra las ventanas de la nave."
+     "de": "Mitte Mai ist es plötzlich heiß wie im Sommer. An einem Mittwochnachmittag werden die Wolken über Stuttgart immer dunkler. Um drei Uhr beginnt ein heftiges Gewitter. Der Regen schlägt laut gegen die Fenster der Halle.",
+     "es": "A mediados de mayo, de repente hace un calor de verano. Un miércoles por la tarde, las nubes sobre Stuttgart se van poniendo cada vez más oscuras. A las tres empieza una tormenta fuerte. La lluvia golpea con ruido contra las ventanas de la nave."
     },
     {
      "de": "Dann schlägt ganz in der Nähe ein Blitz ein. Ein lauter Knall – und es ist dunkel. Die laufenden Maschinen bleiben mit einem langen Brummen stehen. Nur die grünen Notlampen über den Türen leuchten noch.",
      "es": "Entonces cae un rayo muy cerca. Un estallido fuerte… y todo queda a oscuras. Las máquinas que estaban en marcha se paran con un zumbido largo. Solo siguen encendidas las luces verdes de emergencia sobre las puertas."
     },
     {
-     "de": "Lena kommt mit ihrem Laptop in die Halle gerannt. „Wegen des Gewitters ist der Strom im ganzen Industriegebiet weg“, ruft sie. „Und KIRA ist komplett ausgefallen. Der Server hat keinen Strom mehr.“",
+     "de": "Lena kommt mit ihrem Laptop in die Halle gerannt. „Wegen des Gewitters ist der Strom im ganzen Gewerbegebiet weg“, ruft sie. „Und KIRA ist komplett ausgefallen. Der Server hat keinen Strom mehr.“",
      "es": "Lena entra corriendo en la nave con su portátil. —Por la tormenta no hay luz en todo el polígono —grita—. Y KIRA se ha caído por completo. El servidor se ha quedado sin corriente."
     },
     {
@@ -566,8 +566,8 @@
      "es": "Mehmet se levanta. —El domingo podrías venir a comer a casa. Mi mujer cocina, y Elif por fin quiere conocer al compañero del que tanto hablo. Más te vale venir con hambre. Le enseña una foto en el móvil: una niña pequeña de ojos grandes y marrones con una camiseta amarilla del Dortmund."
     },
     {
-     "de": "Am nächsten Morgen kommt der Techniker aus München, und um zehn läuft auch KIRA wieder. Sie bekommt einen eigenen Notstrom. Carlos denkt an den Abend auf der Bank: Gestern ist nicht nur die Linie wieder angelaufen, sondern auch eine Freundschaft.",
-     "es": "A la mañana siguiente llega el técnico de Múnich y a las diez KIRA también vuelve a funcionar. Le ponen un suministro de emergencia propio. Carlos piensa en la noche del banco: ayer no solo volvió a arrancar la línea, sino también una amistad."
+     "de": "Auf dem Heimweg denkt Carlos: Heute ist nicht nur die Linie wieder angelaufen, sondern auch eine Freundschaft entstanden. Am nächsten Morgen kommt der Techniker aus München, und um zehn läuft auch KIRA wieder. Sie bekommt eine eigene USV.",
+     "es": "De camino a casa, Carlos piensa: hoy no solo ha vuelto a arrancar la línea, sino que también ha nacido una amistad. A la mañana siguiente llega el técnico de Múnich y a las diez KIRA también vuelve a funcionar. Le ponen un SAI propio."
     }
    ],
    "saetze": [
@@ -923,14 +923,6 @@
   },
   {
    "id": "k10-w06",
-   "art": "der",
-   "de": "Server",
-   "pl": "Server",
-   "es": "servidor",
-   "bsp": "Der Server hat keinen Strom mehr."
-  },
-  {
-   "id": "k10-w07",
    "art": "das",
    "de": "Umspannwerk",
    "pl": "Umspannwerke",
@@ -938,7 +930,7 @@
    "bsp": "Ein Blitz hat das Umspannwerk getroffen."
   },
   {
-   "id": "k10-w08",
+   "id": "k10-w07",
    "art": "der",
    "de": "Lkw",
    "pl": "Lkw / Lkws",
@@ -946,7 +938,7 @@
    "bsp": "Vor dem Tor steht ein wartender Lkw."
   },
   {
-   "id": "k10-w09",
+   "id": "k10-w08",
    "art": "der",
    "de": "Rabatt",
    "pl": "Rabatte",
@@ -954,7 +946,7 @@
    "bsp": "Dann müssten wir über einen Rabatt sprechen."
   },
   {
-   "id": "k10-w10",
+   "id": "k10-w09",
    "art": "der",
    "de": "Notstrom",
    "pl": "",
@@ -962,7 +954,7 @@
    "bsp": "Wir sollten für KIRA einen eigenen Notstrom haben."
   },
   {
-   "id": "k10-w11",
+   "id": "k10-w10",
    "art": "die",
    "de": "Reihenfolge",
    "pl": "Reihenfolgen",
@@ -970,7 +962,7 @@
    "bsp": "Ich kenne die Reihenfolge."
   },
   {
-   "id": "k10-w12",
+   "id": "k10-w11",
    "art": "die",
    "de": "Überspannung",
    "pl": "Überspannungen",
@@ -978,7 +970,7 @@
    "bsp": "Wegen der Überspannung ist ein Kabel kaputt."
   },
   {
-   "id": "k10-w13",
+   "id": "k10-w12",
    "art": "",
    "de": "verbrannt",
    "pl": "",
@@ -986,7 +978,7 @@
    "bsp": "Carlos findet ein verbranntes Kabel."
   },
   {
-   "id": "k10-w14",
+   "id": "k10-w13",
    "art": "",
    "de": "erschöpft",
    "pl": "",
@@ -994,12 +986,20 @@
    "bsp": "Herr Brenner bedankt sich bei den erschöpften Kollegen."
   },
   {
-   "id": "k10-w15",
+   "id": "k10-w14",
    "art": "",
    "de": "sich irren",
    "pl": "",
    "es": "equivocarse",
    "bsp": "Ich habe mich geirrt."
+  },
+  {
+   "id": "k10-w15",
+   "art": "die",
+   "de": "USV (unterbrechungsfreie Stromversorgung)",
+   "pl": "USVs",
+   "es": "SAI (sistema de alimentación ininterrumpida)",
+   "bsp": "Sie bekommt eine eigene USV."
   }
  ]
 }

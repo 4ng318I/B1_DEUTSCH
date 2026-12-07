@@ -51,8 +51,11 @@ export function href(k, schritt) {
   return '#/kapitel/' + k.id + '?s=' + schritt.s + (schritt.ueben && schritt.s !== 'a' ? '&ueben=1' : '');
 }
 
+// Name des Abschlusses: im letzten Kapitel die Abschlussprüfung über die ganze Geschichte.
+export const abschlussName = k => k.pruefung ? '🎓 Abschlussprüfung' : '✍️ Abschluss: Wiederholung';
+
 export const schrittText = (k, schritt) => !schritt ? 'Ergebnis ansehen'
-  : schritt.s === 'a' ? '✍️ Abschluss: Wiederholung'
+  : schritt.s === 'a' ? abschlussName(k)
   : schritt.ueben ? `✍️ Übungen zu Szene ${schritt.s}`
   : `📖 ${schritt.s === 1 && !Object.keys(kapState(k.id).antworten).length ? 'Lesen' : 'Weiterlesen'}: Szene ${schritt.s}`;
 

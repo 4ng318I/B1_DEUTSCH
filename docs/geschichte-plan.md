@@ -64,8 +64,9 @@ N = nuevo · R = repaso. ✅ = escrito; el resto es el plan y puede cambiar alg�
 | je … desto (N) | 10 ✅ | Esc. 1: Tim: «Je länger das dauert, desto teurer wird es». Esc. 2: «Je länger der Strom weg ist, desto nervöser werden alle», «Je mehr Zeit vergeht, desto lauter wird seine Stimme». Esc. 3: «Je mehr Motoren laufen, …». Esc. 4: Mehmet: «Je besser ich dich kenne, desto mehr vertraue ich dir» |
 | Partizip als Adjektiv, declinado (N) | 10 ✅ | Esc. 1: «die laufenden Maschinen», «die ausgefallene Anlage», «einer blinkenden Lampe». Esc. 2: «ein wartender Lkw». Esc. 3: «ein verbranntes Kabel», «das reparierte Kabel». Esc. 4: «der beladene Lkw», «den erschöpften Kollegen» |
 | wegen/trotz, N-Deklination, Konjunktiv II (R) | 10 ✅ | «Wegen des Gewitters …», «Trotz des Gewitters …», «Trotz der Hitze …»; «mit dem Kunden», «den Kollegen kennenlernen»; «Wir könnten …», «Wir müssten …», «Du solltest zuerst die Schaltschränke prüfen», «Am Sonntag könntest du …» |
-| Repaso mezclado de todo | 11 | La última jornada del Tippspiel, de la tabla previa a la entrega del premio |
-| Final de la historia y examen final | 12 | Carlos recibe en la estación a la nueva electricista, piso propio, responsable de KIRA; examen de todo el temario |
+| Repaso mezclado de todo, sin gramática nueva (R) | 11 ✅ | Esc. 1: la tabla antes de la última jornada («ein Name, den niemand erwartet hatte», «Seitdem er nach der Tabelle tippt, …», «ohne die Sonderpunkte wäre er nur Vierter», «Am Ende wird Bayern wieder Meister werden»). Esc. 2: los últimos pronósticos («Damals hatte er nur zwei Mannschaften gekannt», «nicht nur die Ergebnisse, sondern auch die Berichte», «Wenn der BVB gewinnt, …»). Esc. 3: el partido en la Kneipe («Je länger das Spiel dauert, desto stiller wird Mehmet», «lauter als alle anderen»). Esc. 4: la entrega del premio («ein Kollege, dem wir alle vertrauen», «Alle gratulieren dem Sieger», «Nachdem Jonas die Punkte eingetragen hatte, kam Herr Brenner …»). 26 reglas de repaso |
+| Final de la historia (R) | 12 ✅ | Espejo de los capítulos 1 y 2: Carlos recibe en la estación a Ana Ferreira, la nueva electricista, que vivirá en su antigua habitación. Esc. 2: el verano en Präteritum con nachdem + Plusquamperfekt («Nachdem er die Prüfung bestanden hatte, suchte er …»); du/Sie entre Carlos y Ana. Esc. 3–4: primer día de Ana, la reunión («Nein, danke. Alles klar») y el correo a Lucía |
+| Examen final (Abschlussprüfung) | 12 ✅ | 26 ejercicios; cada una de las 22 reglas de la historia sale al menos una vez (lo comprueba validate.py). Incluye los tres usos de werden (k12-28 a k12-30: Vollverb, Futur, Passiv) y nachdem + Plusquamperfekt con la principal en Präteritum (k12-37, k12-38) |
 
 ## Frases que conviene revisar
 
@@ -121,7 +122,7 @@ Cambios tras la revisión: «Schweinsbraten»; nachdem + Plusquamperfekt con la 
 
 Añadidos tras la revisión: regla «Los tres usos de werden» en el capítulo 8 con 4 ejercicios al final del repaso (k08-33 a k08-36; el repaso del capítulo 8 tiene ahora 12 ejercicios); «das Lager» con los dos significados (almacén y rodamiento = Kugellager) en el capítulo 7 y en el vocabulario base.
 
-### Capítulos 9 y 10 (pendientes de revisar)
+### Capítulos 9 y 10 (revisadas: se quedan, con tres cambios)
 
 | Frase | Duda |
 |---|---|
@@ -133,5 +134,38 @@ Añadidos tras la revisión: regla «Los tres usos de werden» en el capítulo 8
 | «„Sonderpunkte für Carlos: 3“» (Kap. 9, esc. 4) | Broma con el Tippspiel; «Sonderpunkte» es una palabra compuesta inventada pero transparente. |
 | «Dann schlägt ganz in der Nähe ein Blitz ein.» (Kap. 10, esc. 1) | «einschlagen» (caer un rayo) es separable; correcto. |
 | «Noch ein junger Mann, der nur an Computer glaubt.» (Kap. 10, esc. 4) | Frase sin verbo principal (habla). «an Computer» en plural sin artículo; también se oye «an Computer und Daten». |
-| «Gestern ist nicht nur die Linie wieder angelaufen, sondern auch eine Freundschaft.» (Kap. 10, esc. 4) | «Eine Freundschaft läuft an» es una metáfora (arrancar una amistad); se entiende, pero es un juego de palabras. |
-| «Sie bekommt einen eigenen Notstrom.» (Kap. 10, esc. 4) | «Notstrom» = suministro de emergencia; lo técnico sería «eine eigene Notstromversorgung». |
+| «Gestern ist nicht nur die Linie wieder angelaufen, sondern auch eine Freundschaft.» (Kap. 10, esc. 4) | Cambiada a «Heute ist nicht nur die Linie wieder angelaufen, sondern auch eine Freundschaft entstanden.» (Carlos lo piensa de camino a casa). |
+| «Sie bekommt einen eigenen Notstrom.» (Kap. 10, esc. 4) | Cambiada a «Sie bekommt eine eigene USV.»; «die USV (unterbrechungsfreie Stromversorgung)» entra en el vocabulario en lugar de «der Server». |
+
+Cambio tras la revisión: en la traducción de «Wer etwas weiß, sollte es auch sagen» (Kap. 9, esc. 1) hay una nota corta: wer = quien / el que (relativo general).
+
+### Capítulos 11 y 12 (pendientes de revisar)
+
+| Frase | Duda |
+|---|---|
+| «Am Ende wird Bayern wieder Meister werden, wie immer – das hast du im November gesagt.» (Kap. 11, esc. 1) | Cita literal del capítulo 4 (con el doble werden); sirve de repaso de Futur I + werden como verbo principal. |
+| «Dann solltest du schon mal Würstchen kaufen.» (Kap. 11, esc. 1) | «schon mal» = ya, de antemano (coloquial). |
+| «Leverkusen ist schon Meister.» (Kap. 11, esc. 2) | Ficción: el campeón y los resultados son inventados. |
+| «Jonas hat … getippt, diesmal 4:0 in Mainz.» (Kap. 11, esc. 2) | Como «2:1», la voz del dispositivo podría leer «4:0» como una hora. |
+| «Der Ball fliegt über die Mauer – Tor! 2:1!» (Kap. 11, esc. 3) | «die Mauer» = la barrera (en un tiro libre), no un muro; no está en el vocabulario. |
+| «„Siehst du? Jetzt stehe ich vor dir.“» (Kap. 11, esc. 4) | Juego de palabras: «vor jemandem stehen» = estar por delante (en la tabla) y estar de pie delante de alguien. |
+| «Auch Olena bestand.» (Kap. 12, esc. 2) | «bestehen» sin complemento (= aprobar) es correcto pero escueto; también «Auch Olena hat bestanden». |
+| «Den Kuchen aus Stuttgart hatte er dann doch nicht mitgenommen.» (Kap. 12, esc. 2) | Plusquamperfekt en la narración en Präteritum: correcto; es la respuesta a la broma de Lucía del capítulo 8. |
+| «„Du ist gut. Ich bin Ana.“» (Kap. 12, esc. 2) | Frase hecha: «Du ist gut» = «el tú está bien»; gramaticalmente es «Du» como sustantivo (das Du). |
+| «Frag mich einfach.» / «Frag ruhig, wenn du etwas nicht weißt.» (Kap. 12) | Repiten a propósito las frases de Jonas (Kap. 2) y de Mehmet (Kap. 7). |
+
+## Revisión de continuidad (toda la novela)
+
+Revisados nombres, du/Sie, fechas y hechos que se repiten en los 12 capítulos. Correcciones:
+
+| Dónde | Antes | Ahora | Motivo |
+|---|---|---|---|
+| Kap. 3, esc. 4 | «Am Dienstagabend» | «Am Donnerstagabend» | El curso es martes y jueves (Kap. 2) y la escena 2 ya era miércoles. |
+| Kap. 8, esc. 2 | «Mein Fahrrad braucht neue Bremsen.» | «Das Fahrrad von Frau Haas braucht neue Bremsen.» | La bici es prestada (del hijo de Frau Haas, Kap. 1). También el ejemplo de «die Bremse». |
+| Kap. 10, esc. 1 | «Ende Mai» | «Mitte Mai» | La última jornada de la liga (Kap. 11) tiene que ser después de la tormenta. |
+| Kap. 10, esc. 1 | «Industriegebiet» | «Gewerbegebiet» | En el Kap. 1 la empresa está en el Gewerbegebiet (también en su vocabulario). |
+| Kap. 11, esc. 1 | «als Fünfzehnter angefangen» | «ganz unten angefangen» | En el Kap. 4 Carlos empieza el último y pasa a 15.º tras su primera jornada. |
+| Kap. 11–12 | barbacoa en julio | barbacoa en junio | En julio Jonas está en Noruega (Kap. 8). |
+| Kap. 11 y 12 | dos traducciones repetidas con k04-23 y k09-15 | traducciones distintas | El español de cada ejercicio es ahora único en toda la historia (validate.py lo comprueba). |
+
+Comprobado sin cambios: du/Sie (Carlos–Frau Haas, Frau Krüger, Herr Brenner, Frau Berger: Sie; Carlos–Jonas, Mehmet, Tim: du; Carlos–Lena: Sie hasta el Kap. 6, luego du; Mehmet–Lena y Mehmet–Frau Krüger: Sie; Ana: Sie con Frau Haas y Frau Krüger, du con los compañeros), los 20 años de Mehmet en la empresa, los 7 años de Elif y de su último viaje, los meses (septiembre → septiembre) y los cálculos de tiempo («vor sieben Monaten» en abril, «noch fünf Monate» en marzo, «zehn Monate» en casa de Frau Haas). Se queda a propósito: en el Kap. 6 anuncian 20 minutos de retraso y llegan con una hora (el retraso crece).

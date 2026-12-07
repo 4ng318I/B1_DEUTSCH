@@ -234,9 +234,9 @@ KAPITEL = dict(
         dict(
             titel="Im Deutschkurs",
             absaetze=[
-                P("Am Dienstagabend ist Carlos sehr müde. Er hat den ganzen Tag Kabel verlegt. Obwohl er lieber auf dem Sofa "
+                P("Am Donnerstagabend ist Carlos sehr müde. Er hat den ganzen Tag Kabel verlegt. Obwohl er lieber auf dem Sofa "
                   "liegen möchte, fährt er mit dem Fahrrad zur Volkshochschule.",
-                  "El martes por la noche, Carlos está muy cansado. Se ha pasado el día tendiendo cables. Aunque preferiría "
+                  "El jueves por la noche, Carlos está muy cansado. Se ha pasado el día tendiendo cables. Aunque preferiría "
                   "quedarse tumbado en el sofá, va en bici a la escuela de adultos."),
                 P("Im Kurs sind zwölf Leute aus acht Ländern. Neben Carlos sitzt Olena, eine Krankenschwester aus der Ukraine. "
                   "Die Lehrerin, Frau Petersen, schreibt das Thema an die Tafel: „Pläne für die Zukunft“.",

@@ -6,6 +6,7 @@ import functools
 import http.server
 import pathlib
 import sys
+import re
 import tempfile
 import threading
 
@@ -266,7 +267,7 @@ with sync_playwright() as p:
         abschluss: k.abschluss.length, n: k.items.length })))""")
     check(len(k) >= 2 and all(x["n"] == sum(s[1] for s in x["szenen"]) + x["abschluss"] for x in k),
           f"Geschichte: {len(k)} Kapitel geladen, je eine Übung pro Satz")
-    check(page.locator(".card.locked", has_text="Erst Kapitel 1").count() == 1, "Geschichte: Kapitel 2 ist gesperrt, solange Kapitel 1 nicht bestanden ist")
+    check(page.locator(".card.locked", has_text=re.compile(r"Erst Kapitel 1 bestehen")).count() == 1, "Geschichte: Kapitel 2 ist gesperrt, solange Kapitel 1 nicht bestanden ist")
     page.goto(base + "#/kapitel/kap02")
     page.wait_for_selector("main h1")
     check(page.locator(".note", has_text="öffnet sich").count() == 1, "Geschichte: gesperrtes Kapitel zeigt Hinweis statt Inhalt")
@@ -313,10 +314,10 @@ with sync_playwright() as p:
         page.screenshot(path=str(SHOTS / "geschichte-ergebnis.png"), full_page=True)
     page.goto(base + "#/geschichte")
     page.wait_for_selector(".card")
-    check(page.locator(".card.locked", has_text="Erst Kapitel 1 ").count() == 0
+    check(page.locator(".card.locked", has_text=re.compile(r"Erst Kapitel 1 bestehen")).count() == 0
           and page.locator("a.card[href='#/kapitel/kap02']").count() == 1, "Kapitel 2 ist nach dem Bestehen offen")
     if len(k) > 2:
-        check(page.locator(".card.locked", has_text="Erst Kapitel 2 ").count() == 1, "Kapitel 3 bleibt gesperrt, bis Kapitel 2 bestanden ist")
+        check(page.locator(".card.locked", has_text=re.compile(r"Erst Kapitel 2 bestehen")).count() == 1, "Kapitel 3 bleibt gesperrt, bis Kapitel 2 bestanden ist")
 
     # Kapitel 2 alles falsch → nicht bestanden; Fehler landen im Leitner-System
     for nr in range(1, len(k[1]["szenen"]) + 1):
@@ -345,6 +346,38 @@ with sync_playwright() as p:
     st = page.evaluate("import('/js/store.js').then(m => m.S.geschichte.kap01)")
     check(st["bestanden"] and st["best"] == 1 and st["antworten"] == {} and st["pos"]["s"] == 1,
           "Kapitel noch einmal: neuer Durchgang, Bestanden bleibt")
+
+    # Kapitel ohne neue Grammatik (Wiederholung) und Abschlussprüfung im letzten Kapitel
+    meta = page.evaluate("import('/js/content.js').then(({ C }) => C.kapitel.map(k => ({ id: k.id, nr: k.nr, neu: k.neu.length, "
+                         "wdh: k.wiederholung.length, pruefung: !!k.pruefung, szenen: k.szenen.length })))")
+    if len(meta) == 12:
+        page.evaluate("""() => { const s = JSON.parse(localStorage.getItem('deutschb1:progress'));
+            for (let n = 1; n <= 11; n++) s.geschichte['kap' + String(n).padStart(2, '0')] =
+              { pos: null, antworten: {}, best: 1, bestanden: true, versuche: 1, last: '' };
+            localStorage.setItem('deutschb1:progress', JSON.stringify(s)); }""")
+        page.goto(base + "#/kapitel/kap11")
+        page.reload()
+        page.wait_for_selector("main h1")
+        check(meta[10]["neu"] == 0 and page.locator("h2", has_text="alles Gelernte wiederholen").count() == 1
+              and page.locator("main details").count() == meta[10]["wdh"],
+              f"Kapitel 11: keine neue Grammatik, die {meta[10]['wdh']} Wiederholungsregeln zum Nachlesen")
+        page.goto(base + "#/kapitel/kap12")
+        page.wait_for_selector("main h1")
+        check(meta[11]["pruefung"] and page.locator(".card.step", has_text="Abschlussprüfung").count() == 1,
+              "Kapitel 12: der Abschluss heißt „Abschlussprüfung“")
+        for nr in range(1, meta[11]["szenen"] + 1):
+            page.goto(base + f"#/kapitel/kap12?s={nr}&ueben=1")
+            answer_round(page)
+        page.goto(base + "#/kapitel/kap12?s=a")
+        page.wait_for_selector(".ex")
+        check(page.locator(".tag", has_text="Prüfung").count() >= 1, "Abschlussprüfung: Aufgaben tragen das Etikett „Prüfung“")
+        answer_round(page)
+        page.wait_for_selector(".card.result")
+        check(page.locator(".card.result", has_text="Abschlussprüfung: 100 % richtig").count() == 1
+              and page.locator(".card.result", has_text="ganzen Roman").count() == 1,
+              "Abschlussprüfung bestanden → Glückwunsch zum ganzen Roman")
+        if SHOTS:
+            page.screenshot(path=str(SHOTS / "geschichte-pruefung.png"), full_page=True)
     page.goto(base + "#/nachschlagen/wortschatz")
     page.wait_for_selector(".entry")
     page.select_option("select[aria-label=Block]", "geschichte")

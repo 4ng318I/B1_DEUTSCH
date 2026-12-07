@@ -35,8 +35,8 @@
       { "id": "kap08", "nr": 8, "titel": "Urlaubspläne und Wetter", "es": "Planes de vacaciones y el tiempo", "zeit": "März", "emoji": "🌦️", "bereit": true },
       { "id": "kap09", "nr": 9, "titel": "Die Präsentation", "es": "La presentación", "zeit": "April", "emoji": "📊", "bereit": true },
       { "id": "kap10", "nr": 10, "titel": "Der Ausfall", "es": "El apagón", "zeit": "Mai", "emoji": "⚡", "bereit": true },
-      { "id": "kap11", "nr": 11, "titel": "Das Finale im Tippspiel", "es": "La final de la porra", "zeit": "Mai", "emoji": "🏆", "bereit": false },
-      { "id": "kap12", "nr": 12, "titel": "Ein Jahr später", "es": "Un año después", "zeit": "September", "emoji": "🎓", "bereit": false }
+      { "id": "kap11", "nr": 11, "titel": "Das Finale im Tippspiel", "es": "La final de la porra", "zeit": "Mai", "emoji": "🏆", "bereit": true },
+      { "id": "kap12", "nr": 12, "titel": "Ein Jahr später", "es": "Un año después", "zeit": "September", "emoji": "🎓", "bereit": true }
     ]
   }
 }

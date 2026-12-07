@@ -166,6 +166,7 @@ if story:
     seen_ids = {s["id"] for s in all_s}
     seen_rules = set(gram_ids)
     total_words = 0
+    story_es = {}            # spanische Vorgabe → Satz-ID, über alle Kapitel eindeutig
     for meta in bereit:
         path = DATA / f"geschichte-{meta['id']}.json"
         if not path.exists():
@@ -214,11 +215,23 @@ if story:
             if not 5 <= len(sz["saetze"]) <= 8:
                 errors.append(f"{kid} Szene {si}: {len(sz['saetze'])} Übungen (erwartet 5–8)")
             sents += sz["saetze"]
+        if k.get("pruefung"):
+            # Abschlussprüfung: größer, und jede Regel der Geschichte kommt mindestens einmal vor
+            if not 20 <= len(k["abschluss"]) <= 30:
+                errors.append(f"{kid}: Abschlussprüfung mit {len(k['abschluss'])} Übungen (erwartet 20–30)")
+            for g in sorted(earlier | own):
+                if not any(g in s["gram"] for s in k["abschluss"]):
+                    errors.append(f"{kid}: Abschlussprüfung ohne Übung zu {g}")
         # 5–10, plus bis zu 4 nachträglich angehängte Übungen (IDs dürfen nicht verschoben werden)
-        if not 5 <= len(k["abschluss"]) <= 12:
+        elif not 5 <= len(k["abschluss"]) <= 12:
             errors.append(f"{kid}: Abschluss mit {len(k['abschluss'])} Übungen (erwartet 5–12)")
-        if k["nr"] > 1 and not ({s["neu"] for s in k["abschluss"]} == {True, False}):
+        # Kapitel ohne eigene Regeln (reine Wiederholung) haben nur Wiederholung
+        if k["nr"] > 1 and own and not ({s["neu"] for s in k["abschluss"]} == {True, False}):
             errors.append(f"{kid}: Abschluss braucht Neues und Wiederholung")
+        if not own and any(s["neu"] for s in k["abschluss"] + [s for sz in k["szenen"] for s in sz["saetze"]]):
+            errors.append(f"{kid}: Kapitel ohne eigene Regeln, aber Übungen als neu markiert")
+        if not own and len(k["wiederholung"]) < 8:
+            errors.append(f"{kid}: Wiederholungskapitel braucht eine breite Wiederholung (≥ 8 Regeln)")
         sents += k["abschluss"]
         total_words += kw
         if not 600 <= kw <= 800:
@@ -238,7 +251,10 @@ if story:
                 errors.append(f"{sid}: Sätze der Geschichte liefern genau eine Übung")
             if s["es"] in es_seen:
                 errors.append(f"{sid}: Übersetzung im Kapitel doppelt")
+            elif s["es"] in story_es:
+                errors.append(f"{sid}: Übersetzung schon in {story_es[s['es']]} (muss in der Geschichte eindeutig sein)")
             es_seen.add(s["es"])
+            story_es.setdefault(s["es"], sid)
             if not s.get("gram"):
                 errors.append(f"{sid}: gram fehlt")
             if s.get("neu") is True:
