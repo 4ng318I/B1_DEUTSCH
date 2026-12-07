@@ -60,11 +60,11 @@ KAPITEL = dict(
             absaetze=[
                 P("Auf der Fahrt erzählt Ariel von seinem Sommer. Ende Juni musste Jonas für alle grillen. Leider verbrannten "
                   "die ersten Würstchen, aber Neo rettete den Rest. Im Juli machte Ariel die B1-Prüfung an der Volkshochschule. "
-                  "Nachdem er die Prüfung bestanden hatte, suchte er sofort eine eigene Wohnung. Auch Olena bestand. Sie arbeitet "
+                  "Nachdem er die Prüfung bestanden hatte, suchte er sofort eine eigene Wohnung. Auch Ola bestand. Sie arbeitet "
                   "jetzt in einem großen Krankenhaus, genau wie sie es geplant hatte.",
                   "Durante el trayecto, Ariel cuenta cómo ha sido su verano. A finales de junio, Jonas tuvo que hacer la barbacoa "
                   "para todos. Por desgracia, las primeras salchichas se quemaron, pero Neo salvó el resto. En julio, Ariel hizo "
-                  "el examen B1 en la escuela de adultos. Después de aprobarlo, buscó enseguida un piso propio. Olena también aprobó. "
+                  "el examen B1 en la escuela de adultos. Después de aprobarlo, buscó enseguida un piso propio. Ola también aprobó. "
                   "Ahora trabaja en un hospital grande, tal como lo había planeado."),
                 P("Im August flog Ariel nach Valencia. Er hatte seiner Mutter versprochen: Im Sommer komme ich nach Hause. "
                   "Am zehnten August war er da, pünktlich zu ihrem sechzigsten Geburtstag. Den Kuchen aus Stuttgart hatte er "
@@ -86,9 +86,9 @@ KAPITEL = dict(
                 K("[nachdem] Ariel die Prüfung bestanden hatte, suchte er eine eigene Wohnung.", falsch=["bevor", "während", "seitdem"],
                   warum="nachdem + Plusquamperfekt (bestanden hatte); al narrar, la principal va en Präteritum (suchte).",
                   es="Después de aprobar el examen, Ariel buscó un piso propio.", gram=["k-bevor-nachdem", "k-plusquam"], neu=False),
-                L("Olena arbeitet in einem großen Krankenhaus, genau wie sie es geplant [hatte].", falsch=["hat", "war", "wurde"],
+                L("Ola arbeitet in einem großen Krankenhaus, genau wie sie es geplant [hatte].", falsch=["hat", "war", "wurde"],
                   hinweis="Plusquamperfekt (hatte + Partizip II): lo había planeado antes.",
-                  es="Olena trabaja en un hospital grande, tal como lo había planeado.", gram=["k-plusquam"], neu=False),
+                  es="Ola trabaja en un hospital grande, tal como lo había planeado.", gram=["k-plusquam"], neu=False),
                 L("Leider [verbrannten] die ersten Würstchen.", falsch=["verbrennen", "verbrannt", "verbrannte"],
                   hinweis="Präteritum en plural: verbrennen → verbrannten.",
                   es="Por desgracia, las primeras salchichas se quemaron.", gram=["g-praeteritum"], neu=False),

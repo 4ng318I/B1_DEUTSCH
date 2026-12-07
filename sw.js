@@ -7,7 +7,7 @@
 // Der Ursprung (4ng318i.github.io) wird von allen Pages-Projekten geteilt. Deshalb
 // trägt der Cache ein eigenes Präfix und es werden NUR eigene Caches gelöscht.
 const PREFIX = 'deutschb1-';
-const VERSION = 10;
+const VERSION = 11;
 const CACHE = PREFIX + 'v' + VERSION;
 const LEGACY_CACHES = []; // Cache-Namen früherer Veröffentlichungen (für B1 keine)
 const ASSETS = [

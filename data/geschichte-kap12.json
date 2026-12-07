@@ -171,8 +171,8 @@
    "titel": "Ein Sommer",
    "absaetze": [
     {
-     "de": "Auf der Fahrt erzählt Ariel von seinem Sommer. Ende Juni musste Jonas für alle grillen. Leider verbrannten die ersten Würstchen, aber Neo rettete den Rest. Im Juli machte Ariel die B1-Prüfung an der Volkshochschule. Nachdem er die Prüfung bestanden hatte, suchte er sofort eine eigene Wohnung. Auch Olena bestand. Sie arbeitet jetzt in einem großen Krankenhaus, genau wie sie es geplant hatte.",
-     "es": "Durante el trayecto, Ariel cuenta cómo ha sido su verano. A finales de junio, Jonas tuvo que hacer la barbacoa para todos. Por desgracia, las primeras salchichas se quemaron, pero Neo salvó el resto. En julio, Ariel hizo el examen B1 en la escuela de adultos. Después de aprobarlo, buscó enseguida un piso propio. Olena también aprobó. Ahora trabaja en un hospital grande, tal como lo había planeado."
+     "de": "Auf der Fahrt erzählt Ariel von seinem Sommer. Ende Juni musste Jonas für alle grillen. Leider verbrannten die ersten Würstchen, aber Neo rettete den Rest. Im Juli machte Ariel die B1-Prüfung an der Volkshochschule. Nachdem er die Prüfung bestanden hatte, suchte er sofort eine eigene Wohnung. Auch Ola bestand. Sie arbeitet jetzt in einem großen Krankenhaus, genau wie sie es geplant hatte.",
+     "es": "Durante el trayecto, Ariel cuenta cómo ha sido su verano. A finales de junio, Jonas tuvo que hacer la barbacoa para todos. Por desgracia, las primeras salchichas se quemaron, pero Neo salvó el resto. En julio, Ariel hizo el examen B1 en la escuela de adultos. Después de aprobarlo, buscó enseguida un piso propio. Ola también aprobó. Ahora trabaja en un hospital grande, tal como lo había planeado."
     },
     {
      "de": "Im August flog Ariel nach Valencia. Er hatte seiner Mutter versprochen: Im Sommer komme ich nach Hause. Am zehnten August war er da, pünktlich zu ihrem sechzigsten Geburtstag. Den Kuchen aus Stuttgart hatte er dann doch nicht mitgenommen.",
@@ -212,9 +212,9 @@
     },
     {
      "id": "k12-07",
-     "es": "Olena trabaja en un hospital grande, tal como lo había planeado.",
+     "es": "Ola trabaja en un hospital grande, tal como lo había planeado.",
      "chunks": [
-      "Olena arbeitet in einem großen Krankenhaus, genau wie sie es geplant",
+      "Ola arbeitet in einem großen Krankenhaus, genau wie sie es geplant",
       "hatte"
      ],
      "luecke": {

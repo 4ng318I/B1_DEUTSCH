@@ -238,21 +238,21 @@ KAPITEL = dict(
                   "liegen möchte, fährt er mit dem Fahrrad zur Volkshochschule.",
                   "El jueves por la noche, Ariel está muy cansado. Se ha pasado el día tendiendo cables. Aunque preferiría "
                   "quedarse tumbado en el sofá, va en bici a la escuela de adultos."),
-                P("Im Kurs sind zwölf Leute aus acht Ländern. Neben Ariel sitzt Olena, eine Krankenschwester aus der Ukraine. "
+                P("Im Kurs sind zwölf Leute aus acht Ländern. Neben Ariel sitzt Ola, eine Krankenschwester aus der Ukraine. "
                   "Die Lehrerin, Frau Petersen, schreibt das Thema an die Tafel: „Pläne für die Zukunft“.",
-                  "En el curso hay doce personas de ocho países. Al lado de Ariel se sienta Olena, una enfermera de Ucrania. "
+                  "En el curso hay doce personas de ocho países. Al lado de Ariel se sienta Ola, una enfermera de Ucrania. "
                   "La profesora, la señora Petersen, escribe el tema en la pizarra: «Planes para el futuro»."),
-                P("„Was werden Sie in fünf Jahren machen?“, fragt sie. Olena antwortet zuerst: „Ich werde in einem großen "
+                P("„Was werden Sie in fünf Jahren machen?“, fragt sie. Ola antwortet zuerst: „Ich werde in einem großen "
                   "Krankenhaus arbeiten. Und ich werde endlich den Führerschein machen.“",
-                  "—¿Qué harán ustedes dentro de cinco años? —pregunta. Olena contesta la primera: —Trabajaré en un hospital "
+                  "—¿Qué harán ustedes dentro de cinco años? —pregunta. Ola contesta la primera: —Trabajaré en un hospital "
                   "grande. Y por fin me sacaré el carné de conducir."),
                 P("Dann ist Ariel dran. Er wird ein bisschen rot. „In fünf Jahren werde ich besser Deutsch sprechen. "
                   "Ich werde in Besprechungen nicht mehr schweigen. Und vielleicht werde ich ein Projekt leiten, wie Lena.“",
                   "Luego le toca a Ariel. Se pone un poco rojo. —Dentro de cinco años hablaré mejor alemán. "
                   "Ya no me quedaré callado en las reuniones. Y a lo mejor dirigiré un proyecto, como Lena."),
-                P("In der Pause fragt Olena: „Wer ist Lena?“ Ariel erzählt ihr von KIRA. „Eine künstliche Intelligenz in der Fabrik? "
+                P("In der Pause fragt Ola: „Wer ist Lena?“ Ariel erzählt ihr von KIRA. „Eine künstliche Intelligenz in der Fabrik? "
                   "So etwas wird es bei uns im Krankenhaus bestimmt auch bald geben“, sagt sie. „Ich weiß noch nicht, ob ich mich freuen soll.“",
-                  "En la pausa, Olena pregunta: —¿Quién es Lena? Ariel le habla de KIRA. —¿Una inteligencia artificial en la fábrica? "
+                  "En la pausa, Ola pregunta: —¿Quién es Lena? Ariel le habla de KIRA. —¿Una inteligencia artificial en la fábrica? "
                   "Seguro que pronto también habrá algo así en nuestro hospital —dice ella—. Todavía no sé si alegrarme."),
                 P("Frau Petersen nickt zufrieden. „Sehr gut, Herr Martínez. Das sind große Pläne.“ Am Ende der Stunde sagt sie: "
                   "„Nächste Woche schreiben wir einen Test. Keine Angst, Sie werden ihn bestimmt schaffen.“ Auf dem Heimweg denkt Ariel "
@@ -271,9 +271,9 @@ KAPITEL = dict(
                 L("Was [werden] Sie in fünf Jahren machen?", falsch=["wird", "wirst", "werdet"],
                   hinweis="Sie (usted/ustedes) → werden.",
                   es="¿Qué hará usted dentro de cinco años?", gram=FUT, neu=True),
-                S("Olena | wird | in einem großen Krankenhaus | arbeiten.",
-                  "In einem großen Krankenhaus wird Olena arbeiten.",
-                  es="Olena trabajará en un hospital grande.", gram=FUT, neu=True),
+                S("Ola | wird | in einem großen Krankenhaus | arbeiten.",
+                  "In einem großen Krankenhaus wird Ola arbeiten.",
+                  es="Ola trabajará en un hospital grande.", gram=FUT, neu=True),
                 L("Im Kurs sind Leute aus [vielen] Ländern.", falsch=["viele", "vieler", "vieles"],
                   hinweis="aus + Dativ plural sin artículo → -en.",
                   es="En el curso hay gente de muchos países.", gram=ADJ, neu=False),

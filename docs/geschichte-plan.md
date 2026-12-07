@@ -149,7 +149,7 @@ Cambio tras la revisión: en la traducción de «Wer etwas weiß, sollte es auch
 | «Jonas hat … getippt, diesmal 4:0 in Mainz.» (Kap. 11, esc. 2) | Resuelto: la voz lee los resultados de toda la novela como «vier zu null», «zwei zu eins» (solo en el texto que se envía a la voz). |
 | «Der Ball fliegt über die Mauer – Tor! 2:1!» (Kap. 11, esc. 3) | «die Mauer» = la barrera (en un tiro libre); va como nota en la traducción del párrafo (el vocabulario del capítulo ya tiene 15 palabras). |
 | «„Siehst du? Jetzt stehe ich vor dir.“» (Kap. 11, esc. 4) | Juego de palabras: «vor jemandem stehen» = estar por delante (en la tabla) y estar de pie delante de alguien. |
-| «Auch Olena bestand.» (Kap. 12, esc. 2) | «bestehen» sin complemento (= aprobar) es correcto pero escueto; también «Auch Olena hat bestanden». |
+| «Auch Ola bestand.» (Kap. 12, esc. 2) | «bestehen» sin complemento (= aprobar) es correcto pero escueto; también «Auch Ola hat bestanden». |
 | «Den Kuchen aus Stuttgart hatte er dann doch nicht mitgenommen.» (Kap. 12, esc. 2) | Plusquamperfekt en la narración en Präteritum: correcto; es la respuesta a la broma de Lucía del capítulo 8. |
 | «„Du ist gut. Ich bin Ana.“» (Kap. 12, esc. 2) | Cambiada a «Gern, wir können uns duzen. Ich bin Ana.» |
 | «Frag mich einfach.» / «Frag ruhig, wenn du etwas nicht weißt.» (Kap. 12) | Repiten a propósito las frases de Jonas (Kap. 2) y de Neo (Kap. 7). |
@@ -173,4 +173,4 @@ Comprobado sin cambios: du/Sie (Ariel–Frau Haas, Frau Krüger, Herr Brenner, F
 ## Cambios posteriores
 
 - **Más repaso** (añadido al final, sin mover ID): k11-37 a k11-42 en el repaso del capítulo 11 (während + Gen, bis ×2, bevor, weder … noch, wegen) y k12-49 a k12-54 en el examen final (trotz, nicht nur … sondern auch, während + Gen, während conjunción, bis, dank). Ahora cada tema tiene al menos 6 ejercicios y al menos uno de repaso fuera de su capítulo.
-- **Nombres** (con `tools/namen_tauschen.py` y `tools/geschichte/namen.txt`): Carlos → Ariel, García → Martínez, Mehmet → Neo, Tim → Ole. La regla del Genitiv (Kap. 4) usa ahora «Jonas'» como ejemplo de nombre acabado en -s.
+- **Nombres** (con `tools/namen_tauschen.py` y `tools/geschichte/namen.txt`): Carlos → Ariel, García → Martínez, Mehmet → Neo, Tim → Ole, Olena → Ola. La regla del Genitiv (Kap. 4) usa ahora «Jonas'» como ejemplo de nombre acabado en -s.

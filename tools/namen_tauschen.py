@@ -31,7 +31,7 @@ if "--liste" in sys.argv:  # andere Liste (zum Testen)
 
 # Geschlecht der Personen in der jetzigen Fassung (die rechte Spalte der Datei kann der Nutzer ändern)
 SEXO = {"Ariel": "m", "Lucía": "f", "Haas": "f", "Novak": "m", "Krüger": "f", "Jonas": "m", "Neo": "m",
-        "Elif": "f", "Brenner": "m", "Lena": "f", "Olena": "f", "Petersen": "f", "Wagner": "m", "Ole": "m",
+        "Elif": "f", "Brenner": "m", "Lena": "f", "Ola": "f", "Petersen": "f", "Wagner": "m", "Ole": "m",
         "Berger": "f", "Ana": "f"}
 
 ZIELE = sorted((ROOT / "tools" / "geschichte").glob("kap*.py")) + [
