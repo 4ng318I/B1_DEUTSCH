@@ -36,12 +36,12 @@ N = nuevo · R = repaso. ✅ = escrito; el resto es el plan y puede cambiar alg�
 | Adjektivdeklination (N) | 2 ✅ | Esc. 1: retrato de Frau Krüger y la ropa de trabajo. Esc. 2: la nave. Esc. 3: Jonas y Mehmet |
 | deshalb / da (N) | 2 ✅ | Esc. 2: «Deshalb passen wir hier besonders gut auf». Esc. 4: «Da er keinen Fehler machen will, sagt er nur …», «Deshalb sucht er einen Deutschkurs» |
 | Deklination, Perfekt (R) | 2 ✅ | Ejercicios de repaso en cada escena y en el Abschluss |
-| Futur I (N) | 3 | Esc. 1–2: Herr Brenner y Lena presentan KIRA: «KIRA wird die Maschinen überwachen und Fehler früh melden» |
-| obwohl (N) | 3 | Esc. 3: en la pausa, Mehmet: «Obwohl das System nützlich ist, traue ich ihm nicht». Esc. 4: Carlos va al curso aunque está cansado |
-| Adjektive, deshalb/da (R) | 3 | Descripción de la sala de control; ejercicios de repaso |
-| Genitiv, Wessen …? (N) | 4 | Esc. 1: la tabla del Tippspiel: «Wessen Tipp ist das?» – «Das ist der Tipp des Chefs» |
-| Komparativ + sustantivo declinado (N) | 4 | Esc. 2: Jonas y Mehmet discuten: «Bayern hat die besseren Spieler» – «Dortmund hat die lauteren Fans» |
-| Futur I, obwohl (R) | 4 | Esc. 3–4: Carlos hace su primer pronóstico |
+| Futur I (N) | 3 ✅ | Esc. 1: asamblea, Herr Brenner: «Niemand wird seinen Arbeitsplatz verlieren». Esc. 2: Lena en la línea 3: «KIRA wird uns sofort warnen». Esc. 4: curso de alemán: «In fünf Jahren werde ich besser Deutsch sprechen» |
+| obwohl (N) | 3 ✅ | Esc. 1: «Obwohl sie erst um neun beginnt, ist die Kantine schon voll». Esc. 3: Mehmet: «Obwohl ich jede Maschine kenne, hat mich niemand gefragt». Esc. 4: Carlos va al curso aunque está cansado |
+| Adjektive, deshalb/da (R) | 3 ✅ | Retratos de Herr Brenner y Lena; «Da er die Sensoren selbst einbauen wird, …»; ejercicios de repaso |
+| Genitiv, Wessen …? (N) | 4 ✅ | Esc. 1: la tabla del Tippspiel: «Wessen Name steht ganz oben?» – «Der Name unseres Chefs», «Mehmets Tipps». Esc. 4: «Genau Carlos' Tipp!», «der beste Tipp des Wochenendes» |
+| Komparativ + sustantivo declinado (N) | 4 ✅ | Esc. 2: Jonas y Mehmet discuten: «die bessere Mannschaft», «das größere Stadion», «die treueren Fans». Esc. 3: «die Mannschaft mit mehr Punkten» |
+| Futur I, obwohl (R) | 4 ✅ | Esc. 3: «Obwohl Leverkusen vorne steht, …». Esc. 4: «Am Ende der Saison werde ich vor dir stehen» |
 | Passiv Präsens: werden + Partizip II (N) | 5 | Esc. 1–3: la línea 3 se para: «Die Produktion wird gestoppt», «Die Kabel werden geprüft», «Der Sensor wird ausgetauscht» |
 | wegen / trotz + Genitiv (N) | 5 | Esc. 1: «Wegen des Ausfalls arbeiten alle am Samstag». Esc. 4: «Trotz des Stresses bleibt Frau Krüger ruhig» |
 | Genitiv, Perfekt (R) | 5 | Esc. 4: Carlos le cuenta a Lucía lo que ha pasado |
@@ -68,15 +68,28 @@ N = nuevo · R = repaso. ✅ = escrito; el resto es el plan y puede cambiar alg�
 
 ## Frases que conviene revisar
 
-Ninguna es incorrecta en mi opinión, pero son las que más dudas me generan. En los capítulos 1 y 2:
+Ninguna es incorrecta en mi opinión, pero son las que más dudas me generan.
+
+### Capítulos 1 y 2 (revisadas: se quedan)
 
 | Frase | Duda |
 |---|---|
 | «Papier, Plastik, Bio und Restmüll» (Kap. 1, esc. 2) | Coloquial. Lo más preciso sería «Gelber Sack / Gelbe Tonne» y «Biomüll», pero así se habla en casa. |
 | «Cool! Dann viel Glück hier!» (Kap. 1, esc. 3) | Anglicismo, normal en un chico joven. |
 | «„Das ist Pfand“, erklärt sie ihm» (Kap. 1, esc. 3) | Correcto; «Pfand» sin artículo es lo habitual en este uso. |
-| «In der Hand hält er eine kleine Tasche mit seinem Mittagessen: zwei Brötchen und ein grüner Apfel.» (Kap. 2, esc. 1) | Detrás de los dos puntos he puesto la enumeración en Nominativ (aposición libre). Algunos hablantes preferirían «… und einen grünen Apfel» o reformular. |
 | «Seit Freitag sammle ich Schlüssel.» (Kap. 2, esc. 1) | Es una broma (le dan llaves en todas partes). Es correcta, pero depende del contexto. |
 | «Wenn eine Maschine steht, rufen wir Sie.» (Kap. 2, esc. 2) | «stehen» = estar parada, jerga normal de fábrica. |
-| «„Ja, vom Supermarkt“ … „Jonas hat mir den Kaffee gezeigt.“» (Kap. 2, esc. 3) | Elíptico: «me enseñó dónde estaba el café». Es natural en el habla. |
 | «Er erzählt … vom letzten Spiel.» (Kap. 2, esc. 3) | Correcto; antes ponía «Bayern-Spiel» y lo quité para no adelantar el Genitiv. |
+
+### Capítulos 3 y 4 (pendientes de revisar)
+
+| Frase | Duda |
+|---|---|
+| «Das System wird uns helfen, nicht ersetzen.» (Kap. 3, esc. 1) | Elipsis: «uns» sirve a la vez a helfen (Dativ) y a ersetzen (Akkusativ). Funciona porque las dos formas coinciden; una versión más estricta sería «… helfen und uns nicht ersetzen». |
+| «Eine Maschine, die auf Maschinen aufpasst. Was für eine Idee.» (Kap. 3, esc. 2) | Frases sin verbo principal, típicas del habla. |
+| «Am Ende wird Bayern wieder Meister werden, wie immer.» (Kap. 4, esc. 2) | Correcta (Futur I de «Meister werden»), pero el doble werden suena pesado; en la calle se diría «Am Ende wird Bayern wieder Meister». La dejé para que se vea el Futur. |
+| «… mit dem Logo des BVB» / «einen Sieg des BVB» (Kap. 4) | Con siglas el Genitiv suele ir sin -s («des BVB»); también se ve «des BVBs». |
+| «Der VfB hat zwar nicht die teureren Spieler, aber die schönere Stadt.» (Kap. 4, esc. 2) | Es una broma de Frau Krüger: correcta, aunque comparar un club con una ciudad es intencionadamente ilógico. |
+| «„Respekt“, sagt der Chef.» (Kap. 4, esc. 4) | Coloquial (= «enhorabuena, chapó»). |
+| «Mehmet bringt zwei Kaffee in die Werkstatt.» (Kap. 4, esc. 4) | «zwei Kaffee» (= dos tazas) es lo normal al hablar; «zwei Kaffees» también se oye. |
+| «Wessen Tipp war das 2:1?» (Kap. 4, esc. 4) | Correcta. La voz del dispositivo podría leer «2:1» como una hora; si pasa, se puede escribir «das Zwei zu eins». |

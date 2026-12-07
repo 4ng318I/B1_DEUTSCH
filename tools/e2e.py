@@ -313,7 +313,10 @@ with sync_playwright() as p:
         page.screenshot(path=str(SHOTS / "geschichte-ergebnis.png"), full_page=True)
     page.goto(base + "#/geschichte")
     page.wait_for_selector(".card")
-    check(page.locator(".card.locked", has_text="Erst Kapitel").count() == 0, "Kapitel 2 ist nach dem Bestehen offen")
+    check(page.locator(".card.locked", has_text="Erst Kapitel 1 ").count() == 0
+          and page.locator("a.card[href='#/kapitel/kap02']").count() == 1, "Kapitel 2 ist nach dem Bestehen offen")
+    if len(k) > 2:
+        check(page.locator(".card.locked", has_text="Erst Kapitel 2 ").count() == 1, "Kapitel 3 bleibt gesperrt, bis Kapitel 2 bestanden ist")
 
     # Kapitel 2 alles falsch → nicht bestanden; Fehler landen im Leitner-System
     for nr in range(1, len(k[1]["szenen"]) + 1):

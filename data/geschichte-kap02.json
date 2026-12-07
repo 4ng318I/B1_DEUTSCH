@@ -83,8 +83,8 @@
    "titel": "Am Empfang",
    "absaetze": [
     {
-     "de": "Am Montag steht Carlos schon um Viertel vor sieben am Empfang. Er hat schlecht geschlafen, aber er ist hellwach. In der Hand hält er eine kleine Tasche mit seinem Mittagessen: zwei Brötchen und ein grüner Apfel. Pünktlich um sieben kommt Frau Krüger. Sie ist eine große, schlanke Frau mit kurzen grauen Haaren. Sie trägt eine blaue Arbeitsjacke und hat eine ruhige, freundliche Stimme.",
-     "es": "El lunes, Carlos ya está en la recepción a las siete menos cuarto. Ha dormido mal, pero está totalmente despierto. En la mano lleva una bolsa pequeña con la comida: dos panecillos y una manzana verde. A las siete en punto llega la señora Krüger. Es una mujer alta y delgada, con el pelo corto y gris. Lleva una chaqueta de trabajo azul y tiene una voz tranquila y amable."
+     "de": "Am Montag steht Carlos schon um Viertel vor sieben am Empfang. Er hat schlecht geschlafen, aber er ist hellwach. In der Hand hält er eine kleine Tasche. Sein Mittagessen: zwei Brötchen und ein grüner Apfel. Pünktlich um sieben kommt Frau Krüger. Sie ist eine große, schlanke Frau mit kurzen grauen Haaren. Sie trägt eine blaue Arbeitsjacke und hat eine ruhige, freundliche Stimme.",
+     "es": "El lunes, Carlos ya está en la recepción a las siete menos cuarto. Ha dormido mal, pero está totalmente despierto. En la mano lleva una bolsa pequeña. Su comida: dos panecillos y una manzana verde. A las siete en punto llega la señora Krüger. Es una mujer alta y delgada, con el pelo corto y gris. Lleva una chaqueta de trabajo azul y tiene una voz tranquila y amable."
     },
     {
      "de": "„Guten Morgen, Herr García! Schön, dass Sie da sind. Haben Sie gut hergefunden?“",
@@ -416,8 +416,8 @@
      "es": "—¿Ya os conocéis? —pregunta la señora Krüger, sorprendida."
     },
     {
-     "de": "„Ja, vom Supermarkt“, sagt Carlos. „Jonas hat mir den Kaffee gezeigt.“",
-     "es": "—Sí, del supermercado —dice Carlos—. Jonas me enseñó dónde estaba el café."
+     "de": "„Ja, vom Supermarkt“, sagt Carlos. „Jonas hat mir gezeigt, wo es Kaffee gibt.“",
+     "es": "—Sí, del supermercado —dice Carlos—. Jonas me enseñó dónde había café."
     },
     {
      "de": "Der zweite Mann ist älter und hat einen dunklen Schnurrbart. Er steht auf und gibt Carlos die Hand. „Mehmet“, sagt er nur. Er arbeitet schon seit zwanzig Jahren bei Brenner Technik und kennt jede Maschine. Er ist ein ruhiger Mann und redet nicht viel.",
@@ -522,16 +522,18 @@
     },
     {
      "id": "k02-17",
-     "es": "Jonas le ha enseñado dónde estaba el café.",
+     "es": "En el supermercado, Jonas le ha ayudado.",
      "chunks": [
-      "Jonas",
+      "im Supermarkt",
       "hat",
+      "Jonas",
       "ihm",
-      "den Kaffee",
-      "gezeigt"
+      "geholfen"
      ],
      "loesungen": [
-      "01234"
+      "01234",
+      "21304",
+      "01324"
      ],
      "gram": [
       "k-perfekt"

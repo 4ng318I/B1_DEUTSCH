@@ -88,11 +88,11 @@ KAPITEL = dict(
             titel="Am Empfang",
             absaetze=[
                 P("Am Montag steht Carlos schon um Viertel vor sieben am Empfang. Er hat schlecht geschlafen, aber er ist hellwach. "
-                  "In der Hand hält er eine kleine Tasche mit seinem Mittagessen: zwei Brötchen und ein grüner Apfel. "
+                  "In der Hand hält er eine kleine Tasche. Sein Mittagessen: zwei Brötchen und ein grüner Apfel. "
                   "Pünktlich um sieben kommt Frau Krüger. Sie ist eine große, schlanke Frau mit kurzen grauen Haaren. "
                   "Sie trägt eine blaue Arbeitsjacke und hat eine ruhige, freundliche Stimme.",
                   "El lunes, Carlos ya está en la recepción a las siete menos cuarto. Ha dormido mal, pero está totalmente despierto. "
-                  "En la mano lleva una bolsa pequeña con la comida: dos panecillos y una manzana verde. "
+                  "En la mano lleva una bolsa pequeña. Su comida: dos panecillos y una manzana verde. "
                   "A las siete en punto llega la señora Krüger. Es una mujer alta y delgada, con el pelo corto y gris. "
                   "Lleva una chaqueta de trabajo azul y tiene una voz tranquila y amable."),
                 P("„Guten Morgen, Herr García! Schön, dass Sie da sind. Haben Sie gut hergefunden?“",
@@ -194,8 +194,8 @@ KAPITEL = dict(
                   "—¡Pasillo siete, al fondo a la izquierda! —exclama el chico, riéndose—. Soy Jonas, mecatrónico. ¡Bienvenido al equipo!"),
                 P("„Ihr kennt euch schon?“, fragt Frau Krüger überrascht.",
                   "—¿Ya os conocéis? —pregunta la señora Krüger, sorprendida."),
-                P("„Ja, vom Supermarkt“, sagt Carlos. „Jonas hat mir den Kaffee gezeigt.“",
-                  "—Sí, del supermercado —dice Carlos—. Jonas me enseñó dónde estaba el café."),
+                P("„Ja, vom Supermarkt“, sagt Carlos. „Jonas hat mir gezeigt, wo es Kaffee gibt.“",
+                  "—Sí, del supermercado —dice Carlos—. Jonas me enseñó dónde había café."),
                 P("Der zweite Mann ist älter und hat einen dunklen Schnurrbart. Er steht auf und gibt Carlos die Hand. "
                   "„Mehmet“, sagt er nur. Er arbeitet schon seit zwanzig Jahren bei Brenner Technik und kennt jede Maschine. "
                   "Er ist ein ruhiger Mann und redet nicht viel.",
@@ -224,8 +224,9 @@ KAPITEL = dict(
                 K("[Da] Carlos nicht alles versteht, nickt er nur.", falsch=["deshalb", "denn", "trotzdem"],
                   warum="Causa al principio de la frase y verbo al final (versteht) → da.",
                   es="Como Carlos no lo entiende todo, solo asiente.", gram=DD, neu=True),
-                S("Jonas | hat | ihm | den Kaffee | gezeigt.",
-                  es="Jonas le ha enseñado dónde estaba el café.", gram=PERF, neu=False),
+                S("im Supermarkt | hat | Jonas | ihm | geholfen.",
+                  "Jonas hat ihm im Supermarkt geholfen.", "Im Supermarkt hat ihm Jonas geholfen.",
+                  es="En el supermercado, Jonas le ha ayudado.", gram=PERF, neu=False),
                 L("Mehmet gibt [dem] Elektriker die Hand.", falsch=["den", "der", "des"],
                   hinweis="A quien se le da algo va en Dativ; der Elektriker → dem Elektriker.",
                   es="Mehmet le da la mano al electricista.", gram=KAS, neu=False),

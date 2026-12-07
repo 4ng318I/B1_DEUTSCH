@@ -1,0 +1,1003 @@
+{
+ "id": "kap03",
+ "nr": 3,
+ "titel": "Die KI kommt",
+ "es": "Llega la IA",
+ "zeit": "Oktober",
+ "emoji": "🤖",
+ "neu": [
+  "k-futur",
+  "k-obwohl"
+ ],
+ "wiederholung": [
+  "k-adjektiv",
+  "k-deshalb-da"
+ ],
+ "regeln": [
+  {
+   "id": "k-futur",
+   "titel": "Futur I: werden + Infinitiv",
+   "muster": "Posición 2: werden … final: infinitivo\nDas System WIRD uns HELFEN.\nich werde · du wirst · er/sie/es wird · wir werden · ihr werdet · sie/Sie werden\nPregunta:     WERDEN Sie in fünf Jahren hier ARBEITEN?\nSubordinada:  …, dass niemand seinen Arbeitsplatz VERLIEREN WIRD.",
+   "erklaerung_es": "El Futur I se forma con werden conjugado en posición 2 y el infinitivo al final, igual que un verbo modal. Se usa para planes, previsiones y promesas: «Niemand wird seinen Arbeitsplatz verlieren». Ojo: cuando ya hay una expresión de tiempo (morgen, ab November), el alemán usa a menudo el presente («Morgen kommt Lena»); el Futur da un tono más seguro u oficial. En una subordinada, werden va al final, detrás del infinitivo. No lo confundas con werden + sustantivo/adjetivo, que significa «hacerse, ponerse»: «Er wird rot» (se pone rojo).",
+   "beispiele": [
+    "Ab November wird ein neues System in der Produktion arbeiten.",
+    "Niemand wird seinen Arbeitsplatz verlieren.",
+    "Sie wird das Projekt leiten.",
+    "Wir werden Probleme früher erkennen.",
+    "Aber Herr Brenner hat gesagt, dass niemand seinen Arbeitsplatz verlieren wird.",
+    "In fünf Jahren werde ich besser Deutsch sprechen."
+   ],
+   "fehler": [
+    {
+     "falsch": "KIRA wird überwacht die Maschinen.",
+     "richtig": "KIRA wird die Maschinen überwachen.",
+     "warum": "Con werden, el segundo verbo va en infinitivo y al final."
+    },
+    {
+     "falsch": "Du wirdst das sehen.",
+     "richtig": "Du wirst das sehen.",
+     "warum": "werden es irregular: du wirst, er wird."
+    },
+    {
+     "falsch": "…, dass niemand wird seinen Arbeitsplatz verlieren.",
+     "richtig": "…, dass niemand seinen Arbeitsplatz verlieren wird.",
+     "warum": "En la subordinada, el verbo conjugado (wird) va al final."
+    }
+   ],
+   "kap": "kap03"
+  },
+  {
+   "id": "k-obwohl",
+   "titel": "obwohl: Gegensatz mit Verb am Ende",
+   "muster": "OBWOHL + … + VERBO AL FINAL\nObwohl er müde IST, FÄHRT er zum Kurs.        (subordinada delante → la principal empieza por el verbo)\nEr fährt zum Kurs, obwohl er müde IST.\nCompara: Er ist müde. TROTZDEM fährt er zum Kurs.   (trotzdem + verbo)",
+   "erklaerung_es": "obwohl significa «aunque» y presenta algo que normalmente impediría lo que pasa en la oración principal. Es una conjunción subordinante, como weil: el verbo conjugado va al final de su frase. Si la frase con obwohl va primero, ocupa la posición 1 y la principal empieza por el verbo: «Obwohl er müde ist, fährt er zum Kurs». La misma idea se puede decir con trotzdem en la oración principal («Er ist müde. Trotzdem fährt er zum Kurs»); trotzdem no manda el verbo al final, sino que va seguido de él. No confundas obwohl con weil: weil da la causa, obwohl da lo contrario de lo esperado.",
+   "beispiele": [
+    "Obwohl sie erst um neun beginnt, ist die Kantine schon um Viertel vor voll.",
+    "Obwohl er sonst kaum mit Carlos spricht, sagt er heute plötzlich",
+    "Obwohl ich jede Maschine kenne, hat mich niemand nach meiner Meinung gefragt.",
+    "Obwohl er lieber auf dem Sofa liegen möchte, fährt er mit dem Fahrrad zur Volkshochschule."
+   ],
+   "fehler": [
+    {
+     "falsch": "Obwohl er ist müde, fährt er zum Kurs.",
+     "richtig": "Obwohl er müde ist, fährt er zum Kurs.",
+     "warum": "obwohl manda el verbo conjugado al final."
+    },
+    {
+     "falsch": "Obwohl er müde ist, er fährt zum Kurs.",
+     "richtig": "Obwohl er müde ist, fährt er zum Kurs.",
+     "warum": "Tras la subordinada viene directamente el verbo de la principal."
+    },
+    {
+     "falsch": "Er ist müde, obwohl fährt er zum Kurs.",
+     "richtig": "Er ist müde. Trotzdem fährt er zum Kurs.",
+     "warum": "Con el verbo justo detrás se necesita trotzdem, no obwohl."
+    }
+   ],
+   "kap": "kap03"
+  }
+ ],
+ "szenen": [
+  {
+   "titel": "Die Betriebsversammlung",
+   "absaetze": [
+    {
+     "de": "Es ist Mitte Oktober. Die Blätter im Park sind schon gelb und rot, und morgens ist es neblig. An diesem Montag gibt es um neun Uhr eine Betriebsversammlung in der Kantine. Obwohl sie erst um neun beginnt, ist die Kantine schon um Viertel vor voll. Alle wollen wissen: Was ist so wichtig?",
+     "es": "Es mediados de octubre. Las hojas del parque ya están amarillas y rojas, y por las mañanas hay niebla. Este lunes, a las nueve, hay una asamblea de personal en el comedor. Aunque no empieza hasta las nueve, a las nueve menos cuarto el comedor ya está lleno. Todos quieren saber qué es tan importante."
+    },
+    {
+     "de": "Herr Brenner, der Geschäftsführer, ist ein großer Mann mit grauem Bart. Er spricht langsam und deutlich. „Liebe Kolleginnen und Kollegen, die Firma wird in diesem Winter einen großen Schritt machen. Ab November wird ein neues System in der Produktion arbeiten: eine künstliche Intelligenz.“",
+     "es": "El señor Brenner, el director, es un hombre alto con barba gris. Habla despacio y claro. —Queridas compañeras y compañeros: este invierno la empresa va a dar un gran paso. A partir de noviembre trabajará en la producción un sistema nuevo: una inteligencia artificial."
+    },
+    {
+     "de": "Im Raum beginnen leise Gespräche. Herr Brenner hebt die Hand. „Keine Sorge. Niemand wird seinen Arbeitsplatz verlieren. Das System wird uns helfen, nicht ersetzen.“",
+     "es": "En la sala empiezan conversaciones en voz baja. El señor Brenner levanta la mano. —No se preocupen. Nadie va a perder su puesto de trabajo. El sistema nos ayudará, no nos sustituirá."
+    },
+    {
+     "de": "Dann stellt er eine junge Frau mit kurzen schwarzen Haaren vor. „Das ist Frau Vogt aus der IT. Sie wird das Projekt leiten.“ Lena Vogt lächelt. „Das System heißt KIRA. Ich werde es Ihnen in den nächsten Tagen an den Maschinen zeigen.“",
+     "es": "Luego presenta a una mujer joven con el pelo corto y negro. —Esta es la señora Vogt, de informática. Ella dirigirá el proyecto. Lena Vogt sonríe. —El sistema se llama KIRA. En los próximos días se lo enseñaré junto a las máquinas."
+    },
+    {
+     "de": "Carlos schaut zu Mehmet. Er sitzt mit verschränkten Armen in der letzten Reihe und sagt kein Wort.",
+     "es": "Carlos mira a Mehmet. Está sentado con los brazos cruzados en la última fila y no dice ni una palabra."
+    }
+   ],
+   "saetze": [
+    {
+     "id": "k03-01",
+     "es": "La empresa va a dar un gran paso.",
+     "chunks": [
+      "Die Firma",
+      "wird einen großen Schritt machen"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "wird",
+      "falsch": [
+       "werden",
+       "wirst",
+       "werde"
+      ],
+      "hinweis": "die Firma = sie (3.ª persona singular) → wird; el infinitivo (machen) va al final."
+     },
+     "gram": [
+      "k-futur"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k03-02",
+     "es": "A partir de noviembre trabajará un sistema nuevo en la producción.",
+     "chunks": [
+      "ab November",
+      "wird",
+      "ein neues System",
+      "in der Produktion",
+      "arbeiten"
+     ],
+     "loesungen": [
+      "01234",
+      "21034"
+     ],
+     "gram": [
+      "k-futur"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k03-03",
+     "es": "Nadie va a perder su puesto de trabajo.",
+     "chunks": [
+      "Niemand wird seinen Arbeitsplatz",
+      "verlieren"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "verlieren",
+      "falsch": [
+       "verliert",
+       "verloren",
+       "verlierst"
+      ],
+      "hinweis": "Futur I: werden + infinitivo al final → verlieren."
+     },
+     "gram": [
+      "k-futur"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k03-04",
+     "es": "Aunque la asamblea no empieza hasta las nueve, el comedor ya está lleno.",
+     "chunks": [
+      "Obwohl",
+      "die Versammlung erst um neun beginnt, ist die Kantine schon voll"
+     ],
+     "konnektor": {
+      "i": 0,
+      "falsch": [
+       "weil",
+       "trotzdem",
+       "deshalb"
+      ],
+      "warum": "Algo inesperado y verbo al final (beginnt) → obwohl. trotzdem y deshalb no mandan el verbo al final; weil no tiene sentido aquí."
+     },
+     "gram": [
+      "k-obwohl"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k03-05",
+     "es": "El señor Brenner es un hombre alto.",
+     "chunks": [
+      "Herr Brenner ist ein",
+      "großer Mann"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "großer",
+      "falsch": [
+       "große",
+       "großen",
+       "großes"
+      ],
+      "hinweis": "ein + masculino en Nominativ → el adjetivo muestra el género: -er."
+     },
+     "gram": [
+      "k-adjektiv"
+     ],
+     "neu": false
+    },
+    {
+     "id": "k03-06",
+     "es": "El señor Brenner habla despacio, por eso Carlos lo entiende todo.",
+     "chunks": [
+      "Herr Brenner spricht langsam,",
+      "deshalb",
+      "versteht Carlos alles"
+     ],
+     "konnektor": {
+      "i": 1,
+      "falsch": [
+       "weil",
+       "obwohl",
+       "denn"
+      ],
+      "warum": "Consecuencia → deshalb, y justo detrás el verbo (versteht)."
+     },
+     "gram": [
+      "k-deshalb-da"
+     ],
+     "neu": false
+    }
+   ]
+  },
+  {
+   "titel": "KIRA an der Linie 3",
+   "absaetze": [
+    {
+     "de": "Am Mittwoch steht Lena mit einem Tablet an der Linie 3. Carlos, Jonas und Mehmet stehen um sie herum. „An jeder Maschine werden wir kleine Sensoren anbringen“, erklärt sie. „Sie messen die Temperatur, den Strom und die Vibrationen. KIRA wird diese Daten Tag und Nacht analysieren.“",
+     "es": "El miércoles, Lena está junto a la línea 3 con una tableta. Carlos, Jonas y Mehmet la rodean. —En cada máquina colocaremos pequeños sensores —explica—. Miden la temperatura, la corriente y las vibraciones. KIRA analizará esos datos día y noche."
+    },
+    {
+     "de": "„Und was passiert dann?“, fragt Jonas.",
+     "es": "—¿Y qué pasa entonces? —pregunta Jonas."
+    },
+    {
+     "de": "„Wenn ein Wert ungewöhnlich ist, wird KIRA uns sofort warnen. Wir werden Probleme früher erkennen. Deshalb wird die Linie seltener stehen.“",
+     "es": "—Si un valor es raro, KIRA nos avisará enseguida. Detectaremos los problemas antes. Por eso la línea se parará menos."
+    },
+    {
+     "de": "„Und wer bringt die Sensoren an?“, fragt Carlos. „Sie, Herr García. Sie sind Elektriker, deshalb brauche ich Sie für die Installation. Jonas wird Ihnen helfen.“",
+     "es": "—¿Y quién coloca los sensores? —pregunta Carlos. —Usted, señor García. Usted es electricista, por eso le necesito para la instalación. Jonas le ayudará."
+    },
+    {
+     "de": "Jonas grinst. „Super. Dann werden wir bald berühmt.“ Mehmet schüttelt den Kopf. „Eine Maschine, die auf Maschinen aufpasst“, murmelt er. „Was für eine Idee.“",
+     "es": "Jonas sonríe de oreja a oreja. —Genial. Entonces pronto seremos famosos. Mehmet niega con la cabeza. —Una máquina que vigila máquinas —murmura—. Vaya idea."
+    },
+    {
+     "de": "Lena hat ihn gehört. „Sie sind skeptisch? Das verstehe ich. Aber KIRA wird nie so gut zuhören wie Sie. Eine Maschine merkt nicht, wenn ein Motor plötzlich anders klingt.“ Mehmet sagt nichts, aber er schaut sie überrascht an.",
+     "es": "Lena lo ha oído. —¿Es usted escéptico? Lo entiendo. Pero KIRA nunca escuchará tan bien como usted. Una máquina no se da cuenta de que un motor de repente suena distinto. Mehmet no dice nada, pero la mira sorprendido."
+    },
+    {
+     "de": "Carlos findet die Idee spannend. Da er die Sensoren selbst einbauen wird, will er alles genau verstehen. Am Abend liest er noch lange die technische Anleitung, mit einem dicken Wörterbuch neben sich.",
+     "es": "A Carlos la idea le parece emocionante. Como va a instalar él mismo los sensores, quiere entenderlo todo bien. Por la noche se queda mucho rato leyendo las instrucciones técnicas, con un diccionario gordo al lado."
+    }
+   ],
+   "saetze": [
+    {
+     "id": "k03-07",
+     "es": "KIRA analizará los datos día y noche.",
+     "chunks": [
+      "KIRA",
+      "wird die Daten Tag und Nacht analysieren"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "wird",
+      "falsch": [
+       "werden",
+       "wirst",
+       "ist"
+      ],
+      "hinweis": "KIRA = sie (singular) → wird + infinitivo al final."
+     },
+     "gram": [
+      "k-futur"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k03-08",
+     "es": "Detectaremos los problemas antes.",
+     "chunks": [
+      "wir",
+      "werden",
+      "Probleme",
+      "früher",
+      "erkennen"
+     ],
+     "loesungen": [
+      "01234"
+     ],
+     "gram": [
+      "k-futur"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k03-09",
+     "es": "En cada máquina colocaremos pequeños sensores.",
+     "chunks": [
+      "an jeder Maschine",
+      "werden",
+      "wir",
+      "kleine Sensoren",
+      "anbringen"
+     ],
+     "loesungen": [
+      "01234",
+      "21034"
+     ],
+     "gram": [
+      "k-futur"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k03-10",
+     "es": "Jonas ayudará a Carlos.",
+     "chunks": [
+      "Jonas wird Carlos",
+      "helfen"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "helfen",
+      "falsch": [
+       "hilft",
+       "geholfen",
+       "hilfst"
+      ],
+      "hinweis": "Con werden, el otro verbo va en infinitivo: helfen."
+     },
+     "gram": [
+      "k-futur"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k03-11",
+     "es": "Como va a instalar él mismo los sensores, quiere entenderlo todo.",
+     "chunks": [
+      "da",
+      "er",
+      "die Sensoren",
+      "selbst einbauen wird,",
+      "will er alles verstehen"
+     ],
+     "loesungen": [
+      "01234"
+     ],
+     "gram": [
+      "k-deshalb-da"
+     ],
+     "neu": false
+    },
+    {
+     "id": "k03-12",
+     "es": "Carlos lee las instrucciones técnicas.",
+     "chunks": [
+      "Carlos liest die",
+      "technische Anleitung"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "technische",
+      "falsch": [
+       "technischen",
+       "technischer",
+       "technisches"
+      ],
+      "hinweis": "die + femenino en Akkusativ → -e."
+     },
+     "gram": [
+      "k-adjektiv"
+     ],
+     "neu": false
+    }
+   ]
+  },
+  {
+   "titel": "In der Pause",
+   "absaetze": [
+    {
+     "de": "In der Mittagspause sitzt Carlos neben Mehmet in der Kantine. Mehmet isst schweigend seine Suppe. Obwohl er sonst kaum mit Carlos spricht, sagt er heute plötzlich: „Und? Was denkst du über diese KI?“",
+     "es": "En la pausa del mediodía, Carlos se sienta al lado de Mehmet en el comedor. Mehmet se toma la sopa en silencio. Aunque normalmente casi no habla con Carlos, hoy de repente le dice: —¿Y? ¿Qué piensas de esa IA?"
+    },
+    {
+     "de": "Carlos überlegt. „Ich finde sie interessant. Sie wird uns viel Arbeit abnehmen.“",
+     "es": "Carlos lo piensa. —Me parece interesante. Nos va a quitar mucho trabajo."
+    },
+    {
+     "de": "„Genau das ist das Problem“, sagt Mehmet. „Heute nimmt sie uns die Arbeit ab. Und in zehn Jahren wird sie uns ganz ersetzen.“",
+     "es": "—Ese es justo el problema —dice Mehmet—. Hoy nos quita el trabajo. Y dentro de diez años nos sustituirá del todo."
+    },
+    {
+     "de": "„Aber Herr Brenner hat gesagt, dass niemand seinen Arbeitsplatz verlieren wird.“",
+     "es": "—Pero el señor Brenner ha dicho que nadie va a perder su puesto de trabajo."
+    },
+    {
+     "de": "Mehmet lacht kurz. „Das sagen Chefs immer. Ich arbeite seit zwanzig Jahren hier. Obwohl ich jede Maschine kenne, hat mich niemand nach meiner Meinung gefragt.“",
+     "es": "Mehmet suelta una risa breve. —Eso lo dicen siempre los jefes. Llevo veinte años trabajando aquí. Aunque conozco cada máquina, nadie me ha pedido mi opinión."
+    },
+    {
+     "de": "Jetzt versteht Carlos ihn besser. Mehmet hat keine Angst vor der Technik. Er ist enttäuscht, weil ihn niemand gefragt hat. „Sprich doch mit Lena“, sagt Carlos vorsichtig. „Sie wird dir bestimmt zuhören.“",
+     "es": "Ahora Carlos lo entiende mejor. Mehmet no tiene miedo a la tecnología. Está decepcionado porque nadie le ha preguntado. —Habla con Lena —dice Carlos con cuidado—. Seguro que te escuchará."
+    },
+    {
+     "de": "Mehmet steht auf und bringt sein Tablett weg. „Mal sehen“, sagt er nur.",
+     "es": "Mehmet se levanta y lleva su bandeja. —Ya veremos —dice solamente."
+    },
+    {
+     "de": "Am Nachmittag sieht Carlos, wie Mehmet vor Lenas Büro steht. Er hebt die Hand, aber er klopft nicht an. Nach einer Minute geht er zurück in die Halle.",
+     "es": "Por la tarde, Carlos ve a Mehmet delante del despacho de Lena. Levanta la mano, pero no llama a la puerta. Al cabo de un minuto vuelve a la nave."
+    }
+   ],
+   "saetze": [
+    {
+     "id": "k03-13",
+     "es": "Mehmet no se fía de KIRA, aunque es útil.",
+     "chunks": [
+      "Mehmet traut KIRA nicht,",
+      "obwohl",
+      "sie nützlich ist"
+     ],
+     "konnektor": {
+      "i": 1,
+      "falsch": [
+       "weil",
+       "deshalb",
+       "denn"
+      ],
+      "warum": "Lo contrario de lo esperado, con el verbo al final (ist) → obwohl. Con denn y deshalb el orden sería otro."
+     },
+     "gram": [
+      "k-obwohl"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k03-14",
+     "es": "Aunque Mehmet conoce cada máquina, nadie le ha preguntado.",
+     "chunks": [
+      "obwohl",
+      "Mehmet",
+      "jede Maschine",
+      "kennt,",
+      "hat ihn niemand gefragt"
+     ],
+     "loesungen": [
+      "01234"
+     ],
+     "gram": [
+      "k-obwohl"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k03-15",
+     "es": "El señor Brenner ha dicho que nadie va a perder su puesto de trabajo.",
+     "chunks": [
+      "Herr Brenner hat gesagt, dass niemand seinen Arbeitsplatz verlieren",
+      "wird"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "wird",
+      "falsch": [
+       "werden",
+       "wurde",
+       "wirst"
+      ],
+      "hinweis": "En la subordinada con dass, werden conjugado va al final, detrás del infinitivo: verlieren wird."
+     },
+     "gram": [
+      "k-futur"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k03-16",
+     "es": "Dentro de diez años la IA nos sustituirá.",
+     "chunks": [
+      "In zehn Jahren wird die KI uns",
+      "ersetzen"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "ersetzen",
+      "falsch": [
+       "ersetzt",
+       "ersetzte",
+       "ersetzend"
+      ],
+      "hinweis": "Futur I: el segundo verbo va en infinitivo y al final."
+     },
+     "gram": [
+      "k-futur"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k03-17",
+     "es": "Como Mehmet lleva mucho tiempo trabajando aquí, conoce todos los problemas.",
+     "chunks": [
+      "Da",
+      "Mehmet schon lange hier arbeitet, kennt er alle Probleme"
+     ],
+     "konnektor": {
+      "i": 0,
+      "falsch": [
+       "deshalb",
+       "denn",
+       "obwohl"
+      ],
+      "warum": "Causa al principio y verbo al final (arbeitet) → da. obwohl expresaría lo contrario de lo esperado."
+     },
+     "gram": [
+      "k-deshalb-da"
+     ],
+     "neu": false
+    },
+    {
+     "id": "k03-18",
+     "es": "Mehmet se toma una sopa caliente.",
+     "chunks": [
+      "Mehmet isst eine",
+      "warme Suppe"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "warme",
+      "falsch": [
+       "warmen",
+       "warmer",
+       "warmes"
+      ],
+      "hinweis": "eine + femenino en Akkusativ → -e."
+     },
+     "gram": [
+      "k-adjektiv"
+     ],
+     "neu": false
+    }
+   ]
+  },
+  {
+   "titel": "Im Deutschkurs",
+   "absaetze": [
+    {
+     "de": "Am Dienstagabend ist Carlos sehr müde. Er hat den ganzen Tag Kabel verlegt. Obwohl er lieber auf dem Sofa liegen möchte, fährt er mit dem Fahrrad zur Volkshochschule.",
+     "es": "El martes por la noche, Carlos está muy cansado. Se ha pasado el día tendiendo cables. Aunque preferiría quedarse tumbado en el sofá, va en bici a la escuela de adultos."
+    },
+    {
+     "de": "Im Kurs sind zwölf Leute aus acht Ländern. Neben Carlos sitzt Olena, eine Krankenschwester aus der Ukraine. Die Lehrerin, Frau Petersen, schreibt das Thema an die Tafel: „Pläne für die Zukunft“.",
+     "es": "En el curso hay doce personas de ocho países. Al lado de Carlos se sienta Olena, una enfermera de Ucrania. La profesora, la señora Petersen, escribe el tema en la pizarra: «Planes para el futuro»."
+    },
+    {
+     "de": "„Was werden Sie in fünf Jahren machen?“, fragt sie. Olena antwortet zuerst: „Ich werde in einem großen Krankenhaus arbeiten. Und ich werde endlich den Führerschein machen.“",
+     "es": "—¿Qué harán ustedes dentro de cinco años? —pregunta. Olena contesta la primera: —Trabajaré en un hospital grande. Y por fin me sacaré el carné de conducir."
+    },
+    {
+     "de": "Dann ist Carlos dran. Er wird ein bisschen rot. „In fünf Jahren werde ich besser Deutsch sprechen. Ich werde in Besprechungen nicht mehr schweigen. Und vielleicht werde ich ein Projekt leiten, wie Lena.“",
+     "es": "Luego le toca a Carlos. Se pone un poco rojo. —Dentro de cinco años hablaré mejor alemán. Ya no me quedaré callado en las reuniones. Y a lo mejor dirigiré un proyecto, como Lena."
+    },
+    {
+     "de": "In der Pause fragt Olena: „Wer ist Lena?“ Carlos erzählt ihr von KIRA. „Eine künstliche Intelligenz in der Fabrik? So etwas wird es bei uns im Krankenhaus bestimmt auch bald geben“, sagt sie. „Ich weiß noch nicht, ob ich mich freuen soll.“",
+     "es": "En la pausa, Olena pregunta: —¿Quién es Lena? Carlos le habla de KIRA. —¿Una inteligencia artificial en la fábrica? Seguro que pronto también habrá algo así en nuestro hospital —dice ella—. Todavía no sé si alegrarme."
+    },
+    {
+     "de": "Frau Petersen nickt zufrieden. „Sehr gut, Herr García. Das sind große Pläne.“ Auf dem Heimweg denkt Carlos an Mehmet. Obwohl Mehmet so viel Erfahrung hat, spricht er nie über seine Pläne. Vielleicht hat er keine mehr.",
+     "es": "La señora Petersen asiente satisfecha. —Muy bien, señor García. Son grandes planes. De camino a casa, Carlos piensa en Mehmet. Aunque Mehmet tiene tanta experiencia, nunca habla de sus planes. Quizá ya no tiene ninguno."
+    }
+   ],
+   "saetze": [
+    {
+     "id": "k03-19",
+     "es": "Aunque Carlos está cansado, va al curso.",
+     "chunks": [
+      "Obwohl",
+      "Carlos müde ist, fährt er zum Kurs"
+     ],
+     "konnektor": {
+      "i": 0,
+      "falsch": [
+       "weil",
+       "deshalb",
+       "trotzdem"
+      ],
+      "warum": "Contra lo esperado y verbo al final (ist) → obwohl."
+     },
+     "gram": [
+      "k-obwohl"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k03-20",
+     "es": "Dentro de cinco años hablaré mejor alemán.",
+     "chunks": [
+      "in fünf Jahren",
+      "werde",
+      "ich",
+      "besser Deutsch",
+      "sprechen"
+     ],
+     "loesungen": [
+      "01234",
+      "21034"
+     ],
+     "gram": [
+      "k-futur"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k03-21",
+     "es": "¿Qué hará usted dentro de cinco años?",
+     "chunks": [
+      "Was",
+      "werden Sie in fünf Jahren machen"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "werden",
+      "falsch": [
+       "wird",
+       "wirst",
+       "werdet"
+      ],
+      "hinweis": "Sie (usted/ustedes) → werden."
+     },
+     "ende": "?",
+     "gram": [
+      "k-futur"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k03-22",
+     "es": "Olena trabajará en un hospital grande.",
+     "chunks": [
+      "Olena",
+      "wird",
+      "in einem großen Krankenhaus",
+      "arbeiten"
+     ],
+     "loesungen": [
+      "0123",
+      "2103"
+     ],
+     "gram": [
+      "k-futur"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k03-23",
+     "es": "En el curso hay gente de muchos países.",
+     "chunks": [
+      "Im Kurs sind Leute aus",
+      "vielen Ländern"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "vielen",
+      "falsch": [
+       "viele",
+       "vieler",
+       "vieles"
+      ],
+      "hinweis": "aus + Dativ plural sin artículo → -en."
+     },
+     "gram": [
+      "k-adjektiv"
+     ],
+     "neu": false
+    },
+    {
+     "id": "k03-24",
+     "es": "Por eso Carlos aprende palabras nuevas cada noche.",
+     "chunks": [
+      "deshalb",
+      "lernt",
+      "Carlos",
+      "jeden Abend",
+      "neue Wörter"
+     ],
+     "loesungen": [
+      "01234",
+      "21034",
+      "31204"
+     ],
+     "gram": [
+      "k-deshalb-da"
+     ],
+     "neu": false
+    }
+   ]
+  }
+ ],
+ "abschluss": [
+  {
+   "id": "k03-25",
+   "es": "Lena dirigirá el proyecto.",
+   "chunks": [
+    "Lena",
+    "wird das Projekt leiten"
+   ],
+   "luecke": {
+    "i": 1,
+    "wort": "wird",
+    "falsch": [
+     "werden",
+     "wirst",
+     "hat"
+    ],
+    "hinweis": "Lena = sie → wird + infinitivo al final."
+   },
+   "gram": [
+    "k-futur"
+   ],
+   "neu": true
+  },
+  {
+   "id": "k03-26",
+   "es": "Carlos va al curso, aunque preferiría quedarse en el sofá.",
+   "chunks": [
+    "Carlos geht zum Kurs,",
+    "obwohl",
+    "er lieber auf dem Sofa liegen möchte"
+   ],
+   "konnektor": {
+    "i": 1,
+    "falsch": [
+     "weil",
+     "deshalb",
+     "denn"
+    ],
+    "warum": "Lo contrario de lo esperado, con el verbo al final (möchte) → obwohl."
+   },
+   "gram": [
+    "k-obwohl"
+   ],
+   "neu": true
+  },
+  {
+   "id": "k03-27",
+   "es": "KIRA nos avisará enseguida.",
+   "chunks": [
+    "KIRA",
+    "wird",
+    "uns",
+    "sofort",
+    "warnen"
+   ],
+   "loesungen": [
+    "01234"
+   ],
+   "gram": [
+    "k-futur"
+   ],
+   "neu": true
+  },
+  {
+   "id": "k03-28",
+   "es": "Aunque Carlos está cansado, todavía aprende palabras nuevas.",
+   "chunks": [
+    "obwohl",
+    "Carlos",
+    "müde",
+    "ist,",
+    "lernt er",
+    "noch neue Wörter"
+   ],
+   "loesungen": [
+    "012345"
+   ],
+   "gram": [
+    "k-obwohl"
+   ],
+   "neu": true
+  },
+  {
+   "id": "k03-29",
+   "es": "Lena es una mujer joven con el pelo corto.",
+   "chunks": [
+    "Lena ist eine",
+    "junge Frau mit kurzen Haaren"
+   ],
+   "luecke": {
+    "i": 1,
+    "wort": "junge",
+    "falsch": [
+     "jungen",
+     "junger",
+     "junges"
+    ],
+    "hinweis": "eine + femenino en Nominativ → -e."
+   },
+   "gram": [
+    "k-adjektiv"
+   ],
+   "neu": false
+  },
+  {
+   "id": "k03-30",
+   "es": "Las hojas ya están amarillas.",
+   "chunks": [
+    "Die Blätter sind schon",
+    "gelb"
+   ],
+   "luecke": {
+    "i": 1,
+    "wort": "gelb",
+    "falsch": [
+     "gelbe",
+     "gelben",
+     "gelbes"
+    ],
+    "hinweis": "Detrás de sein el adjetivo no lleva terminación."
+   },
+   "gram": [
+    "k-adjektiv"
+   ],
+   "neu": false
+  },
+  {
+   "id": "k03-31",
+   "es": "Carlos es electricista, por eso Lena lo necesita.",
+   "chunks": [
+    "Carlos ist Elektriker,",
+    "deshalb",
+    "braucht Lena ihn"
+   ],
+   "konnektor": {
+    "i": 1,
+    "falsch": [
+     "weil",
+     "obwohl",
+     "denn"
+    ],
+    "warum": "Consecuencia → deshalb + verbo (braucht)."
+   },
+   "gram": [
+    "k-deshalb-da"
+   ],
+   "neu": false
+  },
+  {
+   "id": "k03-32",
+   "es": "Como el comedor está lleno, muchos compañeros están de pie.",
+   "chunks": [
+    "da",
+    "die Kantine",
+    "voll",
+    "ist,",
+    "stehen",
+    "viele Kollegen"
+   ],
+   "loesungen": [
+    "012345"
+   ],
+   "gram": [
+    "k-deshalb-da"
+   ],
+   "neu": false
+  }
+ ],
+ "wortschatz": [
+  {
+   "id": "k03-w01",
+   "art": "die",
+   "de": "Betriebsversammlung",
+   "pl": "Betriebsversammlungen",
+   "es": "asamblea de personal",
+   "bsp": "An diesem Montag gibt es eine Betriebsversammlung."
+  },
+  {
+   "id": "k03-w02",
+   "art": "die",
+   "de": "Kantine",
+   "pl": "Kantinen",
+   "es": "comedor de empresa",
+   "bsp": "Die Kantine ist schon um Viertel vor voll."
+  },
+  {
+   "id": "k03-w03",
+   "art": "der",
+   "de": "Geschäftsführer",
+   "pl": "Geschäftsführer",
+   "es": "director gerente",
+   "bsp": "Herr Brenner, der Geschäftsführer, spricht langsam und deutlich."
+  },
+  {
+   "id": "k03-w04",
+   "art": "die",
+   "de": "künstliche Intelligenz (KI)",
+   "pl": "",
+   "es": "inteligencia artificial (IA)",
+   "bsp": "Ein neues System wird in der Produktion arbeiten: eine künstliche Intelligenz."
+  },
+  {
+   "id": "k03-w05",
+   "art": "der",
+   "de": "Arbeitsplatz",
+   "pl": "Arbeitsplätze",
+   "es": "puesto de trabajo",
+   "bsp": "Niemand wird seinen Arbeitsplatz verlieren."
+  },
+  {
+   "id": "k03-w06",
+   "art": "",
+   "de": "ersetzen",
+   "pl": "",
+   "es": "sustituir",
+   "bsp": "Das System wird uns helfen, nicht ersetzen."
+  },
+  {
+   "id": "k03-w07",
+   "art": "der",
+   "de": "Sensor",
+   "pl": "Sensoren",
+   "es": "sensor",
+   "bsp": "An jeder Maschine werden wir kleine Sensoren anbringen."
+  },
+  {
+   "id": "k03-w08",
+   "art": "",
+   "de": "anbringen",
+   "pl": "",
+   "es": "colocar, montar",
+   "bsp": "Wer bringt die Sensoren an?"
+  },
+  {
+   "id": "k03-w09",
+   "art": "",
+   "de": "messen",
+   "pl": "",
+   "es": "medir",
+   "bsp": "Sie messen die Temperatur, den Strom und die Vibrationen."
+  },
+  {
+   "id": "k03-w10",
+   "art": "",
+   "de": "warnen",
+   "pl": "",
+   "es": "avisar, advertir",
+   "bsp": "KIRA wird uns sofort warnen."
+  },
+  {
+   "id": "k03-w11",
+   "art": "die",
+   "de": "Anleitung",
+   "pl": "Anleitungen",
+   "es": "instrucciones",
+   "bsp": "Am Abend liest er die technische Anleitung."
+  },
+  {
+   "id": "k03-w12",
+   "art": "",
+   "de": "jemandem Arbeit abnehmen",
+   "pl": "",
+   "es": "quitarle trabajo a alguien",
+   "bsp": "Sie wird uns viel Arbeit abnehmen."
+  },
+  {
+   "id": "k03-w13",
+   "art": "",
+   "de": "enttäuscht",
+   "pl": "",
+   "es": "decepcionado",
+   "bsp": "Er ist enttäuscht, weil ihn niemand gefragt hat."
+  },
+  {
+   "id": "k03-w14",
+   "art": "die",
+   "de": "Erfahrung",
+   "pl": "Erfahrungen",
+   "es": "experiencia",
+   "bsp": "Mehmet hat so viel Erfahrung."
+  },
+  {
+   "id": "k03-w15",
+   "art": "die",
+   "de": "Zukunft",
+   "pl": "",
+   "es": "futuro",
+   "bsp": "Das Thema heißt „Pläne für die Zukunft“."
+  }
+ ]
+}
