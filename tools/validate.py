@@ -397,7 +397,8 @@ errors.extend("satzbau: " + f for f in sb_fehler)
 if not sb_fehler and load("satzbau") != sb_soll:
     errors.append("data/satzbau.json passt nicht zu tools/satzbau.py – python tools/satzbau.py ausführen")
 kas_lines.append(f"Satzbau: {len(sb_soll)} Aufgaben mit Rollen, {sum(len(e.get('auch', [])) for e in sb_soll.values())} weitere und "
-                 f"{sum(len(e.get('weniger', [])) for e in sb_soll.values())} weniger übliche Reihenfolgen")
+                 f"{sum(len(e.get('weniger', [])) for e in sb_soll.values())} weniger übliche und "
+                 f"{sum(len(e.get('gesprochen', [])) for e in sb_soll.values())} nur gesprochen richtige Reihenfolgen")
 kas_lines.append(f"Etiketten (Fall × Genus × Wortart): {len(etik)} Lückentexte aus Üben und Geschichte, "
                  f"{len(etk.OHNE)} ohne Deklination")
 

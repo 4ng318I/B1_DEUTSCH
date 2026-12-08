@@ -44,6 +44,7 @@ export async function loadContent() {
     s.rollen = x.r;
     s.loesungen = [...s.loesungen.filter(l => !weniger.includes(l)), ...(x.auch || []).filter(l => !s.loesungen.includes(l))];
     s.weniger = weniger;
+    s.gesprochen = x.gesprochen || [];
   }
 }
 

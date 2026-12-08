@@ -4,7 +4,9 @@ Gilt für alle Satzbau-Aufgaben (Üben, Geschichte, Kasus). Die App liest die Da
   1. akzeptiert zusätzlich die Reihenfolgen aus AUCH (richtig und natürlich),
   2. akzeptiert die aus WENIGER mit dem Hinweis „✓ Correcto. Más natural: …“ (richtig, aber weniger
      üblich). Steht eine Reihenfolge schon in loesungen, wird sie dorthin verschoben,
-  3. erkennt bei einer falschen Antwort über die ROLLEN, welche Regel verletzt ist (js/satzfehler.js).
+  3. akzeptiert die aus GESPROCHEN mit dem Hinweis „✓ Correcto al hablar. Por escrito: …“ (gesprochen
+     richtig, geschrieben mit Komma oder mit bitte im Satz),
+  4. erkennt bei einer falschen Antwort über die ROLLEN, welche Regel verletzt ist (js/satzfehler.js).
 
 ROLLEN: ein Buchstabe pro Satzteil, in der Reihenfolge der Satzteile (chunks):
   V  konjugiertes Verb im Hauptsatz (auch „können Sie“, „gab es“)
@@ -156,6 +158,16 @@ WENIGER = {
     "k12-34": ["Sofort wird der Sensor ausgetauscht."],
 }
 
+# Gesprochen richtig, geschrieben nur mit Komma: „bitte“ vor einer Ja/Nein-Frage
+GESPROCHEN = {
+    "tel-25": ["Bitte können Sie etwas lauter sprechen?"],
+    "tel-08": ["Bitte können Sie mir Ihre Telefonnummer geben?"],
+    "tel-09": ["Bitte können Sie das wiederholen?"],
+    "anf-02": ["Bitte könnten Sie mir den aktuellen Katalog schicken?"],
+    "dl-27": ["Bitte kann ich mit der zuständigen Person sprechen?"],
+    "dl-31": ["Bitte könnten Sie mir den Prüfbericht zuschicken?"],
+}
+
 ROLLEN_OK = set("VWDKSXCEZNAM")
 
 
@@ -202,7 +214,7 @@ def bauen():
     """Prüft alles und gibt (daten, fehler) zurück."""
     fehler, out = [], {}
     sb = {s["id"]: s for s in saetze() if "loesungen" in s}
-    for sid in set(ROLLEN) | set(AUCH) | set(WENIGER):
+    for sid in set(ROLLEN) | set(AUCH) | set(WENIGER) | set(GESPROCHEN):
         if sid not in sb:
             fehler.append(f"{sid}: kein Satzbau mit dieser ID")
     for sid, s in sb.items():
@@ -215,13 +227,13 @@ def bauen():
             continue
         ende = s.get("ende", ".")
         eintrag = {"r": r}
-        for feld, liste in (("auch", AUCH), ("weniger", WENIGER)):
+        for feld, liste in (("auch", AUCH), ("weniger", WENIGER), ("gesprochen", GESPROCHEN)):
             orders = []
             for satz in liste.get(sid, []):
                 o = order_of(satz, s["chunks"], ende)
                 if o is None:
                     fehler.append(f"{sid}: „{satz}“ passt nicht zu den Satzteilen {s['chunks']}")
-                elif feld == "auch" and o in s["loesungen"]:
+                elif feld != "weniger" and o in s["loesungen"]:
                     fehler.append(f"{sid}: „{satz}“ steht schon in loesungen")
                 elif o == s["loesungen"][0]:
                     fehler.append(f"{sid}: „{satz}“ ist die erste (natürlichste) Lösung")
@@ -231,8 +243,9 @@ def bauen():
                     orders.append(o)
             if orders:
                 eintrag[feld] = orders
-        if set(eintrag.get("auch", [])) & set(eintrag.get("weniger", [])):
-            fehler.append(f"{sid}: dieselbe Reihenfolge in AUCH und WENIGER")
+        listen = [set(eintrag.get(f, [])) for f in ("auch", "weniger", "gesprochen")]
+        if listen[0] & listen[1] or listen[0] & listen[2] or listen[1] & listen[2]:
+            fehler.append(f"{sid}: dieselbe Reihenfolge in zwei Listen (AUCH, WENIGER, GESPROCHEN)")
         out[sid] = eintrag
     return dict(sorted(out.items())), fehler
 
@@ -246,7 +259,9 @@ def main():
     path.write_text(json.dumps(out, ensure_ascii=False, separators=(",", ":")).replace('},"', '},\n"') + "\n", encoding="utf-8")
     n_auch = sum(len(e.get("auch", [])) for e in out.values())
     n_weniger = sum(len(e.get("weniger", [])) for e in out.values())
-    print(f"{len(out)} Satzbau-Aufgaben: Rollen; {n_auch} weitere Reihenfolgen, {n_weniger} weniger übliche → {path.relative_to(ROOT)}")
+    n_gespr = sum(len(e.get("gesprochen", [])) for e in out.values())
+    print(f"{len(out)} Satzbau-Aufgaben: Rollen; {n_auch} weitere Reihenfolgen, {n_weniger} weniger übliche, "
+          f"{n_gespr} nur gesprochen → {path.relative_to(ROOT)}")
 
 
 if __name__ == "__main__":

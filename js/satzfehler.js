@@ -32,6 +32,7 @@ function lcsMenge(a, b) {
 export function diagnose(s, order) {
   const R = s.rollen;
   if (!R || R.length !== s.chunks.length) return null;
+  // Vorbild sind nur die geschriebenen Formen (nicht s.gesprochen: „Bitte können Sie …“)
   const sols = [...s.loesungen, ...(s.weniger || [])].map(l => [...l].map(Number));
   let treffer = null;
   for (const g of GRUPPEN) {

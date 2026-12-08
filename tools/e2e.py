@@ -104,7 +104,7 @@ async () => {
       }
     } else if (it.typ === 'satzbau') {
       // alle natürlichen Lösungen, alle weniger üblichen (mit Hinweis) und die umgekehrte Reihenfolge
-      const weniger = s.weniger || [];
+      const weniger = [...(s.weniger || []), ...(s.gesprochen || [])];
       if (!s.rollen) out.falschAkzeptiert.push(s.id + ' ohne Rollen');
       const orders = [...s.loesungen, ...weniger, [...s.loesungen[0]].reverse().join('')];
       orders.forEach((ord, k) => {
@@ -116,7 +116,9 @@ async () => {
         const soll = k < s.loesungen.length + weniger.length || s.loesungen.includes(ord) || weniger.includes(ord);
         if (res !== soll) (soll ? out.richtigAbgelehnt : out.falschAkzeptiert).push(s.id + ' ' + ord);
         const hinweis = box.textContent.includes('✓ Correcto. Más natural: ' + s.de);
-        if (res && hinweis !== weniger.includes(ord)) out.falschAkzeptiert.push(s.id + ' Hinweis „Más natural“ falsch bei ' + ord);
+        const gespr = box.textContent.includes('✓ Correcto al hablar. Por escrito: ') && box.textContent.includes(' / ' + s.de);
+        if (res && hinweis !== (s.weniger || []).includes(ord)) out.falschAkzeptiert.push(s.id + ' Hinweis „Más natural“ falsch bei ' + ord);
+        if (res && gespr !== (s.gesprochen || []).includes(ord)) out.falschAkzeptiert.push(s.id + ' Hinweis „al hablar“ falsch bei ' + ord);
         if (res === false && (!box.querySelector('.fehlerart') || !info || !info.regel || !C.grammatik.some(g => g.id === info.regel)))
           out.falschAkzeptiert.push(s.id + ' ohne Regel zum Fehler');
         out.satzbau++;
@@ -313,7 +315,15 @@ with sync_playwright() as p:
         for (const k of ord('tel-09', 'Können Sie bitte das wiederholen?'))
           [...box.querySelectorAll('.bank button')].find(b => b.textContent === it.s.chunks[k]).click();
         box.querySelector('.btn.primary').click();
+        const box2 = document.createElement('div'); let res2 = null;
+        const it2 = C.items.find(i => i.key === 'tel-25:satzbau');
+        sb.render(box2, it2, ok => { res2 = ok; });
+        for (const k of ord('tel-25', 'Bitte können Sie etwas lauter sprechen?'))
+          [...box2.querySelectorAll('.bank button')].find(b => b.textContent === it2.s.chunks[k]).click();
+        box2.querySelector('.btn.primary').click();
         return { bitte: res === true && box.textContent.includes('✓ Correcto. Más natural: Können Sie das bitte wiederholen?'),
+          gesprochen: res2 === true && box2.querySelector('.verdict').textContent ===
+            '✓ Correcto al hablar. Por escrito: Bitte, können Sie etwas lauter sprechen? / Können Sie bitte etwas lauter sprechen?',
           verb1: d('tel-09', 'Das können Sie bitte wiederholen?'),
           klammer: d('tel-09', 'Können Sie das wiederholen bitte?'),
           nebensatz: d('anf-05', 'Ich schreibe Ihnen, weil wir brauchen neues Büromaterial.'),
@@ -326,6 +336,7 @@ with sync_playwright() as p:
           warum: diagnose(s('kas2-42'), ord('kas2-42', 'Ich zeige Ihnen es morgen.')) };
     }""")
     check(dg["bitte"], "Satzbau: „Können Sie bitte das wiederholen?“ zählt als richtig, mit Hinweis auf die natürlichere Form")
+    check(dg["gesprochen"], "Satzbau: „Bitte können Sie etwas lauter sprechen?“ zählt als richtig, mit Hinweis „al hablar“ und den geschriebenen Formen")
     erwartet = {"verb1": "g-verb2", "klammer": "g-klammer", "nebensatz": "g-nebensatz", "deshalb": "g-konn1",
                 "nachNebensatz": "g-verb2", "pronomen": "g-tekamolo", "vergleich": "g-komparativ", "zuInf": "g-zuinf", "relativ": "g-relativ"}
     falsch = {k: dg[k] for k, v in erwartet.items() if dg[k] != v}

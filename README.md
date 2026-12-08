@@ -111,7 +111,10 @@ escuchas la frase.
 
 Si tu orden es correcto pero menos habitual, también cuenta como bien, con una nota:
 «✓ Correcto. Más natural: Können Sie das bitte wiederholen?». Pasa sobre todo con palabras de
-posición flexible (bitte, auch, schon, noch, gern, heute, morgen, leider…).
+posición flexible (bitte, auch, schon, noch, gern, heute, morgen, leider…). «Bitte» delante de una
+pregunta de sí o no («Bitte können Sie etwas lauter sprechen?») vale hablando, con la nota
+«✓ Correcto al hablar. Por escrito: Bitte, können Sie … / Können Sie bitte …». «Bitte mir» se
+sigue rechazando: el pronombre va antes de bitte.
 
 Si fallas, la app te dice **qué regla has roto** y solo te enseña esa regla, abierta: el verbo
 conjugado fuera de la posición 1 o 2, la segunda parte del verbo que no está al final (Satzklammer),
@@ -305,6 +308,7 @@ Todos los Satzbau (Üben, Geschichte y Kasus) tienen una entrada en `tools/satzb
   rompe una respuesta equivocada ([js/satzfehler.js](js/satzfehler.js)).
 - `AUCH`: órdenes correctos y naturales que faltaban en los datos.
 - `WENIGER`: órdenes correctos pero menos habituales; se aceptan con la nota «Más natural».
+- `GESPROCHEN`: órdenes que solo valen hablando; se aceptan con la nota «Correcto al hablar».
 
 Se escriben como frases completas; el script calcula el orden de las piezas y avisa si algo no
 cuadra. `tools/validate.py` exige que cada Satzbau tenga sus papeles y que `data/satzbau.json`
