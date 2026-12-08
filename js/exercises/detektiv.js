@@ -26,12 +26,13 @@ export function render(box, item, done) {
   const step2 = h('div', { class: 'step', hidden: true },
     h('div', { class: 'step-h' }, '2️⃣ Welche Form passt?'), opts2);
   const fb = h('div', { class: 'fb' });
-  let ok1 = null, locked2 = false;
+  let ok1 = null, fall1 = null, locked2 = false;
 
   for (const [fall, grund, richtig] of shuffle([[d.fall, d.grund, true], ...d.fallen.map(([a, b]) => [a, b, false])])) {
     const b = h('button', { class: 'btn', 'data-fall': fall, onclick: () => {
       if (ok1 !== null) return;
       ok1 = richtig;
+      fall1 = fall;
       for (const x of opts1.children) {
         x.disabled = true;
         if (x.dataset.ok) x.classList.add('right');
@@ -67,7 +68,7 @@ export function render(box, item, done) {
       add(fb,
         h('div', { class: 'verdict ' + (ok1 && ok2 ? 'ok' : 'bad') }, verdict),
         h('div', { class: 'sol' }, speakBtn(s.de), d.warum ? h('span', { class: 'small' }, d.warum) : null));
-      done(ok1 && ok2);
+      done(ok1 && ok2, `${FALL[fall1]} · ${o}`);
     } }, o);
     add(opts2, b);
   }

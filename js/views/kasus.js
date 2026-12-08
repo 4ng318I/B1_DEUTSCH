@@ -9,7 +9,7 @@ import { C, stufeById } from '../content.js';
 import { S, stufeState, finishStufe } from '../store.js';
 import { pick, isDue } from '../scheduler.js';
 import { speakBtn } from '../speech.js';
-import { runRound, fehlerListe } from './session.js';
+import { runRound, fehlerListe, hinweisBox } from './session.js';
 import { fallChip } from '../exercises/detektiv.js';
 import { L, T, G } from '../i18n.js';
 import { kasusSchwelle, stufeOffen, aktuelleStufe, offeneItems, prozent, stufeStatus } from '../kasus.js';
@@ -173,6 +173,7 @@ function ergebnis(root, st, results) {
         ? (neu ? `✅ Stufe ${st.nr} bestanden!` : `✅ Wieder mindestens ${prozent(schwelle)}.`)
         : `Für die nächste Stufe brauchst du ${prozent(schwelle)} in einer Runde. Bestes Ergebnis bisher: ${prozent(z.best)}.`),
       neu && next ? h('p', {}, next.bereit ? `🔓 Stufe ${next.nr} ist jetzt offen: ${next.titel}` : `🕓 Stufe ${next.nr} ist noch in Arbeit.`) : null),
+    hinweisBox(),
     fehlerListe(results.filter(r => !r.ok)),
     h('div', { class: 'row', style: 'margin-top:16px' },
       h('button', { class: 'btn primary', onclick: () => { put(root); runde(root, st); } }, 'Noch eine Runde'),
@@ -192,6 +193,7 @@ function wiederholung(root) {
       put(root,
         h('div', { class: 'result-emo' }, ok / results.length >= 0.8 ? '🏆' : '🔁'),
         h('h1', {}, `${ok} von ${results.length} richtig`),
+        hinweisBox(),
         fehlerListe(results.filter(r => !r.ok)),
         h('div', { class: 'row', style: 'margin-top:16px' },
           h('button', { class: 'btn primary', onclick: () => { put(root); wiederholung(root); } }, 'Noch eine Runde'),

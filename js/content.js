@@ -20,8 +20,8 @@ export const satzText = (s, order) =>
   cap((order ? [...order].map(d => s.chunks[+d]) : s.chunks).join(' ')) + (s.ende || '.');
 
 export async function loadContent() {
-  const [index, ui, wortschatz, redemittel, anrufe, grammatik] =
-    await Promise.all(['index', 'ui', 'wortschatz', 'redemittel', 'anrufe', 'grammatik'].map(j));
+  const [index, ui, wortschatz, redemittel, anrufe, grammatik, etiketten] =
+    await Promise.all(['index', 'ui', 'wortschatz', 'redemittel', 'anrufe', 'grammatik', 'etiketten'].map(j));
   Object.assign(C, { index, ui, wortschatz, redemittel, anrufe, grammatik, bloecke: index.bloecke });
   const perBlock = await Promise.all(C.bloecke.map(b => j('saetze-' + b.id)));
   C.saetze = []; C.items = [];
@@ -34,6 +34,8 @@ export async function loadContent() {
   });
   await loadGeschichte();
   await loadKasus();
+  // Deklinations-Etiketten (Fall × Genus × Wortart) für Üben und Geschichte; Kasus bringt sie selbst mit
+  for (const it of [...C.items, ...C.gItems]) if (etiketten[it.s.id]) it.s.tags = etiketten[it.s.id];
 }
 
 function itemsOf(s) {

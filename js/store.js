@@ -4,6 +4,7 @@
 //  - items  : objektiv gemessene Aufgaben (Satzbau, Konnektor, Lückentext) → richtig/falsch
 //  - anrufe : Selbsteinschätzung pro Gesprächszug (2 = saß, 1 = fast, 0 = noch nicht)
 //  - geschichte: Stand der Kapitel (Lesestelle, Antworten des laufenden Durchgangs, bestanden)
+//  - log    : Verlauf aller gemessenen Antworten (Üben, Geschichte, Kasus) für „Fortschritt“
 // Sie werden nie zu einer gemeinsamen Quote verrechnet.
 //
 // Alle Schlüssel tragen das Präfix "deutschb1:", weil sich alle GitHub-Pages-Projekte
@@ -15,16 +16,34 @@
 import { today } from './dom.js';
 
 export const APP = 'deutschb1';
-export const SCHEMA = 1;
+export const SCHEMA = 2;
 const P = APP + ':';
 export const KEY = P + 'progress';
 const LEGACY_KEYS = []; // Schlüssel ohne Präfix aus früheren Veröffentlichungen (für B1 keine)
 export const BOX_DAYS = [0, 1, 3, 7, 14, 30]; // Leitner: Wiedervorlage nach n Tagen
+export const LOG_MAX = 5000; // ältere Einträge des Verlaufs fallen weg (die Summen in items bleiben)
 
 // MIGRATIONS[n] hebt einen Stand von Schema n auf n + 1 und gibt ihn zurück.
-// Beispiel für eine künftige v2:
-//   1: s => { s.items = umbenennen(s.items); s.v = 2; return s; }
-export const MIGRATIONS = {};
+//   1 → 2: Verlauf "log" eingeführt. Bis dahin gab es nur Summen pro Aufgabe (n, ok, last); daraus wird
+//          ein Verlauf rekonstruiert (Markierung m: 1). Die letzte Antwort passt zum Leitner-Fach
+//          (Fach 0 = zuletzt falsch); die Reihenfolge davor ist unbekannt und zählt nicht für Tendenzen.
+export const MIGRATIONS = {
+  1: s => { s.log = logAusSummen(s.items || {}); s.v = 2; return s; }
+};
+
+export function logAusSummen(items) {
+  const log = [];
+  for (const [k, p] of Object.entries(items)) {
+    if (!p || !p.n) continue;
+    const t0 = Date.parse((p.last || '2026-01-01') + 'T12:00:00') || 0;
+    const ok = Math.min(p.ok || 0, p.n), bad = p.n - ok;
+    // zuletzt falsch (Fach 0): erst die richtigen, dann die falschen; sonst umgekehrt
+    const seq = p.box === 0 && bad ? [...Array(ok).fill(1), ...Array(bad).fill(0)] : [...Array(bad).fill(0), ...Array(ok).fill(1)];
+    seq.forEach((o, i) => log.push({ k, ok: o, t: t0 - (seq.length - i), m: 1 }));
+  }
+  log.sort((a, b) => a.t - b.t);
+  return log.slice(-LOG_MAX);
+}
 
 const fresh = () => ({
   v: SCHEMA,
@@ -36,7 +55,9 @@ const fresh = () => ({
   // Kam mit dem Modus „Geschichte“ dazu; ältere Stände ohne das Feld werden in complete() ergänzt.
   geschichte: {},
   // Kasus-Training: stufen."s1" → { best, bestanden, runden, last }. Ältere Stände bekommen es in complete().
-  kasus: { stufen: {} }
+  kasus: { stufen: {} },
+  // [{ k: "k01-07:luecke", ok: 1|0, t: Zeitstempel, a: eigene Antwort (nur bei Fehlern), m: 1 = rekonstruiert }]
+  log: []
 });
 
 // Fehlende Felder ergänzen (z. B. neue Einstellungen), ohne Vorhandenes anzutasten.
@@ -46,7 +67,8 @@ function complete(s) {
     ...f, ...s,
     settings: { ...f.settings, ...(s.settings || {}) },
     items: s.items || {}, anrufe: s.anrufe || {}, tage: s.tage || {}, geschichte: s.geschichte || {},
-    kasus: { ...f.kasus, ...(s.kasus || {}), stufen: (s.kasus && s.kasus.stufen) || {} }
+    kasus: { ...f.kasus, ...(s.kasus || {}), stufen: (s.kasus && s.kasus.stufen) || {} },
+    log: Array.isArray(s.log) ? s.log : []
   };
 }
 
@@ -129,7 +151,12 @@ function day() {
   return S.tage[d] || (S.tage[d] = {});
 }
 
-export function record(key, typ, ok) {
+// antwort: die eigene Antwort als Text (nur bei Fehlern gespeichert, für „Meine Fehler“)
+export function record(key, typ, ok, antwort) {
+  const e = { k: key, ok: ok ? 1 : 0, t: Date.now() };
+  if (!ok && antwort) e.a = String(antwort).slice(0, 200);
+  S.log.push(e);
+  if (S.log.length > LOG_MAX) S.log.splice(0, S.log.length - LOG_MAX);
   const it = S.items[key] || (S.items[key] = { box: 0, n: 0, ok: 0, last: '' });
   it.n++;
   if (ok) { it.ok++; it.box = Math.min(it.box + 1, BOX_DAYS.length - 1); } else it.box = 0;
@@ -178,6 +205,9 @@ export function importJSON(text, mode) {
     S.kasus.stufen[k] = !mine ? v : { best: Math.max(v.best || 0, mine.best || 0), bestanden: !!(v.bestanden || mine.bestanden),
       runden: Math.max(v.runden || 0, mine.runden || 0), last: (v.last || '') > (mine.last || '') ? v.last : mine.last };
   }
+  // Verlauf: beide zusammen, doppelte Einträge (gleiche Aufgabe, gleicher Zeitpunkt) nur einmal
+  const seen = new Set(S.log.map(e => e.k + '|' + e.t));
+  S.log = [...S.log, ...r.log.filter(e => !seen.has(e.k + '|' + e.t))].sort((a, b) => a.t - b.t).slice(-LOG_MAX);
   const sum = t => Object.values(t).flat().reduce((a, b) => a + b, 0);
   for (const [d, v] of Object.entries(r.tage)) {
     if (!S.tage[d] || sum(v) > sum(S.tage[d])) S.tage[d] = v;

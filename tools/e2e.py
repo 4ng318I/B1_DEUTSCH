@@ -4,6 +4,7 @@ Aufruf (aus dem Projektordner):  python tools/e2e.py [Ordner für Screenshots]
 """
 import functools
 import http.server
+import json
 import pathlib
 import sys
 import re
@@ -248,10 +249,17 @@ with sync_playwright() as p:
     mig = page.evaluate("""async () => {
         const m = await import('/js/store.js');
         const out = {};
-        // Migrationskette mit erfundenen Schritten 0→1 testen
+        // Migrationskette mit einem erfundenen Schritt 0→1 und dem echten 1→2 testen
         const s = m.migrate({ v: 0, punkte: { 'anf-01:satzbau': 5 } }, {
-            0: s => ({ v: 1, items: { 'anf-01:satzbau': { box: 0, n: s.punkte['anf-01:satzbau'], ok: 0, last: '' } } }) });
-        out.kette = s.v === 1 && s.items['anf-01:satzbau'].n === 5 && s.settings.runde === 10 && typeof s.tage === 'object';
+            0: s => ({ v: 1, items: { 'anf-01:satzbau': { box: 0, n: s.punkte['anf-01:satzbau'], ok: 0, last: '' } } }), 1: m.MIGRATIONS[1] });
+        out.kette = s.v === m.SCHEMA && s.items['anf-01:satzbau'].n === 5 && s.settings.runde === 10 && typeof s.tage === 'object'
+          && s.log.length === 5;
+        // Schema 1 → 2: Verlauf aus den Summen; zuletzt falsch (Fach 0) → die Fehler stehen am Ende
+        const v2 = m.migrate({ v: 1, items: { 'anf-01:satzbau': { box: 0, n: 5, ok: 3, last: '2026-11-01' },
+            'anf-02:luecke': { box: 2, n: 2, ok: 2, last: '2026-11-03' } }, anrufe: {}, tage: {} });
+        const a = v2.log.filter(e => e.k === 'anf-01:satzbau');
+        out.log = v2.v === 2 && v2.log.length === 7 && v2.log.every(e => e.m === 1) && a.filter(e => e.ok).length === 3
+          && a.at(-1).ok === 0 && v2.log.at(-1).k === 'anf-02:luecke' && v2.items['anf-01:satzbau'].n === 5;
         try { m.migrate({ v: 99, items: {} }); out.zukunft = false; } catch (e) { out.zukunft = !!e.zukunft; }
         try { m.unwrap({ app: 'ana-english', progress: {} }); out.fremd = false; } catch { out.fremd = true; }
         const env = JSON.parse(m.exportJSON());
@@ -261,6 +269,7 @@ with sync_playwright() as p:
         try { m.importJSON(JSON.stringify({ app: 'deutschb2', schema: 1, progress: { v: 1, items: {} } }), 'zusammenfuehren'); out.b2 = false; } catch { out.b2 = true; }
         return out; }""")
     check(mig["kette"], "Migration: Schritte werden der Reihe nach angewandt, fehlende Felder ergänzt")
+    check(mig["log"], "Migration 1 → 2: Verlauf wird aus den gespeicherten Summen rekonstruiert, Summen bleiben")
     check(mig["zukunft"], "Migration: Stand aus neuerer Version wird erkannt")
     check(mig["fremd"], "Import: Datei einer anderen App wird abgelehnt")
     check(mig["huelle"], "Export enthält App-Name und Schema-Version")
@@ -311,14 +320,19 @@ with sync_playwright() as p:
     # ---------- Geschichte ----------
     # Stand aus der Zeit vor dem Modus (ohne Feld "geschichte") bleibt erhalten
     alt = page.evaluate("localStorage.getItem('deutschb1:progress')")
+    # (zugleich Schema 1 ohne Verlauf: der Verlauf wird aus den Summen rekonstruiert)
     page.evaluate("""() => { const s = JSON.parse(localStorage.getItem('deutschb1:progress')); delete s.geschichte;
+        delete s.log; s.v = 1;
         s.items['tel-01:satzbau'] = { box: 3, n: 4, ok: 4, last: '2026-11-30' };
         localStorage.setItem('deutschb1:progress', JSON.stringify(s)); }""")
     page.goto(base + "#/geschichte")
     page.reload()
     page.wait_for_selector(".card")
-    st = page.evaluate("import('/js/store.js').then(m => [m.S.geschichte, m.S.items['tel-01:satzbau'], m.S.v])")
-    check(st[0] == {} and st[1]["box"] == 3 and st[2] == 1, "Geschichte: älterer Fortschritt ohne Geschichte wird übernommen, nichts geht verloren")
+    st = page.evaluate("""import('/js/store.js').then(m => [m.S.geschichte, m.S.items['tel-01:satzbau'], m.S.v,
+        m.S.log.length === Object.values(m.S.items).reduce((a, p) => a + p.n, 0) && m.S.log.every(e => e.m === 1),
+        m.S.log.filter(e => e.k === 'tel-01:satzbau' && e.ok).length, !!localStorage.getItem('deutschb1:backup-schema-1')])""")
+    check(st[0] == {} and st[1]["box"] == 3 and st[2] == 2, "Geschichte: älterer Fortschritt ohne Geschichte wird übernommen, nichts geht verloren")
+    check(st[3] and st[4] == 4 and st[5], "Schema 1 → 2: jede gespeicherte Antwort steht im Verlauf, Sicherung des alten Stands angelegt")
     k = page.evaluate("""import('/js/content.js').then(({ C }) => C.kapitel.map(k => ({ id: k.id, szenen: k.szenen.map(s => [s.absaetze.length, s.saetze.length]),
         abschluss: k.abschluss.length, n: k.items.length })))""")
     check(len(k) >= 2 and all(x["n"] == sum(s[1] for s in x["szenen"]) + x["abschluss"] for x in k),
@@ -387,6 +401,54 @@ with sync_playwright() as p:
     check(not st["g"]["bestanden"] and st["g"]["versuche"] == 1 and page.locator(".card.result", has_text="Zum Bestehen").count() == 1,
           "Kapitel 2: unter 70 % → nicht bestanden, Hinweis zum Wiederholen")
     check(st["box0"] == k[1]["n"], f"Leitner: alle {k[1]['n']} falschen Antworten aus Kapitel 2 stehen in Fach 0")
+    check(page.locator(".hinweis", has_text="Heute:").count() == 1
+          and page.locator(".hinweis .btn", has_text="Genau das üben").count() == 1,
+          "Kapitelende: Hinweis auf das Schwächste von heute mit Knopf zum Üben")
+
+    # ---------- Fortschritt zählt die Geschichte (Fehler in Kapitel 2) ----------
+    page.goto(base + "#/fortschritt")
+    page.wait_for_selector("text=Beherrschung pro Thema")
+    exp = page.evaluate("""Promise.all([import('/js/content.js'), import('/js/store.js')]).then(([{ C }, m]) => {
+        const k2 = C.kapitel[1];
+        const tags = k2.items.filter(i => (i.s.tags || []).length);
+        // der zuletzt falsch beantwortete Lückentext aus Kapitel 2 (steht oben in „Meine Fehler“)
+        const luecke = () => k2.items.find(i => i.key === m.S.log.filter(e => !e.ok && e.k.startsWith('k02-') && e.k.endsWith(':luecke')).at(-1).k);
+        return { regeln: k2.neu.map(g => C.grammatik.find(x => x.id === g).titel), tags: tags.length,
+          satz: luecke().s.de, wort: luecke().s.luecke.wort,
+          log: m.S.log.filter(e => e.k.startsWith('k02-') && !e.ok && e.a).length, n: k2.items.length }; })""")
+    check(exp["log"] == exp["n"], f"Verlauf: jede falsche Antwort aus Kapitel 2 mit der eigenen Antwort gespeichert ({exp['log']}/{exp['n']})")
+    geq = page.locator(".card.src.c-geschichte .big").inner_text()
+    check(geq.endswith("%"), f"Fortschritt: eigene Kachel für die Geschichte ({geq})")
+    rot = [page.locator(".azeile.a-rot", has_text=t).count() for t in exp["regeln"]]
+    check(exp["regeln"] and all(rot), f"Fortschritt: Regeln aus Kapitel 2 stehen mit roter Ampel in „Beherrschung pro Thema“ {exp['regeln']}")
+    check(exp["tags"] > 0 and page.locator("table.dm td.a-rot").count() >= 1,
+          f"Fortschritt: Fehler bei der Deklination in der Geschichte erscheinen in der Matrix Fall × Genus ({exp['tags']} Aufgaben)")
+    li = page.locator("ul.meine li", has_text=exp["satz"]).first
+    check(li.count() == 1 and "Deine Antwort" in li.inner_text() and f"Richtig: {exp['wort']}" in li.inner_text(),
+          "Meine Fehler: Satz aus der Geschichte mit eigener Antwort und Lösung")
+    check(page.locator(".kzeile", has_text="Kap. 2").locator(".big2.a-rot").count() == 1
+          and page.locator(".kzeile", has_text="Kap. 2").locator(".chip").count() >= 1,
+          "Fortschritt pro Kapitel: Kapitel 2 rot mit seinen schwachen Themen")
+    heute = page.locator(".card.heute").inner_text()
+    check("fällig" in heute and page.locator(".card.heute button", has_text="Wiederholung starten").count() == 1,
+          f"Fortschritt: fällige Aufgaben (Leitner) mit Startknopf ({heute.splitlines()[1] if len(heute.splitlines()) > 1 else heute})")
+    if SHOTS:
+        page.set_viewport_size({"width": 800, "height": 1280})
+        page.screenshot(path=str(SHOTS / "fortschritt-tablet.png"), full_page=True)
+        page.set_viewport_size({"width": 1280, "height": 860})
+    page.locator("button", has_text="Diese Fehler wiederholen").click()
+    page.wait_for_selector(".ex")
+    check(page.locator(".sess-head").count() == 1, "Meine Fehler: „wiederholen“ startet eine Runde mit genau diesen Aufgaben")
+    page.goto(base + "#/fortschritt")
+    page.wait_for_selector("table.dm")
+    page.locator("table.dm td.a-rot button").first.click()
+    page.wait_for_selector(".ex")
+    check(page.locator(".ex").count() == 1, "Deklinationsmatrix: Feld antippen startet eine Runde zu genau diesem Fall und Genus")
+    page.goto(base + "#/fortschritt")
+    page.wait_for_selector(".card.heute")
+    page.locator(".card.heute button", has_text="Wiederholung starten").click()
+    page.wait_for_selector(".ex")
+    check(page.locator(".ex").count() == 1, "Fortschritt: „Wiederholung starten“ startet die fälligen Aufgaben")
     page.goto(base + "#/geschichte")
     page.wait_for_selector(".card")
     due = page.locator("a.btn", has_text="Wiederholen").inner_text()
@@ -394,6 +456,7 @@ with sync_playwright() as p:
     page.locator("a.btn", has_text="Wiederholen").click()
     answer_round(page)
     check(page.locator("h1", has_text="richtig").count() == 1, "Geschichte: Wiederholungsrunde bis zur Auswertung")
+    check(page.locator(".hinweis", has_text="Heute:").count() == 1, "Ende einer Runde: Hinweis auf das Schwächste von heute")
     # neuer Durchgang: Antworten weg, bester Wert und „bestanden“ bleiben
     page.goto(base + "#/kapitel/kap01")
     page.wait_for_selector(".card.result")
@@ -534,8 +597,12 @@ with sync_playwright() as p:
     page.wait_for_selector("text=Selbst eingeschätzt")
     check(page.locator(".chart svg").count() == 1, "Fortschritt: Liniendiagramm ab zwei Übungstagen")
     tiles = page.locator(".tile .big").all_inner_texts()
-    check(len(tiles) == 3 and all(t.endswith("%") or t == "–" for t in tiles) and any(t.endswith("%") for t in tiles),
-          f"Fortschritt: drei gemessene Quoten (– = Typ noch nicht geübt) {tiles}")
+    check(len(tiles) == 4 and all(t.endswith("%") for t in tiles),
+          f"Fortschritt: vier Übungstypen (auch Kasus-Detektiv) mit Quote {tiles}")
+    src = page.locator(".card.src .big").all_inner_texts()
+    check(len(src) == 4 and all(t.endswith("%") for t in src[:3]),
+          f"Fortschritt: Üben, Geschichte und Kasus mit Quote, Anrufe nur gezählt {src}")
+    check(page.locator(".azeile .muted", has_text="🔍 Kasus").count() >= 1, "Fortschritt: Kasus-Regeln in „Beherrschung pro Thema“")
     check(page.locator(".tile", has_text="Anruf").count() == 0, "Anrufe erscheinen in keiner gemessenen Quote")
     if SHOTS:
         page.screenshot(path=str(SHOTS / "fortschritt.png"), full_page=True)
@@ -545,7 +612,9 @@ with sync_playwright() as p:
     page.evaluate("import('/js/store.js').then(m => m.resetAll())")
     empty = page.evaluate("import('/js/store.js').then(m => Object.keys(m.S.items).length)")
     page.evaluate("t => import('/js/store.js').then(m => m.importJSON(t, 'zusammenfuehren'))", exp)
-    back = page.evaluate("import('/js/store.js').then(m => [Object.keys(m.S.items).length, Object.keys(m.S.anrufe).length, m.S.geschichte, m.S.kasus])")
+    nlog = page.evaluate("import('/js/store.js').then(m => m.S.log.length)")
+    back = page.evaluate("import('/js/store.js').then(m => [Object.keys(m.S.items).length, Object.keys(m.S.anrufe).length, m.S.geschichte, m.S.kasus, m.S.log.length])")
+    check(back[4] == nlog == len(json.loads(exp)["progress"]["log"]) and nlog > 0, f"Export/Import: Verlauf kommt mit ({back[4]} Einträge)")
     check(empty == 0 and back[0] >= 10 and back[1] == eigene, f"Export/Import stellt den Fortschritt wieder her {back[:2]}")
     check(back[2].get("kap01", {}).get("bestanden") and "kap02" in back[2], "Export/Import: Stand der Geschichte kommt mit")
     check(back[3]["stufen"].get("s1", {}).get("bestanden") and "s2" in back[3]["stufen"], "Export/Import: Stand des Kasus-Trainings kommt mit")

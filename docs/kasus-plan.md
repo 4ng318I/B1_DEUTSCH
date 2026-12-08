@@ -36,6 +36,10 @@ pronombre; los pronombres llevan además la persona). En los huecos se calculan 
 comprueba que forma, caso y género casen con la tabla de declinación; si no casan, no genera nada.
 Los Satzbau llevan una etiqueta por cada grupo con caso.
 
+Los Lückentexte de declinación de Üben y Geschichte llevan las mismas etiquetas (con Genitiv y
+además `rel`, `adj` y `nomen`) desde `tools/etiketten.py` → `data/etiketten.json`. Fortschritt las
+usa para la tabla caso × género y el análisis por tipo de palabra.
+
 ## Frases dudosas (revisadas: se quedan todas)
 
 | ID | Frase | Duda |

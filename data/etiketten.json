@@ -1,0 +1,1474 @@
+{
+ "abt-03": [
+  {
+   "wort": "der",
+   "fall": "D",
+   "genus": "f",
+   "wortart": "best"
+  }
+ ],
+ "abt-04": [
+  {
+   "wort": "die",
+   "fall": "A",
+   "genus": "f",
+   "wortart": "best"
+  }
+ ],
+ "abt-05": [
+  {
+   "wort": "Ihrem",
+   "fall": "D",
+   "genus": "m",
+   "wortart": "poss"
+  }
+ ],
+ "abt-06": [
+  {
+   "wort": "den",
+   "fall": "A",
+   "genus": "m",
+   "wortart": "best"
+  }
+ ],
+ "abt-11": [
+  {
+   "wort": "der",
+   "fall": "N",
+   "genus": "m",
+   "wortart": "rel"
+  }
+ ],
+ "abt-18": [
+  {
+   "wort": "neue",
+   "fall": "N",
+   "genus": "m",
+   "wortart": "adj"
+  }
+ ],
+ "abt-27": [
+  {
+   "wort": "den",
+   "fall": "A",
+   "genus": "m",
+   "wortart": "rel"
+  }
+ ],
+ "abt-28": [
+  {
+   "wort": "denen",
+   "fall": "D",
+   "genus": "pl",
+   "wortart": "rel"
+  }
+ ],
+ "anf-02": [
+  {
+   "wort": "aktuellen",
+   "fall": "A",
+   "genus": "m",
+   "wortart": "adj"
+  }
+ ],
+ "anf-05": [
+  {
+   "wort": "neues",
+   "fall": "A",
+   "genus": "n",
+   "wortart": "adj"
+  }
+ ],
+ "anf-09": [
+  {
+   "wort": "im",
+   "fall": "D",
+   "genus": "m",
+   "wortart": "best"
+  }
+ ],
+ "anf-12": [
+  {
+   "wort": "günstigeres",
+   "fall": "A",
+   "genus": "n",
+   "wortart": "adj"
+  }
+ ],
+ "anf-14": [
+  {
+   "wort": "schnelle",
+   "fall": "A",
+   "genus": "f",
+   "wortart": "adj"
+  }
+ ],
+ "anf-16": [
+  {
+   "wort": "der",
+   "fall": "D",
+   "genus": "f",
+   "wortart": "rel"
+  }
+ ],
+ "anf-22": [
+  {
+   "wort": "die",
+   "fall": "A",
+   "genus": "pl",
+   "wortart": "rel"
+  }
+ ],
+ "anf-30": [
+  {
+   "wort": "aktuellen",
+   "fall": "A",
+   "genus": "pl",
+   "wortart": "adj"
+  }
+ ],
+ "anf-31": [
+  {
+   "wort": "größere",
+   "fall": "A",
+   "genus": "f",
+   "wortart": "adj"
+  }
+ ],
+ "dl-10": [
+  {
+   "wort": "den",
+   "fall": "A",
+   "genus": "m",
+   "wortart": "rel"
+  }
+ ],
+ "dl-14": [
+  {
+   "wort": "beschädigten",
+   "fall": "D",
+   "genus": "pl",
+   "wortart": "adj"
+  }
+ ],
+ "dl-17": [
+  {
+   "wort": "neues",
+   "fall": "A",
+   "genus": "n",
+   "wortart": "adj"
+  }
+ ],
+ "dl-22": [
+  {
+   "wort": "unsere",
+   "fall": "A",
+   "genus": "f",
+   "wortart": "poss"
+  }
+ ],
+ "dl-27": [
+  {
+   "wort": "zuständigen",
+   "fall": "D",
+   "genus": "f",
+   "wortart": "adj"
+  }
+ ],
+ "dl-29": [
+  {
+   "wort": "neues",
+   "fall": "A",
+   "genus": "n",
+   "wortart": "adj"
+  }
+ ],
+ "dl-35": [
+  {
+   "wort": "der",
+   "fall": "N",
+   "genus": "m",
+   "wortart": "rel"
+  }
+ ],
+ "dl-38": [
+  {
+   "wort": "Ihrem",
+   "fall": "D",
+   "genus": "m",
+   "wortart": "poss"
+  }
+ ],
+ "mail-01": [
+  {
+   "wort": "schnelle",
+   "fall": "A",
+   "genus": "f",
+   "wortart": "adj"
+  }
+ ],
+ "mail-02": [
+  {
+   "wort": "im",
+   "fall": "D",
+   "genus": "m",
+   "wortart": "best"
+  }
+ ],
+ "mail-08": [
+  {
+   "wort": "freundlichen",
+   "fall": "D",
+   "genus": "pl",
+   "wortart": "adj"
+  }
+ ],
+ "mail-10": [
+  {
+   "wort": "das",
+   "fall": "A",
+   "genus": "n",
+   "wortart": "rel"
+  }
+ ],
+ "mail-17": [
+  {
+   "wort": "falschen",
+   "fall": "A",
+   "genus": "m",
+   "wortart": "adj"
+  }
+ ],
+ "mail-18": [
+  {
+   "wort": "richtige",
+   "fall": "N",
+   "genus": "f",
+   "wortart": "adj"
+  }
+ ],
+ "mail-19": [
+  {
+   "wort": "die",
+   "fall": "N",
+   "genus": "f",
+   "wortart": "rel"
+  }
+ ],
+ "mail-24": [
+  {
+   "wort": "Ihrer",
+   "fall": "D",
+   "genus": "f",
+   "wortart": "poss"
+  }
+ ],
+ "mail-25": [
+  {
+   "wort": "letzte",
+   "fall": "A",
+   "genus": "f",
+   "wortart": "adj"
+  }
+ ],
+ "mail-33": [
+  {
+   "wort": "diese",
+   "fall": "A",
+   "genus": "f",
+   "wortart": "best"
+  }
+ ],
+ "mail-34": [
+  {
+   "wort": "anderen",
+   "fall": "D",
+   "genus": "f",
+   "wortart": "adj"
+  }
+ ],
+ "mail-36": [
+  {
+   "wort": "korrigierte",
+   "fall": "A",
+   "genus": "f",
+   "wortart": "adj"
+  }
+ ],
+ "tel-02": [
+  {
+   "wort": "im",
+   "fall": "D",
+   "genus": "n",
+   "wortart": "best"
+  }
+ ],
+ "tel-17": [
+  {
+   "wort": "einer",
+   "fall": "D",
+   "genus": "f",
+   "wortart": "unbest"
+  }
+ ],
+ "tel-27": [
+  {
+   "wort": "meiner",
+   "fall": "D",
+   "genus": "f",
+   "wortart": "poss"
+  }
+ ],
+ "tel-30": [
+  {
+   "wort": "die",
+   "fall": "N",
+   "genus": "f",
+   "wortart": "rel"
+  }
+ ],
+ "tel-31": [
+  {
+   "wort": "dem",
+   "fall": "D",
+   "genus": "m",
+   "wortart": "rel"
+  }
+ ],
+ "tel-36": [
+  {
+   "wort": "ans",
+   "fall": "A",
+   "genus": "n",
+   "wortart": "best"
+  }
+ ],
+ "tel-37": [
+  {
+   "wort": "seinem",
+   "fall": "D",
+   "genus": "m",
+   "wortart": "poss"
+  }
+ ],
+ "tel-38": [
+  {
+   "wort": "die",
+   "fall": "A",
+   "genus": "f",
+   "wortart": "rel"
+  }
+ ],
+ "ter-08": [
+  {
+   "wort": "im",
+   "fall": "D",
+   "genus": "m",
+   "wortart": "best"
+  }
+ ],
+ "ter-21": [
+  {
+   "wort": "dem",
+   "fall": "D",
+   "genus": "m",
+   "wortart": "rel"
+  }
+ ],
+ "ter-30": [
+  {
+   "wort": "einer",
+   "fall": "D",
+   "genus": "f",
+   "wortart": "unbest"
+  }
+ ],
+ "ter-31": [
+  {
+   "wort": "größeren",
+   "fall": "A",
+   "genus": "m",
+   "wortart": "adj"
+  }
+ ],
+ "ter-35": [
+  {
+   "wort": "ins",
+   "fall": "A",
+   "genus": "n",
+   "wortart": "best"
+  }
+ ],
+ "ter-37": [
+  {
+   "wort": "der",
+   "fall": "D",
+   "genus": "f",
+   "wortart": "best"
+  }
+ ],
+ "ter-41": [
+  {
+   "wort": "dem",
+   "fall": "D",
+   "genus": "m",
+   "wortart": "best"
+  }
+ ],
+ "k01-04": [
+  {
+   "wort": "den",
+   "fall": "A",
+   "genus": "m",
+   "wortart": "best"
+  }
+ ],
+ "k01-07": [
+  {
+   "wort": "ihm",
+   "fall": "D",
+   "genus": "m",
+   "wortart": "pron"
+  }
+ ],
+ "k01-08": [
+  {
+   "wort": "ihrem",
+   "fall": "D",
+   "genus": "m",
+   "wortart": "poss"
+  }
+ ],
+ "k01-09": [
+  {
+   "wort": "das",
+   "fall": "A",
+   "genus": "n",
+   "wortart": "best"
+  }
+ ],
+ "k01-13": [
+  {
+   "wort": "dem",
+   "fall": "D",
+   "genus": "m",
+   "wortart": "best"
+  }
+ ],
+ "k01-14": [
+  {
+   "wort": "ihn",
+   "fall": "A",
+   "genus": "m",
+   "wortart": "pron"
+  }
+ ],
+ "k01-15": [
+  {
+   "wort": "den",
+   "fall": "A",
+   "genus": "m",
+   "wortart": "best"
+  }
+ ],
+ "k01-19": [
+  {
+   "wort": "seiner",
+   "fall": "D",
+   "genus": "f",
+   "wortart": "poss"
+  }
+ ],
+ "k01-25": [
+  {
+   "wort": "der",
+   "fall": "D",
+   "genus": "f",
+   "wortart": "best"
+  }
+ ],
+ "k01-26": [
+  {
+   "wort": "ein",
+   "fall": "A",
+   "genus": "n",
+   "wortart": "unbest"
+  }
+ ],
+ "k02-01": [
+  {
+   "wort": "blaue",
+   "fall": "A",
+   "genus": "f",
+   "wortart": "adj"
+  }
+ ],
+ "k02-02": [
+  {
+   "wort": "weißen",
+   "fall": "A",
+   "genus": "m",
+   "wortart": "adj"
+  }
+ ],
+ "k02-03": [
+  {
+   "wort": "feste",
+   "fall": "A",
+   "genus": "pl",
+   "wortart": "adj"
+  }
+ ],
+ "k02-06": [
+  {
+   "wort": "den",
+   "fall": "A",
+   "genus": "m",
+   "wortart": "best"
+  }
+ ],
+ "k02-07": [
+  {
+   "wort": "kleine",
+   "fall": "N",
+   "genus": "pl",
+   "wortart": "adj"
+  }
+ ],
+ "k02-13": [
+  {
+   "wort": "junger",
+   "fall": "N",
+   "genus": "m",
+   "wortart": "adj"
+  }
+ ],
+ "k02-14": [
+  {
+   "wort": "dunklen",
+   "fall": "A",
+   "genus": "m",
+   "wortart": "adj"
+  }
+ ],
+ "k02-15": [
+  {
+   "wort": "alten",
+   "fall": "D",
+   "genus": "n",
+   "wortart": "adj"
+  }
+ ],
+ "k02-18": [
+  {
+   "wort": "dem",
+   "fall": "D",
+   "genus": "m",
+   "wortart": "best"
+  }
+ ],
+ "k02-19": [
+  {
+   "wort": "großen",
+   "fall": "A",
+   "genus": "m",
+   "wortart": "adj"
+  }
+ ],
+ "k02-25": [
+  {
+   "wort": "erfahrenen",
+   "fall": "D",
+   "genus": "pl",
+   "wortart": "adj"
+  }
+ ],
+ "k02-26": [
+  {
+   "wort": "erste",
+   "fall": "N",
+   "genus": "m",
+   "wortart": "adj"
+  }
+ ],
+ "k02-29": [
+  {
+   "wort": "seiner",
+   "fall": "D",
+   "genus": "f",
+   "wortart": "poss"
+  }
+ ],
+ "k02-30": [
+  {
+   "wort": "der",
+   "fall": "D",
+   "genus": "f",
+   "wortart": "best"
+  }
+ ],
+ "k03-05": [
+  {
+   "wort": "großer",
+   "fall": "N",
+   "genus": "m",
+   "wortart": "adj"
+  }
+ ],
+ "k03-12": [
+  {
+   "wort": "technische",
+   "fall": "A",
+   "genus": "f",
+   "wortart": "adj"
+  }
+ ],
+ "k03-18": [
+  {
+   "wort": "warme",
+   "fall": "A",
+   "genus": "f",
+   "wortart": "adj"
+  }
+ ],
+ "k03-23": [
+  {
+   "wort": "vielen",
+   "fall": "D",
+   "genus": "pl",
+   "wortart": "adj"
+  }
+ ],
+ "k03-29": [
+  {
+   "wort": "junge",
+   "fall": "N",
+   "genus": "f",
+   "wortart": "adj"
+  }
+ ],
+ "k04-01": [
+  {
+   "wort": "der",
+   "fall": "G",
+   "genus": "f",
+   "wortart": "best"
+  }
+ ],
+ "k04-02": [
+  {
+   "wort": "unseres",
+   "fall": "G",
+   "genus": "m",
+   "wortart": "poss"
+  }
+ ],
+ "k04-07": [
+  {
+   "wort": "bessere",
+   "fall": "A",
+   "genus": "f",
+   "wortart": "adj"
+  }
+ ],
+ "k04-08": [
+  {
+   "wort": "größere",
+   "fall": "A",
+   "genus": "n",
+   "wortart": "adj"
+  }
+ ],
+ "k04-09": [
+  {
+   "wort": "teureren",
+   "fall": "A",
+   "genus": "pl",
+   "wortart": "adj"
+  }
+ ],
+ "k04-10": [
+  {
+   "wort": "klügere",
+   "fall": "A",
+   "genus": "f",
+   "wortart": "adj"
+  }
+ ],
+ "k04-16": [
+  {
+   "wort": "bessere",
+   "fall": "N",
+   "genus": "f",
+   "wortart": "adj"
+  }
+ ],
+ "k04-19": [
+  {
+   "wort": "des",
+   "fall": "G",
+   "genus": "n",
+   "wortart": "best"
+  }
+ ],
+ "k04-20": [
+  {
+   "wort": "Neos",
+   "fall": "G",
+   "genus": "m",
+   "wortart": "nomen"
+  }
+ ],
+ "k04-25": [
+  {
+   "wort": "des",
+   "fall": "G",
+   "genus": "m",
+   "wortart": "best"
+  }
+ ],
+ "k04-27": [
+  {
+   "wort": "lautere",
+   "fall": "A",
+   "genus": "f",
+   "wortart": "adj"
+  }
+ ],
+ "k05-04": [
+  {
+   "wort": "des",
+   "fall": "G",
+   "genus": "n",
+   "wortart": "best"
+  }
+ ],
+ "k05-06": [
+  {
+   "wort": "des",
+   "fall": "G",
+   "genus": "n",
+   "wortart": "best"
+  }
+ ],
+ "k05-10": [
+  {
+   "wort": "der",
+   "fall": "G",
+   "genus": "pl",
+   "wortart": "best"
+  }
+ ],
+ "k05-17": [
+  {
+   "wort": "des",
+   "fall": "G",
+   "genus": "m",
+   "wortart": "best"
+  }
+ ],
+ "k05-28": [
+  {
+   "wort": "des",
+   "fall": "G",
+   "genus": "m",
+   "wortart": "best"
+  }
+ ],
+ "k05-29": [
+  {
+   "wort": "der",
+   "fall": "G",
+   "genus": "pl",
+   "wortart": "best"
+  }
+ ],
+ "k06-06": [
+  {
+   "wort": "heißen",
+   "fall": "A",
+   "genus": "m",
+   "wortart": "adj"
+  }
+ ],
+ "k06-11": [
+  {
+   "wort": "grauen",
+   "fall": "A",
+   "genus": "m",
+   "wortart": "adj"
+  }
+ ],
+ "k06-15": [
+  {
+   "wort": "hellen",
+   "fall": "D",
+   "genus": "f",
+   "wortart": "adj"
+  }
+ ],
+ "k06-23": [
+  {
+   "wort": "kleinen",
+   "fall": "D",
+   "genus": "n",
+   "wortart": "adj"
+  }
+ ],
+ "k06-24": [
+  {
+   "wort": "bayerischen",
+   "fall": "A",
+   "genus": "m",
+   "wortart": "adj"
+  }
+ ],
+ "k06-32": [
+  {
+   "wort": "alten",
+   "fall": "A",
+   "genus": "m",
+   "wortart": "adj"
+  }
+ ],
+ "k07-01": [
+  {
+   "wort": "Praktikanten",
+   "fall": "D",
+   "genus": "m",
+   "wortart": "nomen"
+  }
+ ],
+ "k07-02": [
+  {
+   "wort": "Herrn",
+   "fall": "D",
+   "genus": "m",
+   "wortart": "nomen"
+  }
+ ],
+ "k07-04": [
+  {
+   "wort": "dir",
+   "fall": "D",
+   "genus": null,
+   "wortart": "pron"
+  }
+ ],
+ "k07-05": [
+  {
+   "wort": "der",
+   "fall": "D",
+   "genus": "f",
+   "wortart": "best"
+  }
+ ],
+ "k07-07": [
+  {
+   "wort": "der",
+   "fall": "D",
+   "genus": "f",
+   "wortart": "rel"
+  }
+ ],
+ "k07-08": [
+  {
+   "wort": "der",
+   "fall": "D",
+   "genus": "f",
+   "wortart": "rel"
+  }
+ ],
+ "k07-10": [
+  {
+   "wort": "ihr",
+   "fall": "D",
+   "genus": "f",
+   "wortart": "pron"
+  }
+ ],
+ "k07-12": [
+  {
+   "wort": "ihr",
+   "fall": "D",
+   "genus": "f",
+   "wortart": "pron"
+  }
+ ],
+ "k07-13": [
+  {
+   "wort": "dem",
+   "fall": "D",
+   "genus": "n",
+   "wortart": "best"
+  }
+ ],
+ "k07-14": [
+  {
+   "wort": "Ihnen",
+   "fall": "D",
+   "genus": null,
+   "wortart": "pron"
+  }
+ ],
+ "k07-15": [
+  {
+   "wort": "ihm",
+   "fall": "D",
+   "genus": "m",
+   "wortart": "pron"
+  }
+ ],
+ "k07-19": [
+  {
+   "wort": "dem",
+   "fall": "D",
+   "genus": "m",
+   "wortart": "rel"
+  }
+ ],
+ "k07-20": [
+  {
+   "wort": "dem",
+   "fall": "D",
+   "genus": "m",
+   "wortart": "rel"
+  }
+ ],
+ "k07-22": [
+  {
+   "wort": "wem",
+   "fall": "D",
+   "genus": null,
+   "wortart": "pron"
+  }
+ ],
+ "k07-23": [
+  {
+   "wort": "bessere",
+   "fall": "A",
+   "genus": "pl",
+   "wortart": "adj"
+  }
+ ],
+ "k07-25": [
+  {
+   "wort": "denen",
+   "fall": "D",
+   "genus": "pl",
+   "wortart": "rel"
+  }
+ ],
+ "k07-26": [
+  {
+   "wort": "Kunden",
+   "fall": "D",
+   "genus": "m",
+   "wortart": "nomen"
+  }
+ ],
+ "k07-28": [
+  {
+   "wort": "dem",
+   "fall": "D",
+   "genus": "m",
+   "wortart": "best"
+  }
+ ],
+ "k07-29": [
+  {
+   "wort": "den",
+   "fall": "A",
+   "genus": "m",
+   "wortart": "best"
+  }
+ ],
+ "k07-30": [
+  {
+   "wort": "seinen",
+   "fall": "D",
+   "genus": "pl",
+   "wortart": "poss"
+  }
+ ],
+ "k09-04": [
+  {
+   "wort": "des",
+   "fall": "G",
+   "genus": "n",
+   "wortart": "best"
+  }
+ ],
+ "k09-05": [
+  {
+   "wort": "die",
+   "fall": "A",
+   "genus": "f",
+   "wortart": "rel"
+  }
+ ],
+ "k09-10": [
+  {
+   "wort": "der",
+   "fall": "G",
+   "genus": "f",
+   "wortart": "best"
+  }
+ ],
+ "k09-12": [
+  {
+   "wort": "dem",
+   "fall": "D",
+   "genus": "m",
+   "wortart": "rel"
+  }
+ ],
+ "k09-14": [
+  {
+   "wort": "der",
+   "fall": "G",
+   "genus": "f",
+   "wortart": "best"
+  }
+ ],
+ "k09-16": [
+  {
+   "wort": "des",
+   "fall": "G",
+   "genus": "n",
+   "wortart": "best"
+  }
+ ],
+ "k09-17": [
+  {
+   "wort": "die",
+   "fall": "N",
+   "genus": "pl",
+   "wortart": "rel"
+  }
+ ],
+ "k09-18": [
+  {
+   "wort": "der",
+   "fall": "D",
+   "genus": "f",
+   "wortart": "rel"
+  }
+ ],
+ "k09-24": [
+  {
+   "wort": "dem",
+   "fall": "D",
+   "genus": "n",
+   "wortart": "rel"
+  }
+ ],
+ "k09-27": [
+  {
+   "wort": "der",
+   "fall": "G",
+   "genus": "f",
+   "wortart": "best"
+  }
+ ],
+ "k09-31": [
+  {
+   "wort": "die",
+   "fall": "N",
+   "genus": "f",
+   "wortart": "rel"
+  }
+ ],
+ "k09-32": [
+  {
+   "wort": "dem",
+   "fall": "D",
+   "genus": "m",
+   "wortart": "rel"
+  }
+ ],
+ "k10-01": [
+  {
+   "wort": "laufenden",
+   "fall": "N",
+   "genus": "pl",
+   "wortart": "adj"
+  }
+ ],
+ "k10-02": [
+  {
+   "wort": "ausgefallene",
+   "fall": "N",
+   "genus": "f",
+   "wortart": "adj"
+  }
+ ],
+ "k10-03": [
+  {
+   "wort": "blinkenden",
+   "fall": "D",
+   "genus": "f",
+   "wortart": "adj"
+  }
+ ],
+ "k10-06": [
+  {
+   "wort": "des",
+   "fall": "G",
+   "genus": "n",
+   "wortart": "best"
+  }
+ ],
+ "k10-09": [
+  {
+   "wort": "wartender",
+   "fall": "N",
+   "genus": "m",
+   "wortart": "adj"
+  }
+ ],
+ "k10-12": [
+  {
+   "wort": "Kunden",
+   "fall": "D",
+   "genus": "m",
+   "wortart": "nomen"
+  }
+ ],
+ "k10-13": [
+  {
+   "wort": "verbranntes",
+   "fall": "A",
+   "genus": "n",
+   "wortart": "adj"
+  }
+ ],
+ "k10-14": [
+  {
+   "wort": "reparierte",
+   "fall": "A",
+   "genus": "n",
+   "wortart": "adj"
+  }
+ ],
+ "k10-17": [
+  {
+   "wort": "der",
+   "fall": "G",
+   "genus": "f",
+   "wortart": "best"
+  }
+ ],
+ "k10-19": [
+  {
+   "wort": "beladene",
+   "fall": "N",
+   "genus": "m",
+   "wortart": "adj"
+  }
+ ],
+ "k10-21": [
+  {
+   "wort": "erschöpften",
+   "fall": "D",
+   "genus": "pl",
+   "wortart": "adj"
+  }
+ ],
+ "k10-23": [
+  {
+   "wort": "Kollegen",
+   "fall": "A",
+   "genus": "m",
+   "wortart": "nomen"
+  }
+ ],
+ "k10-27": [
+  {
+   "wort": "reparierte",
+   "fall": "N",
+   "genus": "f",
+   "wortart": "adj"
+  }
+ ],
+ "k10-28": [
+  {
+   "wort": "wartenden",
+   "fall": "N",
+   "genus": "pl",
+   "wortart": "adj"
+  }
+ ],
+ "k10-30": [
+  {
+   "wort": "dem",
+   "fall": "D",
+   "genus": "m",
+   "wortart": "best"
+  }
+ ],
+ "k10-32": [
+  {
+   "wort": "des",
+   "fall": "G",
+   "genus": "m",
+   "wortart": "best"
+  }
+ ],
+ "k11-02": [
+  {
+   "wort": "den",
+   "fall": "A",
+   "genus": "m",
+   "wortart": "rel"
+  }
+ ],
+ "k11-07": [
+  {
+   "wort": "meine",
+   "fall": "A",
+   "genus": "pl",
+   "wortart": "poss"
+  }
+ ],
+ "k11-14": [
+  {
+   "wort": "großer",
+   "fall": "N",
+   "genus": "m",
+   "wortart": "adj"
+  }
+ ],
+ "k11-16": [
+  {
+   "wort": "wem",
+   "fall": "D",
+   "genus": null,
+   "wortart": "pron"
+  }
+ ],
+ "k11-18": [
+  {
+   "wort": "des",
+   "fall": "G",
+   "genus": "m",
+   "wortart": "best"
+  }
+ ],
+ "k11-20": [
+  {
+   "wort": "ihm",
+   "fall": "D",
+   "genus": "m",
+   "wortart": "pron"
+  }
+ ],
+ "k11-22": [
+  {
+   "wort": "dem",
+   "fall": "D",
+   "genus": "m",
+   "wortart": "rel"
+  }
+ ],
+ "k11-23": [
+  {
+   "wort": "dem",
+   "fall": "D",
+   "genus": "m",
+   "wortart": "best"
+  }
+ ],
+ "k11-31": [
+  {
+   "wort": "der",
+   "fall": "G",
+   "genus": "f",
+   "wortart": "best"
+  }
+ ],
+ "k11-36": [
+  {
+   "wort": "jubelnden",
+   "fall": "N",
+   "genus": "pl",
+   "wortart": "adj"
+  }
+ ],
+ "k11-37": [
+  {
+   "wort": "des",
+   "fall": "G",
+   "genus": "n",
+   "wortart": "best"
+  }
+ ],
+ "k11-42": [
+  {
+   "wort": "des",
+   "fall": "G",
+   "genus": "m",
+   "wortart": "best"
+  }
+ ],
+ "k12-01": [
+  {
+   "wort": "einem",
+   "fall": "D",
+   "genus": "n",
+   "wortart": "unbest"
+  }
+ ],
+ "k12-09": [
+  {
+   "wort": "seiner",
+   "fall": "D",
+   "genus": "f",
+   "wortart": "poss"
+  }
+ ],
+ "k12-11": [
+  {
+   "wort": "dir",
+   "fall": "D",
+   "genus": null,
+   "wortart": "pron"
+  }
+ ],
+ "k12-12": [
+  {
+   "wort": "kleinen",
+   "fall": "A",
+   "genus": "m",
+   "wortart": "adj"
+  }
+ ],
+ "k12-15": [
+  {
+   "wort": "die",
+   "fall": "A",
+   "genus": "f",
+   "wortart": "rel"
+  }
+ ],
+ "k12-16": [
+  {
+   "wort": "des",
+   "fall": "G",
+   "genus": "n",
+   "wortart": "best"
+  }
+ ],
+ "k12-18": [
+  {
+   "wort": "seiner",
+   "fall": "D",
+   "genus": "f",
+   "wortart": "poss"
+  }
+ ],
+ "k12-21": [
+  {
+   "wort": "die",
+   "fall": "N",
+   "genus": "f",
+   "wortart": "rel"
+  }
+ ],
+ "k12-23": [
+  {
+   "wort": "ihm",
+   "fall": "D",
+   "genus": "m",
+   "wortart": "pron"
+  }
+ ],
+ "k12-26": [
+  {
+   "wort": "neue",
+   "fall": "N",
+   "genus": "f",
+   "wortart": "adj"
+  }
+ ],
+ "k12-32": [
+  {
+   "wort": "der",
+   "fall": "G",
+   "genus": "f",
+   "wortart": "best"
+  }
+ ],
+ "k12-33": [
+  {
+   "wort": "größere",
+   "fall": "A",
+   "genus": "n",
+   "wortart": "adj"
+  }
+ ],
+ "k12-35": [
+  {
+   "wort": "des",
+   "fall": "G",
+   "genus": "m",
+   "wortart": "best"
+  }
+ ],
+ "k12-40": [
+  {
+   "wort": "dem",
+   "fall": "D",
+   "genus": "m",
+   "wortart": "rel"
+  }
+ ],
+ "k12-41": [
+  {
+   "wort": "ihr",
+   "fall": "D",
+   "genus": "f",
+   "wortart": "pron"
+  }
+ ],
+ "k12-42": [
+  {
+   "wort": "Praktikanten",
+   "fall": "D",
+   "genus": "m",
+   "wortart": "nomen"
+  }
+ ],
+ "k12-48": [
+  {
+   "wort": "verbrannte",
+   "fall": "A",
+   "genus": "n",
+   "wortart": "adj"
+  }
+ ],
+ "k12-49": [
+  {
+   "wort": "der",
+   "fall": "G",
+   "genus": "pl",
+   "wortart": "best"
+  }
+ ],
+ "k12-51": [
+  {
+   "wort": "der",
+   "fall": "G",
+   "genus": "f",
+   "wortart": "best"
+  }
+ ],
+ "k12-54": [
+  {
+   "wort": "der",
+   "fall": "G",
+   "genus": "f",
+   "wortart": "best"
+  }
+ ]
+}

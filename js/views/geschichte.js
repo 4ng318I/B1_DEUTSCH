@@ -9,7 +9,7 @@ import { C, gramById } from '../content.js';
 import { S, kapState, setKapPos, recordKapAntwort, finishKapitel, resetKapitel } from '../store.js';
 import { speakAll, speakBtn as speakBtnRoh, hasTTS, stopSpeaking, ergebnisseInWorten } from '../speech.js';
 import { pick, isDue } from '../scheduler.js';
-import { runRound, roundEnd, fehlerListe } from './session.js';
+import { runRound, roundEnd, fehlerListe, hinweisBox } from './session.js';
 import { L, T, cue } from '../i18n.js';
 import {
   kapById, schwelle, teilItems, teilStand, teilFertig, durchgangFertig, quote, kapOffen,
@@ -210,6 +210,7 @@ function szeneUeben(root, k, sz) {
       put(root,
         h('div', { class: 'result-emo' }, t.ok / t.n >= 0.9 ? '🏆' : t.ok / t.n >= schwelle() ? '💪' : '🔁'),
         h('h1', {}, `Szene ${sz.nr}: ${t.ok} von ${t.n} richtig`),
+        hinweisBox(),
         fehlerListe(results.filter(r => !r.ok), 'Falsche Antworten kommen bei „Wiederholen“ zuerst wieder.'),
         h('div', { class: 'row', style: 'margin-top:16px' },
           h('a', { class: 'btn primary', href: next ? href(k, { s: next.nr }) : href(k, { s: 'a' }) },
@@ -240,6 +241,7 @@ function abschluss(root, k) {
       put(root,
         back('#/kapitel/' + k.id, kapTitel(k)),
         ergebnis(k, q),
+        hinweisBox(),
         fehlerListe(results.filter(r => !r.ok), 'Falsche Antworten kommen bei „Wiederholen“ zuerst wieder.'));
     }
   });

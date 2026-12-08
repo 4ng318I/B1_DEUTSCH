@@ -46,7 +46,7 @@ export function render(box, item, done) {
       add(fb, h('div', { class: 'muted small' }, 'Auch möglich:'),
         others.map(l => h('div', { class: 'small' }, satzText(s, l))));
     }
-    done(ok);
+    done(ok, cap(ans.join(' ')) + (s.ende || '.'));
   }
 
   add(box, line, bank, check, fb);

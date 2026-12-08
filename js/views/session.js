@@ -1,9 +1,10 @@
-import { h, add, put } from '../dom.js';
+import { h, add, put, shuffle } from '../dom.js';
 import { gramById, blockById } from '../content.js';
 import { S, record } from '../store.js';
 import { pick } from '../scheduler.js';
 import { T, cue } from '../i18n.js';
 import { TYP_EMOJI } from './start.js';
+import { tagesHinweis } from '../auswertung.js';
 import * as satzbau from '../exercises/satzbau.js';
 import * as konnektor from '../exercises/konnektor.js';
 import * as luecke from '../exercises/luecke.js';
@@ -27,7 +28,43 @@ const blockTag = it => {
   return h('span', { class: 'tag c-' + b.id }, b.emoji + ' ' + b.titel);
 };
 
+// Etikett für Aufgaben aus allen Quellen (Runden aus „Fortschritt“)
+export const quelleTag = it => it.s.block === 'geschichte' ? h('span', { class: 'tag c-geschichte' }, `📖 Kap. ${+it.s.kap.slice(3)}`)
+  : it.s.block === 'kasus' ? h('span', { class: 'tag c-kasus' }, `🔍 Stufe ${it.s.stufe}`) : blockTag(it);
+
+// Eine Runde aus einer beliebigen Liste (Fehler wiederholen, fällige Aufgaben, ein Thema aus „Fortschritt“).
+// alle = true: genau diese Aufgaben (höchstens 20); sonst wählt der Leitner-Plan eine Runde daraus aus.
+let liste = null;
+export function uebeListe(items, titel, alle = false) {
+  liste = { items, titel, alle };
+  location.hash = '#/ueben?liste=' + Date.now();
+}
+
+function listeRunde(root) {
+  if (!liste || !liste.items.length) {
+    add(root, h('p', {}, 'Diese Auswahl ist nicht mehr da.'), h('a', { class: 'btn', href: '#/fortschritt' }, 'Zum Fortschritt'));
+    return;
+  }
+  const { items, titel, alle } = liste;
+  const runde = alle ? shuffle(items).slice(0, 20) : pick({}, S.settings.runde, items);
+  runRound(root, runde, { tag: quelleTag, exit: '#/fortschritt',
+    end: results => roundEnd(root, results, () => { put(root); listeRunde(root); }, titel) });
+}
+
+// Hinweis nach einer Runde: das Schwächste von heute und ein Knopf, um genau das zu üben
+export function hinweisBox() {
+  const w = tagesHinweis();
+  if (!w) return null;
+  const e = w.empfehlung;
+  return h('div', { class: 'note hinweis' },
+    h('div', {}, `⚠️ Heute: ${w.label} ${w.ok}/${w.n}. Empfohlen: ${e.text}.`),
+    h('div', { class: 'row', style: 'margin-top:8px' },
+      e.href ? h('a', { class: 'btn primary', href: e.href }, '▶ Genau das üben')
+        : h('button', { class: 'btn primary', onclick: () => uebeListe(e.items, e.text) }, '▶ Genau das üben')));
+}
+
 export function sessionView(root, _arg, params) {
+  if (params.liste) return listeRunde(root);
   const filter = { typ: params.typ || '', block: params.block || '', gram: params.gram || '' };
   const items = pick(filter, S.settings.runde);
   if (!items.length) {
@@ -60,8 +97,8 @@ export function runRound(root, items, opts = {}) {
       h('div', { class: 'meter prog' }, h('i', { style: `width:${(idx / items.length) * 100}%` })),
       h('h2', { style: 'margin-top:.8em' }, TYP_EMOJI[it.typ] + ' ', T(AUFGABE[it.typ])),
       cue(it.s.es), box, after, next);
-    EX[it.typ].render(box, it, ok => {
-      record(it.key, it.typ, ok);
+    EX[it.typ].render(box, it, (ok, antwort) => {
+      record(it.key, it.typ, ok, antwort);
       if (opts.onAnswer) opts.onAnswer(it, ok);
       results.push({ it, ok });
       const r = ruleBox(it.s, !ok);
@@ -89,12 +126,14 @@ export const fehlerListe = (wrong, hint = 'Diese Aufgaben kommen in der nächste
      h('p', { class: 'muted small' }, hint)]
   : h('p', {}, '🎉 Alles richtig.');
 
-export function roundEnd(root, results, again) {
+export function roundEnd(root, results, again, titel) {
   const ok = results.filter(r => r.ok).length;
   const q = ok / results.length;
   put(root,
     h('div', { class: 'result-emo' }, q >= 0.9 ? '🏆' : q >= 0.6 ? '💪' : '🔁'),
+    titel ? h('div', { class: 'muted small' }, titel) : null,
     h('h1', {}, `${ok} von ${results.length} richtig`),
+    hinweisBox(),
     fehlerListe(results.filter(r => !r.ok)),
     h('div', { class: 'row', style: 'margin-top:16px' },
       again ? h('button', { class: 'btn primary', onclick: again }, 'Noch eine Runde') : null,

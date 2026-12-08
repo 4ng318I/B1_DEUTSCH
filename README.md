@@ -37,7 +37,7 @@ cuenta. Rondas cortas de 5, 10 o 20 ejercicios: sin rachas, sin objetivos diario
 | 🔍 **Kasus** | Entrenamiento aparte de Nominativ, Akkusativ y Dativ, por niveles. Ejercicio detective en 2 pasos: primero el caso y el motivo, después la forma. Tablas de colores, trucos y errores típicos de hispanohablantes. Con un 80 % en una ronda se abre el nivel siguiente. |
 | 📞 **Anrufe** | Llamadas simuladas. El interlocutor habla en voz alta y tú respondes. |
 | 📚 **Nachschlagen** | Vocabulario por bloque y Abteilung, Redemittel (frases hechas) por función y gramática explicada en español. |
-| 📈 **Fortschritt** | Gráficas y dónde fallas: por regla gramatical, por conector, por verbo + preposición y por bloque. |
+| 📈 **Fortschritt** | Todo lo que practicas (Üben, Geschichte, Kasus): semáforo por regla, declinación caso × género, tus errores, repaso del día y cada capítulo. |
 
 Los seis bloques temáticos son 📞 Telefon, 📨 Anfrage, 📅 Termin, ✉️ E-Mail, 🏢 Abteilungen y
 🔧 Dienstleister.
@@ -139,12 +139,26 @@ se abre la regla gramatical que toca, con el esquema de la frase.
 
 ### 5. 📈 Fortschritt: ver dónde fallas
 
-Dos partes **separadas** que nunca se mezclan en un mismo porcentaje:
+Cuenta **todos** los ejercicios que la app corrige, vengan de 🎯 Üben, 📖 Geschichte o 🔍 Kasus.
+Cada respuesta suma en las reglas de su frase, esté donde esté. Las llamadas son autoevaluación y
+van aparte, sin porcentaje.
 
-- **📏 Gemessen**: lo que la app comprueba sola (Satzbau, conectores, Lückentext). Incluye la
-  evolución día a día y la lista de **puntos flojos** por regla, por conector, por verbo + preposición
-  y por bloque, ordenada de peor a mejor.
-- **🗣️ Selbst eingeschätzt**: tus autoevaluaciones en las llamadas.
+- **🔁 Heute wiederholen**: cuántos ejercicios tocan hoy según el sistema Leitner y un botón para
+  empezar, más el aviso con lo peor del día.
+- **🚦 Beherrschung pro Thema**: todas las reglas con semáforo (🔴 < 60 %, 🟡 60–80 %, 🟢 > 80 %)
+  sobre los **últimos 20 intentos** y tendencia (↑ ↓). Con menos de 5 intentos se muestra igual,
+  marcado como «wenig Daten». Botón **Üben** por regla; se puede filtrar por fuente.
+- **🔬 Deklination im Detail**: tabla caso (Nom/Akk/Dat/Gen) × género (m/f/n/pl), por ejemplo
+  «Dativ maskulin 2/9 🔴». Al tocar una casilla se practica justo eso. Debajo, por tipo de palabra
+  (artículo determinado/indeterminado, posesivo, pronombre, relativo, terminación de adjetivo).
+- **❌ Meine Fehler**: los últimos fallos con tu respuesta, la correcta y la regla; filtro por tema
+  y botón para repetirlos.
+- **📖 Geschichte pro Kapitel**: el % de cada capítulo y sus temas flojos.
+- Evolución por día y tipo de ejercicio, puntos flojos por conector, verbo + preposición y bloque,
+  y las autoevaluaciones de las llamadas.
+
+Al terminar una ronda, una escena o un capítulo aparece un aviso con lo peor del día
+(«⚠️ Heute: Dativ 3/10. Empfohlen: Kasus, Stufe 2») y un botón para practicar exactamente eso.
 
 <p>
   <img src="docs/img/fortschritt.png" alt="Progreso: porcentajes, evolución y puntos débiles" width="60%">
@@ -268,7 +282,14 @@ python tools/e2e.py                   # prueba completa en Chromium (Playwright)
 python tools/screenshots.py           # regenera las capturas de docs/img/
 python tools/gen_geschichte.py        # genera data/geschichte-kapXX.json desde tools/geschichte/kapXX.py
 python tools/gen_kasus.py             # genera data/kasus.json desde tools/kasus/
+python tools/etiketten.py             # genera data/etiketten.json (caso, género y tipo de palabra)
+python tools/make_icons.py            # genera los PNG de icons/ desde icons/icon.svg
 ```
+
+Las etiquetas de declinación de Üben y Geschichte se escriben en `tools/etiketten.py`
+(`"k02-14": "D m best"`); el script comprueba cada una contra las tablas de artículos y
+terminaciones. `tools/validate.py` avisa si un Lückentext de una regla de declinación no tiene
+etiqueta ni está en `OHNE`. Los ejercicios de Kasus llevan sus etiquetas en `tools/kasus/`.
 
 El módulo Kasus se escribe en `tools/kasus/`: `grundlagen.py` (reglas, tablas y trucos generales,
 lista de niveles) y `stufeNN.py` (explicación y ejercicios de cada nivel, con los atajos de
@@ -294,7 +315,10 @@ al final.
   importación, y que funcione sin conexión;
 - el módulo Kasus: los 4 resultados posibles de cada ejercicio detective (qué paso falla), el
   bloqueo y desbloqueo con el 80 %, que los fallos vuelvan primero y que un progreso antiguo sin
-  Kasus se cargue sin perder nada.
+  Kasus se cargue sin perder nada;
+- Fortschritt: que un ejercicio fallado en la Geschichte aparezca en el semáforo, en la tabla de
+  declinación, en «Meine Fehler» (con tu respuesta) y en su capítulo; el aviso al final de la
+  ronda; los botones de práctica; y la migración del esquema 1 al 2 sin perder nada.
 
 ### Esquema de una frase
 
@@ -340,10 +364,14 @@ Todas las apps de GitHub Pages de la cuenta comparten el origen `4ng318i.github.
 - El export es `{ "app": "deutschb1", "schema": N, "exportiert": "…", "progress": {…} }`. Solo se
   aceptan archivos con `"app": "deutschb1"`; los de otras apps o sin marca se rechazan.
 
-Para cambiar el formato en una v2:
+Esquema 2 (actual) añade `log`, el historial de intentos `{ k, ok, t, a? }` (`a`: tu respuesta
+cuando fallas), con un máximo de 5000 entradas. La migración 1 → 2 lo reconstruye a partir de los
+totales guardados (marcados con `m: 1`, sin fecha real ni respuesta; no cuentan para la tendencia).
 
-1. Sube `SCHEMA` a 2.
-2. Añade `MIGRATIONS[1] = s => { …; s.v = 2; return s; }`.
+Para cambiar el formato otra vez:
+
+1. Sube `SCHEMA` a 3.
+2. Añade `MIGRATIONS[2] = s => { …; s.v = 3; return s; }`.
 3. Añade un caso a `tools/e2e.py`.
 
 ### Publicar una versión nueva

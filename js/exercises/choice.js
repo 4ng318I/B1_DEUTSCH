@@ -24,7 +24,7 @@ export function choice(box, { before, after, right, wrong, explain, full }, done
       add(fb, 
         h('div', { class: 'verdict ' + (ok ? 'ok' : 'bad') }, ok ? 'Richtig.' : `Nicht ganz – richtig ist „${right}“.`),
         h('div', { class: 'sol' }, speakBtn(full), explain ? h('span', { class: 'small' }, explain) : null));
-      done(ok);
+      done(ok, o);
     } }, o);
     add(opts, b);
   }

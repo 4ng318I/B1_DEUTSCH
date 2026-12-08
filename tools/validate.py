@@ -368,6 +368,30 @@ for g in kas_gram - used_kas:
 kas_lines.insert(0, f"Kasus-Training: {sum(1 for st in kasus['stufen'] if st.get('bereit'))} von {len(kasus['stufen'])} Stufen fertig, "
                     f"{len(kas_all)} Übungen")
 
+# Etiketten der Deklinationsaufgaben aus Üben und Geschichte (data/etiketten.json, erzeugt von tools/etiketten.py)
+sys.path.insert(0, str(ROOT / "tools"))
+import etiketten as etk  # noqa: E402
+
+etik = load("etiketten")
+lueck = {s["id"]: s for s in etk.saetze() if "luecke" in s}
+if set(etik) != set(etk.ETIKETTEN):
+    errors.append("etiketten.json passt nicht zu tools/etiketten.py – python tools/etiketten.py ausführen")
+for sid, tags in etik.items():
+    s = lueck.get(sid)
+    if not s:
+        errors.append(f"etiketten.json: {sid} ist kein Lückentext")
+        continue
+    if len(tags) != 1 or tags[0]["wort"] != s["luecke"]["wort"]:
+        errors.append(f"etiketten.json {sid}: Etikett passt nicht zum Lückenwort „{s['luecke']['wort']}“")
+    for x in tags:
+        if x.get("fall") not in ("N", "A", "D", "G") or x.get("genus") not in ("m", "f", "n", "pl", None)                 or x.get("wortart") not in ("best", "unbest", "kein", "poss", "pron", "rel", "adj", "nomen"):
+            errors.append(f"etiketten.json {sid}: ungültiges Etikett {x}")
+for sid, s in lueck.items():
+    if set(s.get("gram", [])) & etk.DEKL_REGELN and sid not in etik and sid not in etk.OHNE:
+        errors.append(f"{sid}: Lückentext zur Deklination ohne Etikett (tools/etiketten.py: ETIKETTEN oder OHNE)")
+kas_lines.append(f"Etiketten (Fall × Genus × Wortart): {len(etik)} Lückentexte aus Üben und Geschichte, "
+                 f"{len(etk.OHNE)} ohne Deklination")
+
 ui = load("ui")
 for path in (ROOT / "js").rglob("*.js"):
     for key in re.findall(r"\b[TGL]\('([a-z_]+)'\)", path.read_text(encoding="utf-8")):
@@ -375,8 +399,8 @@ for path in (ROOT / "js").rglob("*.js"):
             errors.append(f"ui.json: Schlüssel {key} fehlt ({path.name})")
 
 sw = (ROOT / "sw.js").read_text(encoding="utf-8")
-cached = set(re.findall(r"'([\w./-]+\.(?:js|json|css|png|html|webmanifest))'", sw))
-for path in list(ROOT.glob("js/**/*.js")) + list(DATA.glob("*.json")) + list(ROOT.glob("css/*.css")) + list(ROOT.glob("icons/*.png")):
+cached = set(re.findall(r"'([\w./-]+\.(?:js|json|css|png|svg|html|webmanifest))'", sw))
+for path in list(ROOT.glob("js/**/*.js")) + list(DATA.glob("*.json")) + list(ROOT.glob("css/*.css")) + list(ROOT.glob("icons/*.png")) + list(ROOT.glob("icons/*.svg")):
     rel = path.relative_to(ROOT).as_posix()
     if rel not in cached:
         errors.append(f"sw.js: {rel} fehlt in der Cache-Liste")
