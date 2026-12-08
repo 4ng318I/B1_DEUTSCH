@@ -152,9 +152,11 @@ function day() {
 }
 
 // antwort: die eigene Antwort als Text (nur bei Fehlern gespeichert, für „Meine Fehler“)
-export function record(key, typ, ok, antwort) {
+// regel: bei Satzbau-Fehlern die verletzte Regel (Feld r im Verlauf, optional)
+export function record(key, typ, ok, antwort, regel) {
   const e = { k: key, ok: ok ? 1 : 0, t: Date.now() };
   if (!ok && antwort) e.a = String(antwort).slice(0, 200);
+  if (!ok && regel) e.r = regel;
   S.log.push(e);
   if (S.log.length > LOG_MAX) S.log.splice(0, S.log.length - LOG_MAX);
   const it = S.items[key] || (S.items[key] = { box: 0, n: 0, ok: 0, last: '' });

@@ -103,16 +103,22 @@ async () => {
         out.detektiv++;
       }
     } else if (it.typ === 'satzbau') {
-      const orders = [...s.loesungen, [...s.loesungen[0]].reverse().join('')];
+      // alle natürlichen Lösungen, alle weniger üblichen (mit Hinweis) und die umgekehrte Reihenfolge
+      const weniger = s.weniger || [];
+      if (!s.rollen) out.falschAkzeptiert.push(s.id + ' ohne Rollen');
+      const orders = [...s.loesungen, ...weniger, [...s.loesungen[0]].reverse().join('')];
       orders.forEach((ord, k) => {
         const box = document.createElement('div');
-        let res = null;
-        sb.render(box, it, ok => { res = ok; });
+        let res = null, info = null;
+        sb.render(box, it, (ok, a, i) => { res = ok; info = i; });
         for (const d of ord) click(box.querySelector('.bank'), 'button', s.chunks[+d]);
         box.querySelector('.btn.primary').click();
-        const soll = k < s.loesungen.length || s.loesungen.includes(ord);
+        const soll = k < s.loesungen.length + weniger.length || s.loesungen.includes(ord) || weniger.includes(ord);
         if (res !== soll) (soll ? out.richtigAbgelehnt : out.falschAkzeptiert).push(s.id + ' ' + ord);
-        if (res === false && s.warum && !box.textContent.includes(s.warum)) out.falschAkzeptiert.push(s.id + ' zeigt die Erklärung nicht');
+        const hinweis = box.textContent.includes('✓ Correcto. Más natural: ' + s.de);
+        if (res && hinweis !== weniger.includes(ord)) out.falschAkzeptiert.push(s.id + ' Hinweis „Más natural“ falsch bei ' + ord);
+        if (res === false && (!box.querySelector('.fehlerart') || !info || !info.regel || !C.grammatik.some(g => g.id === info.regel)))
+          out.falschAkzeptiert.push(s.id + ' ohne Regel zum Fehler');
         out.satzbau++;
       });
     } else {
@@ -285,10 +291,76 @@ with sync_playwright() as p:
 
     r = page.evaluate(IN_PAGE)
     check(not r["richtigAbgelehnt"], f"Satzbau: alle {r['satzbau']} Reihenfolgen korrekt bewertet; abgelehnt: {r['richtigAbgelehnt'][:5]}")
-    check(not r["falschAkzeptiert"], f"Satzbau: umgekehrte Reihenfolge wird abgelehnt {r['falschAkzeptiert'][:5]}")
+    check(not r["falschAkzeptiert"], f"Satzbau: umgekehrte Reihenfolge wird abgelehnt und nennt die Regel des Fehlers; "
+          f"weniger übliche Reihenfolgen mit Hinweis {r['falschAkzeptiert'][:5]}")
+
+    # Satzbau: weniger übliche Reihenfolge und die Regel des Fehlers (nicht die allgemeine Regel des Satzes)
+    dg = page.evaluate("""async () => {
+        const { C } = await import('/js/content.js');
+        const sb = await import('/js/exercises/satzbau.js');
+        const { diagnose } = await import('/js/satzfehler.js');
+        const s = id => [...C.items, ...C.kItems].find(i => i.typ === 'satzbau' && i.s.id === id).s;
+        const ord = (id, satz) => { const x = s(id), frei = x.chunks.map((c, i) => i), out = [];
+          let rest = satz.replace(/[.?!]$/, '');
+          while (rest) { const k = frei.find(i => rest.toLowerCase().startsWith(x.chunks[i].toLowerCase()));
+            if (k === undefined) throw new Error(id + ': ' + rest); out.push(k); frei.splice(frei.indexOf(k), 1);
+            rest = rest.slice(x.chunks[k].length).trim(); }
+          return out; };
+        const d = (id, satz) => { const r = diagnose(s(id), ord(id, satz)); return r && r.regel; };
+        const box = document.createElement('div'); let res = null;
+        const it = C.items.find(i => i.key === 'tel-09:satzbau');
+        sb.render(box, it, ok => { res = ok; });
+        for (const k of ord('tel-09', 'Können Sie bitte das wiederholen?'))
+          [...box.querySelectorAll('.bank button')].find(b => b.textContent === it.s.chunks[k]).click();
+        box.querySelector('.btn.primary').click();
+        return { bitte: res === true && box.textContent.includes('✓ Correcto. Más natural: Können Sie das bitte wiederholen?'),
+          verb1: d('tel-09', 'Das können Sie bitte wiederholen?'),
+          klammer: d('tel-09', 'Können Sie das wiederholen bitte?'),
+          nebensatz: d('anf-05', 'Ich schreibe Ihnen, weil wir brauchen neues Büromaterial.'),
+          deshalb: d('dl-01', 'Unser Drucker ist kaputt, deshalb wir brauchen einen Techniker.'),
+          nachNebensatz: d('abt-21', 'Wenn du mir die Zahlen schickst, ich mache die Präsentation.'),
+          pronomen: d('tel-08', 'Können Sie bitte mir Ihre Telefonnummer geben?'),
+          vergleich: d('anf-11', 'Der Preis ist als im letzten Jahr höher.'),
+          zuInf: d('anf-32', 'Es ist wichtig, die Ware zu bekommen pünktlich.'),
+          relativ: d('tel-38', 'Die Nummer, Sie die mir gegeben haben, funktioniert nicht.'),
+          warum: diagnose(s('kas2-42'), ord('kas2-42', 'Ich zeige Ihnen es morgen.')) };
+    }""")
+    check(dg["bitte"], "Satzbau: „Können Sie bitte das wiederholen?“ zählt als richtig, mit Hinweis auf die natürlichere Form")
+    erwartet = {"verb1": "g-verb2", "klammer": "g-klammer", "nebensatz": "g-nebensatz", "deshalb": "g-konn1",
+                "nachNebensatz": "g-verb2", "pronomen": "g-tekamolo", "vergleich": "g-komparativ", "zuInf": "g-zuinf", "relativ": "g-relativ"}
+    falsch = {k: dg[k] for k, v in erwartet.items() if dg[k] != v}
+    check(not falsch, f"Satzbau: die Rückmeldung nennt die Regel des Fehlers (Verbposition, Satzklammer, Nebensatz, deshalb, "
+          f"Pronomen, Vergleich, zu + Infinitiv, Relativsatz) {falsch}")
+    check(dg["warum"]["regel"] == "kas-empfaenger" and "Akkusativ" in dg["warum"]["text"],
+          "Satzbau: „Ich zeige Ihnen es“ → Erklärung zur Reihenfolge der Pronomen")
     check(not r["choiceErr"], f"Konnektor/Lückentext: {r['choice']} Durchläufe; Probleme: {r['choiceErr'][:8]}")
     check(r["detektiv"] > 0 and not r["detektivErr"],
           f"Kasus-Detektiv: {r['detektiv']} Durchläufe (beide Schritte richtig/falsch); Probleme: {r['detektivErr'][:8]}")
+
+    # Satzbau in der Oberfläche: falsche Reihenfolge → nur die Regel des Fehlers, offen; im Verlauf gespeichert
+    page.goto(base + "#/ueben?typ=satzbau")
+    page.wait_for_selector(".ex .bank")
+    ui = page.evaluate("""async () => {
+        const { C } = await import('/js/content.js');
+        const { diagnose } = await import('/js/satzfehler.js');
+        const it = C.items.find(i => i.typ === 'satzbau' && i.s.es === document.querySelector('main .cue').textContent);
+        const s = it.s, ok = new Set([...s.loesungen, ...s.weniger]);
+        const base = [...s.loesungen[0]].map(Number);
+        let wahl = null;
+        for (let i = 0; i < base.length && !wahl; i++) for (let p = 0; p < base.length && !wahl; p++) {
+          const o = base.slice(); const [c] = o.splice(i, 1); o.splice(p, 0, c);
+          if (!ok.has(o.join(''))) wahl = o;
+        }
+        for (const k of wahl) [...document.querySelectorAll('.bank button')].find(b => b.textContent === s.chunks[k]).click();
+        document.querySelector('.ex .btn.primary').click();
+        const d = diagnose(s, wahl);
+        return { regel: d.regel, titel: C.grammatik.find(g => g.id === d.regel).titel, key: it.key }; }""")
+    page.wait_for_selector(".rule")
+    check(page.locator(".rule details").count() == 1 and page.locator(".rule details[open] summary", has_text=ui["titel"]).count() == 1
+          and page.locator(".fehlerart", has_text="Regel: " + ui["titel"]).count() == 1,
+          f"Satzbau: bei einem Fehler steht nur die Regel des Fehlers da, aufgeklappt ({ui['titel']})")
+    r_log = page.evaluate("k => import('/js/store.js').then(m => m.S.log.filter(e => e.k === k).at(-1))", ui["key"])
+    check(r_log and r_log.get("r") == ui["regel"] and r_log.get("a"), "Verlauf: Fehler mit eigener Antwort und Regel des Fehlers gespeichert")
 
     # Echte Runde über die Oberfläche, gemischt
     page.goto(base + "#/ueben")

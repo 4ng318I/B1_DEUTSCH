@@ -20,8 +20,8 @@ export const satzText = (s, order) =>
   cap((order ? [...order].map(d => s.chunks[+d]) : s.chunks).join(' ')) + (s.ende || '.');
 
 export async function loadContent() {
-  const [index, ui, wortschatz, redemittel, anrufe, grammatik, etiketten] =
-    await Promise.all(['index', 'ui', 'wortschatz', 'redemittel', 'anrufe', 'grammatik', 'etiketten'].map(j));
+  const [index, ui, wortschatz, redemittel, anrufe, grammatik, etiketten, satzbau] =
+    await Promise.all(['index', 'ui', 'wortschatz', 'redemittel', 'anrufe', 'grammatik', 'etiketten', 'satzbau'].map(j));
   Object.assign(C, { index, ui, wortschatz, redemittel, anrufe, grammatik, bloecke: index.bloecke });
   const perBlock = await Promise.all(C.bloecke.map(b => j('saetze-' + b.id)));
   C.saetze = []; C.items = [];
@@ -36,6 +36,15 @@ export async function loadContent() {
   await loadKasus();
   // Deklinations-Etiketten (Fall × Genus × Wortart) für Üben und Geschichte; Kasus bringt sie selbst mit
   for (const it of [...C.items, ...C.gItems]) if (etiketten[it.s.id]) it.s.tags = etiketten[it.s.id];
+  // Satzbau (alle Quellen): Rollen der Satzteile, weitere und weniger übliche Reihenfolgen (tools/satzbau.py)
+  for (const it of [...C.items, ...C.gItems, ...C.kItems]) {
+    const x = it.typ === 'satzbau' && satzbau[it.s.id];
+    if (!x) continue;
+    const s = it.s, weniger = x.weniger || [];
+    s.rollen = x.r;
+    s.loesungen = [...s.loesungen.filter(l => !weniger.includes(l)), ...(x.auch || []).filter(l => !s.loesungen.includes(l))];
+    s.weniger = weniger;
+  }
 }
 
 function itemsOf(s) {

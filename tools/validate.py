@@ -389,6 +389,15 @@ for sid, tags in etik.items():
 for sid, s in lueck.items():
     if set(s.get("gram", [])) & etk.DEKL_REGELN and sid not in etik and sid not in etk.OHNE:
         errors.append(f"{sid}: Lückentext zur Deklination ohne Etikett (tools/etiketten.py: ETIKETTEN oder OHNE)")
+# Satzbau: Rollen und weitere Reihenfolgen (data/satzbau.json, erzeugt von tools/satzbau.py)
+import satzbau as sbt  # noqa: E402
+
+sb_soll, sb_fehler = sbt.bauen()
+errors.extend("satzbau: " + f for f in sb_fehler)
+if not sb_fehler and load("satzbau") != sb_soll:
+    errors.append("data/satzbau.json passt nicht zu tools/satzbau.py – python tools/satzbau.py ausführen")
+kas_lines.append(f"Satzbau: {len(sb_soll)} Aufgaben mit Rollen, {sum(len(e.get('auch', [])) for e in sb_soll.values())} weitere und "
+                 f"{sum(len(e.get('weniger', [])) for e in sb_soll.values())} weniger übliche Reihenfolgen")
 kas_lines.append(f"Etiketten (Fall × Genus × Wortart): {len(etik)} Lückentexte aus Üben und Geschichte, "
                  f"{len(etk.OHNE)} ohne Deklination")
 

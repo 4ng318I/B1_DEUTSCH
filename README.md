@@ -30,7 +30,7 @@ cuenta. Rondas cortas de 5, 10 o 20 ejercicios: sin rachas, sin objetivos diario
 
 | | |
 |---|---|
-| 🧩 **Satzbau** | Ordenar las partes de una frase: verbo en posición 2, inversión, Satzklammer, TeKaMoLo y subordinadas con el verbo al final. Se aceptan todos los órdenes correctos, no solo uno. |
+| 🧩 **Satzbau** | Ordenar las partes de una frase: verbo en posición 2, inversión, Satzklammer, TeKaMoLo y subordinadas con el verbo al final. Se aceptan todos los órdenes correctos (los menos habituales, con una nota) y, si fallas, te dice qué regla has roto. |
 | 🔗 **Konnektoren** | Una frase y cuatro conectores: weil, dass, ob, wenn, als, obwohl, damit, um … zu, deshalb, trotzdem, außerdem, denn, sondern… |
 | ✏️ **Lückentext** | La palabra que falta: preposiciones fijas, Wechselpräpositionen, pronombres relativos, terminaciones de adjetivo, Partizip II, Konjunktiv II, Passiv, zu + Infinitiv y comparativos. |
 | 📖 **Geschichte** | Curso de gramática B1 contado como una novela, «Ein Jahr bei Brenner Technik»: 12 capítulos de unas 700 palabras, divididos en escenas con traducción por párrafo, ejercicios después de cada escena y un repaso al final. Con un 70 % de aciertos se abre el capítulo siguiente. |
@@ -108,6 +108,16 @@ pieza, tócala otra vez en tu frase y vuelve abajo.
 Si tu orden es correcto, aunque no sea el «de libro», cuenta como bien: por ejemplo, empezar por
 *Morgen* o por el objeto. Debajo aparecen otros órdenes igual de válidos (**Auch möglich**). Con ▶
 escuchas la frase.
+
+Si tu orden es correcto pero menos habitual, también cuenta como bien, con una nota:
+«✓ Correcto. Más natural: Können Sie das bitte wiederholen?». Pasa sobre todo con palabras de
+posición flexible (bitte, auch, schon, noch, gern, heute, morgen, leider…).
+
+Si fallas, la app te dice **qué regla has roto** y solo te enseña esa regla, abierta: el verbo
+conjugado fuera de la posición 1 o 2, la segunda parte del verbo que no está al final (Satzklammer),
+el verbo de la subordinada que no va al final, el conector (deshalb, und…), zu + infinitivo, la
+comparación con als o el orden de los pronombres y complementos (TeKaMoLo). En «Meine Fehler» se
+guarda esa regla junto con tu respuesta.
 
 ### 3. Konnektoren y Lückentext: elegir
 
@@ -284,7 +294,21 @@ python tools/gen_geschichte.py        # genera data/geschichte-kapXX.json desde 
 python tools/gen_kasus.py             # genera data/kasus.json desde tools/kasus/
 python tools/etiketten.py             # genera data/etiketten.json (caso, género y tipo de palabra)
 python tools/make_icons.py            # genera los PNG de icons/ desde icons/icon.svg
+python tools/satzbau.py               # genera data/satzbau.json (papeles de las piezas y órdenes extra)
 ```
+
+Todos los Satzbau (Üben, Geschichte y Kasus) tienen una entrada en `tools/satzbau.py`:
+
+- `ROLLEN`: el papel de cada pieza, una letra por pieza (`V` verbo conjugado, `E` segunda parte del
+  verbo, `S`/`X` principio y verbo de la subordinada, `K`/`D` conectores de posición 0 y 1,
+  `A` palabra de posición flexible, `M` resto de complementos…). Con ellos la app sabe qué regla
+  rompe una respuesta equivocada ([js/satzfehler.js](js/satzfehler.js)).
+- `AUCH`: órdenes correctos y naturales que faltaban en los datos.
+- `WENIGER`: órdenes correctos pero menos habituales; se aceptan con la nota «Más natural».
+
+Se escriben como frases completas; el script calcula el orden de las piezas y avisa si algo no
+cuadra. `tools/validate.py` exige que cada Satzbau tenga sus papeles y que `data/satzbau.json`
+esté al día.
 
 Las etiquetas de declinación de Üben y Geschichte se escriben en `tools/etiketten.py`
 (`"k02-14": "D m best"`); el script comprueba cada una contra las tablas de artículos y
@@ -306,7 +330,9 @@ al final.
 `tools/e2e.py` comprueba:
 
 - que la app es instalable y funciona offline;
-- todos los órdenes de Satzbau y todas las opciones de conector y Lückentext;
+- todos los órdenes de Satzbau (también los menos habituales, con su nota) y todas las opciones de
+  conector y Lückentext; que cada respuesta equivocada nombre la regla del error, con casos
+  concretos (verbo, Satzklammer, subordinada, deshalb, pronombres, comparación, zu + infinitivo);
 - que el progreso y la caché de Satzbau B2 en el mismo origen quedan intactos;
 - la migración del progreso, el aviso de actualización y que no haya scroll horizontal en móvil
   (360 px) ni en tablet;

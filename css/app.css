@@ -224,6 +224,7 @@ a.card[class*="c-"]:hover { transform: translateY(-2px); box-shadow: 0 6px 18px 
 .bank .chunk:hover { border-color: var(--c, var(--accent)); }
 .gap { border-color: var(--c, var(--accent)); }
 .fb .verdict.ok::before { content: "✅ "; }
+.fb .verdict.ok.weniger::before { content: none; }
 .fb .verdict.bad::before { content: "❌ "; }
 .fb .verdict { font-size: 1.1rem; }
 .result-emo { font-size: 3.5rem; line-height: 1; margin: 8px 0 0; }
@@ -310,6 +311,8 @@ table.dm .wenig { color: var(--muted); font-weight: 400; }
 ul.meine li { display: grid; gap: 4px; }
 ul.meine .deine { color: var(--crit); } ul.meine .richtig { color: var(--good); }
 .heute { border-left: 3px solid var(--accent); }
+.fehlerart { margin-top: 8px; padding: 8px 12px; border-left: 3px solid var(--crit); background: var(--crit-bg); border-radius: 6px; }
+.fehlerregel > summary { font-weight: 600; }
 .hinweis { margin-top: 12px; }
 .kzeile { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 6px 12px; align-items: center; padding: 10px 0; border-top: 1px solid var(--line); }
 .kzeile:first-child { border-top: 0; }

@@ -154,11 +154,12 @@ function fehler(root, E) {
   const falsch = E.filter(e => !e.ok).reverse();
   add(root, h('h2', {}, '❌ Meine Fehler'));
   if (!falsch.length) { add(root, h('p', { class: 'muted small' }, 'Noch keine Fehler. 🎉')); return; }
-  const regeln = [...new Set(falsch.flatMap(e => e.it.s.gram))];
+  const regelnVon = e => (e.r ? [e.r] : e.it.s.gram);
+  const regeln = [...new Set(falsch.flatMap(regelnVon))];
   const box = h('div', {});
   let regel = '', zeigen = 10;
   const draw = () => {
-    const list = regel ? falsch.filter(e => e.it.s.gram.includes(regel)) : falsch;
+    const list = regel ? falsch.filter(e => regelnVon(e).includes(regel)) : falsch;
     const items = [...new Map(list.map(e => [e.it.key, e.it])).values()];
     put(box,
       h('div', { class: 'row' },
@@ -171,7 +172,8 @@ function fehler(root, E) {
         h('div', {}, e.it.s.de),
         h('div', { class: 'small' }, h('span', { class: 'deine' }, 'Deine Antwort: ', e.a || (e.m ? 'nicht gespeichert (ältere Antwort)' : '–')),
           ' · ', h('span', { class: 'richtig' }, 'Richtig: ', loesung(e.it))),
-        h('div', { class: 'muted small' }, `${datum(e.t)} · ${QNAME[quelle(e.it)]} · ${T(e.it.typ)} · ${e.it.s.gram.map(regelTitel).join(', ')}`)))),
+        h('div', { class: 'muted small' }, `${datum(e.t)} · ${QNAME[quelle(e.it)]} · ${T(e.it.typ)} · `
+          + (e.r ? 'Fehler: ' + regelTitel(e.r) : e.it.s.gram.map(regelTitel).join(', ')))))),
       list.length > zeigen ? h('div', { class: 'row', style: 'margin-top:8px' },
         h('span', { class: 'muted small' }, `Gezeigt: die letzten ${zeigen} von ${list.length}.`),
         h('button', { class: 'btn small', onclick: () => { zeigen += 20; draw(); } }, 'Mehr zeigen')) : null);

@@ -13,7 +13,13 @@ import * as detektiv from '../exercises/detektiv.js';
 const EX = { satzbau, konnektor, luecke, detektiv };
 const AUFGABE = { satzbau: 'aufgabe_satzbau', konnektor: 'aufgabe_konnektor', luecke: 'aufgabe_luecke', detektiv: 'aufgabe_detektiv' };
 
-export function ruleBox(s, open) {
+// regel: bei einem Satzbau-Fehler die verletzte Regel – dann wird nur sie gezeigt (offen)
+export function ruleBox(s, open, regel) {
+  const fehler = regel && gramById(regel);
+  if (fehler) return h('div', { class: 'rule' }, h('details', { open: true, class: 'fehlerregel' },
+    h('summary', {}, 'Regel zu deinem Fehler: ' + fehler.titel),
+    h('p', { class: 'muster' }, fehler.muster),
+    h('p', { class: 'small' }, fehler.erklaerung_es)));
   const rules = s.gram.map(gramById).filter(Boolean);
   if (!rules.length) return null;
   return h('div', { class: 'rule' }, rules.map((g, i) =>
@@ -97,11 +103,11 @@ export function runRound(root, items, opts = {}) {
       h('div', { class: 'meter prog' }, h('i', { style: `width:${(idx / items.length) * 100}%` })),
       h('h2', { style: 'margin-top:.8em' }, TYP_EMOJI[it.typ] + ' ', T(AUFGABE[it.typ])),
       cue(it.s.es), box, after, next);
-    EX[it.typ].render(box, it, (ok, antwort) => {
-      record(it.key, it.typ, ok, antwort);
+    EX[it.typ].render(box, it, (ok, antwort, info = {}) => {
+      record(it.key, it.typ, ok, antwort, info.regel);
       if (opts.onAnswer) opts.onAnswer(it, ok);
       results.push({ it, ok });
-      const r = ruleBox(it.s, !ok);
+      const r = ruleBox(it.s, !ok, ok ? null : info.regel);
       if (r) add(after, r);
       next.hidden = false;
       next.focus({ preventScroll: true });
