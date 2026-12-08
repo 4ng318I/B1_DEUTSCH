@@ -34,7 +34,9 @@ const fresh = () => ({
   tage: {},    // "2026-11-16" → { satzbau:[n,ok], konnektor:[n,ok], luecke:[n,ok], anruf:[nicht,fast,sass] }
   // "kap01" → { pos:{s,teil}, antworten:{"k01-03":1|0}, best, bestanden, versuche, last }
   // Kam mit dem Modus „Geschichte“ dazu; ältere Stände ohne das Feld werden in complete() ergänzt.
-  geschichte: {}
+  geschichte: {},
+  // Kasus-Training: stufen."s1" → { best, bestanden, runden, last }. Ältere Stände bekommen es in complete().
+  kasus: { stufen: {} }
 });
 
 // Fehlende Felder ergänzen (z. B. neue Einstellungen), ohne Vorhandenes anzutasten.
@@ -43,7 +45,8 @@ function complete(s) {
   return {
     ...f, ...s,
     settings: { ...f.settings, ...(s.settings || {}) },
-    items: s.items || {}, anrufe: s.anrufe || {}, tage: s.tage || {}, geschichte: s.geschichte || {}
+    items: s.items || {}, anrufe: s.anrufe || {}, tage: s.tage || {}, geschichte: s.geschichte || {},
+    kasus: { ...f.kasus, ...(s.kasus || {}), stufen: (s.kasus && s.kasus.stufen) || {} }
   };
 }
 
@@ -170,6 +173,11 @@ export function importJSON(text, mode) {
     S.geschichte[k] = { ...newer, best: Math.max(v.best || 0, mine.best || 0), bestanden: !!(v.bestanden || mine.bestanden),
       versuche: Math.max(v.versuche || 0, mine.versuche || 0) };
   }
+  for (const [k, v] of Object.entries(r.kasus.stufen)) {
+    const mine = S.kasus.stufen[k];
+    S.kasus.stufen[k] = !mine ? v : { best: Math.max(v.best || 0, mine.best || 0), bestanden: !!(v.bestanden || mine.bestanden),
+      runden: Math.max(v.runden || 0, mine.runden || 0), last: (v.last || '') > (mine.last || '') ? v.last : mine.last };
+  }
   const sum = t => Object.values(t).flat().reduce((a, b) => a + b, 0);
   for (const [d, v] of Object.entries(r.tage)) {
     if (!S.tage[d] || sum(v) > sum(S.tage[d])) S.tage[d] = v;
@@ -227,4 +235,21 @@ export function resetKapitel(id) {
   k.pos = { s: 1, teil: 'lesen' };
   k.last = today();
   save();
+}
+
+// ---------- Kasus-Training ----------
+// Eine Runde pro Stufe wird gewertet; ab der Schwelle (80 %) ist die Stufe bestanden und die nächste offen.
+const stufeFresh = () => ({ best: 0, bestanden: false, runden: 0, last: '' });
+export const stufeState = id => S.kasus.stufen[id] || stufeFresh();
+
+// Gibt zurück, ob die Stufe mit dieser Runde zum ersten Mal bestanden wurde.
+export function finishStufe(id, q, schwelle) {
+  const st = S.kasus.stufen[id] || (S.kasus.stufen[id] = stufeFresh());
+  const vorher = st.bestanden;
+  st.runden++;
+  st.best = Math.max(st.best, q);
+  if (q >= schwelle) st.bestanden = true;
+  st.last = today();
+  save();
+  return st.bestanden && !vorher;
 }

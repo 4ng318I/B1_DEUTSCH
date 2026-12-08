@@ -70,7 +70,8 @@
   },
   "gram": [
    "g-rektion",
-   "g-klammer"
+   "g-klammer",
+   "g-verb2"
   ]
  },
  {
@@ -222,7 +223,8 @@
   },
   "gram": [
    "g-komparativ",
-   "g-konj2"
+   "g-konj2",
+   "g-verb2"
   ]
  },
  {
@@ -431,7 +433,8 @@
   },
   "gram": [
    "g-konj2",
-   "g-komparativ"
+   "g-komparativ",
+   "g-verb2"
   ]
  },
  {
@@ -457,7 +460,8 @@
    "hinweis": "zu + infinitivo con verbo separable: mit-zu-bringen, en una palabra."
   },
   "gram": [
-   "g-zuinf"
+   "g-zuinf",
+   "g-verb2"
   ]
  },
  {
@@ -560,7 +564,8 @@
    "012345"
   ],
   "gram": [
-   "g-klammer"
+   "g-klammer",
+   "g-verb2"
   ]
  },
  {
@@ -750,7 +755,8 @@
    "0213"
   ],
   "gram": [
-   "g-klammer"
+   "g-klammer",
+   "g-verb2"
   ]
  },
  {
@@ -957,7 +963,8 @@
    "warum": "Alternativa («o») → oder, en posición 0."
   },
   "gram": [
-   "g-konn0"
+   "g-konn0",
+   "g-verb2"
   ]
  },
  {
@@ -1065,7 +1072,8 @@
    "warum": "Pregunta indirecta de sí o no → ob («si»). wenn es condición o tiempo, nunca el «si» de duda."
   },
   "gram": [
-   "g-ob"
+   "g-ob",
+   "g-verb2"
   ]
  },
  {

@@ -295,6 +295,79 @@ if story:
         errors.append(f"Geschichte: {total_words} Wörter insgesamt (erwartet 8 000–9 000)")
     story_lines.insert(0, f"Geschichte: {len(bereit)} von {len(metas)} Kapiteln fertig, {total_words} Wörter")
 
+# ---------- Kasus-Training ----------
+kasus = load("kasus")
+kas_lines = []
+kas_gram = {r["id"] for r in kasus["regeln"]}
+unique(kasus["regeln"], "kasus.regeln")
+if kas_gram & gram_ids:
+    errors.append(f"kasus: Regel-IDs doppelt mit grammatik.json: {kas_gram & gram_ids}")
+stufen_nr = [st["nr"] for st in kasus["stufen"]]
+if stufen_nr != list(range(1, len(stufen_nr) + 1)):
+    errors.append("kasus: Stufen nicht fortlaufend nummeriert")
+for r in kasus["regeln"]:
+    for f in ("titel", "muster", "erklaerung_es", "beispiele", "fehler"):
+        if not r.get(f):
+            errors.append(f"kasus {r['id']}: Feld {f} fehlt")
+    if r.get("stufe") not in stufen_nr:
+        errors.append(f"kasus {r['id']}: unbekannte Stufe {r.get('stufe')}")
+kas_all, kas_cues = [], {}
+for st in kasus["stufen"]:
+    if not st.get("bereit"):
+        continue
+    cnt = {"saetze": 0, "satzbau": 0, "konnektor": 0, "luecke": 0, "revisar": 0, "detektiv": 0}
+    for f in ("ziel", "abschnitte", "tabellen", "faelle", "tricks", "fehler", "saetze"):
+        if not st.get(f):
+            errors.append(f"kasus Stufe {st['nr']}: Feld {f} fehlt")
+    for t in st.get("tabellen", []):
+        if t not in ("artikel", "ein", "pronomen"):
+            errors.append(f"kasus Stufe {st['nr']}: unbekannte Tabelle {t}")
+    for s in st.get("saetze", []):
+        sid = s["id"]
+        kas_all.append(s)
+        if not re.fullmatch(rf"kas{st['nr']}-\d\d", sid):
+            errors.append(f"{sid}: ID passt nicht zu Stufe {st['nr']}")
+        check_sentence(s, kas_gram | gram_ids, cnt)
+        if not s.get("gram"):
+            errors.append(f"{sid}: gram fehlt")
+        if s["es"] in kas_cues:
+            errors.append(f"{sid}: gleiche Übersetzung wie {kas_cues[s['es']]} (die Tests finden Aufgaben daran)")
+        kas_cues[s["es"]] = sid
+        if sum(k in s for k in ("loesungen", "luecke", "konnektor", "detektiv")) != 1:
+            errors.append(f"{sid}: genau ein Aufgabentyp pro Satz erwartet")
+        tags = s.get("tags") or []
+        if not tags or any(x.get("fall") not in ("N", "A", "D") or x.get("genus") not in ("m", "f", "n", "pl", None)
+                           or x.get("wortart") not in ("best", "unbest", "kein", "poss", "pron") for x in tags):
+            errors.append(f"{sid}: Etiketten (Fall, Genus, Wortart) fehlen oder sind ungültig")
+        gap = s.get("detektiv") or s.get("luecke")
+        if gap and tags and (len(tags) != 1 or tags[0]["wort"] != gap["wort"]
+                             or ("fall" in gap and tags[0]["fall"] != gap["fall"])):
+            errors.append(f"{sid}: Etikett passt nicht zum Lückenwort")
+        if "detektiv" in s:
+            cnt["detektiv"] += 1
+            d = s["detektiv"]
+            if not 0 <= d["i"] < len(s["chunks"]) or bare(s["chunks"][d["i"]].split(" ")[0]) != d["wort"]:
+                errors.append(f"{sid}: Lückenwort „{d['wort']}“ steht nicht am Anfang von Satzteil {d['i']}")
+            fl = [x.lower() for x in d["falsch"]]
+            if len(fl) != 3 or len(set(fl)) != 3 or d["wort"].lower() in fl:
+                errors.append(f"{sid}: detektiv.falsch braucht 3 verschiedene falsche Formen")
+            if sorted([d["fall"]] + [f[0] for f in d["fallen"]]) != ["A", "D", "N"]:
+                errors.append(f"{sid}: Schritt 1 braucht je eine Option für Nominativ, Akkusativ und Dativ")
+            if not d.get("grund") or not all(f[1] for f in d["fallen"]):
+                errors.append(f"{sid}: Begründung fehlt")
+    if cnt["saetze"] < 25:
+        errors.append(f"kasus Stufe {st['nr']}: nur {cnt['saetze']} Übungen (mindestens 25)")
+    count["revisar"] += cnt["revisar"]
+    kas_lines.append(f"  Stufe {st['nr']} {st['titel']}: {cnt['saetze']} Übungen (Detektiv {cnt['detektiv']}, "
+                     f"Lückentext {cnt['luecke']}, Satzbau {cnt['satzbau']})")
+unique(kas_all, "kasus")
+used_kas = {g for s in kas_all for g in s["gram"]}
+for g in kas_gram - used_kas:
+    if any(r["id"] == g and r["stufe"] in [st["nr"] for st in kasus["stufen"] if st.get("bereit")] for r in kasus["regeln"]):
+        errors.append(f"kasus: keine Übung zur Regel {g}")
+kas_lines.insert(0, f"Kasus-Training: {sum(1 for st in kasus['stufen'] if st.get('bereit'))} von {len(kasus['stufen'])} Stufen fertig, "
+                    f"{len(kas_all)} Übungen")
+
 ui = load("ui")
 for path in (ROOT / "js").rglob("*.js"):
     for key in re.findall(r"\b[TGL]\('([a-z_]+)'\)", path.read_text(encoding="utf-8")):
@@ -323,7 +396,7 @@ else:
 print(f"Sätze: {count['saetze']}  →  Satzbau {count['satzbau']}, Konnektor {count['konnektor']}, Lückentext {count['luecke']}")
 print(f"Wortschatz: {len(wort)}   Redemittel: {len(rede)}   Regeln: {len(gram)}")
 print(f"Anrufe: {len(anrufe)} mit {zuege} eigenen Gesprächszügen")
-for line in story_lines:
+for line in story_lines + kas_lines:
     print(line)
 print(f"Mit „revisar“ markiert: {count['revisar']}")
 for w in warnings:

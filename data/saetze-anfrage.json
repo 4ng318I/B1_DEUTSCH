@@ -53,7 +53,8 @@
   },
   "gram": [
    "g-adjektiv",
-   "g-konj2"
+   "g-konj2",
+   "g-verb2"
   ]
  },
  {
@@ -173,7 +174,8 @@
   },
   "gram": [
    "g-konj2",
-   "g-zuinf"
+   "g-zuinf",
+   "g-verb2"
   ]
  },
  {
@@ -246,7 +248,8 @@
   },
   "gram": [
    "g-klammer",
-   "g-wechsel"
+   "g-wechsel",
+   "g-verb2"
   ]
  },
  {
@@ -328,7 +331,8 @@
   },
   "gram": [
    "g-komparativ",
-   "g-adjektiv"
+   "g-adjektiv",
+   "g-verb2"
   ]
  },
  {
@@ -714,7 +718,8 @@
    "01234"
   ],
   "gram": [
-   "g-klammer"
+   "g-klammer",
+   "g-verb2"
   ]
  },
  {
@@ -856,7 +861,8 @@
    "0123"
   ],
   "gram": [
-   "g-ob"
+   "g-ob",
+   "g-verb2"
   ]
  },
  {
@@ -911,7 +917,8 @@
    "hinweis": "be- no lleva ge-: bekommen."
   },
   "gram": [
-   "g-perfekt"
+   "g-perfekt",
+   "g-verb2"
   ]
  },
  {

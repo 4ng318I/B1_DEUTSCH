@@ -130,5 +130,23 @@
  "geschichte_hinweis": {
   "de": "Jedes Kapitel: Szenen lesen, nach jeder Szene üben, am Ende eine Wiederholung. Ab 70 % richtig öffnet sich das nächste Kapitel. Falsche Antworten kommen bei „Wiederholen“ zuerst wieder.",
   "es": "Cada capítulo: leer las escenas, practicar después de cada una y un repaso final. Con un 70 % de aciertos se abre el capítulo siguiente."
+ },
+ "kasus": {
+  "de": "Kasus",
+  "es": "Casos"
+ },
+ "kasus_kurz": {
+  "de": "Nominativ, Akkusativ, Dativ"
+ },
+ "kasus_hinweis": {
+  "de": "Detektiv in zwei Schritten: Erst findest du den Fall und den Grund, dann wählst du die Form. Mit 80 % in einer Runde öffnet sich die nächste Stufe. Fehler kommen in der nächsten Runde zuerst wieder.",
+  "es": "Detective en 2 pasos: primero el caso y el motivo, después la forma. Con un 80 % en una ronda se abre el nivel siguiente. Lo que falles vuelve antes."
+ },
+ "detektiv": {
+  "de": "Detektiv",
+  "es": "Detective: caso y forma"
+ },
+ "aufgabe_detektiv": {
+  "de": "Finde zuerst den Fall, dann die Form."
  }
 }

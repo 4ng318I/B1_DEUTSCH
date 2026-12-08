@@ -1,12 +1,15 @@
 [
  {
   "id": "g-verb2",
-  "titel": "Hauptsatz: das Verb auf Position 2",
-  "muster": "Position 1 (Subjekt / Zeit / Ort / Objekt / Nebensatz) + VERB + Subjekt + …\nJa/Nein-Frage: VERB + Subjekt + …?",
-  "erklaerung_es": "En la oración principal el verbo conjugado ocupa siempre la segunda posición. La primera la puede ocupar el sujeto, pero también un complemento de tiempo (Morgen), de lugar (Im Büro), un objeto o incluso una subordinada entera. Si la posición 1 no es el sujeto, el sujeto pasa justo detrás del verbo (inversión). Error típico del hispanohablante: «Morgen ich rufe an». En alemán nunca hay dos elementos delante del verbo.",
+  "titel": "Verbposition: 1 oder 2",
+  "muster": "Aussagesatz:   Position 1 (Subjekt / Zeit / Ort / Objekt / Nebensatz) + VERB + …\nW-Frage:       W-Wort + VERB + Subjekt + …?\nJa/Nein-Frage: VERB + Subjekt + …?\nImperativ:     VERB (+ Sie) + …!",
+  "erklaerung_es": "La posición del verbo conjugado depende del tipo de frase. Posición 2: en la oración declarativa y en la pregunta con interrogativo (W-Frage: Wann passt es Ihnen?). La posición 1 la puede ocupar el sujeto, pero también un complemento de tiempo (Morgen), de lugar (Im Büro), un objeto o incluso una subordinada entera. Si la posición 1 no es el sujeto, el sujeto pasa justo detrás del verbo (inversión). En estas frases solo cabe un elemento delante del verbo: «Morgen ich rufe an» ✗. Posición 1: en la pregunta de sí o no (Passt es Ihnen am Dienstag?) y en el imperativo (Rufen Sie mich an!). Ojo: und, aber, oder, denn y sondern no ocupan posición (posición 0).",
   "beispiele": [
    "Morgen rufe ich Herrn Weber an.",
    "Im Moment ist Frau Schulz nicht im Büro.",
+   "Wann passt es Ihnen?",
+   "Passt es Ihnen am Dienstag?",
+   "Rufen Sie mich bitte morgen an!",
    "Wenn Sie Fragen haben, rufen Sie mich einfach an."
   ],
   "fehler": [
@@ -19,6 +22,21 @@
     "falsch": "Wenn Sie Zeit haben, Sie können mich anrufen.",
     "richtig": "Wenn Sie Zeit haben, können Sie mich anrufen.",
     "warum": "La subordinada ocupa la posición 1: justo después viene el verbo."
+   },
+   {
+    "falsch": "Wann Sie haben Zeit?",
+    "richtig": "Wann haben Sie Zeit?",
+    "warum": "En la W-Frage el interrogativo ocupa la posición 1 y el verbo va justo detrás."
+   },
+   {
+    "falsch": "Sie haben nächste Woche Zeit?",
+    "richtig": "Haben Sie nächste Woche Zeit?",
+    "warum": "En la pregunta de sí o no el verbo va en posición 1. Con el orden de la declarativa solo se pregunta hablando, para confirmar algo que ya se sabe o con sorpresa."
+   },
+   {
+    "falsch": "Sie rufen mich bitte morgen an!",
+    "richtig": "Rufen Sie mich bitte morgen an!",
+    "warum": "Imperativo con Sie: el verbo va primero y Sie detrás."
    }
   ]
  },
@@ -49,7 +67,7 @@
   "id": "g-tekamolo",
   "titel": "Mittelfeld: Te – Ka – Mo – Lo",
   "muster": "VERB + Subjekt + Pronomen + TEmporal (wann?) + KAusal (warum?) + MOdal (wie?) + LOkal (wo? wohin?) + Verbende\nIch fahre morgen wegen der Messe mit dem Zug nach Köln.",
-  "erklaerung_es": "En el centro de la frase los complementos siguen normalmente este orden: tiempo – causa – modo – lugar. No es una ley rígida, pero es el orden neutro y nunca suena mal. Truco: el «cuándo» va pronto y el «dónde/adónde» va tarde, cerca del final. Los pronombres (mir, Ihnen, es) van antes que todo eso, justo después del verbo y el sujeto.",
+  "erklaerung_es": "En el centro de la frase los complementos siguen normalmente este orden: tiempo – causa – modo – lugar. No es una ley rígida, pero es el orden neutro y casi siempre suena natural. Truco: el «cuándo» va pronto y el «dónde/adónde» va tarde, cerca del final. Los pronombres (mir, Ihnen, es) van antes que todo eso, justo después del verbo y el sujeto.",
   "beispiele": [
    "Ich fahre morgen mit dem Zug nach Berlin.",
    "Wir treffen uns um neun Uhr im Besprechungsraum.",

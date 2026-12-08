@@ -7,21 +7,21 @@
 // Der Ursprung (4ng318i.github.io) wird von allen Pages-Projekten geteilt. Deshalb
 // trägt der Cache ein eigenes Präfix und es werden NUR eigene Caches gelöscht.
 const PREFIX = 'deutschb1-';
-const VERSION = 11;
+const VERSION = 12;
 const CACHE = PREFIX + 'v' + VERSION;
 const LEGACY_CACHES = []; // Cache-Namen früherer Veröffentlichungen (für B1 keine)
 const ASSETS = [
   './', 'index.html', 'manifest.webmanifest', 'css/app.css',
   'icons/icon-192.png', 'icons/icon-512.png',
   'js/app.js', 'js/dom.js', 'js/store.js', 'js/content.js', 'js/scheduler.js',
-  'js/i18n.js', 'js/speech.js', 'js/charts.js', 'js/kapitel.js',
+  'js/i18n.js', 'js/speech.js', 'js/charts.js', 'js/kapitel.js', 'js/kasus.js',
   'js/exercises/choice.js', 'js/exercises/satzbau.js', 'js/exercises/konnektor.js',
-  'js/exercises/luecke.js',
+  'js/exercises/luecke.js', 'js/exercises/detektiv.js',
   'js/views/start.js', 'js/views/session.js', 'js/views/anrufe.js',
   'js/views/nachschlagen.js', 'js/views/fortschritt.js', 'js/views/einstellungen.js',
-  'js/views/geschichte.js',
+  'js/views/geschichte.js', 'js/views/kasus.js',
   'data/index.json', 'data/ui.json', 'data/wortschatz.json', 'data/redemittel.json',
-  'data/anrufe.json', 'data/grammatik.json',
+  'data/anrufe.json', 'data/grammatik.json', 'data/kasus.json',
   'data/saetze-telefon.json', 'data/saetze-anfrage.json', 'data/saetze-termin.json',
   'data/saetze-email.json', 'data/saetze-abteilung.json', 'data/saetze-dienstleister.json',
   'data/geschichte-kap01.json', 'data/geschichte-kap02.json',

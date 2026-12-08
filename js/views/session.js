@@ -7,9 +7,10 @@ import { TYP_EMOJI } from './start.js';
 import * as satzbau from '../exercises/satzbau.js';
 import * as konnektor from '../exercises/konnektor.js';
 import * as luecke from '../exercises/luecke.js';
+import * as detektiv from '../exercises/detektiv.js';
 
-const EX = { satzbau, konnektor, luecke };
-const AUFGABE = { satzbau: 'aufgabe_satzbau', konnektor: 'aufgabe_konnektor', luecke: 'aufgabe_luecke' };
+const EX = { satzbau, konnektor, luecke, detektiv };
+const AUFGABE = { satzbau: 'aufgabe_satzbau', konnektor: 'aufgabe_konnektor', luecke: 'aufgabe_luecke', detektiv: 'aufgabe_detektiv' };
 
 export function ruleBox(s, open) {
   const rules = s.gram.map(gramById).filter(Boolean);

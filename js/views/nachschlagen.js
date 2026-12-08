@@ -61,8 +61,13 @@ function redemittel(box) {
 }
 
 function grammatik(box) {
-  const basis = C.grammatik.filter(g => !g.kap), story = C.grammatik.filter(g => g.kap);
+  const basis = C.grammatik.filter(g => !g.kap && !g.kasus), story = C.grammatik.filter(g => g.kap);
+  const kasus = C.grammatik.filter(g => g.kasus);
   for (const g of basis) add(box, regelBox(g));
+  if (kasus.length) {
+    add(box, h('h2', {}, '🔍 Kasus-Training'));
+    for (const g of kasus) add(box, regelBox(g));
+  }
   if (story.length) {
     add(box, h('h2', {}, '📖 Aus der Geschichte'));
     for (const g of story) add(box, regelBox(g));
@@ -82,7 +87,8 @@ function regelBox(g) {
     h('ul', {}, g.fehler.map(f => h('li', {}, h('s', { class: 'muted' }, f.falsch), ' → ', h('strong', {}, f.richtig),
       f.warum ? h('div', { class: 'small muted' }, f.warum) : null))),
     n ? h('a', { class: 'btn primary', href: '#/ueben?gram=' + g.id }, `${T('ueben')} (${n} Aufgaben)`) : null,
-    k ? h('a', { class: 'btn', href: '#/kapitel/' + k.id }, `📖 Kapitel ${k.nr}: ${k.titel}`) : null);
+    k ? h('a', { class: 'btn', href: '#/kapitel/' + k.id }, `📖 Kapitel ${k.nr}: ${k.titel}`) : null,
+    g.kasus ? h('a', { class: 'btn', href: '#/kasus/s' + g.stufe }, `🔍 Kasus-Training · Stufe ${g.stufe}`) : null);
 }
 
 const RENDER = { wortschatz, redemittel, grammatik };

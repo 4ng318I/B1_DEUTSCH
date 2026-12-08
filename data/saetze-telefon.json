@@ -68,7 +68,8 @@
    "01234"
   ],
   "gram": [
-   "g-klammer"
+   "g-klammer",
+   "g-verb2"
   ]
  },
  {
@@ -97,7 +98,8 @@
   },
   "gram": [
    "g-konj2",
-   "g-zuinf"
+   "g-zuinf",
+   "g-verb2"
   ]
  },
  {
@@ -200,7 +202,8 @@
    "01324"
   ],
   "gram": [
-   "g-klammer"
+   "g-klammer",
+   "g-verb2"
   ]
  },
  {
@@ -217,7 +220,8 @@
    "0123"
   ],
   "gram": [
-   "g-klammer"
+   "g-klammer",
+   "g-verb2"
   ]
  },
  {
@@ -367,7 +371,8 @@
    "012345"
   ],
   "gram": [
-   "g-ob"
+   "g-ob",
+   "g-verb2"
   ]
  },
  {
@@ -616,7 +621,8 @@
   },
   "gram": [
    "g-komparativ",
-   "g-klammer"
+   "g-klammer",
+   "g-verb2"
   ]
  },
  {
@@ -795,7 +801,8 @@
    "01234"
   ],
   "gram": [
-   "g-klammer"
+   "g-klammer",
+   "g-verb2"
   ]
  },
  {
@@ -938,7 +945,8 @@
    "hinweis": "mit + Dativ masculino: mit seinem Kollegen."
   },
   "gram": [
-   "g-klammer"
+   "g-klammer",
+   "g-verb2"
   ]
  },
  {

@@ -1,0 +1,3638 @@
+{
+ "titel": "Kasus-Training",
+ "es": "Nominativ, Akkusativ y Dativ, paso a paso",
+ "schwelle": 0.8,
+ "runde": 10,
+ "grundlagen": {
+  "entscheidet": [
+   {
+    "h": "a) Die Funktion im Satz",
+    "farbe": "N",
+    "p": "Pregunta al verbo. ¿Quién hace algo? → Wer? → Nominativ (sujeto). ¿A quién o qué? → Wen? / Was? → Akkusativ (objeto directo). ¿A quién se le da algo? → Wem? → Dativ (quien recibe).",
+    "liste": [
+     "Der Chef (Wer?) ruft den Kunden (Wen?) an.",
+     "Ich gebe dem Prüfer (Wem?) den Schlüssel (Was?)."
+    ]
+   },
+   {
+    "h": "b) Das Verb",
+    "farbe": "D",
+    "p": "Algunos verbos piden Dativ: helfen, danken, antworten, gratulieren, glauben, gefallen, gehören, passen, schmecken, fehlen, wehtun. Los verbos de dar y enviar (geben, zeigen, schicken, erklären, bringen, schreiben, sagen) llevan dos objetos: la persona en Dativ y la cosa en Akkusativ. Y fragen, anrufen, besuchen y bitten llevan Akkusativ, aunque en español digas «le».",
+    "liste": [
+     "Ich helfe dir.",
+     "Das gefällt mir.",
+     "Ich frage den Chef."
+    ]
+   },
+   {
+    "h": "c) Die Präposition",
+    "farbe": "A",
+    "p": "Siempre Akkusativ: durch, für, gegen, ohne, um. Siempre Dativ: aus, bei, mit, nach, seit, von, zu. Wechselpräpositionen (an, auf, hinter, in, neben, über, unter, vor, zwischen): wo? → Dativ, wohin? → Akkusativ.",
+    "liste": [
+     "für den Kunden · mit dem Kollegen",
+     "Das Messgerät liegt auf dem Tisch. (wo?)",
+     "Ich lege das Messgerät auf den Tisch. (wohin?)"
+    ]
+   }
+  ],
+  "tricks": [
+   "En Akkusativ solo cambia el masculino: der → den, ein → einen, kein → keinen, mein → meinen. Femenino, neutro y plural se quedan igual.",
+   "Dativ: dem (masculino y neutro), der (femenino), den (plural). En Dativ plural el sustantivo añade -n: die Kinder → den Kindern, die Elektriker → den Elektrikern (si ya termina en -n o en -s, nada: den Kollegen, den Fans).",
+   "Contracciones con Dativ: im = in dem, am = an dem, zum = zu dem, zur = zu der, vom = von dem, beim = bei dem. Con Akkusativ: ins = in das.",
+   "Algunos masculinos añaden -n fuera del Nominativ (n-Deklination): der Kollege → den / dem Kollegen, der Kunde → den / dem Kunden, der Herr → den / dem Herrn.",
+   "El orden de la frase no decide el caso: en «Den Elfmeter hält der Torwart» el artículo te dice quién para el penalti.",
+   "«Me gusta / me duele / me falta» → mir gefällt / mir tut … weh / mir fehlt: la persona va en Dativ."
+  ],
+  "fehler": [
+   {
+    "falsch": "Ich helfe dich.",
+    "richtig": "Ich helfe dir.",
+    "warum": "helfen lleva Dativ."
+   },
+   {
+    "falsch": "Ich frage ihm.",
+    "richtig": "Ich frage ihn.",
+    "warum": "fragen lleva Akkusativ, aunque en español sea «le pregunto»."
+   },
+   {
+    "falsch": "Ich besuche zu meiner Oma.",
+    "richtig": "Ich besuche meine Oma.",
+    "warum": "La «a personal» del español («visito a mi abuela») no se traduce."
+   },
+   {
+    "falsch": "Es gibt ein Fehler.",
+    "richtig": "Es gibt einen Fehler.",
+    "warum": "«es gibt» lleva Akkusativ."
+   },
+   {
+    "falsch": "Das gefällt mich.",
+    "richtig": "Das gefällt mir.",
+    "warum": "Como «me gusta»: la persona va en Dativ."
+   },
+   {
+    "falsch": "Ich gebe den Chef den Bericht.",
+    "richtig": "Ich gebe dem Chef den Bericht.",
+    "warum": "Quien recibe va en Dativ: dem Chef."
+   },
+   {
+    "falsch": "Ich fahre mit den Bus.",
+    "richtig": "Ich fahre mit dem Bus.",
+    "warum": "mit siempre lleva Dativ."
+   }
+  ]
+ },
+ "regeln": [
+  {
+   "id": "kas-wer-wen",
+   "stufe": 1,
+   "titel": "Nominativ oder Akkusativ: Wer? – Wen?",
+   "muster": "Wer / Was macht etwas? → Nominativ: der · ein\nWen / Was? → Akkusativ: den · einen\nNur das Maskulinum ändert sich: der → den, ein → einen",
+   "erklaerung_es": "El sujeto (quien hace la acción) va en Nominativ; el objeto directo, en Akkusativ. Pregunta al verbo: «¿Quién llama?» → Wer? → Nominativ; «¿A quién o qué busco?» → Wen? / Was? → Akkusativ. En Akkusativ solo cambia el masculino (der → den, ein → einen); die, das y el plural se quedan igual. El orden de la frase no decide: en «Den Elfmeter hält der Torwart» el sujeto es der Torwart, aunque vaya detrás.",
+   "beispiele": [
+    "Der Chef ruft gleich zurück.",
+    "Ich brauche einen Schraubendreher.",
+    "Den Elfmeter hält der Torwart."
+   ],
+   "fehler": [
+    {
+     "falsch": "Ich brauche ein Schraubendreher.",
+     "richtig": "Ich brauche einen Schraubendreher.",
+     "warum": "der Schraubendreher es masculino y objeto directo: ein → einen."
+    },
+    {
+     "falsch": "Den Prüfer kommt morgen.",
+     "richtig": "Der Prüfer kommt morgen.",
+     "warum": "¿Quién viene? Es el sujeto: Nominativ."
+    }
+   ],
+   "kasus": true
+  },
+  {
+   "id": "kas-sein-gibt",
+   "stufe": 1,
+   "titel": "sein → Nominativ · es gibt → Akkusativ",
+   "muster": "Das ist der Prüfer. (sein, werden, heißen, bleiben + Nominativ)\nEs gibt einen Fehler. (es gibt + Akkusativ)",
+   "erklaerung_es": "Con sein (y werden, heißen, bleiben) no hay objeto: lo que va detrás es la misma persona o cosa que el sujeto y va en Nominativ. «Es gibt» (hay) funciona distinto que en español: lo que hay es el objeto directo y va en Akkusativ: es gibt einen Fehler, es gibt keinen Kaffee mehr.",
+   "beispiele": [
+    "Ist das der Prüfer für die DGUV-Prüfung?",
+    "Es gibt einen Fehler im Schaltplan."
+   ],
+   "fehler": [
+    {
+     "falsch": "Das ist den Chef.",
+     "richtig": "Das ist der Chef.",
+     "warum": "Con sein va Nominativ."
+    },
+    {
+     "falsch": "Es gibt ein Kurzschluss.",
+     "richtig": "Es gibt einen Kurzschluss.",
+     "warum": "«es gibt» lleva Akkusativ: der Kurzschluss → einen Kurzschluss."
+    }
+   ],
+   "kasus": true
+  },
+  {
+   "id": "kas-akk-verben",
+   "stufe": 1,
+   "titel": "fragen, anrufen, besuchen, bitten + Akkusativ",
+   "muster": "Ich frage den Chef. · Ich rufe den Kunden an.\nIch besuche meine Eltern. · Ich bitte den Techniker um Hilfe.",
+   "erklaerung_es": "En español decimos «le pregunto», «le llamo» o «le pido»; en alemán estos verbos llevan Akkusativ: fragen, anrufen, besuchen, bitten (um + Akkusativ), kennen, sehen, treffen. Y la «a personal» del español («visito a mis padres») no se traduce: Ich besuche meine Eltern, sin preposición.",
+   "beispiele": [
+    "Morgen frage ich den Chef.",
+    "Ich rufe den Kunden morgen an."
+   ],
+   "fehler": [
+    {
+     "falsch": "Ich frage ihm.",
+     "richtig": "Ich frage ihn.",
+     "warum": "fragen lleva Akkusativ, aunque en español sea «le pregunto»."
+    },
+    {
+     "falsch": "Ich rufe dem Kunden an.",
+     "richtig": "Ich rufe den Kunden an.",
+     "warum": "anrufen lleva Akkusativ."
+    },
+    {
+     "falsch": "Ich besuche zu meinen Eltern.",
+     "richtig": "Ich besuche meine Eltern.",
+     "warum": "La «a personal» del español no existe en alemán."
+    }
+   ],
+   "kasus": true
+  },
+  {
+   "id": "kas-empfaenger",
+   "stufe": 2,
+   "titel": "Dativ: wer etwas bekommt (Wem?)",
+   "muster": "geben, zeigen, schicken, erklären, bringen, schreiben, sagen:\njemandem (Dativ: Person) + etwas (Akkusativ: Sache)\nIch gebe dem Prüfer den Schlüssel.",
+   "erklaerung_es": "Con los verbos de dar, enseñar, enviar o explicar hay dos objetos: la persona que recibe va en Dativ (Wem?) y la cosa en Akkusativ (Was?). Es como el «le» y el «lo» del español: le doy (Dativ) la llave (Akkusativ). Formas del Dativ: dem (masculino y neutro), der (femenino), den + -n (plural). Si los dos objetos son sustantivos, primero va el Dativ; un pronombre de cosa (es, ihn, sie) va delante: Ich zeige es Ihnen.",
+   "beispiele": [
+    "Ich gebe dem Prüfer den Schlüssel für den Keller.",
+    "Der Arzt gibt mir eine Krankmeldung."
+   ],
+   "fehler": [
+    {
+     "falsch": "Ich gebe den Chef den Bericht.",
+     "richtig": "Ich gebe dem Chef den Bericht.",
+     "warum": "El jefe recibe el informe: Dativ, dem Chef."
+    },
+    {
+     "falsch": "Ich schicke die Firma den Bericht.",
+     "richtig": "Ich schicke der Firma den Bericht.",
+     "warum": "La empresa recibe algo: Dativ femenino → der Firma."
+    }
+   ],
+   "kasus": true
+  },
+  {
+   "id": "kas-dativ-verben",
+   "stufe": 2,
+   "titel": "helfen, danken, gefallen … + Dativ",
+   "muster": "helfen, danken, antworten, gratulieren, glauben,\ngehören, gefallen, schmecken, passen, fehlen, wehtun + Dativ\nIch helfe dir. · Das gefällt mir. · Der Hammer gehört dem Kollegen.",
+   "erklaerung_es": "Algunos verbos llevan Dativ aunque en español la persona parezca objeto directo: helfen (ayudar), danken (dar las gracias), antworten (contestar), gratulieren (felicitar), glauben (creer a alguien). Con gefallen, schmecken, passen, fehlen, gehören y wehtun pasa como con «me gusta»: la persona va en Dativ (mir) y la cosa es el sujeto: Das Werkzeug gefällt mir. Truco: si en español dices «me gusta, me duele, me falta, me viene bien», en alemán es mir.",
+   "beispiele": [
+    "Kannst du mir kurz helfen?",
+    "Der Termin passt mir nicht.",
+    "Mir tut der Rücken weh."
+   ],
+   "fehler": [
+    {
+     "falsch": "Ich helfe dich.",
+     "richtig": "Ich helfe dir.",
+     "warum": "helfen lleva Dativ: dir, no dich."
+    },
+    {
+     "falsch": "Das gefällt mich.",
+     "richtig": "Das gefällt mir.",
+     "warum": "Como «me gusta»: la persona va en Dativ."
+    },
+    {
+     "falsch": "Ich danke dich.",
+     "richtig": "Ich danke dir.",
+     "warum": "danken lleva Dativ."
+    }
+   ],
+   "kasus": true
+  }
+ ],
+ "stufen": [
+  {
+   "id": "s1",
+   "nr": 1,
+   "emoji": "👤",
+   "titel": "Nominativ oder Akkusativ?",
+   "es": "Nominativ o Akkusativ: der/den, ein/einen",
+   "bereit": true,
+   "ziel": "Reconocer quién hace algo (Nominativ) y a quién o qué afecta (Akkusativ), y saber que en Akkusativ solo cambia el masculino: der → den, ein → einen.",
+   "faelle": [
+    "N",
+    "A"
+   ],
+   "tabellen": [
+    "artikel",
+    "ein",
+    "pronomen"
+   ],
+   "abschnitte": [
+    {
+     "h": "Wer? → Nominativ",
+     "fall": "N",
+     "p": "El sujeto es quien hace la acción (o de quien se dice algo). Pregunta: ¿quién? → Wer? Da igual dónde esté: puede ir delante o detrás del verbo.",
+     "liste": [
+      "Der Chef ruft gleich zurück.",
+      "Heute prüft der Prüfer alle Verteiler."
+     ]
+    },
+    {
+     "h": "Wen? / Was? → Akkusativ",
+     "fall": "A",
+     "p": "El objeto directo: ¿a quién o qué? → Wen? / Was? Solo cambia el masculino: der → den, ein → einen. Femenino (die Leiter), neutro (das Messgerät) y plural se quedan igual.",
+     "liste": [
+      "Ich brauche einen Schraubendreher.",
+      "Ich brauche die Leiter aus dem Lager.",
+      "Den Elfmeter hält der Torwart."
+     ]
+    },
+    {
+     "h": "sein → Nominativ · es gibt → Akkusativ",
+     "fall": "N",
+     "p": "Detrás de sein (y werden, heißen, bleiben) va Nominativ: es la misma persona o cosa que el sujeto. En cambio, lo que «hay» con es gibt va en Akkusativ.",
+     "liste": [
+      "Ist das der Prüfer für die DGUV-Prüfung?",
+      "Es gibt einen Fehler im Schaltplan."
+     ]
+    },
+    {
+     "h": "Verbos con Akkusativ que en español llevan «le» o «a»",
+     "fall": "A",
+     "p": "fragen, anrufen, besuchen, bitten, kennen, sehen, treffen: la persona va en Akkusativ. «Le pregunto al jefe» → Ich frage den Chef. La «a personal» no se traduce: Ich besuche meine Eltern.",
+     "liste": [
+      "Morgen frage ich den Chef.",
+      "Ich rufe den Kunden morgen an."
+     ]
+    }
+   ],
+   "tricks": [
+    "Solo el masculino cambia en Akkusativ: der → den, ein → einen. Si el sustantivo es femenino, neutro o plural, el artículo es el mismo que en Nominativ.",
+    "Para encontrar el sujeto no mires la posición: pregunta «¿quién?». En «Den Verteiler prüft der Kollege», quien revisa es der Kollege.",
+    "n-Deklination: der Kollege → den Kollegen, der Kunde → den Kunden, der Herr → den Herrn."
+   ],
+   "fehler": [
+    {
+     "falsch": "Ich brauche ein Schraubendreher.",
+     "richtig": "Ich brauche einen Schraubendreher.",
+     "warum": "Masculino y objeto directo: ein → einen."
+    },
+    {
+     "falsch": "Es gibt ein Fehler.",
+     "richtig": "Es gibt einen Fehler.",
+     "warum": "En español «un error» parece el sujeto de «hay», pero con es gibt va en Akkusativ."
+    },
+    {
+     "falsch": "Ich frage ihm.",
+     "richtig": "Ich frage ihn.",
+     "warum": "«Le pregunto» → fragen lleva Akkusativ."
+    },
+    {
+     "falsch": "Ich rufe dem Kunden an.",
+     "richtig": "Ich rufe den Kunden an.",
+     "warum": "anrufen lleva Akkusativ."
+    },
+    {
+     "falsch": "Ich besuche zu meinen Eltern.",
+     "richtig": "Ich besuche meine Eltern.",
+     "warum": "La «a personal» del español no se traduce."
+    },
+    {
+     "falsch": "Das ist den Chef.",
+     "richtig": "Das ist der Chef.",
+     "warum": "Con sein va Nominativ."
+    }
+   ],
+   "saetze": [
+    {
+     "id": "kas1-01",
+     "es": "Necesito un destornillador.",
+     "chunks": [
+      "Ich brauche",
+      "einen Schraubendreher"
+     ],
+     "ende": ".",
+     "gram": [
+      "kas-wer-wen"
+     ],
+     "tags": [
+      {
+       "wort": "einen",
+       "fall": "A",
+       "genus": "m",
+       "wortart": "unbest"
+      }
+     ],
+     "detektiv": {
+      "i": 1,
+      "wort": "einen",
+      "falsch": [
+       "ein",
+       "einem",
+       "eine"
+      ],
+      "fall": "A",
+      "grund": "es el objeto directo: ¿a quién o qué? (Wen? / Was?)",
+      "fallen": [
+       [
+        "N",
+        "es el sujeto: ¿quién o qué? (Wer? / Was?)"
+       ],
+       [
+        "D",
+        "es la persona que recibe algo: ¿a quién? (Wem?)"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "kas1-02",
+     "es": "El jefe devuelve la llamada enseguida.",
+     "chunks": [
+      "Der Chef ruft gleich zurück"
+     ],
+     "ende": ".",
+     "gram": [
+      "kas-wer-wen"
+     ],
+     "tags": [
+      {
+       "wort": "Der",
+       "fall": "N",
+       "genus": "m",
+       "wortart": "best"
+      }
+     ],
+     "detektiv": {
+      "i": 0,
+      "wort": "Der",
+      "falsch": [
+       "den",
+       "dem",
+       "die"
+      ],
+      "fall": "N",
+      "grund": "es el sujeto: ¿quién o qué? (Wer? / Was?)",
+      "fallen": [
+       [
+        "A",
+        "es el objeto directo: ¿a quién o qué? (Wen? / Was?)"
+       ],
+       [
+        "D",
+        "es la persona que recibe algo: ¿a quién? (Wem?)"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "kas1-03",
+     "es": "¿Has visto el comprobador de tensión?",
+     "chunks": [
+      "Hast du",
+      "den Spannungsprüfer gesehen"
+     ],
+     "ende": "?",
+     "gram": [
+      "kas-wer-wen"
+     ],
+     "tags": [
+      {
+       "wort": "den",
+       "fall": "A",
+       "genus": "m",
+       "wortart": "best"
+      }
+     ],
+     "detektiv": {
+      "i": 1,
+      "wort": "den",
+      "falsch": [
+       "der",
+       "dem",
+       "die"
+      ],
+      "fall": "A",
+      "grund": "es el objeto directo: ¿a quién o qué? (Wen? / Was?)",
+      "fallen": [
+       [
+        "N",
+        "es el sujeto: ¿quién o qué? (Wer? / Was?)"
+       ],
+       [
+        "D",
+        "es la persona que recibe algo: ¿a quién? (Wem?)"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "kas1-04",
+     "es": "Hoy el inspector revisa todos los cuadros eléctricos.",
+     "chunks": [
+      "Heute prüft",
+      "der Prüfer alle Verteiler"
+     ],
+     "ende": ".",
+     "gram": [
+      "kas-wer-wen"
+     ],
+     "tags": [
+      {
+       "wort": "der",
+       "fall": "N",
+       "genus": "m",
+       "wortart": "best"
+      }
+     ],
+     "detektiv": {
+      "i": 1,
+      "wort": "der",
+      "falsch": [
+       "den",
+       "dem",
+       "die"
+      ],
+      "fall": "N",
+      "grund": "es el sujeto: ¿quién o qué? (Wer? / Was?)",
+      "fallen": [
+       [
+        "A",
+        "es el objeto directo: ¿a quién o qué? (Wen? / Was?)"
+       ],
+       [
+        "D",
+        "es la persona que recibe algo: ¿a quién? (Wem?)"
+       ]
+      ],
+      "warum": "¿Quién revisa? → der Prüfer. Va detrás del verbo, pero es el sujeto."
+     }
+    },
+    {
+     "id": "kas1-05",
+     "es": "El cuadro del sótano lo revisa el compañero.",
+     "chunks": [
+      "Den Verteiler im Keller prüft",
+      "der Kollege"
+     ],
+     "ende": ".",
+     "gram": [
+      "kas-wer-wen"
+     ],
+     "tags": [
+      {
+       "wort": "der",
+       "fall": "N",
+       "genus": "m",
+       "wortart": "best"
+      }
+     ],
+     "detektiv": {
+      "i": 1,
+      "wort": "der",
+      "falsch": [
+       "den",
+       "dem",
+       "die"
+      ],
+      "fall": "N",
+      "grund": "es el sujeto: ¿quién o qué? (Wer? / Was?)",
+      "fallen": [
+       [
+        "A",
+        "es el objeto directo: ¿a quién o qué? (Wen? / Was?)"
+       ],
+       [
+        "D",
+        "es la persona que recibe algo: ¿a quién? (Wem?)"
+       ]
+      ],
+      "warum": "«Den Verteiler» ya es el objeto (Wen?). ¿Quién revisa? → der Kollege: el sujeto, aunque vaya al final."
+     }
+    },
+    {
+     "id": "kas1-06",
+     "es": "Hay un error en el esquema eléctrico.",
+     "chunks": [
+      "Es gibt",
+      "einen Fehler im Schaltplan"
+     ],
+     "ende": ".",
+     "gram": [
+      "kas-sein-gibt"
+     ],
+     "tags": [
+      {
+       "wort": "einen",
+       "fall": "A",
+       "genus": "m",
+       "wortart": "unbest"
+      }
+     ],
+     "detektiv": {
+      "i": 1,
+      "wort": "einen",
+      "falsch": [
+       "ein",
+       "einem",
+       "eine"
+      ],
+      "fall": "A",
+      "grund": "«es gibt» (hay) siempre lleva Akkusativ",
+      "fallen": [
+       [
+        "N",
+        "es el sujeto de la frase: ¿qué hay?"
+       ],
+       [
+        "D",
+        "es la persona que recibe algo: ¿a quién? (Wem?)"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "kas1-07",
+     "es": "Mañana llamo al cliente.",
+     "chunks": [
+      "Ich rufe",
+      "den Kunden morgen an"
+     ],
+     "ende": ".",
+     "gram": [
+      "kas-akk-verben"
+     ],
+     "tags": [
+      {
+       "wort": "den",
+       "fall": "A",
+       "genus": "m",
+       "wortart": "best"
+      }
+     ],
+     "detektiv": {
+      "i": 1,
+      "wort": "den",
+      "falsch": [
+       "der",
+       "dem",
+       "die"
+      ],
+      "fall": "A",
+      "grund": "anrufen lleva Akkusativ (aunque en español se diga «le»)",
+      "fallen": [
+       [
+        "D",
+        "anrufen lleva Dativ, como «le» en español"
+       ],
+       [
+        "N",
+        "es el sujeto: ¿quién o qué? (Wer? / Was?)"
+       ]
+      ],
+      "warum": "der Kunde añade -n fuera del Nominativ: den Kunden."
+     }
+    },
+    {
+     "id": "kas1-08",
+     "es": "¡Pregúntale al encargado!",
+     "chunks": [
+      "Frag doch",
+      "den Meister"
+     ],
+     "ende": "!",
+     "gram": [
+      "kas-akk-verben"
+     ],
+     "tags": [
+      {
+       "wort": "den",
+       "fall": "A",
+       "genus": "m",
+       "wortart": "best"
+      }
+     ],
+     "detektiv": {
+      "i": 1,
+      "wort": "den",
+      "falsch": [
+       "der",
+       "dem",
+       "die"
+      ],
+      "fall": "A",
+      "grund": "fragen lleva Akkusativ (aunque en español se diga «le»)",
+      "fallen": [
+       [
+        "D",
+        "fragen lleva Dativ, como «le» en español"
+       ],
+       [
+        "N",
+        "es el sujeto: ¿quién o qué? (Wer? / Was?)"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "kas1-09",
+     "es": "¿Es ese el inspector de la prueba DGUV?",
+     "chunks": [
+      "Ist das",
+      "der Prüfer für die DGUV-Prüfung"
+     ],
+     "ende": "?",
+     "gram": [
+      "kas-sein-gibt"
+     ],
+     "tags": [
+      {
+       "wort": "der",
+       "fall": "N",
+       "genus": "m",
+       "wortart": "best"
+      }
+     ],
+     "detektiv": {
+      "i": 1,
+      "wort": "der",
+      "falsch": [
+       "den",
+       "dem",
+       "die"
+      ],
+      "fall": "N",
+      "grund": "va con sein / werden / heißen: es la misma persona o cosa que el sujeto",
+      "fallen": [
+       [
+        "A",
+        "es el objeto directo del verbo: ¿qué es? (Was?)"
+       ],
+       [
+        "D",
+        "es la persona que recibe algo: ¿a quién? (Wem?)"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "kas1-10",
+     "es": "Pedimos un diferencial para la nave 2.",
+     "chunks": [
+      "Wir bestellen",
+      "einen FI-Schalter für Halle 2"
+     ],
+     "ende": ".",
+     "gram": [
+      "kas-wer-wen"
+     ],
+     "tags": [
+      {
+       "wort": "einen",
+       "fall": "A",
+       "genus": "m",
+       "wortart": "unbest"
+      }
+     ],
+     "detektiv": {
+      "i": 1,
+      "wort": "einen",
+      "falsch": [
+       "ein",
+       "einem",
+       "eine"
+      ],
+      "fall": "A",
+      "grund": "es el objeto directo: ¿a quién o qué? (Wen? / Was?)",
+      "fallen": [
+       [
+        "N",
+        "es el sujeto: ¿quién o qué? (Wer? / Was?)"
+       ],
+       [
+        "D",
+        "es la persona que recibe algo: ¿a quién? (Wem?)"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "kas1-11",
+     "es": "El fin de semana llama el abuelo desde España.",
+     "chunks": [
+      "Am Wochenende ruft",
+      "der Opa aus Spanien an"
+     ],
+     "ende": ".",
+     "gram": [
+      "kas-wer-wen"
+     ],
+     "tags": [
+      {
+       "wort": "der",
+       "fall": "N",
+       "genus": "m",
+       "wortart": "best"
+      }
+     ],
+     "detektiv": {
+      "i": 1,
+      "wort": "der",
+      "falsch": [
+       "den",
+       "dem",
+       "die"
+      ],
+      "fall": "N",
+      "grund": "es el sujeto: ¿quién o qué? (Wer? / Was?)",
+      "fallen": [
+       [
+        "A",
+        "es el objeto directo: ¿a quién o qué? (Wen? / Was?)"
+       ],
+       [
+        "D",
+        "es la persona que recibe algo: ¿a quién? (Wem?)"
+       ]
+      ],
+      "warum": "¿Quién llama? → der Opa: el sujeto. Aquí anrufen no tiene objeto."
+     }
+    },
+    {
+     "id": "kas1-12",
+     "es": "Necesito una cita con el médico de cabecera.",
+     "chunks": [
+      "Ich brauche",
+      "einen Termin beim Hausarzt"
+     ],
+     "ende": ".",
+     "gram": [
+      "kas-wer-wen"
+     ],
+     "tags": [
+      {
+       "wort": "einen",
+       "fall": "A",
+       "genus": "m",
+       "wortart": "unbest"
+      }
+     ],
+     "detektiv": {
+      "i": 1,
+      "wort": "einen",
+      "falsch": [
+       "ein",
+       "einem",
+       "eine"
+      ],
+      "fall": "A",
+      "grund": "es el objeto directo: ¿a quién o qué? (Wen? / Was?)",
+      "fallen": [
+       [
+        "N",
+        "es el sujeto: ¿quién o qué? (Wer? / Was?)"
+       ],
+       [
+        "D",
+        "es la persona que recibe algo: ¿a quién? (Wem?)"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "kas1-13",
+     "es": "La funcionaria necesita el contrato de alquiler.",
+     "chunks": [
+      "Die Sachbearbeiterin braucht",
+      "den Mietvertrag"
+     ],
+     "ende": ".",
+     "gram": [
+      "kas-wer-wen"
+     ],
+     "tags": [
+      {
+       "wort": "den",
+       "fall": "A",
+       "genus": "m",
+       "wortart": "best"
+      }
+     ],
+     "detektiv": {
+      "i": 1,
+      "wort": "den",
+      "falsch": [
+       "der",
+       "dem",
+       "die"
+      ],
+      "fall": "A",
+      "grund": "es el objeto directo: ¿a quién o qué? (Wen? / Was?)",
+      "fallen": [
+       [
+        "N",
+        "es el sujeto: ¿quién o qué? (Wer? / Was?)"
+       ],
+       [
+        "D",
+        "es la persona que recibe algo: ¿a quién? (Wem?)"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "kas1-14",
+     "es": "El queso está hoy de oferta.",
+     "chunks": [
+      "Der Käse ist heute im Angebot"
+     ],
+     "ende": ".",
+     "gram": [
+      "kas-wer-wen"
+     ],
+     "tags": [
+      {
+       "wort": "Der",
+       "fall": "N",
+       "genus": "m",
+       "wortart": "best"
+      }
+     ],
+     "detektiv": {
+      "i": 0,
+      "wort": "Der",
+      "falsch": [
+       "den",
+       "dem",
+       "die"
+      ],
+      "fall": "N",
+      "grund": "es el sujeto: ¿quién o qué? (Wer? / Was?)",
+      "fallen": [
+       [
+        "A",
+        "es el objeto directo: ¿a quién o qué? (Wen? / Was?)"
+       ],
+       [
+        "D",
+        "es la persona que recibe algo: ¿a quién? (Wem?)"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "kas1-15",
+     "es": "¿Coges un carro de la compra?",
+     "chunks": [
+      "Nimmst du",
+      "einen Einkaufswagen"
+     ],
+     "ende": "?",
+     "gram": [
+      "kas-wer-wen"
+     ],
+     "tags": [
+      {
+       "wort": "einen",
+       "fall": "A",
+       "genus": "m",
+       "wortart": "unbest"
+      }
+     ],
+     "detektiv": {
+      "i": 1,
+      "wort": "einen",
+      "falsch": [
+       "ein",
+       "einem",
+       "eine"
+      ],
+      "fall": "A",
+      "grund": "es el objeto directo: ¿a quién o qué? (Wen? / Was?)",
+      "fallen": [
+       [
+        "N",
+        "es el sujeto: ¿quién o qué? (Wer? / Was?)"
+       ],
+       [
+        "D",
+        "es la persona que recibe algo: ¿a quién? (Wem?)"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "kas1-16",
+     "es": "El penalti lo para el portero.",
+     "chunks": [
+      "Den Elfmeter hält der Torwart"
+     ],
+     "ende": ".",
+     "gram": [
+      "kas-wer-wen"
+     ],
+     "tags": [
+      {
+       "wort": "Den",
+       "fall": "A",
+       "genus": "m",
+       "wortart": "best"
+      }
+     ],
+     "detektiv": {
+      "i": 0,
+      "wort": "Den",
+      "falsch": [
+       "der",
+       "dem",
+       "die"
+      ],
+      "fall": "A",
+      "grund": "es el objeto directo: ¿a quién o qué? (Wen? / Was?)",
+      "fallen": [
+       [
+        "N",
+        "es el sujeto: ¿quién o qué? (Wer? / Was?)"
+       ],
+       [
+        "D",
+        "es la persona que recibe algo: ¿a quién? (Wem?)"
+       ]
+      ],
+      "warum": "¿Qué para? → den Elfmeter (objeto directo). El sujeto es der Torwart, aunque vaya detrás."
+     }
+    },
+    {
+     "id": "kas1-17",
+     "es": "El sábado seguro que gana el BVB.",
+     "chunks": [
+      "Am Samstag gewinnt",
+      "der BVB bestimmt"
+     ],
+     "ende": ".",
+     "gram": [
+      "kas-wer-wen"
+     ],
+     "tags": [
+      {
+       "wort": "der",
+       "fall": "N",
+       "genus": "m",
+       "wortart": "best"
+      }
+     ],
+     "detektiv": {
+      "i": 1,
+      "wort": "der",
+      "falsch": [
+       "den",
+       "dem",
+       "die"
+      ],
+      "fall": "N",
+      "grund": "es el sujeto: ¿quién o qué? (Wer? / Was?)",
+      "fallen": [
+       [
+        "A",
+        "es el objeto directo: ¿a quién o qué? (Wen? / Was?)"
+       ],
+       [
+        "D",
+        "es la persona que recibe algo: ¿a quién? (Wem?)"
+       ]
+      ],
+      "warum": "¿Quién gana? → der BVB (der Ballspielverein): el sujeto."
+     }
+    },
+    {
+     "id": "kas1-18",
+     "es": "¿Conoces al conserje?",
+     "chunks": [
+      "Kennst du",
+      "den Hausmeister"
+     ],
+     "ende": "?",
+     "gram": [
+      "kas-wer-wen"
+     ],
+     "tags": [
+      {
+       "wort": "den",
+       "fall": "A",
+       "genus": "m",
+       "wortart": "best"
+      }
+     ],
+     "detektiv": {
+      "i": 1,
+      "wort": "den",
+      "falsch": [
+       "der",
+       "dem",
+       "die"
+      ],
+      "fall": "A",
+      "grund": "es el objeto directo: ¿a quién o qué? (Wen? / Was?)",
+      "fallen": [
+       [
+        "N",
+        "es el sujeto: ¿quién o qué? (Wer? / Was?)"
+       ],
+       [
+        "D",
+        "es la persona que recibe algo: ¿a quién? (Wem?)"
+       ]
+      ],
+      "warum": "«al conserje»: la «a personal» del español no cambia nada; kennen lleva Akkusativ."
+     }
+    },
+    {
+     "id": "kas1-19",
+     "es": "Buscamos un electricista con experiencia.",
+     "chunks": [
+      "Wir suchen",
+      "einen Elektriker mit Erfahrung"
+     ],
+     "ende": ".",
+     "gram": [
+      "kas-wer-wen"
+     ],
+     "tags": [
+      {
+       "wort": "einen",
+       "fall": "A",
+       "genus": "m",
+       "wortart": "unbest"
+      }
+     ],
+     "detektiv": {
+      "i": 1,
+      "wort": "einen",
+      "falsch": [
+       "ein",
+       "einem",
+       "eine"
+      ],
+      "fall": "A",
+      "grund": "es el objeto directo: ¿a quién o qué? (Wen? / Was?)",
+      "fallen": [
+       [
+        "N",
+        "es el sujeto: ¿quién o qué? (Wer? / Was?)"
+       ],
+       [
+        "D",
+        "es la persona que recibe algo: ¿a quién? (Wem?)"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "kas1-20",
+     "es": "Mañana le pregunto al jefe.",
+     "chunks": [
+      "Morgen frage ich",
+      "den Chef"
+     ],
+     "ende": ".",
+     "gram": [
+      "kas-akk-verben"
+     ],
+     "tags": [
+      {
+       "wort": "den",
+       "fall": "A",
+       "genus": "m",
+       "wortart": "best"
+      }
+     ],
+     "detektiv": {
+      "i": 1,
+      "wort": "den",
+      "falsch": [
+       "der",
+       "dem",
+       "die"
+      ],
+      "fall": "A",
+      "grund": "fragen lleva Akkusativ (aunque en español se diga «le»)",
+      "fallen": [
+       [
+        "D",
+        "fragen lleva Dativ, como «le» en español"
+       ],
+       [
+        "N",
+        "es el sujeto: ¿quién o qué? (Wer? / Was?)"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "kas1-21",
+     "es": "El cliente le pide ayuda al técnico.",
+     "chunks": [
+      "Der Kunde bittet",
+      "den Techniker um Hilfe"
+     ],
+     "ende": ".",
+     "gram": [
+      "kas-akk-verben"
+     ],
+     "tags": [
+      {
+       "wort": "den",
+       "fall": "A",
+       "genus": "m",
+       "wortart": "best"
+      }
+     ],
+     "detektiv": {
+      "i": 1,
+      "wort": "den",
+      "falsch": [
+       "der",
+       "dem",
+       "die"
+      ],
+      "fall": "A",
+      "grund": "bitten lleva Akkusativ (aunque en español se diga «le»)",
+      "fallen": [
+       [
+        "D",
+        "bitten lleva Dativ, como «le» en español"
+       ],
+       [
+        "N",
+        "es el sujeto: ¿quién o qué? (Wer? / Was?)"
+       ]
+      ],
+      "warum": "jemanden um etwas bitten: la persona en Akkusativ; lo que pides va con um."
+     }
+    },
+    {
+     "id": "kas1-22",
+     "es": "¿Quién ha dejado abierto el armario eléctrico?",
+     "chunks": [
+      "Wer hat",
+      "den Schaltschrank offen gelassen"
+     ],
+     "ende": "?",
+     "gram": [
+      "kas-wer-wen"
+     ],
+     "tags": [
+      {
+       "wort": "den",
+       "fall": "A",
+       "genus": "m",
+       "wortart": "best"
+      }
+     ],
+     "detektiv": {
+      "i": 1,
+      "wort": "den",
+      "falsch": [
+       "der",
+       "dem",
+       "die"
+      ],
+      "fall": "A",
+      "grund": "es el objeto directo: ¿a quién o qué? (Wen? / Was?)",
+      "fallen": [
+       [
+        "N",
+        "es el sujeto: ¿quién o qué? (Wer? / Was?)"
+       ],
+       [
+        "D",
+        "es la persona que recibe algo: ¿a quién? (Wem?)"
+       ]
+      ],
+      "warum": "Wer es el sujeto. ¿Qué ha dejado abierto? → den Schaltschrank."
+     }
+    },
+    {
+     "id": "kas1-23",
+     "es": "Necesito la escalera del almacén.",
+     "chunks": [
+      "Ich brauche",
+      "die Leiter aus dem Lager"
+     ],
+     "ende": ".",
+     "gram": [
+      "kas-wer-wen"
+     ],
+     "tags": [
+      {
+       "wort": "die",
+       "fall": "A",
+       "genus": "f",
+       "wortart": "best"
+      }
+     ],
+     "detektiv": {
+      "i": 1,
+      "wort": "die",
+      "falsch": [
+       "der",
+       "den",
+       "dem"
+      ],
+      "fall": "A",
+      "grund": "es el objeto directo: ¿a quién o qué? (Wen? / Was?)",
+      "fallen": [
+       [
+        "N",
+        "es el sujeto: ¿quién o qué? (Wer? / Was?)"
+       ],
+       [
+        "D",
+        "es la persona que recibe algo: ¿a quién? (Wem?)"
+       ]
+      ],
+      "warum": "die Leiter es femenino: en Akkusativ no cambia."
+     }
+    },
+    {
+     "id": "kas1-24",
+     "es": "¿Tienes el aparato de medición?",
+     "chunks": [
+      "Hast du",
+      "das Messgerät"
+     ],
+     "ende": "?",
+     "gram": [
+      "kas-wer-wen"
+     ],
+     "tags": [
+      {
+       "wort": "das",
+       "fall": "A",
+       "genus": "n",
+       "wortart": "best"
+      }
+     ],
+     "detektiv": {
+      "i": 1,
+      "wort": "das",
+      "falsch": [
+       "dem",
+       "den",
+       "der"
+      ],
+      "fall": "A",
+      "grund": "es el objeto directo: ¿a quién o qué? (Wen? / Was?)",
+      "fallen": [
+       [
+        "N",
+        "es el sujeto: ¿quién o qué? (Wer? / Was?)"
+       ],
+       [
+        "D",
+        "es la persona que recibe algo: ¿a quién? (Wem?)"
+       ]
+      ],
+      "warum": "das Messgerät es neutro: en Akkusativ no cambia."
+     }
+    },
+    {
+     "id": "kas1-25",
+     "es": "Hoy cambiamos el motor.",
+     "chunks": [
+      "Heute tauschen wir",
+      "den Motor aus"
+     ],
+     "ende": ".",
+     "gram": [
+      "kas-wer-wen"
+     ],
+     "tags": [
+      {
+       "wort": "den",
+       "fall": "A",
+       "genus": "m",
+       "wortart": "best"
+      }
+     ],
+     "detektiv": {
+      "i": 1,
+      "wort": "den",
+      "falsch": [
+       "der",
+       "dem",
+       "die"
+      ],
+      "fall": "A",
+      "grund": "es el objeto directo: ¿a quién o qué? (Wen? / Was?)",
+      "fallen": [
+       [
+        "N",
+        "es el sujeto: ¿quién o qué? (Wer? / Was?)"
+       ],
+       [
+        "D",
+        "es la persona que recibe algo: ¿a quién? (Wem?)"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "kas1-26",
+     "es": "¿Tiene cita?",
+     "chunks": [
+      "Haben Sie",
+      "einen Termin"
+     ],
+     "ende": "?",
+     "gram": [
+      "kas-wer-wen"
+     ],
+     "tags": [
+      {
+       "wort": "einen",
+       "fall": "A",
+       "genus": "m",
+       "wortart": "unbest"
+      }
+     ],
+     "detektiv": {
+      "i": 1,
+      "wort": "einen",
+      "falsch": [
+       "ein",
+       "einem",
+       "eine"
+      ],
+      "fall": "A",
+      "grund": "es el objeto directo: ¿a quién o qué? (Wen? / Was?)",
+      "fallen": [
+       [
+        "N",
+        "es el sujeto: ¿quién o qué? (Wer? / Was?)"
+       ],
+       [
+        "D",
+        "es la persona que recibe algo: ¿a quién? (Wem?)"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "kas1-27",
+     "es": "¿Cuándo viene el técnico?",
+     "chunks": [
+      "Wann kommt",
+      "der Techniker"
+     ],
+     "ende": "?",
+     "gram": [
+      "kas-wer-wen"
+     ],
+     "tags": [
+      {
+       "wort": "der",
+       "fall": "N",
+       "genus": "m",
+       "wortart": "best"
+      }
+     ],
+     "detektiv": {
+      "i": 1,
+      "wort": "der",
+      "falsch": [
+       "den",
+       "dem",
+       "die"
+      ],
+      "fall": "N",
+      "grund": "es el sujeto: ¿quién o qué? (Wer? / Was?)",
+      "fallen": [
+       [
+        "A",
+        "es el objeto directo: ¿a quién o qué? (Wen? / Was?)"
+       ],
+       [
+        "D",
+        "es la persona que recibe algo: ¿a quién? (Wem?)"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "kas1-28",
+     "es": "Hay un cortocircuito en la nave 3.",
+     "chunks": [
+      "Es gibt",
+      "einen Kurzschluss in Halle 3"
+     ],
+     "ende": ".",
+     "gram": [
+      "kas-sein-gibt"
+     ],
+     "tags": [
+      {
+       "wort": "einen",
+       "fall": "A",
+       "genus": "m",
+       "wortart": "unbest"
+      }
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "einen",
+      "falsch": [
+       "ein",
+       "einem",
+       "eine"
+      ],
+      "hinweis": "Akkusativ: «es gibt» (hay) siempre lleva Akkusativ."
+     }
+    },
+    {
+     "id": "kas1-29",
+     "es": "El electricista repara el interruptor.",
+     "chunks": [
+      "Der Elektriker repariert",
+      "den Schalter"
+     ],
+     "ende": ".",
+     "gram": [
+      "kas-wer-wen"
+     ],
+     "tags": [
+      {
+       "wort": "den",
+       "fall": "A",
+       "genus": "m",
+       "wortart": "best"
+      }
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "den",
+      "falsch": [
+       "der",
+       "dem",
+       "die"
+      ],
+      "hinweis": "Akkusativ: es el objeto directo: ¿a quién o qué? (Wen? / Was?)."
+     }
+    },
+    {
+     "id": "kas1-30",
+     "es": "El proveedor trae los repuestos a las ocho.",
+     "chunks": [
+      "Der Lieferant bringt die Ersatzteile um acht"
+     ],
+     "ende": ".",
+     "gram": [
+      "kas-wer-wen"
+     ],
+     "tags": [
+      {
+       "wort": "Der",
+       "fall": "N",
+       "genus": "m",
+       "wortart": "best"
+      }
+     ],
+     "luecke": {
+      "i": 0,
+      "wort": "Der",
+      "falsch": [
+       "den",
+       "dem",
+       "die"
+      ],
+      "hinweis": "Nominativ: es el sujeto: ¿quién o qué? (Wer? / Was?)."
+     }
+    },
+    {
+     "id": "kas1-31",
+     "es": "Busco el albarán.",
+     "chunks": [
+      "Ich suche",
+      "den Lieferschein"
+     ],
+     "ende": ".",
+     "gram": [
+      "kas-wer-wen"
+     ],
+     "tags": [
+      {
+       "wort": "den",
+       "fall": "A",
+       "genus": "m",
+       "wortart": "best"
+      }
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "den",
+      "falsch": [
+       "der",
+       "dem",
+       "die"
+      ],
+      "hinweis": "Akkusativ: es el objeto directo: ¿a quién o qué? (Wen? / Was?)."
+     }
+    },
+    {
+     "id": "kas1-32",
+     "es": "En el súper compro una caja de agua.",
+     "chunks": [
+      "Im Supermarkt kaufe ich",
+      "einen Kasten Wasser"
+     ],
+     "ende": ".",
+     "gram": [
+      "kas-wer-wen"
+     ],
+     "tags": [
+      {
+       "wort": "einen",
+       "fall": "A",
+       "genus": "m",
+       "wortart": "unbest"
+      }
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "einen",
+      "falsch": [
+       "ein",
+       "einem",
+       "eine"
+      ],
+      "hinweis": "Akkusativ: es el objeto directo: ¿a quién o qué? (Wen? / Was?)."
+     }
+    },
+    {
+     "id": "kas1-33",
+     "es": "Llame al conserje, por favor.",
+     "chunks": [
+      "Rufen Sie bitte",
+      "den Hausmeister an"
+     ],
+     "ende": "!",
+     "gram": [
+      "kas-akk-verben"
+     ],
+     "tags": [
+      {
+       "wort": "den",
+       "fall": "A",
+       "genus": "m",
+       "wortart": "best"
+      }
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "den",
+      "falsch": [
+       "der",
+       "dem",
+       "die"
+      ],
+      "hinweis": "Akkusativ: anrufen lleva Akkusativ (aunque en español se diga «le»)."
+     }
+    },
+    {
+     "id": "kas1-34",
+     "es": "Eso es un problema para la producción.",
+     "chunks": [
+      "Das ist",
+      "ein Problem für die Produktion"
+     ],
+     "ende": ".",
+     "gram": [
+      "kas-sein-gibt"
+     ],
+     "tags": [
+      {
+       "wort": "ein",
+       "fall": "N",
+       "genus": "n",
+       "wortart": "unbest"
+      }
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "ein",
+      "falsch": [
+       "einen",
+       "einem",
+       "eine"
+      ],
+      "hinweis": "Nominativ: va con sein / werden / heißen: es la misma persona o cosa que el sujeto."
+     }
+    },
+    {
+     "id": "kas1-35",
+     "es": "El árbitro pita un penalti.",
+     "chunks": [
+      "Der Schiedsrichter pfeift",
+      "einen Elfmeter"
+     ],
+     "ende": ".",
+     "gram": [
+      "kas-wer-wen"
+     ],
+     "tags": [
+      {
+       "wort": "einen",
+       "fall": "A",
+       "genus": "m",
+       "wortart": "unbest"
+      }
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "einen",
+      "falsch": [
+       "ein",
+       "einem",
+       "eine"
+      ],
+      "hinweis": "Akkusativ: es el objeto directo: ¿a quién o qué? (Wen? / Was?)."
+     }
+    },
+    {
+     "id": "kas1-36",
+     "es": "¿Ya tienes médico de cabecera en Alemania?",
+     "chunks": [
+      "Hast du schon",
+      "einen Hausarzt in Deutschland"
+     ],
+     "ende": "?",
+     "gram": [
+      "kas-wer-wen"
+     ],
+     "tags": [
+      {
+       "wort": "einen",
+       "fall": "A",
+       "genus": "m",
+       "wortart": "unbest"
+      }
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "einen",
+      "falsch": [
+       "ein",
+       "einem",
+       "eine"
+      ],
+      "hinweis": "Akkusativ: es el objeto directo: ¿a quién o qué? (Wen? / Was?)."
+     }
+    },
+    {
+     "id": "kas1-37",
+     "es": "En agosto visito a mis padres en España.",
+     "chunks": [
+      "Im August besuche ich",
+      "meine Eltern in Spanien"
+     ],
+     "ende": ".",
+     "gram": [
+      "kas-akk-verben"
+     ],
+     "tags": [
+      {
+       "wort": "meine",
+       "fall": "A",
+       "genus": "pl",
+       "wortart": "poss"
+      }
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "meine",
+      "falsch": [
+       "meiner",
+       "meinen",
+       "mein"
+      ],
+      "hinweis": "Akkusativ: besuchen lleva Akkusativ (aunque en español se diga «le»). Sin «zu»: la «a personal» del español no se traduce."
+     }
+    },
+    {
+     "id": "kas1-38",
+     "es": "¿Ves el fallo?",
+     "chunks": [
+      "Siehst du",
+      "den Fehler"
+     ],
+     "ende": "?",
+     "gram": [
+      "kas-wer-wen"
+     ],
+     "tags": [
+      {
+       "wort": "den",
+       "fall": "A",
+       "genus": "m",
+       "wortart": "best"
+      }
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "den",
+      "falsch": [
+       "der",
+       "dem",
+       "die"
+      ],
+      "hinweis": "Akkusativ: es el objeto directo: ¿a quién o qué? (Wen? / Was?)."
+     }
+    },
+    {
+     "id": "kas1-39",
+     "es": "El aprendiz busca el martillo.",
+     "chunks": [
+      "der Azubi",
+      "sucht",
+      "den Hammer"
+     ],
+     "ende": ".",
+     "gram": [
+      "kas-wer-wen"
+     ],
+     "tags": [
+      {
+       "wort": "der",
+       "fall": "N",
+       "genus": "m",
+       "wortart": "best"
+      },
+      {
+       "wort": "den",
+       "fall": "A",
+       "genus": "m",
+       "wortart": "best"
+      }
+     ],
+     "loesungen": [
+      "012",
+      "210"
+     ]
+    },
+    {
+     "id": "kas1-40",
+     "es": "El jefe llama mañana al cliente.",
+     "chunks": [
+      "der Chef",
+      "ruft",
+      "den Kunden",
+      "morgen",
+      "an"
+     ],
+     "ende": ".",
+     "gram": [
+      "kas-akk-verben"
+     ],
+     "tags": [
+      {
+       "wort": "der",
+       "fall": "N",
+       "genus": "m",
+       "wortart": "best"
+      },
+      {
+       "wort": "den",
+       "fall": "A",
+       "genus": "m",
+       "wortart": "best"
+      }
+     ],
+     "loesungen": [
+      "01234",
+      "01324",
+      "31024",
+      "21034"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "s2",
+   "nr": 2,
+   "emoji": "🎁",
+   "titel": "Dativ: wer etwas bekommt",
+   "es": "Dativ: la persona que recibe y los verbos con Dativ",
+   "bereit": true,
+   "ziel": "Reconocer a la persona que recibe algo (Wem? → Dativ) y los verbos que piden Dativ: helfen, danken, gefallen, gehören, passen, schmecken, fehlen …",
+   "faelle": [
+    "N",
+    "A",
+    "D"
+   ],
+   "tabellen": [
+    "artikel",
+    "ein",
+    "pronomen"
+   ],
+   "abschnitte": [
+    {
+     "h": "Wem? → Dativ: la persona que recibe",
+     "fall": "D",
+     "p": "geben, zeigen, schicken, erklären, bringen, schreiben, sagen: la persona que recibe va en Dativ y la cosa en Akkusativ. Como en español «le doy (a él) la llave (la cosa)».",
+     "liste": [
+      "Ich gebe dem Prüfer den Schlüssel für den Keller.",
+      "Ich schicke der Firma den Prüfbericht per E-Mail."
+     ]
+    },
+    {
+     "h": "Verbos que piden Dativ",
+     "fall": "D",
+     "p": "helfen (ayudar), danken (dar las gracias), antworten (contestar a alguien), gratulieren (felicitar), glauben (creer a alguien): en español parecen objeto directo, pero en alemán van en Dativ.",
+     "liste": [
+      "Kannst du mir kurz helfen?",
+      "Ich danke den Elektrikern für die Hilfe."
+     ]
+    },
+    {
+     "h": "Como «me gusta»: gefallen, schmecken, passen, fehlen, gehören, wehtun",
+     "fall": "D",
+     "p": "La persona va en Dativ y la cosa es el sujeto (Nominativ), igual que en «me gusta el pan». Ojo con fehlen: «echo de menos a mi familia» → Meine Familie fehlt mir (la familia es el sujeto).",
+     "liste": [
+      "Die neue Halle gefällt dem Chef.",
+      "Mir tut der Rücken weh.",
+      "Meine Familie fehlt mir sehr."
+     ]
+    },
+    {
+     "h": "Orden: primero el Dativ",
+     "fall": "A",
+     "p": "Si la persona y la cosa son sustantivos, primero va el Dativ: Der Chef erklärt dem Azubi den Schaltplan. Si la cosa es un pronombre (es, ihn, sie), va delante: Ich zeige es Ihnen morgen.",
+     "liste": [
+      "Der Chef erklärt dem Azubi den Schaltplan.",
+      "Ich zeige es Ihnen morgen."
+     ]
+    }
+   ],
+   "tricks": [
+    "Formas del Dativ: dem (masculino y neutro), der (femenino), den (plural). ein → einem, eine → einer.",
+    "En Dativ plural el sustantivo añade -n: den Kindern, den Elektrikern. Sin -n si ya termina en -n o en -s: den Kollegen, den Fans.",
+    "«Me gusta, me duele, me falta, me viene bien» → mir: Das gefällt mir, mir tut … weh, mir fehlt …, das passt mir.",
+    "Pronombres en Dativ: mir, dir, ihm, ihr, ihm, uns, euch, ihnen, Ihnen."
+   ],
+   "fehler": [
+    {
+     "falsch": "Ich helfe dich.",
+     "richtig": "Ich helfe dir.",
+     "warum": "helfen lleva Dativ."
+    },
+    {
+     "falsch": "Kannst du mich helfen?",
+     "richtig": "Kannst du mir helfen?",
+     "warum": "helfen lleva Dativ: mir."
+    },
+    {
+     "falsch": "Das gefällt mich.",
+     "richtig": "Das gefällt mir.",
+     "warum": "Como «me gusta»: la persona va en Dativ."
+    },
+    {
+     "falsch": "Ich gebe den Chef den Bericht.",
+     "richtig": "Ich gebe dem Chef den Bericht.",
+     "warum": "El jefe recibe el informe: Dativ masculino → dem."
+    },
+    {
+     "falsch": "Ich vermisse mir meine Familie. / Ich fehle meine Familie.",
+     "richtig": "Meine Familie fehlt mir.",
+     "warum": "Con fehlen, lo que echas de menos es el sujeto; tú vas en Dativ. (También: Ich vermisse meine Familie.)"
+    },
+    {
+     "falsch": "Ich antworte die E-Mail.",
+     "richtig": "Ich antworte auf die E-Mail. / Ich beantworte die E-Mail.",
+     "warum": "antworten: a la persona en Dativ (dem Kunden), a la cosa con auf + Akkusativ; beantworten + Akkusativ."
+    }
+   ],
+   "saetze": [
+    {
+     "id": "kas2-01",
+     "es": "Ayudo al compañero en el almacén.",
+     "chunks": [
+      "Ich helfe",
+      "dem Kollegen im Lager"
+     ],
+     "ende": ".",
+     "gram": [
+      "kas-dativ-verben"
+     ],
+     "tags": [
+      {
+       "wort": "dem",
+       "fall": "D",
+       "genus": "m",
+       "wortart": "best"
+      }
+     ],
+     "detektiv": {
+      "i": 1,
+      "wort": "dem",
+      "falsch": [
+       "den",
+       "der",
+       "die"
+      ],
+      "fall": "D",
+      "grund": "helfen lleva Dativ",
+      "fallen": [
+       [
+        "A",
+        "helfen lleva Akkusativ: es el objeto directo (Wen?)"
+       ],
+       [
+        "N",
+        "es el sujeto: ¿quién o qué? (Wer? / Was?)"
+       ]
+      ],
+      "warum": "der Kollege añade -n: dem Kollegen."
+     }
+    },
+    {
+     "id": "kas2-02",
+     "es": "¿Me puedes ayudar un momento?",
+     "chunks": [
+      "Kannst du",
+      "mir kurz helfen"
+     ],
+     "ende": "?",
+     "gram": [
+      "kas-dativ-verben"
+     ],
+     "tags": [
+      {
+       "wort": "mir",
+       "fall": "D",
+       "genus": null,
+       "wortart": "pron",
+       "person": "1sg"
+      }
+     ],
+     "detektiv": {
+      "i": 1,
+      "wort": "mir",
+      "falsch": [
+       "mich",
+       "ich",
+       "dir"
+      ],
+      "fall": "D",
+      "grund": "helfen lleva Dativ",
+      "fallen": [
+       [
+        "A",
+        "helfen lleva Akkusativ: es el objeto directo (Wen?)"
+       ],
+       [
+        "N",
+        "es el sujeto: ¿quién o qué? (Wer? / Was?)"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "kas2-03",
+     "es": "El destornillador es del aprendiz.",
+     "chunks": [
+      "Der Schraubendreher gehört",
+      "dem Azubi"
+     ],
+     "ende": ".",
+     "gram": [
+      "kas-dativ-verben"
+     ],
+     "tags": [
+      {
+       "wort": "dem",
+       "fall": "D",
+       "genus": "m",
+       "wortart": "best"
+      }
+     ],
+     "detektiv": {
+      "i": 1,
+      "wort": "dem",
+      "falsch": [
+       "den",
+       "der",
+       "die"
+      ],
+      "fall": "D",
+      "grund": "gehören lleva Dativ",
+      "fallen": [
+       [
+        "A",
+        "gehören lleva Akkusativ: es el objeto directo (Wen?)"
+       ],
+       [
+        "N",
+        "es el sujeto: ¿quién o qué? (Wer? / Was?)"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "kas2-04",
+     "es": "¿De quién es el casco?",
+     "chunks": [
+      "Wem gehört",
+      "der Helm"
+     ],
+     "ende": "?",
+     "gram": [
+      "kas-wer-wen"
+     ],
+     "tags": [
+      {
+       "wort": "der",
+       "fall": "N",
+       "genus": "m",
+       "wortart": "best"
+      }
+     ],
+     "detektiv": {
+      "i": 1,
+      "wort": "der",
+      "falsch": [
+       "den",
+       "dem",
+       "die"
+      ],
+      "fall": "N",
+      "grund": "es el sujeto: ¿quién o qué? (Wer? / Was?)",
+      "fallen": [
+       [
+        "A",
+        "es el objeto directo: ¿a quién o qué? (Wen? / Was?)"
+       ],
+       [
+        "D",
+        "es la persona que recibe algo: ¿a quién? (Wem?)"
+       ]
+      ],
+      "warum": "Wem pregunta por la persona (Dativ). ¿Qué es de alguien? → der Helm: el sujeto."
+     }
+    },
+    {
+     "id": "kas2-05",
+     "es": "Le doy al inspector la llave del sótano.",
+     "chunks": [
+      "Ich gebe",
+      "dem Prüfer den Schlüssel für den Keller"
+     ],
+     "ende": ".",
+     "gram": [
+      "kas-empfaenger"
+     ],
+     "tags": [
+      {
+       "wort": "dem",
+       "fall": "D",
+       "genus": "m",
+       "wortart": "best"
+      }
+     ],
+     "detektiv": {
+      "i": 1,
+      "wort": "dem",
+      "falsch": [
+       "den",
+       "der",
+       "die"
+      ],
+      "fall": "D",
+      "grund": "es la persona que recibe algo: ¿a quién? (Wem?)",
+      "fallen": [
+       [
+        "A",
+        "es el objeto directo: ¿a quién o qué? (Wen? / Was?)"
+       ],
+       [
+        "N",
+        "es el sujeto: ¿quién o qué? (Wer? / Was?)"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "kas2-06",
+     "es": "El conserje le da la llave al inspector.",
+     "chunks": [
+      "Der Hausmeister gibt dem Prüfer",
+      "den Schlüssel"
+     ],
+     "ende": ".",
+     "gram": [
+      "kas-empfaenger"
+     ],
+     "tags": [
+      {
+       "wort": "den",
+       "fall": "A",
+       "genus": "m",
+       "wortart": "best"
+      }
+     ],
+     "detektiv": {
+      "i": 1,
+      "wort": "den",
+      "falsch": [
+       "der",
+       "dem",
+       "die"
+      ],
+      "fall": "A",
+      "grund": "es la cosa que se da, se envía o se explica: objeto directo (Was?)",
+      "fallen": [
+       [
+        "D",
+        "es la persona que recibe algo: ¿a quién? (Wem?)"
+       ],
+       [
+        "N",
+        "es el sujeto: ¿quién o qué? (Wer? / Was?)"
+       ]
+      ],
+      "warum": "dem Prüfer recibe (Dativ); la cosa que da es der Schlüssel → den Schlüssel."
+     }
+    },
+    {
+     "id": "kas2-07",
+     "es": "Enséñele el cuadro al inspector, por favor.",
+     "chunks": [
+      "Zeigen Sie",
+      "dem Prüfer bitte den Verteiler"
+     ],
+     "ende": ".",
+     "gram": [
+      "kas-empfaenger"
+     ],
+     "tags": [
+      {
+       "wort": "dem",
+       "fall": "D",
+       "genus": "m",
+       "wortart": "best"
+      }
+     ],
+     "detektiv": {
+      "i": 1,
+      "wort": "dem",
+      "falsch": [
+       "den",
+       "der",
+       "die"
+      ],
+      "fall": "D",
+      "grund": "es la persona que recibe algo: ¿a quién? (Wem?)",
+      "fallen": [
+       [
+        "A",
+        "es el objeto directo: ¿a quién o qué? (Wen? / Was?)"
+       ],
+       [
+        "N",
+        "es el sujeto: ¿quién o qué? (Wer? / Was?)"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "kas2-08",
+     "es": "Le envío el informe de inspección a la empresa por email.",
+     "chunks": [
+      "Ich schicke",
+      "der Firma den Prüfbericht per E-Mail"
+     ],
+     "ende": ".",
+     "gram": [
+      "kas-empfaenger"
+     ],
+     "tags": [
+      {
+       "wort": "der",
+       "fall": "D",
+       "genus": "f",
+       "wortart": "best"
+      }
+     ],
+     "detektiv": {
+      "i": 1,
+      "wort": "der",
+      "falsch": [
+       "den",
+       "dem",
+       "die"
+      ],
+      "fall": "D",
+      "grund": "es la persona que recibe algo: ¿a quién? (Wem?)",
+      "fallen": [
+       [
+        "A",
+        "es el objeto directo: ¿a quién o qué? (Wen? / Was?)"
+       ],
+       [
+        "N",
+        "es el sujeto: ¿quién o qué? (Wer? / Was?)"
+       ]
+      ],
+      "warum": "die Firma recibe el informe: Dativ femenino → der Firma."
+     }
+    },
+    {
+     "id": "kas2-09",
+     "es": "¿Le puedes explicar el esquema al aprendiz?",
+     "chunks": [
+      "Kannst du",
+      "dem Azubi den Schaltplan erklären"
+     ],
+     "ende": "?",
+     "gram": [
+      "kas-empfaenger"
+     ],
+     "tags": [
+      {
+       "wort": "dem",
+       "fall": "D",
+       "genus": "m",
+       "wortart": "best"
+      }
+     ],
+     "detektiv": {
+      "i": 1,
+      "wort": "dem",
+      "falsch": [
+       "den",
+       "der",
+       "die"
+      ],
+      "fall": "D",
+      "grund": "es la persona que recibe algo: ¿a quién? (Wem?)",
+      "fallen": [
+       [
+        "A",
+        "es el objeto directo: ¿a quién o qué? (Wen? / Was?)"
+       ],
+       [
+        "N",
+        "es el sujeto: ¿quién o qué? (Wer? / Was?)"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "kas2-10",
+     "es": "Al jefe le gusta la nave nueva.",
+     "chunks": [
+      "Die neue Halle gefällt",
+      "dem Chef"
+     ],
+     "ende": ".",
+     "gram": [
+      "kas-dativ-verben"
+     ],
+     "tags": [
+      {
+       "wort": "dem",
+       "fall": "D",
+       "genus": "m",
+       "wortart": "best"
+      }
+     ],
+     "detektiv": {
+      "i": 1,
+      "wort": "dem",
+      "falsch": [
+       "den",
+       "der",
+       "die"
+      ],
+      "fall": "D",
+      "grund": "gefallen lleva Dativ",
+      "fallen": [
+       [
+        "A",
+        "gefallen lleva Akkusativ: es el objeto directo (Wen?)"
+       ],
+       [
+        "N",
+        "es el sujeto: ¿quién o qué? (Wer? / Was?)"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "kas2-11",
+     "es": "Me duele la espalda.",
+     "chunks": [
+      "Mir tut der Rücken weh"
+     ],
+     "ende": ".",
+     "gram": [
+      "kas-dativ-verben"
+     ],
+     "tags": [
+      {
+       "wort": "Mir",
+       "fall": "D",
+       "genus": null,
+       "wortart": "pron",
+       "person": "1sg"
+      }
+     ],
+     "detektiv": {
+      "i": 0,
+      "wort": "Mir",
+      "falsch": [
+       "mich",
+       "ich",
+       "dir"
+      ],
+      "fall": "D",
+      "grund": "wehtun lleva Dativ",
+      "fallen": [
+       [
+        "A",
+        "wehtun lleva Akkusativ: es el objeto directo (Wen?)"
+       ],
+       [
+        "N",
+        "es el sujeto: ¿quién o qué? (Wer? / Was?)"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "kas2-12",
+     "es": "El médico me da la baja.",
+     "chunks": [
+      "Der Arzt gibt",
+      "mir eine Krankmeldung"
+     ],
+     "ende": ".",
+     "gram": [
+      "kas-empfaenger"
+     ],
+     "tags": [
+      {
+       "wort": "mir",
+       "fall": "D",
+       "genus": null,
+       "wortart": "pron",
+       "person": "1sg"
+      }
+     ],
+     "detektiv": {
+      "i": 1,
+      "wort": "mir",
+      "falsch": [
+       "mich",
+       "ich",
+       "dir"
+      ],
+      "fall": "D",
+      "grund": "es la persona que recibe algo: ¿a quién? (Wem?)",
+      "fallen": [
+       [
+        "A",
+        "es el objeto directo: ¿a quién o qué? (Wen? / Was?)"
+       ],
+       [
+        "N",
+        "es el sujeto: ¿quién o qué? (Wer? / Was?)"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "kas2-13",
+     "es": "A los niños les gusta el pastel.",
+     "chunks": [
+      "Der Kuchen schmeckt",
+      "den Kindern"
+     ],
+     "ende": ".",
+     "gram": [
+      "kas-dativ-verben"
+     ],
+     "tags": [
+      {
+       "wort": "den",
+       "fall": "D",
+       "genus": "pl",
+       "wortart": "best"
+      }
+     ],
+     "detektiv": {
+      "i": 1,
+      "wort": "den",
+      "falsch": [
+       "der",
+       "dem",
+       "die"
+      ],
+      "fall": "D",
+      "grund": "schmecken lleva Dativ",
+      "fallen": [
+       [
+        "A",
+        "schmecken lleva Akkusativ: es el objeto directo (Wen?)"
+       ],
+       [
+        "N",
+        "es el sujeto: ¿quién o qué? (Wer? / Was?)"
+       ]
+      ],
+      "warum": "Plural en Dativ: den + -n → den Kindern."
+     }
+    },
+    {
+     "id": "kas2-14",
+     "es": "Les doy las gracias a los electricistas por la ayuda.",
+     "chunks": [
+      "Ich danke",
+      "den Elektrikern für die Hilfe"
+     ],
+     "ende": ".",
+     "gram": [
+      "kas-dativ-verben"
+     ],
+     "tags": [
+      {
+       "wort": "den",
+       "fall": "D",
+       "genus": "pl",
+       "wortart": "best"
+      }
+     ],
+     "detektiv": {
+      "i": 1,
+      "wort": "den",
+      "falsch": [
+       "der",
+       "dem",
+       "die"
+      ],
+      "fall": "D",
+      "grund": "danken lleva Dativ",
+      "fallen": [
+       [
+        "A",
+        "danken lleva Akkusativ: es el objeto directo (Wen?)"
+       ],
+       [
+        "N",
+        "es el sujeto: ¿quién o qué? (Wer? / Was?)"
+       ]
+      ],
+      "warum": "Plural en Dativ: den Elektrikern, con -n."
+     }
+    },
+    {
+     "id": "kas2-15",
+     "es": "La cita no me viene bien.",
+     "chunks": [
+      "Der Termin passt",
+      "mir nicht"
+     ],
+     "ende": ".",
+     "gram": [
+      "kas-dativ-verben"
+     ],
+     "tags": [
+      {
+       "wort": "mir",
+       "fall": "D",
+       "genus": null,
+       "wortart": "pron",
+       "person": "1sg"
+      }
+     ],
+     "detektiv": {
+      "i": 1,
+      "wort": "mir",
+      "falsch": [
+       "mich",
+       "ich",
+       "dir"
+      ],
+      "fall": "D",
+      "grund": "passen lleva Dativ",
+      "fallen": [
+       [
+        "A",
+        "passen lleva Akkusativ: es el objeto directo (Wen?)"
+       ],
+       [
+        "N",
+        "es el sujeto: ¿quién o qué? (Wer? / Was?)"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "kas2-16",
+     "es": "¿Le viene bien el jueves a las nueve?",
+     "chunks": [
+      "Passt",
+      "Ihnen Donnerstag um neun"
+     ],
+     "ende": "?",
+     "gram": [
+      "kas-dativ-verben"
+     ],
+     "tags": [
+      {
+       "wort": "Ihnen",
+       "fall": "D",
+       "genus": null,
+       "wortart": "pron",
+       "person": "Sie"
+      }
+     ],
+     "detektiv": {
+      "i": 1,
+      "wort": "Ihnen",
+      "falsch": [
+       "Sie",
+       "Ihr",
+       "euch"
+      ],
+      "fall": "D",
+      "grund": "passen lleva Dativ",
+      "fallen": [
+       [
+        "A",
+        "passen lleva Akkusativ: es el objeto directo (Wen?)"
+       ],
+       [
+        "N",
+        "es el sujeto: ¿quién o qué? (Wer? / Was?)"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "kas2-17",
+     "es": "Falta un repuesto.",
+     "chunks": [
+      "Es fehlt",
+      "ein Ersatzteil"
+     ],
+     "ende": ".",
+     "gram": [
+      "kas-wer-wen"
+     ],
+     "tags": [
+      {
+       "wort": "ein",
+       "fall": "N",
+       "genus": "n",
+       "wortart": "unbest"
+      }
+     ],
+     "detektiv": {
+      "i": 1,
+      "wort": "ein",
+      "falsch": [
+       "einen",
+       "einem",
+       "eine"
+      ],
+      "fall": "N",
+      "grund": "es el sujeto: ¿quién o qué? (Wer? / Was?)",
+      "fallen": [
+       [
+        "A",
+        "es el objeto directo: ¿a quién o qué? (Wen? / Was?)"
+       ],
+       [
+        "D",
+        "es la persona que recibe algo: ¿a quién? (Wem?)"
+       ]
+      ],
+      "warum": "¿Qué falta? → ein Ersatzteil: el sujeto (Nominativ). «Es» solo ocupa la posición 1."
+     }
+    },
+    {
+     "id": "kas2-18",
+     "es": "Echo mucho de menos a mi familia.",
+     "chunks": [
+      "Meine Familie fehlt mir sehr"
+     ],
+     "ende": ".",
+     "gram": [
+      "kas-wer-wen"
+     ],
+     "tags": [
+      {
+       "wort": "Meine",
+       "fall": "N",
+       "genus": "f",
+       "wortart": "poss"
+      }
+     ],
+     "detektiv": {
+      "i": 0,
+      "wort": "Meine",
+      "falsch": [
+       "meiner",
+       "meinen",
+       "mein"
+      ],
+      "fall": "N",
+      "grund": "es el sujeto: ¿quién o qué? (Wer? / Was?)",
+      "fallen": [
+       [
+        "A",
+        "es el objeto directo: ¿a quién o qué? (Wen? / Was?)"
+       ],
+       [
+        "D",
+        "es la persona que recibe algo: ¿a quién? (Wem?)"
+       ]
+      ],
+      "warum": "En español la familia es el objeto («echo de menos a…»), pero en alemán es el sujeto: ¿qué me falta? → meine Familie. Quien la echa de menos va en Dativ: mir."
+     }
+    },
+    {
+     "id": "kas2-19",
+     "es": "¿Qué tal está el abuelo?",
+     "chunks": [
+      "Wie geht es",
+      "dem Opa"
+     ],
+     "ende": "?",
+     "gram": [
+      "kas-dativ-verben"
+     ],
+     "tags": [
+      {
+       "wort": "dem",
+       "fall": "D",
+       "genus": "m",
+       "wortart": "best"
+      }
+     ],
+     "detektiv": {
+      "i": 1,
+      "wort": "dem",
+      "falsch": [
+       "den",
+       "der",
+       "die"
+      ],
+      "fall": "D",
+      "grund": "«Wie geht es …?» lleva Dativ",
+      "fallen": [
+       [
+        "A",
+        "«Wie geht es …?» lleva Akkusativ: es el objeto directo (Wen?)"
+       ],
+       [
+        "N",
+        "es el sujeto: ¿quién o qué? (Wer? / Was?)"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "kas2-20",
+     "es": "Le escribo un email a la funcionaria.",
+     "chunks": [
+      "Ich schreibe",
+      "der Sachbearbeiterin eine E-Mail"
+     ],
+     "ende": ".",
+     "gram": [
+      "kas-empfaenger"
+     ],
+     "tags": [
+      {
+       "wort": "der",
+       "fall": "D",
+       "genus": "f",
+       "wortart": "best"
+      }
+     ],
+     "detektiv": {
+      "i": 1,
+      "wort": "der",
+      "falsch": [
+       "den",
+       "dem",
+       "die"
+      ],
+      "fall": "D",
+      "grund": "es la persona que recibe algo: ¿a quién? (Wem?)",
+      "fallen": [
+       [
+        "A",
+        "es el objeto directo: ¿a quién o qué? (Wen? / Was?)"
+       ],
+       [
+        "N",
+        "es el sujeto: ¿quién o qué? (Wer? / Was?)"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "kas2-21",
+     "es": "Dele su tarjeta sanitaria a la recepcionista de la consulta, por favor.",
+     "chunks": [
+      "Geben Sie bitte",
+      "der Arzthelferin Ihre Versichertenkarte"
+     ],
+     "ende": ".",
+     "gram": [
+      "kas-empfaenger"
+     ],
+     "tags": [
+      {
+       "wort": "der",
+       "fall": "D",
+       "genus": "f",
+       "wortart": "best"
+      }
+     ],
+     "detektiv": {
+      "i": 1,
+      "wort": "der",
+      "falsch": [
+       "den",
+       "dem",
+       "die"
+      ],
+      "fall": "D",
+      "grund": "es la persona que recibe algo: ¿a quién? (Wem?)",
+      "fallen": [
+       [
+        "A",
+        "es el objeto directo: ¿a quién o qué? (Wen? / Was?)"
+       ],
+       [
+        "N",
+        "es el sujeto: ¿quién o qué? (Wer? / Was?)"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "kas2-22",
+     "es": "¡Te felicito por tu cumpleaños!",
+     "chunks": [
+      "Ich gratuliere",
+      "dir zum Geburtstag"
+     ],
+     "ende": "!",
+     "gram": [
+      "kas-dativ-verben"
+     ],
+     "tags": [
+      {
+       "wort": "dir",
+       "fall": "D",
+       "genus": null,
+       "wortart": "pron",
+       "person": "2sg"
+      }
+     ],
+     "detektiv": {
+      "i": 1,
+      "wort": "dir",
+      "falsch": [
+       "dich",
+       "du",
+       "mir"
+      ],
+      "fall": "D",
+      "grund": "gratulieren lleva Dativ",
+      "fallen": [
+       [
+        "A",
+        "gratulieren lleva Akkusativ: es el objeto directo (Wen?)"
+       ],
+       [
+        "N",
+        "es el sujeto: ¿quién o qué? (Wer? / Was?)"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "kas2-23",
+     "es": "A los aficionados no les gusta el resultado.",
+     "chunks": [
+      "Das Ergebnis gefällt",
+      "den Fans nicht"
+     ],
+     "ende": ".",
+     "gram": [
+      "kas-dativ-verben"
+     ],
+     "tags": [
+      {
+       "wort": "den",
+       "fall": "D",
+       "genus": "pl",
+       "wortart": "best"
+      }
+     ],
+     "detektiv": {
+      "i": 1,
+      "wort": "den",
+      "falsch": [
+       "der",
+       "dem",
+       "die"
+      ],
+      "fall": "D",
+      "grund": "gefallen lleva Dativ",
+      "fallen": [
+       [
+        "A",
+        "gefallen lleva Akkusativ: es el objeto directo (Wen?)"
+       ],
+       [
+        "N",
+        "es el sujeto: ¿quién o qué? (Wer? / Was?)"
+       ]
+      ],
+      "warum": "Plural en Dativ: den Fans. Los plurales en -s no añaden -n."
+     }
+    },
+    {
+     "id": "kas2-24",
+     "es": "Te explico la porra.",
+     "chunks": [
+      "Ich erkläre",
+      "dir das Tippspiel"
+     ],
+     "ende": ".",
+     "gram": [
+      "kas-empfaenger"
+     ],
+     "tags": [
+      {
+       "wort": "dir",
+       "fall": "D",
+       "genus": null,
+       "wortart": "pron",
+       "person": "2sg"
+      }
+     ],
+     "detektiv": {
+      "i": 1,
+      "wort": "dir",
+      "falsch": [
+       "dich",
+       "du",
+       "mir"
+      ],
+      "fall": "D",
+      "grund": "es la persona que recibe algo: ¿a quién? (Wem?)",
+      "fallen": [
+       [
+        "A",
+        "es el objeto directo: ¿a quién o qué? (Wen? / Was?)"
+       ],
+       [
+        "N",
+        "es el sujeto: ¿quién o qué? (Wer? / Was?)"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "kas2-25",
+     "es": "Contéstele al cliente hoy mismo, por favor.",
+     "chunks": [
+      "Antworten Sie",
+      "dem Kunden bitte heute noch"
+     ],
+     "ende": ".",
+     "gram": [
+      "kas-dativ-verben"
+     ],
+     "tags": [
+      {
+       "wort": "dem",
+       "fall": "D",
+       "genus": "m",
+       "wortart": "best"
+      }
+     ],
+     "detektiv": {
+      "i": 1,
+      "wort": "dem",
+      "falsch": [
+       "den",
+       "der",
+       "die"
+      ],
+      "fall": "D",
+      "grund": "antworten lleva Dativ",
+      "fallen": [
+       [
+        "A",
+        "antworten lleva Akkusativ: es el objeto directo (Wen?)"
+       ],
+       [
+        "N",
+        "es el sujeto: ¿quién o qué? (Wer? / Was?)"
+       ]
+      ],
+      "warum": "antworten: la persona en Dativ (dem Kunden, con -n); la cosa con auf: auf die E-Mail antworten."
+     }
+    },
+    {
+     "id": "kas2-26",
+     "es": "Al cajero le doy el vale de los envases.",
+     "chunks": [
+      "Dem Kassierer gebe ich den Pfandbon"
+     ],
+     "ende": ".",
+     "gram": [
+      "kas-empfaenger"
+     ],
+     "tags": [
+      {
+       "wort": "Dem",
+       "fall": "D",
+       "genus": "m",
+       "wortart": "best"
+      }
+     ],
+     "detektiv": {
+      "i": 0,
+      "wort": "Dem",
+      "falsch": [
+       "den",
+       "der",
+       "die"
+      ],
+      "fall": "D",
+      "grund": "es la persona que recibe algo: ¿a quién? (Wem?)",
+      "fallen": [
+       [
+        "A",
+        "es el objeto directo: ¿a quién o qué? (Wen? / Was?)"
+       ],
+       [
+        "N",
+        "es el sujeto: ¿quién o qué? (Wer? / Was?)"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "kas2-27",
+     "es": "¡No te creo ni una palabra!",
+     "chunks": [
+      "Ich glaube",
+      "dir kein Wort"
+     ],
+     "ende": "!",
+     "gram": [
+      "kas-dativ-verben"
+     ],
+     "tags": [
+      {
+       "wort": "dir",
+       "fall": "D",
+       "genus": null,
+       "wortart": "pron",
+       "person": "2sg"
+      }
+     ],
+     "detektiv": {
+      "i": 1,
+      "wort": "dir",
+      "falsch": [
+       "dich",
+       "du",
+       "mir"
+      ],
+      "fall": "D",
+      "grund": "glauben lleva Dativ",
+      "fallen": [
+       [
+        "A",
+        "glauben lleva Akkusativ: es el objeto directo (Wen?)"
+       ],
+       [
+        "N",
+        "es el sujeto: ¿quién o qué? (Wer? / Was?)"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "kas2-28",
+     "es": "Le he comunicado el fallo al jefe.",
+     "chunks": [
+      "Ich habe",
+      "dem Chef den Fehler gemeldet"
+     ],
+     "ende": ".",
+     "gram": [
+      "kas-empfaenger"
+     ],
+     "tags": [
+      {
+       "wort": "dem",
+       "fall": "D",
+       "genus": "m",
+       "wortart": "best"
+      }
+     ],
+     "detektiv": {
+      "i": 1,
+      "wort": "dem",
+      "falsch": [
+       "den",
+       "der",
+       "die"
+      ],
+      "fall": "D",
+      "grund": "es la persona que recibe algo: ¿a quién? (Wem?)",
+      "fallen": [
+       [
+        "A",
+        "es el objeto directo: ¿a quién o qué? (Wen? / Was?)"
+       ],
+       [
+        "N",
+        "es el sujeto: ¿quién o qué? (Wer? / Was?)"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "kas2-29",
+     "es": "¡Mándame las fotos del cuadro, por favor!",
+     "chunks": [
+      "Schick",
+      "mir bitte die Fotos vom Verteiler"
+     ],
+     "ende": "!",
+     "gram": [
+      "kas-empfaenger"
+     ],
+     "tags": [
+      {
+       "wort": "mir",
+       "fall": "D",
+       "genus": null,
+       "wortart": "pron",
+       "person": "1sg"
+      }
+     ],
+     "detektiv": {
+      "i": 1,
+      "wort": "mir",
+      "falsch": [
+       "mich",
+       "ich",
+       "dir"
+      ],
+      "fall": "D",
+      "grund": "es la persona que recibe algo: ¿a quién? (Wem?)",
+      "fallen": [
+       [
+        "A",
+        "es el objeto directo: ¿a quién o qué? (Wen? / Was?)"
+       ],
+       [
+        "N",
+        "es el sujeto: ¿quién o qué? (Wer? / Was?)"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "kas2-30",
+     "es": "El martillo no es mío, sino del compañero.",
+     "chunks": [
+      "Der Hammer gehört nicht mir, sondern",
+      "dem Kollegen"
+     ],
+     "ende": ".",
+     "gram": [
+      "kas-dativ-verben"
+     ],
+     "tags": [
+      {
+       "wort": "dem",
+       "fall": "D",
+       "genus": "m",
+       "wortart": "best"
+      }
+     ],
+     "detektiv": {
+      "i": 1,
+      "wort": "dem",
+      "falsch": [
+       "den",
+       "der",
+       "die"
+      ],
+      "fall": "D",
+      "grund": "gehören lleva Dativ",
+      "fallen": [
+       [
+        "A",
+        "gehören lleva Akkusativ: es el objeto directo (Wen?)"
+       ],
+       [
+        "N",
+        "es el sujeto: ¿quién o qué? (Wer? / Was?)"
+       ]
+      ]
+     }
+    },
+    {
+     "id": "kas2-31",
+     "es": "¿A quién le has dado la llave?",
+     "chunks": [
+      "Wem hast du",
+      "den Schlüssel gegeben"
+     ],
+     "ende": "?",
+     "gram": [
+      "kas-empfaenger"
+     ],
+     "tags": [
+      {
+       "wort": "den",
+       "fall": "A",
+       "genus": "m",
+       "wortart": "best"
+      }
+     ],
+     "detektiv": {
+      "i": 1,
+      "wort": "den",
+      "falsch": [
+       "der",
+       "dem",
+       "die"
+      ],
+      "fall": "A",
+      "grund": "es la cosa que se da, se envía o se explica: objeto directo (Was?)",
+      "fallen": [
+       [
+        "D",
+        "es la persona que recibe algo: ¿a quién? (Wem?)"
+       ],
+       [
+        "N",
+        "es el sujeto: ¿quién o qué? (Wer? / Was?)"
+       ]
+      ],
+      "warum": "Wem es la persona (Dativ). ¿Qué has dado? → den Schlüssel: la cosa, en Akkusativ."
+     }
+    },
+    {
+     "id": "kas2-32",
+     "es": "El inspector le enseña al jefe la lista de defectos.",
+     "chunks": [
+      "Der Prüfer zeigt",
+      "dem Chef die Mängelliste"
+     ],
+     "ende": ".",
+     "gram": [
+      "kas-empfaenger"
+     ],
+     "tags": [
+      {
+       "wort": "dem",
+       "fall": "D",
+       "genus": "m",
+       "wortart": "best"
+      }
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "dem",
+      "falsch": [
+       "den",
+       "der",
+       "die"
+      ],
+      "hinweis": "Dativ: es la persona que recibe algo: ¿a quién? (Wem?)."
+     }
+    },
+    {
+     "id": "kas2-33",
+     "es": "Ayudo al cliente por teléfono.",
+     "chunks": [
+      "Ich helfe",
+      "dem Kunden am Telefon"
+     ],
+     "ende": ".",
+     "gram": [
+      "kas-dativ-verben"
+     ],
+     "tags": [
+      {
+       "wort": "dem",
+       "fall": "D",
+       "genus": "m",
+       "wortart": "best"
+      }
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "dem",
+      "falsch": [
+       "den",
+       "der",
+       "die"
+      ],
+      "hinweis": "Dativ: helfen lleva Dativ. der Kunde → dem Kunden (n-Deklination)."
+     }
+    },
+    {
+     "id": "kas2-34",
+     "es": "Los zapatos de trabajo no me quedan bien.",
+     "chunks": [
+      "Die Arbeitsschuhe passen",
+      "mir nicht"
+     ],
+     "ende": ".",
+     "gram": [
+      "kas-dativ-verben"
+     ],
+     "tags": [
+      {
+       "wort": "mir",
+       "fall": "D",
+       "genus": null,
+       "wortart": "pron",
+       "person": "1sg"
+      }
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "mir",
+      "falsch": [
+       "mich",
+       "ich",
+       "dir"
+      ],
+      "hinweis": "Dativ: passen lleva Dativ."
+     }
+    },
+    {
+     "id": "kas2-35",
+     "es": "Le agradezco su ayuda.",
+     "chunks": [
+      "Ich danke",
+      "Ihnen für Ihre Hilfe"
+     ],
+     "ende": ".",
+     "gram": [
+      "kas-dativ-verben"
+     ],
+     "tags": [
+      {
+       "wort": "Ihnen",
+       "fall": "D",
+       "genus": null,
+       "wortart": "pron",
+       "person": "Sie"
+      }
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "Ihnen",
+      "falsch": [
+       "Sie",
+       "Ihr",
+       "euch"
+      ],
+      "hinweis": "Dativ: danken lleva Dativ."
+     }
+    },
+    {
+     "id": "kas2-36",
+     "es": "¡Dale los guantes al aprendiz, por favor!",
+     "chunks": [
+      "Gib",
+      "dem Azubi bitte die Handschuhe"
+     ],
+     "ende": "!",
+     "gram": [
+      "kas-empfaenger"
+     ],
+     "tags": [
+      {
+       "wort": "dem",
+       "fall": "D",
+       "genus": "m",
+       "wortart": "best"
+      }
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "dem",
+      "falsch": [
+       "den",
+       "der",
+       "die"
+      ],
+      "hinweis": "Dativ: es la persona que recibe algo: ¿a quién? (Wem?)."
+     }
+    },
+    {
+     "id": "kas2-37",
+     "es": "Le mando a mi hermana fotos de Alemania.",
+     "chunks": [
+      "Ich schicke",
+      "meiner Schwester Fotos aus Deutschland"
+     ],
+     "ende": ".",
+     "gram": [
+      "kas-empfaenger"
+     ],
+     "tags": [
+      {
+       "wort": "meiner",
+       "fall": "D",
+       "genus": "f",
+       "wortart": "poss"
+      }
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "meiner",
+      "falsch": [
+       "meine",
+       "meinem",
+       "meinen"
+      ],
+      "hinweis": "Dativ: es la persona que recibe algo: ¿a quién? (Wem?)."
+     }
+    },
+    {
+     "id": "kas2-38",
+     "es": "¿Qué le pasa?",
+     "chunks": [
+      "Was fehlt",
+      "Ihnen denn"
+     ],
+     "ende": "?",
+     "gram": [
+      "kas-dativ-verben"
+     ],
+     "tags": [
+      {
+       "wort": "Ihnen",
+       "fall": "D",
+       "genus": null,
+       "wortart": "pron",
+       "person": "Sie"
+      }
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "Ihnen",
+      "falsch": [
+       "Sie",
+       "Ihr",
+       "euch"
+      ],
+      "hinweis": "Dativ: fehlen lleva Dativ. Pregunta típica del médico: literalmente «¿qué le falta?»."
+     }
+    },
+    {
+     "id": "kas2-39",
+     "es": "El médico le explica las pastillas al paciente.",
+     "chunks": [
+      "Der Arzt erklärt",
+      "dem Patienten die Tabletten"
+     ],
+     "ende": ".",
+     "gram": [
+      "kas-empfaenger"
+     ],
+     "tags": [
+      {
+       "wort": "dem",
+       "fall": "D",
+       "genus": "m",
+       "wortart": "best"
+      }
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "dem",
+      "falsch": [
+       "den",
+       "der",
+       "die"
+      ],
+      "hinweis": "Dativ: es la persona que recibe algo: ¿a quién? (Wem?). der Patient → dem Patienten (n-Deklination)."
+     }
+    },
+    {
+     "id": "kas2-40",
+     "es": "A mi padre le gusta mucho el pan alemán.",
+     "chunks": [
+      "Das deutsche Brot schmeckt",
+      "meinem Vater sehr"
+     ],
+     "ende": ".",
+     "gram": [
+      "kas-dativ-verben"
+     ],
+     "tags": [
+      {
+       "wort": "meinem",
+       "fall": "D",
+       "genus": "m",
+       "wortart": "poss"
+      }
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "meinem",
+      "falsch": [
+       "meinen",
+       "mein",
+       "meiner"
+      ],
+      "hinweis": "Dativ: schmecken lleva Dativ."
+     }
+    },
+    {
+     "id": "kas2-41",
+     "es": "¡Avísale al jefe, por favor!",
+     "chunks": [
+      "Sag",
+      "dem Chef bitte Bescheid"
+     ],
+     "ende": "!",
+     "gram": [
+      "kas-empfaenger"
+     ],
+     "tags": [
+      {
+       "wort": "dem",
+       "fall": "D",
+       "genus": "m",
+       "wortart": "best"
+      }
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "dem",
+      "falsch": [
+       "den",
+       "der",
+       "die"
+      ],
+      "hinweis": "Dativ: es la persona que recibe algo: ¿a quién? (Wem?)."
+     }
+    },
+    {
+     "id": "kas2-42",
+     "es": "Se lo enseño mañana.",
+     "chunks": [
+      "ich",
+      "zeige",
+      "es",
+      "Ihnen",
+      "morgen"
+     ],
+     "ende": ".",
+     "gram": [
+      "kas-empfaenger"
+     ],
+     "tags": [
+      {
+       "wort": "ich",
+       "fall": "N",
+       "genus": null,
+       "wortart": "pron",
+       "person": "1sg"
+      },
+      {
+       "wort": "es",
+       "fall": "A",
+       "genus": "n",
+       "wortart": "pron",
+       "person": "3sg"
+      },
+      {
+       "wort": "Ihnen",
+       "fall": "D",
+       "genus": null,
+       "wortart": "pron",
+       "person": "Sie"
+      }
+     ],
+     "loesungen": [
+      "01234",
+      "41023"
+     ],
+     "warum": "Con dos pronombres, primero el Akkusativ (es) y después el Dativ (Ihnen): Ich zeige es Ihnen. «Ich zeige Ihnen es» no se dice."
+    },
+    {
+     "id": "kas2-43",
+     "es": "El jefe le explica el esquema al aprendiz.",
+     "chunks": [
+      "der Chef",
+      "erklärt",
+      "dem Azubi",
+      "den Schaltplan"
+     ],
+     "ende": ".",
+     "gram": [
+      "kas-empfaenger"
+     ],
+     "tags": [
+      {
+       "wort": "der",
+       "fall": "N",
+       "genus": "m",
+       "wortart": "best"
+      },
+      {
+       "wort": "dem",
+       "fall": "D",
+       "genus": "m",
+       "wortart": "best"
+      },
+      {
+       "wort": "den",
+       "fall": "A",
+       "genus": "m",
+       "wortart": "best"
+      }
+     ],
+     "loesungen": [
+      "0123",
+      "2103",
+      "3102"
+     ],
+     "warum": "Con dos sustantivos, primero el Dativ (dem Azubi: quien recibe) y después el Akkusativ (den Schaltplan)."
+    }
+   ]
+  },
+  {
+   "id": "s3",
+   "nr": 3,
+   "emoji": "🧭",
+   "titel": "Präpositionen: immer Akkusativ, immer Dativ",
+   "es": "Preposiciones fijas con Akkusativ o Dativ",
+   "bereit": false
+  },
+  {
+   "id": "s4",
+   "nr": 4,
+   "emoji": "📦",
+   "titel": "Wechselpräpositionen: wo? oder wohin?",
+   "es": "wo → Dativ, wohin → Akkusativ; liegen/legen, stehen/stellen, hängen",
+   "bereit": false
+  },
+  {
+   "id": "s5",
+   "nr": 5,
+   "emoji": "🔑",
+   "titel": "mein, dein, kein …",
+   "es": "Posesivos y kein",
+   "bereit": false
+  },
+  {
+   "id": "s6",
+   "nr": 6,
+   "emoji": "🗣️",
+   "titel": "Pronomen: ihn oder ihm?",
+   "es": "Pronombres personales: ihn/ihm, sie/ihr …",
+   "bereit": false
+  },
+  {
+   "id": "s7",
+   "nr": 7,
+   "emoji": "✉️",
+   "titel": "Alles zusammen: kurze Texte",
+   "es": "Todo mezclado: emails y conversaciones con huecos",
+   "bereit": false
+  }
+ ]
+}

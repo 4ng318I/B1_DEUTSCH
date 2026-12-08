@@ -70,7 +70,7 @@ KAPITEL = dict(
                 dict(falsch="Ich habe im Supermarkt geeinkauft.", richtig="Ich habe im Supermarkt eingekauft.",
                      warum="Verbo separable: el ge- va entre el prefijo y la raíz."),
                 dict(falsch="Ich habe gefunden den Bahnsteig nicht.", richtig="Ich habe den Bahnsteig nicht gefunden.",
-                     warum="El participio va siempre al final de la frase."),
+                     warum="En la oración principal el participio va al final. (En una subordinada, detrás aún va el auxiliar: …, weil ich ihn nicht gefunden habe.)"),
             ],
         ),
     ],

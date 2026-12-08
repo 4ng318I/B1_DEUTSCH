@@ -171,7 +171,8 @@
    "01234"
   ],
   "gram": [
-   "g-klammer"
+   "g-klammer",
+   "g-verb2"
   ]
  },
  {
@@ -311,7 +312,8 @@
    "012435"
   ],
   "gram": [
-   "g-klammer"
+   "g-klammer",
+   "g-verb2"
   ]
  },
  {
@@ -624,7 +626,8 @@
    "warum": "Pregunta indirecta de sí o no → ob («si»). wenn es condición o tiempo, nunca el «si» de duda."
   },
   "gram": [
-   "g-ob"
+   "g-ob",
+   "g-verb2"
   ]
  },
  {
@@ -792,7 +795,8 @@
    "hinweis": "sprechen → gesprochen (irregular)."
   },
   "gram": [
-   "g-perfekt"
+   "g-perfekt",
+   "g-verb2"
   ]
  },
  {
@@ -919,7 +923,8 @@
    "0123"
   ],
   "gram": [
-   "g-zuinf"
+   "g-zuinf",
+   "g-verb2"
   ]
  },
  {
@@ -994,7 +999,8 @@
    "warum": "Contenido de lo que se dice, se piensa o se propone → dass, con el verbo al final."
   },
   "gram": [
-   "g-nebensatz"
+   "g-nebensatz",
+   "g-verb2"
   ]
  },
  {

@@ -34,6 +34,7 @@ cuenta. Rondas cortas de 5, 10 o 20 ejercicios: sin rachas, sin objetivos diario
 | 🔗 **Konnektoren** | Una frase y cuatro conectores: weil, dass, ob, wenn, als, obwohl, damit, um … zu, deshalb, trotzdem, außerdem, denn, sondern… |
 | ✏️ **Lückentext** | La palabra que falta: preposiciones fijas, Wechselpräpositionen, pronombres relativos, terminaciones de adjetivo, Partizip II, Konjunktiv II, Passiv, zu + Infinitiv y comparativos. |
 | 📖 **Geschichte** | Curso de gramática B1 contado como una novela, «Ein Jahr bei Brenner Technik»: 12 capítulos de unas 700 palabras, divididos en escenas con traducción por párrafo, ejercicios después de cada escena y un repaso al final. Con un 70 % de aciertos se abre el capítulo siguiente. |
+| 🔍 **Kasus** | Entrenamiento aparte de Nominativ, Akkusativ y Dativ, por niveles. Ejercicio detective en 2 pasos: primero el caso y el motivo, después la forma. Tablas de colores, trucos y errores típicos de hispanohablantes. Con un 80 % en una ronda se abre el nivel siguiente. |
 | 📞 **Anrufe** | Llamadas simuladas. El interlocutor habla en voz alta y tú respondes. |
 | 📚 **Nachschlagen** | Vocabulario por bloque y Abteilung, Redemittel (frases hechas) por función y gramática explicada en español. |
 | 📈 **Fortschritt** | Gráficas y dónde fallas: por regla gramatical, por conector, por verbo + preposición y por bloque. |
@@ -207,6 +208,24 @@ y en 📖 Geschichte te lleva directamente allí. Los fallos entran en el sistem
   <img src="docs/img/geschichte-kapitel.png" alt="Vista de un capítulo con escenas, resultado y gramática" width="49%">
 </p>
 
+### 9. 🔍 Kasus: Nominativ, Akkusativ, Dativ
+
+Un módulo aparte de la historia, con su propia pestaña y una tarjeta destacada en la portada.
+
+1. **Cada nivel** tiene una explicación con ejemplos para escuchar, tablas de colores (der/die/das,
+   ein/kein/mein, pronombres) en las que se resalta lo que cambia, trucos y errores típicos.
+2. **Ejercicio detective** en 2 pasos: primero eliges el caso con su motivo («helfen lleva Dativ»,
+   «es el sujeto»…) y después la forma. Si fallas, la respuesta te dice en qué paso fue. También hay
+   Lückentext y algún Satzbau.
+3. **Rondas de 10 ejercicios.** Con un 80 % en una ronda se abre el nivel siguiente. Lo que falles
+   vuelve primero (sistema Leitner), también en **🔁 Wiederholen**.
+4. **📋 Tabellen & Tricks** reúne en una página lo que decide el caso (función, verbo, preposición),
+   todas las tablas y los trucos.
+
+Niveles: 1 Nominativ/Akkusativ · 2 Dativ (quien recibe, verbos con Dativ) · 3 preposiciones fijas ·
+4 Wechselpräpositionen · 5 posesivos y kein · 6 pronombres · 7 textos cortos con todo mezclado.
+Por ahora están listos el 1 y el 2. Plan y frases dudosas en [docs/kasus-plan.md](docs/kasus-plan.md).
+
 ## Contenido
 
 | | Cantidad |
@@ -217,8 +236,9 @@ y en 📖 Geschichte te lleva directamente allí. Los fallos entran en el sistem
 | Gramática | 20 reglas B1 explicadas en español, con ejemplos de oficina y errores típicos de hispanohablantes |
 | Llamadas | 8 guiones completos (47 turnos propios) |
 | Geschichte | Los 12 capítulos (unas 700 palabras cada uno, 4 escenas, unos 32 ejercicios, 10–15 palabras nuevas; el 11 es repaso mixto y el 12 termina con un examen final de todo el temario). Plan completo en [docs/geschichte-plan.md](docs/geschichte-plan.md) |
+| Kasus | Niveles 1 y 2 de 7: 83 ejercicios (58 detective, 21 Lückentext, 4 Satzbau) y 5 reglas propias |
 
-Reglas de gramática: verbo en posición 2 · Satzklammer · TeKaMoLo · und/aber/oder/denn/sondern ·
+Reglas de gramática: posición del verbo (1 o 2) · Satzklammer · TeKaMoLo · und/aber/oder/denn/sondern ·
 deshalb/trotzdem/außerdem/dann · weil/dass · ob y preguntas indirectas · wenn/als · obwohl/trotzdem ·
 um … zu/damit · Perfekt · Präteritum (sein, haben, Modalverben) · Relativsätze · Konjunktiv II ·
 Passiv Präsens · Verben mit Präposition · Wechselpräpositionen · Adjektivdeklination ·
@@ -247,7 +267,14 @@ python tools/test_check_version.py    # prueba del control de VERSION y del hook
 python tools/e2e.py                   # prueba completa en Chromium (Playwright)
 python tools/screenshots.py           # regenera las capturas de docs/img/
 python tools/gen_geschichte.py        # genera data/geschichte-kapXX.json desde tools/geschichte/kapXX.py
+python tools/gen_kasus.py             # genera data/kasus.json desde tools/kasus/
 ```
+
+El módulo Kasus se escribe en `tools/kasus/`: `grundlagen.py` (reglas, tablas y trucos generales,
+lista de niveles) y `stufeNN.py` (explicación y ejercicios de cada nivel, con los atajos de
+`bausteine.py`). `tools/gen_kasus.py` genera `data/kasus.json`; las opciones falsas de artículos y
+pronombres se calculan solas. Los IDs (`kas1-07`…) salen del orden: solo se añaden ejercicios al
+final.
 
 Los capítulos de la Geschichte se escriben en `tools/geschichte/kapXX.py` (texto, traducción,
 reglas, ejercicios y vocabulario) y `tools/gen_geschichte.py` los convierte en JSON. Ese script
@@ -264,7 +291,10 @@ al final.
   (360 px) ni en tablet;
 - la Geschichte: bloqueo y desbloqueo con el 70 %, traducción oculta por defecto, que la posición
   de lectura sobreviva a una recarga, los fallos en el sistema Leitner, la exportación y la
-  importación, y que funcione sin conexión.
+  importación, y que funcione sin conexión;
+- el módulo Kasus: los 4 resultados posibles de cada ejercicio detective (qué paso falla), el
+  bloqueo y desbloqueo con el 80 %, que los fallos vuelvan primero y que un progreso antiguo sin
+  Kasus se cargue sin perder nada.
 
 ### Esquema de una frase
 

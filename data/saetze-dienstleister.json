@@ -163,7 +163,8 @@
    "0123"
   ],
   "gram": [
-   "g-ob"
+   "g-ob",
+   "g-verb2"
   ]
  },
  {
@@ -272,7 +273,8 @@
    "warum": "Finalidad con otro sujeto → damit + verbo al final. um iría con zu + infinitivo y sin sujeto."
   },
   "gram": [
-   "g-damit"
+   "g-damit",
+   "g-verb2"
   ]
  },
  {
@@ -420,7 +422,8 @@
   },
   "gram": [
    "g-konj2",
-   "g-adjektiv"
+   "g-adjektiv",
+   "g-verb2"
   ]
  },
  {
@@ -538,7 +541,8 @@
    "hinweis": "Petición cortés: könnte (Konjunktiv II, con diéresis). konnte es pasado."
   },
   "gram": [
-   "g-konj2"
+   "g-konj2",
+   "g-verb2"
   ]
  },
  {
@@ -713,7 +717,8 @@
    "hinweis": "mit + dativo femenino con der: der zuständigen Person."
   },
   "gram": [
-   "g-adjektiv"
+   "g-adjektiv",
+   "g-verb2"
   ]
  },
  {
@@ -818,7 +823,8 @@
   ],
   "gram": [
    "g-konj2",
-   "g-klammer"
+   "g-klammer",
+   "g-verb2"
   ]
  },
  {
@@ -942,7 +948,8 @@
    "warum": "Pregunta indirecta de sí o no → ob («si»). wenn es condición o tiempo, nunca el «si» de duda."
   },
   "gram": [
-   "g-ob"
+   "g-ob",
+   "g-verb2"
   ]
  },
  {

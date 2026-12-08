@@ -140,7 +140,7 @@ KAPITEL = dict(
             saetze=[
                 L("Können Sie dem [Praktikanten] die Halle zeigen?", falsch=["Praktikant", "Praktikante", "Praktikants"],
                   hinweis="der Praktikant es de la N-Deklination: en Dativ → dem Praktikanten.",
-                  es="¿Puede enseñarle la nave al becario?", gram=ND, neu=True),
+                  es="¿Puede enseñarle la nave al becario?", gram=ND + ["g-verb2"], neu=True),
                 L("Ich muss gleich zu [Herrn] Brenner.", falsch=["Herr", "Herren", "Herrem"],
                   hinweis="zu + Dativ; Herr → Herrn (N-Deklination, en singular solo -n).",
                   es="Ahora mismo tengo que ir a ver al señor Brenner.", gram=ND, neu=True),

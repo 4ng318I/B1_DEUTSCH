@@ -4,8 +4,10 @@ import { S, save } from '../store.js';
 import { pool } from '../scheduler.js';
 import { aktuellesKapitel, naechster, href, schrittText } from '../kapitel.js';
 import { L, T, G } from '../i18n.js';
+import { aktuelleStufe, stufeStatus } from '../kasus.js';
+import { stufeState } from '../store.js';
 
-export const TYP_EMOJI = { '': '🎲', satzbau: '🧩', konnektor: '🔗', luecke: '✏️' };
+export const TYP_EMOJI = { '': '🎲', satzbau: '🧩', konnektor: '🔗', luecke: '✏️', detektiv: '🔍' };
 
 function stats(items) {
   let seen = 0, n = 0, ok = 0;
@@ -29,6 +31,23 @@ function geschichteKarte() {
         h('a', { class: 'btn', href: '#/geschichte' }, 'Alle Kapitel')))];
 }
 
+// Hervorgehobener Einstieg ins Kasus-Training: die Stufe, an der man gerade arbeitet
+function kasusKarte() {
+  const st = C.kasus && aktuelleStufe();
+  if (!st) return null;
+  const z = stufeState(st.id);
+  return [h('h2', {}, '🔍 ', L('kasus')),
+    h('div', { class: 'card c-kasus kasus-start' },
+      h('div', { class: 'muted small' }, C.kasus.titel + ' · ' + T('kasus_kurz')),
+      h('h3', {}, h('span', { class: 'emo' }, st.emoji), `Stufe ${st.nr}: ${st.titel}`),
+      h('div', { class: 'meter' }, h('i', { style: `width:${pct(z.best * 100, 100)}%` })),
+      h('div', { class: 'muted small' }, stufeStatus(st)),
+      h('div', { class: 'row', style: 'margin-top:10px' },
+        h('a', { class: 'btn primary', href: `#/kasus/${st.id}?ueben=1` }, '▶ Runde starten'),
+        h('a', { class: 'btn', href: '#/kasus/' + st.id }, '🧠 Erklärung'),
+        h('a', { class: 'btn', href: '#/kasus' }, 'Alle Stufen')))];
+}
+
 export function startView(root) {
   const runde = h('div', { class: 'row' }, h('span', { class: 'muted' }, '⏱️ ' + T('rundenlaenge') + ':'),
     [5, 10, 20].map(n => h('button', { class: 'btn' + (S.settings.runde === n ? ' on' : ''),
@@ -47,6 +66,7 @@ export function startView(root) {
     runde,
     h('div', { class: 'grid', style: 'margin-top:14px' },
       typBtn('', 'gemischt'), typBtn('satzbau', 'satzbau'), typBtn('konnektor', 'konnektor'), typBtn('luecke', 'luecke')),
+    kasusKarte(),
     geschichteKarte(),
     h('h2', {}, '🗂️ ', L('bloecke')),
     h('div', { class: 'grid' }, C.bloecke.map(b => {

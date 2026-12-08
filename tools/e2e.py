@@ -67,15 +67,41 @@ async () => {
   const sb = await import('/js/exercises/satzbau.js');
   const ko = await import('/js/exercises/konnektor.js');
   const lu = await import('/js/exercises/luecke.js');
-  const out = { satzbau: 0, falschAkzeptiert: [], richtigAbgelehnt: [], choice: 0, choiceErr: [] };
+  const de = await import('/js/exercises/detektiv.js');
+  const out = { satzbau: 0, falschAkzeptiert: [], richtigAbgelehnt: [], choice: 0, choiceErr: [], detektiv: 0, detektivErr: [] };
   const click = (box, sel, text) => {
     const b = [...box.querySelectorAll(sel)].find(x => x.textContent === text);
     if (!b) throw new Error('Knopf fehlt: ' + text);
     b.click();
   };
-  for (const it of [...C.items, ...C.gItems]) {
+  for (const it of [...C.items, ...C.gItems, ...C.kItems]) {
     const s = it.s;
-    if (it.typ === 'satzbau') {
+    if (it.typ === 'detektiv') {
+      const d = s.detektiv, err = m => out.detektivErr.push(it.key + ' ' + m);
+      for (const [a, b] of [[true, true], [false, true], [true, false], [false, false]]) {
+        const box = document.createElement('div');
+        let res = null;
+        de.render(box, it, ok => { res = ok; });
+        const o1 = [...box.querySelectorAll('.opts.grund button')];
+        const o2 = () => [...box.querySelectorAll('.opts:not(.grund) button')];
+        if (o1.length !== 3 || new Set(o1.map(x => x.dataset.fall)).size !== 3 || o1.filter(x => x.dataset.ok).length !== 1) err('Schritt 1: Optionen');
+        const t2 = o2().map(x => x.textContent.toLowerCase());
+        if (t2.length !== 4 || new Set(t2).size !== 4 || !t2.includes(d.wort.toLowerCase())) err('Schritt 2: Optionen ' + t2.join('|'));
+        o2()[0].click();
+        if (res !== null || box.querySelector('.step[hidden]') === null) err('Schritt 2 vor Schritt 1 möglich');
+        (a ? o1.find(x => x.dataset.ok) : o1.find(x => !x.dataset.ok)).click();
+        const pick2 = o2().find(x => (x.textContent.toLowerCase() === d.wort.toLowerCase()) === b);
+        pick2.click();
+        const v = box.querySelector('.verdict').textContent;
+        if (res !== (a && b)) err(`Bewertung ${a}/${b}`);
+        if (!a && !v.includes('Schritt 1')) err('Rückmeldung nennt Schritt 1 nicht: ' + v);
+        if (a && !b && !v.includes('Fehler in Schritt 2')) err('Rückmeldung nennt Schritt 2 nicht: ' + v);
+        if (a && b && !v.startsWith('Richtig')) err('Rückmeldung: ' + v);
+        const full = box.querySelector('.satz').textContent.replace(/\s+/g, ' ');
+        if (full !== s.de.replace(/\s+/g, ' ')) err('Satz nach Lösung: "' + full + '" statt "' + s.de + '"');
+        out.detektiv++;
+      }
+    } else if (it.typ === 'satzbau') {
       const orders = [...s.loesungen, [...s.loesungen[0]].reverse().join('')];
       orders.forEach((ord, k) => {
         const box = document.createElement('div');
@@ -85,6 +111,7 @@ async () => {
         box.querySelector('.btn.primary').click();
         const soll = k < s.loesungen.length || s.loesungen.includes(ord);
         if (res !== soll) (soll ? out.richtigAbgelehnt : out.falschAkzeptiert).push(s.id + ' ' + ord);
+        if (res === false && s.warum && !box.textContent.includes(s.warum)) out.falschAkzeptiert.push(s.id + ' zeigt die Erklärung nicht');
         out.satzbau++;
       });
     } else {
@@ -134,16 +161,43 @@ async (wrong) => {
 }"""
 
 
-def answer_round(page, wrong=False, limit=None):
+# Dasselbe für das Kasus-Training (C.kItems). „Falsch“ heißt beim Detektiv: Schritt 1 falsch.
+# Die Schlüssel der beantworteten Aufgaben sammelt window.__kkeys.
+KANSWER = r"""
+async (wrong) => {
+  const { C } = await import('/js/content.js');
+  const cue = document.querySelector('main .cue')?.textContent;
+  const it = C.kItems.find(i => i.s.es === cue);
+  if (!it) return 'keine Kasus-Aufgabe zu: ' + cue;
+  (window.__kkeys = window.__kkeys || []).push(it.key);
+  const s = it.s;
+  const btn = (sel, txt) => [...document.querySelectorAll(sel)].find(b => b.textContent.toLowerCase() === txt.toLowerCase());
+  if (it.typ === 'satzbau') {
+    const ord = wrong ? s.loesungen[0].slice(1) + s.loesungen[0][0] : s.loesungen[0];
+    for (const d of ord) btn('.bank button', s.chunks[+d]).click();
+    document.querySelector('.ex .btn.primary').click();
+  } else if (it.typ === 'detektiv') {
+    const o1 = [...document.querySelectorAll('.opts.grund button')];
+    (wrong ? o1.find(b => !b.dataset.ok) : o1.find(b => b.dataset.ok)).click();
+    btn('.opts:not(.grund) button', s.detektiv.wort).click();
+  } else {
+    const opts = [...document.querySelectorAll('.opts button')];
+    (wrong ? opts.find(b => b.textContent.toLowerCase() !== s.luecke.wort.toLowerCase()) : btn('.opts button', s.luecke.wort)).click();
+  }
+  return 'ok';
+}"""
+
+
+def answer_round(page, wrong=False, limit=None, js=ANSWER):
     """Beantwortet Aufgaben, bis die Auswertung kommt (oder limit erreicht ist). Gibt die Anzahl zurück."""
     n = 0
     while limit is None or n < limit:
         page.wait_for_selector(".ex, .result-emo")
         if not page.locator(".ex").count():
             break
-        r = page.evaluate(ANSWER, wrong)
+        r = page.evaluate(js, wrong)
         if r != "ok":
-            check(False, "Geschichte: " + r)
+            check(False, "Antworten: " + r)
             break
         n += 1
         page.locator("button.next").click()
@@ -224,6 +278,8 @@ with sync_playwright() as p:
     check(not r["richtigAbgelehnt"], f"Satzbau: alle {r['satzbau']} Reihenfolgen korrekt bewertet; abgelehnt: {r['richtigAbgelehnt'][:5]}")
     check(not r["falschAkzeptiert"], f"Satzbau: umgekehrte Reihenfolge wird abgelehnt {r['falschAkzeptiert'][:5]}")
     check(not r["choiceErr"], f"Konnektor/Lückentext: {r['choice']} Durchläufe; Probleme: {r['choiceErr'][:8]}")
+    check(r["detektiv"] > 0 and not r["detektivErr"],
+          f"Kasus-Detektiv: {r['detektiv']} Durchläufe (beide Schritte richtig/falsch); Probleme: {r['detektivErr'][:8]}")
 
     # Echte Runde über die Oberfläche, gemischt
     page.goto(base + "#/ueben")
@@ -379,6 +435,78 @@ with sync_playwright() as p:
         if SHOTS:
             page.screenshot(path=str(SHOTS / "geschichte-pruefung.png"), full_page=True)
 
+    # ---------- Kasus-Training ----------
+    # Stand ohne Feld "kasus" (aus der Zeit davor) bleibt erhalten und bekommt einen leeren Kasus-Stand
+    page.evaluate("""() => { const s = JSON.parse(localStorage.getItem('deutschb1:progress')); delete s.kasus;
+        localStorage.setItem('deutschb1:progress', JSON.stringify(s)); }""")
+    page.goto(base + "#/kasus")
+    page.reload()
+    page.wait_for_selector(".card")
+    st = page.evaluate("import('/js/store.js').then(m => [m.S.kasus, m.S.geschichte.kap01.bestanden])")
+    check(st[0] == {"stufen": {}} and st[1], "Kasus: älterer Stand ohne Kasus wird übernommen, die Geschichte bleibt")
+    ks = page.evaluate("import('/js/content.js').then(({ C }) => C.kasus.stufen.map(s => ({ id: s.id, bereit: s.bereit, n: (s.items || []).length })))")
+    check(len(ks) == 7 and ks[0]["bereit"] and all(x["n"] >= 25 for x in ks if x["bereit"]),
+          f"Kasus: 7 Stufen, die fertigen mit mindestens 25 Übungen {[x['n'] for x in ks]}")
+    check(page.locator("#nav a[href='#/kasus']").count() == 1, "Kasus: eigener Eintrag in der Navigation")
+    check(page.locator(".card.locked", has_text="Erst Stufe 1 bestehen").count() == 1
+          and page.locator(".card.locked", has_text="In Arbeit").count() == sum(1 for x in ks if not x["bereit"]),
+          "Kasus: Stufe 2 gesperrt, noch nicht fertige Stufen „In Arbeit“")
+    page.goto(base + "#/kasus/s2?ueben=1")
+    page.wait_for_selector("main h1")
+    check(page.locator(".note", has_text="öffnet sich").count() >= 1 and page.locator(".ex").count() == 0,
+          "Kasus: gesperrte Stufe startet keine Runde")
+    page.goto(base + "#/kasus/s1")
+    page.wait_for_selector("table.kt")
+    check(page.locator("table.kt").count() == 3 and page.locator(".kfehler li").count() >= 4 and page.locator(".card.abschnitt").count() >= 3,
+          "Kasus Stufe 1: Erklärung, drei Tabellen, typische Fehler")
+    if SHOTS:
+        page.screenshot(path=str(SHOTS / "kasus-stufe.png"), full_page=True)
+    page.locator("a.btn.primary", has_text="Runde starten").first.click()
+    page.wait_for_selector(".ex")
+    if SHOTS:
+        page.screenshot(path=str(SHOTS / "kasus-aufgabe.png"), full_page=True)
+    page.evaluate("window.__kkeys = []")
+    answer_round(page, wrong=True, limit=2, js=KANSWER)
+    falsch = page.evaluate("window.__kkeys.slice()")
+    answer_round(page, js=KANSWER)
+    page.wait_for_selector(".card.result")
+    check(page.locator(".card.result", has_text="8 von 10 richtig (80 %)").count() == 1
+          and page.locator(".card.result", has_text="Stufe 2 ist jetzt offen").count() == 1,
+          "Kasus: 80 % in einer Runde → Stufe 1 bestanden, Stufe 2 offen")
+    if SHOTS:
+        page.screenshot(path=str(SHOTS / "kasus-ergebnis.png"), full_page=True)
+    st = page.evaluate("""import('/js/store.js').then(m => ({ k: m.S.kasus.stufen.s1,
+        box0: Object.entries(m.S.items).filter(([key, v]) => key.startsWith('kas1-') && v.box === 0).map(([key]) => key) }))""")
+    check(st["k"]["bestanden"] and st["k"]["runden"] == 1 and sorted(st["box0"]) == sorted(falsch),
+          "Kasus: Stand gespeichert, die 2 Fehler stehen im Leitner-Fach 0")
+    page.locator("button", has_text="Noch eine Runde").click()
+    page.evaluate("window.__kkeys = []")
+    answer_round(page, js=KANSWER)
+    check(set(falsch) <= set(page.evaluate("window.__kkeys")), "Kasus: in der nächsten Runde kommen die Fehler zuerst wieder")
+    page.goto(base + "#/kasus/s2?ueben=1")
+    answer_round(page, wrong=True, js=KANSWER)
+    page.wait_for_selector(".card.result")
+    st = page.evaluate("import('/js/store.js').then(m => m.S.kasus.stufen.s2)")
+    check(not st["bestanden"] and page.locator(".card.result", has_text="brauchst du 80 %").count() == 1,
+          "Kasus: Stufe 2 unter 80 % → nicht bestanden, Hinweis auf die Schwelle")
+    page.goto(base + "#/")
+    page.wait_for_selector(".card")
+    check(page.locator(".card.c-kasus", has_text="Stufe 2").count() == 1, "Start: hervorgehobene Kasus-Karte zeigt die aktuelle Stufe")
+    page.goto(base + "#/kasus")
+    page.wait_for_selector(".card")
+    page.locator("a.btn", has_text="Wiederholen").click()
+    answer_round(page, js=KANSWER)
+    check(page.locator("h1", has_text="richtig").count() == 1, "Kasus: Wiederholungsrunde bis zur Auswertung")
+    page.goto(base + "#/kasus/grundlagen")
+    page.wait_for_selector("table.kt")
+    check(page.locator("table.kt").count() == 3 and page.locator("table.kt td.chg").count() > 10,
+          "Kasus: Tabellen & Tricks mit hervorgehobenen Formen")
+    page.goto(base + "#/nachschlagen/grammatik")
+    page.wait_for_selector("details")
+    check(page.locator("h2", has_text="Kasus-Training").count() == 1
+          and page.locator("summary", has_text="Verbposition: 1 oder 2").count() == 1,
+          "Nachschlagen: Kasus-Regeln eigener Abschnitt; Regel „Verbposition: 1 oder 2“")
+
     # Vorlesen: Fußballergebnisse als Wörter, keine Uhrzeit-Lesart mehr in der Geschichte
     st = page.evaluate("""Promise.all([import('/js/speech.js'), import('/js/content.js')]).then(([s, { C }]) => ({
         bsp: s.ergebnisseInWorten('Dortmund führt 1:0, dann 2:1. Jonas tippt 4:0.'),
@@ -417,9 +545,10 @@ with sync_playwright() as p:
     page.evaluate("import('/js/store.js').then(m => m.resetAll())")
     empty = page.evaluate("import('/js/store.js').then(m => Object.keys(m.S.items).length)")
     page.evaluate("t => import('/js/store.js').then(m => m.importJSON(t, 'zusammenfuehren'))", exp)
-    back = page.evaluate("import('/js/store.js').then(m => [Object.keys(m.S.items).length, Object.keys(m.S.anrufe).length, m.S.geschichte])")
+    back = page.evaluate("import('/js/store.js').then(m => [Object.keys(m.S.items).length, Object.keys(m.S.anrufe).length, m.S.geschichte, m.S.kasus])")
     check(empty == 0 and back[0] >= 10 and back[1] == eigene, f"Export/Import stellt den Fortschritt wieder her {back[:2]}")
     check(back[2].get("kap01", {}).get("bestanden") and "kap02" in back[2], "Export/Import: Stand der Geschichte kommt mit")
+    check(back[3]["stufen"].get("s1", {}).get("bestanden") and "s2" in back[3]["stufen"], "Export/Import: Stand des Kasus-Trainings kommt mit")
 
     # Kein "null" / "[object …]" als Text – auf allen Spanisch-Stufen
     junk = []
@@ -427,7 +556,8 @@ with sync_playwright() as p:
         page.evaluate(f"import('/js/store.js').then(m => {{ m.S.settings.spanisch = {level}; m.save(); }})")
         for route in ["#/", "#/ueben", "#/anrufe", "#/anruf/a-04", "#/nachschlagen/wortschatz", "#/nachschlagen/redemittel",
                       "#/nachschlagen/grammatik", "#/fortschritt", "#/einstellungen", "#/geschichte", "#/kapitel/kap01",
-                      "#/kapitel/kap02", "#/kapitel/kap01?s=1"]:
+                      "#/kapitel/kap02", "#/kapitel/kap01?s=1", "#/kasus", "#/kasus/s1", "#/kasus/s2", "#/kasus/grundlagen",
+                      "#/kasus/s1?ueben=1"]:
             page.goto(base + route)
             page.wait_for_selector("main h1, main h2")
             if route == "#/anruf/a-04":
@@ -460,7 +590,8 @@ with sync_playwright() as p:
         bad = []
         for route in ["#/", "#/ueben?typ=satzbau", "#/ueben?typ=konnektor", "#/anrufe", "#/anruf/a-01", "#/nachschlagen/wortschatz",
                       "#/nachschlagen/grammatik", "#/fortschritt", "#/einstellungen", "#/geschichte", "#/kapitel/kap01",
-                      "#/kapitel/kap01?s=2", "#/kapitel/kap01?s=1&ueben=1"]:
+                      "#/kapitel/kap01?s=2", "#/kapitel/kap01?s=1&ueben=1", "#/kasus", "#/kasus/s1", "#/kasus/grundlagen",
+                      "#/kasus/s1?ueben=1"]:
             page.goto(base + route)
             page.wait_for_selector("main h1, main h2")
             if not page.evaluate("document.documentElement.scrollWidth <= window.innerWidth"):

@@ -4,10 +4,12 @@
 // C.gItems (nicht in C.items), damit „Üben“ und „Fortschritt“ unverändert bleiben.
 // Ihre Regeln kommen mit dem Feld "kap" in C.grammatik, ihr Wortschatz mit block "geschichte"
 // in C.wortschatz (beides für „Nachschlagen“).
+// Das Kasus-Training (data/kasus.json) liegt ebenfalls getrennt: C.kasus, Aufgaben in C.kItems,
+// Regeln (Feld "kasus") in C.grammatik.
 import { cap } from './dom.js';
 
 export const C = { index: null, bloecke: [], saetze: [], items: [], wortschatz: [], redemittel: [], anrufe: [], grammatik: [], ui: {},
-  kapitel: [], gItems: [] };
+  kapitel: [], gItems: [], kasus: null, kItems: [] };
 
 const j = name => fetch('data/' + name + '.json').then(r => {
   if (!r.ok) throw new Error('data/' + name + '.json: ' + r.status);
@@ -31,6 +33,7 @@ export async function loadContent() {
     }
   });
   await loadGeschichte();
+  await loadKasus();
 }
 
 function itemsOf(s) {
@@ -41,6 +44,7 @@ function itemsOf(s) {
   if (s.loesungen) out.push({ key: s.id + ':satzbau', typ: 'satzbau', s });
   if (s.konnektor) out.push({ key: s.id + ':konnektor', typ: 'konnektor', s });
   if (s.luecke) out.push({ key: s.id + ':luecke', typ: 'luecke', s });
+  if (s.detektiv) out.push({ key: s.id + ':detektiv', typ: 'detektiv', s });
   return out;
 }
 
@@ -64,7 +68,21 @@ async function loadGeschichte() {
   }
 }
 
+async function loadKasus() {
+  C.kasus = await j('kasus');
+  C.kItems = [];
+  C.grammatik.push(...C.kasus.regeln);
+  for (const st of C.kasus.stufen) {
+    for (const s of st.saetze || []) {
+      s.block = 'kasus'; s.stufe = st.nr;
+      C.kItems.push(...itemsOf(s));
+    }
+    st.items = C.kItems.filter(i => i.s.stufe === st.nr);
+  }
+}
+
 export const kapById = id => C.kapitel.find(k => k.id === id);
+export const stufeById = id => C.kasus.stufen.find(s => s.id === id);
 
 export const gramById = id => C.grammatik.find(g => g.id === id);
 export const blockById = id => C.bloecke.find(b => b.id === id);

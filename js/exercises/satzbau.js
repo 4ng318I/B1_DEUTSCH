@@ -38,6 +38,7 @@ export function render(box, item, done) {
     if (!ok) {
       const first = others.shift();
       add(fb, h('div', { class: 'sol' }, speakBtn(satzText(s, first)), h('span', {}, satzText(s, first))));
+      if (s.warum) add(fb, h('div', { class: 'small' }, '💡 ', s.warum));
     } else {
       add(fb, h('div', { class: 'sol' }, speakBtn(satzText(s, s.loesungen.find(l => !others.includes(l))))));
     }

@@ -199,6 +199,8 @@ table.t th:first-child, table.t td:first-child { text-align: left; }
 .c-gemischt    { --c: #d55181; }
 .c-anruf       { --c: #9085e9; }
 .c-geschichte  { --c: #2fb5c9; }
+.c-kasus       { --c: #9cc33b; }
+.c-detektiv    { --c: #9cc33b; }
 
 .brand {
   background: linear-gradient(90deg, #4fa3f7, #9085e9 55%, #d55181);
@@ -252,6 +254,38 @@ a.card[class*="c-"]:hover { transform: translateY(-2px); box-shadow: 0 6px 18px 
 .card.result { margin: 12px 0; }
 .card.result .result-emo { margin: 0; }
 a.tag { text-decoration: none; }
+
+/* Kasus-Training: Farben der Fälle (Nominativ, Akkusativ, Dativ) und der Genera */
+:root { --nom: #9085e9; --akk: #eb6834; --dat: #2fb5c9; --gm: #4fa3f7; --gf: #e66767; --gn: #1baf7a; --gpl: #eda100; }
+.fall { display: inline-block; padding: 1px 8px; border-radius: 10px; font-size: .8rem; font-weight: 700; color: #0b0b0b; vertical-align: 1px; }
+.fall.N { background: var(--nom); }
+.fall.A { background: var(--akk); }
+.fall.D { background: var(--dat); }
+.f-N { --fc: var(--nom); } .f-A { --fc: var(--akk); } .f-D { --fc: var(--dat); }
+.step { margin: 12px 0; }
+.step-h { font-weight: 600; margin-bottom: 6px; }
+.step-note { margin-top: 6px; }
+.step-note.ok { color: var(--good); }
+.step-note.bad { color: var(--ink-2); }
+.opts.grund { grid-template-columns: 1fr; }
+.opts.grund .btn { text-align: left; display: flex; gap: 8px; align-items: baseline; }
+.opts.grund .btn .fall { flex: none; min-width: 6.6em; text-align: center; }
+.abschnitte { display: grid; gap: 10px; }
+.card.abschnitt { border-left: 4px solid var(--fc, var(--line)); }
+.card.abschnitt h3 { margin-bottom: 4px; }
+ul.bsp { margin: 6px 0 0; padding-left: 0; list-style: none; }
+ul.bsp li { padding: 3px 0; display: flex; gap: 8px; align-items: center; }
+ul.tricks li { margin: 6px 0; }
+ul.tricks li::marker { content: "💡 "; }
+.kfehler li::before { content: "✗ "; color: var(--crit); }
+.ktab { margin: 10px 0; overflow-x: auto; }
+table.kt { border-collapse: separate; border-spacing: 3px; width: 100%; font-size: 1.02rem; }
+table.kt th, table.kt td { padding: 6px 4px; text-align: center; border-radius: 6px; }
+table.kt th { font-weight: 600; }
+table.kt th.g-m { border-top: 3px solid var(--gm); } table.kt th.g-f { border-top: 3px solid var(--gf); }
+table.kt th.g-n { border-top: 3px solid var(--gn); } table.kt th.g-pl { border-top: 3px solid var(--gpl); }
+table.kt td { background: color-mix(in srgb, var(--fc, var(--line)) 10%, var(--surface)); }
+table.kt td.chg { background: color-mix(in srgb, var(--fc) 32%, var(--surface)); font-weight: 700; }
 
 /* Schmale Bildschirme (Tablet hochkant): Navigation kompakter, „Einstellungen“ nur als ⚙️ */
 @media (max-width: 900px) {
