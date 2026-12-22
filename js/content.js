@@ -11,7 +11,7 @@
 import { cap } from './dom.js';
 
 // Natürlich oder Lehnübersetzung · Fehler finden · Umformen · Kurz & klar · Texte mit Lücken · Diktat
-export const NEUE_TYPEN = ['natuerlich', 'fehler', 'umformen', 'kurz'];
+export const NEUE_TYPEN = ['natuerlich', 'fehler', 'umformen', 'kurz', 'cloze'];
 
 export const C = { index: null, bloecke: [], saetze: [], items: [], wortschatz: [], redemittel: [], anrufe: [], grammatik: [], ui: {},
   kapitel: [], gItems: [], kasus: null, kItems: [] };

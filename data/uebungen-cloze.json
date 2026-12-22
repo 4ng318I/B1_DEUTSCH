@@ -1,0 +1,648 @@
+[
+ {
+  "id": "clo-01",
+  "block": "abteilung",
+  "es": "Informe: la prensa se para",
+  "gram": [
+   "g-praeteritum",
+   "k-praeteritum"
+  ],
+  "titel": "Störungsbericht: Presse",
+  "text": "Am Dienstag um sechs Uhr {0} die Presse plötzlich stehen. Ich {1} sofort zum Schaltschrank und {2} die Sicherungen. Eine Sicherung {3} defekt. Ich {4} sie aus, und um halb sieben {5} die Presse wieder. Insgesamt stand die Produktion nur eine halbe Stunde still.",
+  "luecken": [
+   {
+    "wort": "blieb",
+    "falsch": [
+     "bleibte",
+     "blieben"
+    ],
+    "hinweis": "bleiben es irregular: blieb."
+   },
+   {
+    "wort": "ging",
+    "falsch": [
+     "gang",
+     "gehte"
+    ],
+    "hinweis": "gehen es irregular: ging."
+   },
+   {
+    "wort": "prüfte",
+    "falsch": [
+     "prüft",
+     "geprüft"
+    ],
+    "hinweis": "Regular: prüf + -te → prüfte."
+   },
+   {
+    "wort": "war",
+    "falsch": [
+     "ist",
+     "wäre"
+    ],
+    "hinweis": "Informe en pasado: sein → war."
+   },
+   {
+    "wort": "tauschte",
+    "falsch": [
+     "tauscht",
+     "tauschen"
+    ],
+    "hinweis": "Regular: tausch + -te → tauschte; el prefijo aus va al final."
+   },
+   {
+    "wort": "lief",
+    "falsch": [
+     "laufte",
+     "läuft"
+    ],
+    "hinweis": "laufen es irregular: lief."
+   }
+  ],
+  "voll": "Am Dienstag um sechs Uhr blieb die Presse plötzlich stehen. Ich ging sofort zum Schaltschrank und prüfte die Sicherungen. Eine Sicherung war defekt. Ich tauschte sie aus, und um halb sieben lief die Presse wieder. Insgesamt stand die Produktion nur eine halbe Stunde still."
+ },
+ {
+  "id": "clo-02",
+  "block": "email",
+  "es": "Correo al proveedor: la entrega no llega",
+  "gram": [
+   "g-rektion",
+   "k-rektion"
+  ],
+  "titel": "E-Mail an den Lieferanten",
+  "text": "Sehr geehrter Herr Wolf, wir warten seit zwei Wochen {0} die Lieferung der Sensoren. Leider haben wir noch keine Antwort {1} Ihnen bekommen. Können Sie sich bitte {2} kümmern? Wir brauchen die Teile dringend {3} die neue Linie. Ich freue mich {4} Ihre Antwort. Mit freundlichen Grüßen, Ariel Martínez",
+  "luecken": [
+   {
+    "wort": "auf",
+    "falsch": [
+     "für",
+     "an"
+    ],
+    "hinweis": "warten auf + Akkusativ."
+   },
+   {
+    "wort": "von",
+    "falsch": [
+     "aus",
+     "bei"
+    ],
+    "hinweis": "Antwort von jemandem (von + Dativ)."
+   },
+   {
+    "wort": "darum",
+    "falsch": [
+     "dafür",
+     "um es"
+    ],
+    "hinweis": "sich kümmern um + cosa ya dicha → darum (nunca «um es»)."
+   },
+   {
+    "wort": "für",
+    "falsch": [
+     "zu",
+     "an"
+    ],
+    "hinweis": "für + Akkusativ: para qué la necesitamos."
+   },
+   {
+    "wort": "auf",
+    "falsch": [
+     "über",
+     "an"
+    ],
+    "hinweis": "sich freuen auf = algo que todavía va a llegar (la respuesta)."
+   }
+  ],
+  "voll": "Sehr geehrter Herr Wolf, wir warten seit zwei Wochen auf die Lieferung der Sensoren. Leider haben wir noch keine Antwort von Ihnen bekommen. Können Sie sich bitte darum kümmern? Wir brauchen die Teile dringend für die neue Linie. Ich freue mich auf Ihre Antwort. Mit freundlichen Grüßen, Ariel Martínez"
+ },
+ {
+  "id": "clo-03",
+  "block": "abteilung",
+  "es": "Normas del almacén",
+  "gram": [
+   "g-wechsel",
+   "k-wechsel"
+  ],
+  "titel": "Ordnung im Lager",
+  "text": "Die neuen Motoren stehen jetzt {0} Regal ganz unten. Bitte leg die Sicherungen immer {1} graue Schublade. Die Kabel hängen {2} Wand neben der Tür. Wenn du etwas nimmst, stell die Kiste wieder {3} Regal und schreib es {4} Liste.",
+  "luecken": [
+   {
+    "wort": "im",
+    "falsch": [
+     "ins",
+     "in den"
+    ],
+    "hinweis": "stehen = estar (¿dónde?) → Dativ: in dem → im Regal."
+   },
+   {
+    "wort": "in die",
+    "falsch": [
+     "in der",
+     "im"
+    ],
+    "hinweis": "legen = poner (¿adónde?) → Akkusativ: in die Schublade."
+   },
+   {
+    "wort": "an der",
+    "falsch": [
+     "an die",
+     "am"
+    ],
+    "hinweis": "hängen sin objeto = estar colgado (¿dónde?) → Dativ: an der Wand."
+   },
+   {
+    "wort": "auf das",
+    "falsch": [
+     "auf dem",
+     "auf den"
+    ],
+    "hinweis": "stellen = poner (¿adónde?) → Akkusativ: auf das Regal."
+   },
+   {
+    "wort": "in die",
+    "falsch": [
+     "in der",
+     "im"
+    ],
+    "hinweis": "schreiben in = ¿adónde? → Akkusativ: in die Liste."
+   }
+  ],
+  "voll": "Die neuen Motoren stehen jetzt im Regal ganz unten. Bitte leg die Sicherungen immer in die graue Schublade. Die Kabel hängen an der Wand neben der Tür. Wenn du etwas nimmst, stell die Kiste wieder auf das Regal und schreib es in die Liste."
+ },
+ {
+  "id": "clo-04",
+  "block": "telefon",
+  "es": "Llamada al servicio técnico",
+  "gram": [
+   "g-konj2",
+   "k-konj2-modal"
+  ],
+  "titel": "Anruf beim Service",
+  "text": "Guten Tag, hier ist Martínez von Brenner Technik. {0} Sie mir bitte sagen, wann der Techniker kommt? Es {1} gut, wenn er schon morgen kommen {2}. Ich {3} auch noch eine Frage zur Rechnung. Wenn Sie mich zurückrufen {4}, wäre das sehr nett.",
+  "luecken": [
+   {
+    "wort": "Könnten",
+    "falsch": [
+     "Könnte",
+     "Könntet"
+    ],
+    "hinweis": "Petición cortés: Konjunktiv II con Sie → Könnten Sie …?"
+   },
+   {
+    "wort": "wäre",
+    "falsch": [
+     "war",
+     "wären"
+    ],
+    "hinweis": "Deseo: Konjunktiv II de sein → es wäre."
+   },
+   {
+    "wort": "könnte",
+    "falsch": [
+     "könntest",
+     "könnten"
+    ],
+    "hinweis": "Konjunktiv II de können, 3.ª persona singular: er könnte."
+   },
+   {
+    "wort": "hätte",
+    "falsch": [
+     "hättest",
+     "hätten"
+    ],
+    "hinweis": "Cortés: ich hätte (Konjunktiv II de haben)."
+   },
+   {
+    "wort": "würden",
+    "falsch": [
+     "wurden",
+     "würdest"
+    ],
+    "hinweis": "Konjunktiv II con Sie: würden + infinitivo."
+   }
+  ],
+  "voll": "Guten Tag, hier ist Martínez von Brenner Technik. Könnten Sie mir bitte sagen, wann der Techniker kommt? Es wäre gut, wenn er schon morgen kommen könnte. Ich hätte auch noch eine Frage zur Rechnung. Wenn Sie mich zurückrufen würden, wäre das sehr nett."
+ },
+ {
+  "id": "clo-05",
+  "block": "abteilung",
+  "es": "La compañera nueva",
+  "gram": [
+   "g-adjektiv",
+   "k-adjektiv"
+  ],
+  "titel": "Die neue Kollegin",
+  "text": "Seit Montag haben wir eine {0} Kollegin. Sie kommt aus einer {1} Stadt in Portugal und hat viel Erfahrung mit {2} Anlagen. Heute hat sie mit dem {3} Kompressor gearbeitet. Wir sind froh, dass sie da ist. Am Abend sagt Neo: „Ein {4} Start!“",
+  "luecken": [
+   {
+    "wort": "neue",
+    "falsch": [
+     "neuen",
+     "neuer"
+    ],
+    "hinweis": "eine + femenino (Akkusativ): -e → eine neue Kollegin."
+   },
+   {
+    "wort": "kleinen",
+    "falsch": [
+     "kleine",
+     "kleiner"
+    ],
+    "hinweis": "aus + Dativ, femenino: einer kleinen Stadt."
+   },
+   {
+    "wort": "modernen",
+    "falsch": [
+     "moderne",
+     "modernem"
+    ],
+    "hinweis": "mit + Dativ plural sin artículo: -en → modernen Anlagen."
+   },
+   {
+    "wort": "alten",
+    "falsch": [
+     "alte",
+     "altem"
+    ],
+    "hinweis": "mit dem + masculino: -en → dem alten Kompressor."
+   },
+   {
+    "wort": "guter",
+    "falsch": [
+     "gute",
+     "guten"
+    ],
+    "hinweis": "ein + masculino (Nominativ): -er → ein guter Start."
+   }
+  ],
+  "voll": "Seit Montag haben wir eine neue Kollegin. Sie kommt aus einer kleinen Stadt in Portugal und hat viel Erfahrung mit modernen Anlagen. Heute hat sie mit dem alten Kompressor gearbeitet. Wir sind froh, dass sie da ist. Am Abend sagt Neo: „Ein guter Start!“"
+ },
+ {
+  "id": "clo-06",
+  "block": "dienstleister",
+  "es": "Instrucciones: cambiar los filtros",
+  "gram": [
+   "g-passiv",
+   "k-passiv"
+  ],
+  "titel": "Arbeitsanweisung: Filterwechsel",
+  "text": "Diese Anleitung gilt für alle Kompressoren in Halle 2. Zuerst {0} die Maschine ausgeschaltet. Dann {1} die alten Filter ausgebaut. Die neuen Filter werden genau {2}, bevor sie eingebaut {3}. Am Ende wird die Maschine wieder {4}. Zum Schluss wird das Datum in die Liste eingetragen.",
+  "luecken": [
+   {
+    "wort": "wird",
+    "falsch": [
+     "werden",
+     "worden"
+    ],
+    "hinweis": "die Maschine (singular) → wird + Partizip II."
+   },
+   {
+    "wort": "werden",
+    "falsch": [
+     "wird",
+     "worden"
+    ],
+    "hinweis": "die Filter (plural) → werden."
+   },
+   {
+    "wort": "geprüft",
+    "falsch": [
+     "prüfen",
+     "geprüfen"
+    ],
+    "hinweis": "Pasiva: Partizip II → geprüft."
+   },
+   {
+    "wort": "werden",
+    "falsch": [
+     "wird",
+     "worden"
+    ],
+    "hinweis": "sie = die Filter (plural) → werden."
+   },
+   {
+    "wort": "gestartet",
+    "falsch": [
+     "starten",
+     "startet"
+    ],
+    "hinweis": "Partizip II de starten: gestartet."
+   }
+  ],
+  "voll": "Diese Anleitung gilt für alle Kompressoren in Halle 2. Zuerst wird die Maschine ausgeschaltet. Dann werden die alten Filter ausgebaut. Die neuen Filter werden genau geprüft, bevor sie eingebaut werden. Am Ende wird die Maschine wieder gestartet. Zum Schluss wird das Datum in die Liste eingetragen."
+ },
+ {
+  "id": "clo-07",
+  "block": "email",
+  "es": "Mensaje a Lucía",
+  "gram": [
+   "g-konn1",
+   "g-obwohl",
+   "g-wennals",
+   "g-ob"
+  ],
+  "titel": "Nachricht an Lucía",
+  "text": "Liebe Lucía, die Arbeit gefällt mir, {0} die Schichten lang sind. Letzte Woche war ich krank, {1} konnte ich nicht zum Deutschkurs gehen. {2} ich Zeit habe, lerne ich am Wochenende. Ich weiß noch nicht, {3} ich im Sommer nach Valencia komme. Viele Grüße, Ariel",
+  "luecken": [
+   {
+    "wort": "obwohl",
+    "falsch": [
+     "weil",
+     "deshalb"
+    ],
+    "hinweis": "Contraste (aunque) con el verbo al final → obwohl."
+   },
+   {
+    "wort": "deshalb",
+    "falsch": [
+     "weil",
+     "obwohl"
+    ],
+    "hinweis": "Consecuencia con el verbo justo detrás (konnte) → deshalb."
+   },
+   {
+    "wort": "Wenn",
+    "falsch": [
+     "Als",
+     "Ob"
+    ],
+    "hinweis": "Cada vez que / si (presente) → wenn."
+   },
+   {
+    "wort": "ob",
+    "falsch": [
+     "wenn",
+     "dass"
+    ],
+    "hinweis": "Pregunta indirecta de sí o no → ob."
+   }
+  ],
+  "voll": "Liebe Lucía, die Arbeit gefällt mir, obwohl die Schichten lang sind. Letzte Woche war ich krank, deshalb konnte ich nicht zum Deutschkurs gehen. Wenn ich Zeit habe, lerne ich am Wochenende. Ich weiß noch nicht, ob ich im Sommer nach Valencia komme. Viele Grüße, Ariel"
+ },
+ {
+  "id": "clo-08",
+  "block": "abteilung",
+  "es": "Por teléfono: lo que hice ayer",
+  "gram": [
+   "g-perfekt",
+   "k-perfekt"
+  ],
+  "titel": "Am Telefon: mein Tag gestern",
+  "text": "Gestern {0} ich um fünf Uhr aufgestanden. Ich bin mit dem Fahrrad zur Arbeit {1}. Dort {2} ich den ganzen Tag einen Schaltschrank verdrahtet. Am Abend {3} wir zusammen essen gegangen. Es {4} ein langer Tag. Jetzt bin ich sehr müde und gehe früh ins Bett.",
+  "luecken": [
+   {
+    "wort": "bin",
+    "falsch": [
+     "habe",
+     "hat"
+    ],
+    "hinweis": "aufstehen es un cambio de estado → Perfekt con sein."
+   },
+   {
+    "wort": "gefahren",
+    "falsch": [
+     "gefahrt",
+     "fuhr"
+    ],
+    "hinweis": "fahren es irregular: Partizip gefahren."
+   },
+   {
+    "wort": "habe",
+    "falsch": [
+     "bin",
+     "hat"
+    ],
+    "hinweis": "verdrahten tiene objeto (einen Schaltschrank) → haben."
+   },
+   {
+    "wort": "sind",
+    "falsch": [
+     "haben",
+     "hat"
+    ],
+    "hinweis": "gehen es movimiento → wir sind … gegangen."
+   },
+   {
+    "wort": "war",
+    "falsch": [
+     "ist gewesen",
+     "wäre"
+    ],
+    "hinweis": "Con sein se usa el Präteritum también al hablar: es war."
+   }
+  ],
+  "voll": "Gestern bin ich um fünf Uhr aufgestanden. Ich bin mit dem Fahrrad zur Arbeit gefahren. Dort habe ich den ganzen Tag einen Schaltschrank verdrahtet. Am Abend sind wir zusammen essen gegangen. Es war ein langer Tag. Jetzt bin ich sehr müde und gehe früh ins Bett."
+ },
+ {
+  "id": "clo-09",
+  "block": "abteilung",
+  "es": "Ana en el equipo",
+  "gram": [
+   "g-relativ",
+   "k-relativ-dativ"
+  ],
+  "titel": "Ana im Team",
+  "text": "Das ist Ana, die Kollegin, {0} seit Oktober bei uns arbeitet. Der Schrank, {1} sie gestern verdrahtet hat, läuft schon. Die Kollegen, mit {2} sie arbeitet, sind zufrieden. Und Neo, {3} die alte Taschenlampe gehört, hilft ihr gern. Wir haben Glück mit ihr.",
+  "luecken": [
+   {
+    "wort": "die",
+    "falsch": [
+     "der",
+     "den"
+    ],
+    "hinweis": "Sujeto de la relativa, femenino → die."
+   },
+   {
+    "wort": "den",
+    "falsch": [
+     "der",
+     "dem"
+    ],
+    "hinweis": "Objeto (Akkusativ) de verdrahten, masculino → den."
+   },
+   {
+    "wort": "denen",
+    "falsch": [
+     "die",
+     "der"
+    ],
+    "hinweis": "mit + Dativ plural → denen."
+   },
+   {
+    "wort": "dem",
+    "falsch": [
+     "den",
+     "der"
+    ],
+    "hinweis": "gehören + Dativ, masculino → dem."
+   }
+  ],
+  "voll": "Das ist Ana, die Kollegin, die seit Oktober bei uns arbeitet. Der Schrank, den sie gestern verdrahtet hat, läuft schon. Die Kollegen, mit denen sie arbeitet, sind zufrieden. Und Neo, dem die alte Taschenlampe gehört, hilft ihr gern. Wir haben Glück mit ihr."
+ },
+ {
+  "id": "clo-10",
+  "block": "abteilung",
+  "es": "El informe mensual",
+  "gram": [
+   "g-zuinf",
+   "k-zuinf",
+   "g-damit"
+  ],
+  "titel": "Der Monatsbericht",
+  "text": "Ich habe keine Lust, den Monatsbericht {0}. Aber es ist wichtig, ihn pünktlich {1}. Ich versuche, jeden Tag eine halbe Stunde daran {2}. Ich trinke einen Kaffee, {3} wach zu bleiben. Morgen muss ich ihn {4}. Dann ist das Wochenende frei.",
+  "luecken": [
+   {
+    "wort": "zu schreiben",
+    "falsch": [
+     "schreiben",
+     "zu schreibe"
+    ],
+    "hinweis": "keine Lust haben + zu + infinitivo."
+   },
+   {
+    "wort": "abzugeben",
+    "falsch": [
+     "zu abgeben",
+     "abgeben"
+    ],
+    "hinweis": "Separable: zu en medio → abzugeben."
+   },
+   {
+    "wort": "zu arbeiten",
+    "falsch": [
+     "arbeiten",
+     "gearbeitet"
+    ],
+    "hinweis": "versuchen + zu + infinitivo."
+   },
+   {
+    "wort": "um",
+    "falsch": [
+     "damit",
+     "für"
+    ],
+    "hinweis": "Finalidad con el mismo sujeto: um … zu."
+   },
+   {
+    "wort": "schicken",
+    "falsch": [
+     "zu schicken",
+     "geschickt"
+    ],
+    "hinweis": "Después de un modal (muss) no hay zu."
+   }
+  ],
+  "voll": "Ich habe keine Lust, den Monatsbericht zu schreiben. Aber es ist wichtig, ihn pünktlich abzugeben. Ich versuche, jeden Tag eine halbe Stunde daran zu arbeiten. Ich trinke einen Kaffee, um wach zu bleiben. Morgen muss ich ihn schicken. Dann ist das Wochenende frei."
+ },
+ {
+  "id": "clo-11",
+  "block": "abteilung",
+  "es": "El primer día del becario",
+  "gram": [
+   "k-kasus",
+   "k-verben-dativ",
+   "k-n-dekl"
+  ],
+  "titel": "Der erste Tag des Praktikanten",
+  "text": "Am Montag zeige ich {0} neuen Praktikanten die Halle. Er ist neunzehn und lernt schnell. Ich erkläre {1} die Sicherheitsregeln. Dann gebe ich {2} einen Helm. Später hilft er {3} bei der Wartung. Ich glaube, die Arbeit gefällt {4}. Am Freitag bekommt er sein eigenes Werkzeug.",
+  "luecken": [
+   {
+    "wort": "dem",
+    "falsch": [
+     "den",
+     "der"
+    ],
+    "hinweis": "zeigen: a quién → Dativ; Praktikant es N-Deklination: dem Praktikanten."
+   },
+   {
+    "wort": "ihm",
+    "falsch": [
+     "ihn",
+     "er"
+    ],
+    "hinweis": "erklären: a quién → Dativ (ihm)."
+   },
+   {
+    "wort": "ihm",
+    "falsch": [
+     "ihn",
+     "sein"
+    ],
+    "hinweis": "geben: a quién → Dativ (ihm); el casco es el Akkusativ."
+   },
+   {
+    "wort": "mir",
+    "falsch": [
+     "mich",
+     "ich"
+    ],
+    "hinweis": "helfen + Dativ → mir."
+   },
+   {
+    "wort": "ihm",
+    "falsch": [
+     "ihn",
+     "er"
+    ],
+    "hinweis": "gefallen + Dativ → ihm."
+   }
+  ],
+  "voll": "Am Montag zeige ich dem neuen Praktikanten die Halle. Er ist neunzehn und lernt schnell. Ich erkläre ihm die Sicherheitsregeln. Dann gebe ich ihm einen Helm. Später hilft er mir bei der Wartung. Ich glaube, die Arbeit gefällt ihm. Am Freitag bekommt er sein eigenes Werkzeug."
+ },
+ {
+  "id": "clo-12",
+  "block": "dienstleister",
+  "es": "La tormenta y el corte de luz",
+  "gram": [
+   "k-wegen-trotz",
+   "k-genitiv",
+   "g-komparativ",
+   "k-je-desto"
+  ],
+  "titel": "Sturm und Stromausfall",
+  "text": "{0} des Sturms gab es gestern einen Stromausfall. Die Linie stand fast drei Stunden still. {1} der Probleme blieb Frau Krüger ruhig. Die neue Anlage ist viel {2} als die alte, aber auch {3}. Je früher wir die Ursache finden, {4} besser.",
+  "luecken": [
+   {
+    "wort": "Wegen",
+    "falsch": [
+     "Trotz",
+     "Obwohl"
+    ],
+    "hinweis": "Causa + Genitiv → wegen des Sturms."
+   },
+   {
+    "wort": "Trotz",
+    "falsch": [
+     "Wegen",
+     "Weil"
+    ],
+    "hinweis": "Contraste + Genitiv → trotz der Probleme."
+   },
+   {
+    "wort": "schneller",
+    "falsch": [
+     "schnell",
+     "schnellste"
+    ],
+    "hinweis": "Comparativo + als: schneller."
+   },
+   {
+    "wort": "lauter",
+    "falsch": [
+     "lauteste",
+     "laut"
+    ],
+    "hinweis": "Comparativo: lauter (más ruidosa)."
+   },
+   {
+    "wort": "desto",
+    "falsch": [
+     "als",
+     "dann"
+    ],
+    "hinweis": "je …, desto … = cuanto más …, más …"
+   }
+  ],
+  "voll": "Wegen des Sturms gab es gestern einen Stromausfall. Die Linie stand fast drei Stunden still. Trotz der Probleme blieb Frau Krüger ruhig. Die neue Anlage ist viel schneller als die alte, aber auch lauter. Je früher wir die Ursache finden, desto besser."
+ }
+]

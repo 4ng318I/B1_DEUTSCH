@@ -242,7 +242,7 @@ async (pyNorm) => {
         r.box.querySelector('.btn.primary').click();
         if (r.res !== true) err(it, 'nach dem Hinweis nicht richtig');
       }
-      if (out.extraTest === undefined) {
+      if (out.extraTest === undefined && it.typ === 'umformen') {
         // „Mi respuesta también es correcta“: zählt als richtig, wird gespeichert und beim nächsten Mal erkannt
         r = tippe(falsch);
         r.box.querySelector('.auch button').click();
@@ -251,6 +251,37 @@ async (pyNorm) => {
         out.extraTest = r.res === true && r.info && r.info.extra && gespeichert && r2.res === true && !r2.box.querySelector('.auch');
         store.removeExtra(it.key, falsch);
         out.extraTest = out.extraTest && !store.S.extras[it.key];
+      }
+    } else if (it.typ === 'cloze') {
+      const L = s.luecken;
+      for (const fall of ['alle', 'eine', 'keine']) {
+        const box = document.createElement('div');
+        let res = null, calls = 0;
+        mods.cloze.render(box, it, ok => { res = ok; calls++; });
+        const sels = [...box.querySelectorAll('.satz.cloze select')];
+        const pruef = box.querySelector('.btn.primary');
+        if (sels.length !== L.length || sels.length < 4 || sels.length > 6) err(it, 'Anzahl Lücken');
+        sels.forEach((sel, i) => {
+          const o = [...sel.options].filter(x => x.value).map(x => x.value);
+          if (o.length < 3 || o.length > 4 || new Set(o).size !== o.length || !o.includes(L[i].wort)) err(it, 'Optionen ' + o.join('|'));
+        });
+        const words = box.querySelector('.satz').textContent.split(/\s+/).filter(Boolean).length;
+        sels.forEach((sel, i) => {
+          if (!pruef.disabled) err(it, 'Prüfen vor der letzten Lücke möglich');
+          const wrong = fall === 'keine' || (fall === 'eine' && i === 0);
+          sel.value = wrong ? L[i].falsch[0] : L[i].wort;
+          sel.dispatchEvent(new Event('change'));
+        });
+        if (pruef.disabled) err(it, 'Prüfen bleibt gesperrt');
+        pruef.click();
+        const bad = box.querySelectorAll('.gap.bad').length, good = box.querySelectorAll('.gap.ok').length;
+        const soll = fall === 'alle' ? 0 : fall === 'eine' ? 1 : L.length;
+        if (res !== (fall === 'alle') || calls !== 1) err(it, 'Bewertung ' + fall);
+        if (bad !== soll || good !== L.length - soll || box.querySelectorAll('.gap .war').length !== soll) err(it, 'Markierung ' + fall);
+        if (box.querySelectorAll('ul.hinweise li').length !== soll) err(it, 'Hinweise ' + fall);
+        if (fall === 'eine' && !box.querySelector('ul.hinweise').textContent.includes(L[0].hinweis)) err(it, 'Hinweis fehlt');
+        if (fall === 'alle' && box.querySelector('.satz').textContent.replace(/\s+/g, ' ').trim() !== s.voll) err(it, 'Text nach Lösung');
+        if (fall === 'alle' && (words < 30)) err(it, 'Text zu kurz');
       }
     }
   }
@@ -267,10 +298,17 @@ def answer_any(page, wrong=False):
         page.locator(".ex .btn.primary").click()
     elif page.locator(".ex .opts.nat").count():
         page.locator(".opts.nat button" + (":not([data-nat])" if wrong else "[data-nat]")).click()
+    elif page.locator(".ex .satz.cloze select").count():
+        woerter = page.evaluate("""async () => { const { C } = await import('/js/content.js');
+            const key = document.querySelector('.ex').dataset.key;
+            return C.items.find(i => i.key === key).s.luecken.map(l => [l.wort, l.falsch[0]]); }""")
+        for i, (w, f) in enumerate(woerter):
+            page.locator(f".satz.cloze select[aria-label='Lücke {i + 1}']").select_option(f if wrong and i == 0 else w)
+        page.locator(".ex .btn.primary", has_text="Prüfen").click()
     elif page.locator(".ex textarea").count():
         modell = page.evaluate("""async () => { const { C } = await import('/js/content.js');
-            const cue = document.querySelector('main .cue').textContent;
-            return C.items.find(i => i.s.es === cue).s.modelo; }""")
+            const key = document.querySelector('.ex').dataset.key;
+            return C.items.find(i => i.key === key).s.modelo; }""")
         page.locator(".ex textarea").fill("Xyz abc. Qrs tuv." if wrong else modell)
         page.locator(".ex .btn.primary", has_text="Prüfen").click()
         if wrong:

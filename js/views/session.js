@@ -13,8 +13,9 @@ import * as natuerlich from '../exercises/natuerlich.js';
 import * as fehler from '../exercises/fehler.js';
 import * as umformen from '../exercises/umformen.js';
 import * as kurz from '../exercises/kurz.js';
+import * as cloze from '../exercises/cloze.js';
 
-const EX = { satzbau, konnektor, luecke, detektiv, natuerlich, fehler, umformen, kurz };
+const EX = { satzbau, konnektor, luecke, detektiv, natuerlich, fehler, umformen, kurz, cloze };
 const AUFGABE = Object.fromEntries(Object.keys(EX).map(t => [t, 'aufgabe_' + t]));
 
 // regel: bei einem Satzbau-Fehler die verletzte Regel – dann wird nur sie gezeigt (offen)
@@ -95,7 +96,7 @@ export function runRound(root, items, opts = {}) {
   function show() {
     if (idx >= items.length) return end();
     const it = items[idx];
-    const box = h('div', { class: 'ex' });
+    const box = h('div', { class: 'ex', 'data-key': it.key });
     const after = h('div', {});
     const next = h('button', { class: 'btn primary next', hidden: true, onclick: () => { idx++; show(); } },
       idx === items.length - 1 ? 'Auswertung' : 'Weiter');
