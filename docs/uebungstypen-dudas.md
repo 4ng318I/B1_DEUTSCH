@@ -1,7 +1,23 @@
-# Nuevos tipos de ejercicio: dudas de contenido para revisar
+# Nuevos tipos de ejercicio: nota y dudas de contenido para revisar
 
 Fuentes: `tools/uebungen/<tipo>.py` → `python tools/gen_uebungen.py` → `data/uebungen-<tipo>.json`.
 Para cambiar un ítem, edita la fuente, regenera y ejecuta `python tools/validate.py`.
+
+## Nota breve
+
+| Tipo | ID | Ítems | Módulo | Se cuenta como acierto si… |
+|---|---|---|---|---|
+| 🌿 Natürlich? | nat-01… | 40 | js/exercises/natuerlich.js | eliges la versión natural |
+| 🐞 Fehlersuche | feh-01… | 40 | js/exercises/fehler.js | aciertas la palabra **y** la corrección |
+| 🔄 Umformen | umf-01… | 40 | js/exercises/umformen.js → schreiben.js | coincide con `aceptadas` (normalizado) o la marcas tú como correcta |
+| ✂️ Kurz & klar | kur-01… | 40 (20 sin modal + 20 partir) | js/exercises/kurz.js → schreiben.js | igual que Umformen; si queda un modal o una sola frase, solo avisa |
+| 📄 Texte mit Lücken | clo-01… | 12 (59 huecos) | js/exercises/cloze.js | aciertas todos los huecos del texto |
+| 🎧 Diktat | dik-01… | 40 | js/exercises/diktat.js | ordenas las piezas exactamente como se oyó |
+
+- Las respuestas propias marcadas como correctas se guardan en `S.extras`. Es un campo nuevo, pero el
+  esquema sigue en 2: `complete()` lo añade a los progresos antiguos y la importación lo combina.
+- Sin voz alemana, `scheduler.verfuegbar()` quita el Diktat de todas las rondas y la portada lo avisa.
+- Las pruebas e2e simulan la voz (y la falta de voz) con un script de inicio.
 
 ## A. Natürlich? (natuerlich)
 

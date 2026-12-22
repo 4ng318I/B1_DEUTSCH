@@ -33,6 +33,12 @@ cuenta. Rondas cortas de 5, 10 o 20 ejercicios: sin rachas, sin objetivos diario
 | 🧩 **Satzbau** | Ordenar las partes de una frase: verbo en posición 2, inversión, Satzklammer, TeKaMoLo y subordinadas con el verbo al final. Se aceptan todos los órdenes correctos (los menos habituales, con una nota) y, si fallas, te dice qué regla has roto. |
 | 🔗 **Konnektoren** | Una frase y cuatro conectores: weil, dass, ob, wenn, als, obwohl, damit, um … zu, deshalb, trotzdem, außerdem, denn, sondern… |
 | ✏️ **Lückentext** | La palabra que falta: preposiciones fijas, Wechselpräpositionen, pronombres relativos, terminaciones de adjetivo, Partizip II, Konjunktiv II, Passiv, zu + Infinitiv y comparativos. |
+| 🌿 **Natürlich?** | Una frase en español y dos versiones alemanas correctas: eliges la que suena natural. La otra es un calco del español; después se explica por qué. |
+| 🐞 **Fehlersuche** | Una frase con un error típico de hispanohablante: tocas la palabra equivocada y eliges la corrección entre cuatro. Explicación y regla. |
+| 🔄 **Umformen** | Transformar una frase y escribirla: a Präteritum, Perfekt, Passiv, con un conector, en Konjunktiv II, con relativo… |
+| ✂️ **Kurz & klar** | Decirlo sin verbo modal o partir una frase larga en dos cortas. Se escribe la respuesta. |
+| 📄 **Texte mit Lücken** | Un texto corto (40–70 palabras) con 4–6 huecos y 3–4 opciones por hueco; se corrige al final del párrafo. |
+| 🎧 **Diktat** | La tablet lee una frase y tú ordenas las piezas tal como la oíste. Botones «Wiederholen» y «Langsamer». |
 | 📖 **Geschichte** | Curso de gramática B1 contado como una novela, «Ein Jahr bei Brenner Technik»: 14 capítulos de unas 700 palabras, divididos en escenas con traducción por párrafo, ejercicios después de cada escena y un repaso al final. Con un 70 % de aciertos se abre el capítulo siguiente. |
 | 🔍 **Kasus** | Entrenamiento aparte de Nominativ, Akkusativ y Dativ, por niveles. Ejercicio detective en 2 pasos: primero el caso y el motivo, después la forma. Tablas de colores, trucos y errores típicos de hispanohablantes. Con un 80 % en una ronda se abre el nivel siguiente. |
 | 📞 **Anrufe** | Llamadas simuladas. El interlocutor habla en voz alta y tú respondes. |
@@ -57,7 +63,7 @@ después funciona también sin internet.
 3. Aparece el icono **Satzbau B1** en la pantalla de inicio. Se abre a pantalla completa, como
    cualquier app. Puede convivir con Satzbau B2: cada una guarda su propio progreso.
 
-**Voz alemana para las llamadas.** La app usa la voz del propio dispositivo. Si al pulsar ▶ no
+**Voz alemana para las llamadas y el dictado.** La app usa la voz del propio dispositivo. Si al pulsar ▶ no
 suena nada o suena con acento español:
 
 1. Ve a **Ajustes → Sistema → Idiomas → Salida de texto a voz**. El nombre exacto cambia según el
@@ -88,8 +94,8 @@ anterior sin perder nada. El progreso se conserva siempre entre versiones.
 
 En **🎯 Üben** eliges:
 
-- **🎲 Gemischte Runde**: mezcla los tres tipos de ejercicio. Es lo más cómodo para un rato suelto.
-- **Un tipo concreto**: 🧩, 🔗 o ✏️, si quieres machacar una cosa.
+- **🎲 Gemischte Runde**: mezcla todos los tipos de ejercicio. Es lo más cómodo para un rato suelto.
+- **Un tipo concreto**: 🧩, 🔗, ✏️, 🌿, 🐞, 🔄, ✂️, 📄 o 🎧, si quieres machacar una cosa.
 - **Un bloque**, por ejemplo 📅 Termin: solo frases de citas, y desde ahí también sus llamadas.
 
 Arriba eliges la duración de la ronda: 5, 10 o 20 ejercicios. Lo que falles vuelve antes en las
@@ -131,6 +137,28 @@ se abre la regla gramatical que toca, con el esquema de la frase.
   <img src="docs/img/konnektor.png" alt="Konnektor respondido con explicación y regla" width="100%">
 </p>
 
+### 3b. Los otros seis tipos
+
+- **🌿 Natürlich?** Las dos frases son correctas; una suena alemana y la otra traducida del español
+  (demasiado larga, con «Ich wollte dir sagen, dass…», con un modal de más…). Tras elegir ves la
+  natural con ▶ y la explicación.
+- **🐞 Fehlersuche** en 2 pasos: (1) toca la palabra que está mal; (2) elige la corrección. Si fallas,
+  la respuesta te dice en qué paso fue.
+- **🔄 Umformen** y **✂️ Kurz & klar**: escribes la frase. La app la compara con varias respuestas
+  guardadas sin tener en cuenta mayúsculas, espacios, el punto final ni ß/ss, ä/ae, ö/oe, ü/ue. Si no
+  coincide, te enseña el modelo y la pista y decides tú: **«Mi respuesta también es correcta»** cuenta
+  como acierto y la guarda aparte (Fortschritt → ✍️ Eigene Antworten); **«Me he equivocado»** cuenta
+  como fallo. En «sin modal», si tu frase aún tiene un modal conjugado, te avisa y puedes corregirla.
+  En la tablet, el campo de texto se desplaza para que el teclado no lo tape.
+- **📄 Texte mit Lücken**: eliges una palabra en cada hueco y pulsas **Prüfen** al final; los huecos
+  correctos se ponen en verde y los fallos en rojo, con la solución y una pista.
+- **🎧 Diktat**: la frase suena sola al empezar; 🔊 la repite y 🐢 la lee despacio. Cuenta el orden
+  exacto que oíste. Si el dispositivo no tiene voz alemana, el dictado no aparece y la portada lo
+  avisa.
+
+Todos entran en la ronda mixta, en las rondas por bloque y por regla, en el repaso espaciado y en
+📈 Fortschritt.
+
 ### 4. 📞 Anrufe: simular una llamada
 
 1. Lees la situación (en español) y quién está al otro lado.
@@ -166,6 +194,8 @@ van aparte, sin porcentaje.
   (artículo determinado/indeterminado, posesivo, pronombre, relativo, terminación de adjetivo).
 - **❌ Meine Fehler**: los últimos fallos con tu respuesta, la correcta y la regla; filtro por tema
   y botón para repetirlos.
+- **✍️ Eigene Antworten**: las respuestas escritas que marcaste como correctas, con el modelo al
+  lado. Si alguna no lo era, se puede quitar.
 - **📖 Geschichte pro Kapitel**: el % de cada capítulo y sus temas flojos.
 - Evolución por día y tipo de ejercicio, puntos flojos por conector, verbo + preposición y bloque,
   y las autoevaluaciones de las llamadas.
@@ -264,6 +294,7 @@ Por ahora están listos el 1 y el 2. Plan y frases dudosas en [docs/kasus-plan.m
 | Llamadas | 8 guiones completos (47 turnos propios) |
 | Geschichte | 14 capítulos (unas 700 palabras cada uno, 4 escenas, unos 34 ejercicios, 10–15 palabras nuevas; el 11 es repaso mixto y el 12 termina con un examen final de los capítulos 1–11). El segundo año empieza en el 13: Präteritum y Wechselpräpositionen (13), verbos con preposición y zu + Infinitiv (14). Plan completo en [docs/geschichte-plan.md](docs/geschichte-plan.md) |
 | Kasus | Niveles 1 y 2 de 7: 83 ejercicios (58 detective, 21 Lückentext, 4 Satzbau) y 5 reglas propias |
+| Tipos nuevos | 40 Natürlich?, 40 Fehlersuche, 40 Umformen, 40 Kurz & klar (20 sin modal, 20 partir), 12 textos con huecos (59 huecos), 40 dictados. Dudas de contenido en [docs/uebungstypen-dudas.md](docs/uebungstypen-dudas.md) |
 
 Reglas de gramática: posición del verbo (1 o 2) · Satzklammer · TeKaMoLo · und/aber/oder/denn/sondern ·
 deshalb/trotzdem/außerdem/dann · weil/dass · ob y preguntas indirectas · wenn/als · obwohl/trotzdem ·
@@ -274,7 +305,9 @@ zu + Infinitiv · Komparativ y Superlativ.
 ## Lo que la app no hace
 
 - **No corrige textos libres.** En las llamadas comparas tu respuesta con un modelo y te valoras
-  tú. Una app sin servidor no puede corregir de verdad una frase escrita libremente, y no lo finge.
+  tú. En Umformen y Kurz & klar la app solo compara con sus respuestas guardadas; si no coincide,
+  decides tú. Una app sin servidor no puede corregir de verdad una frase escrita libremente, y no
+  lo finge.
 - **No evalúa la pronunciación.** La voz sirve solo para escuchar.
 - **No sincroniza sola** entre dispositivos (ver el punto 7).
 
@@ -298,7 +331,17 @@ python tools/gen_kasus.py             # genera data/kasus.json desde tools/kasus
 python tools/etiketten.py             # genera data/etiketten.json (caso, género y tipo de palabra)
 python tools/make_icons.py            # genera los PNG de icons/ desde icons/icon.svg
 python tools/satzbau.py               # genera data/satzbau.json (papeles de las piezas y órdenes extra)
+python tools/gen_uebungen.py          # genera data/uebungen-<tipo>.json desde tools/uebungen/<tipo>.py
 ```
+
+Los seis tipos nuevos se escriben en `tools/uebungen/` (uno por archivo) y se publican los que
+figuran en `NEUE_TYPEN` de [js/content.js](js/content.js). El generador comprueba que cada traducción
+española sea única en todo el repositorio, que las reglas (`gram`) existan, el número de ítems, los
+huecos y las opciones. En Umformen y Kurz & klar también comprueba que haya al menos 3 respuestas
+aceptadas, que el modelo esté entre ellas, que sigan siendo distintas tras normalizar
+([tools/uebnorm.py](tools/uebnorm.py), la misma normalización que
+[js/exercises/schreiben.js](js/exercises/schreiben.js)), que «sin modal» no tenga modal y que
+«partir» dé dos frases.
 
 Todos los Satzbau (Üben, Geschichte y Kasus) tienen una entrada en `tools/satzbau.py`:
 
