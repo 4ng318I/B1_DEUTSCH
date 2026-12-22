@@ -93,6 +93,7 @@ ROLLEN = {
     "k10-08": "SXDVM", "k10-15": "SXDVM", "k10-16": "MVME", "k10-22": "SMXDVM",
     "k11-01": "AVMM", "k11-11": "MVMM", "k11-17": "SMXDVM", "k11-25": "AVMM", "k11-27": "MVAME", "k11-39": "MVMSMMX",
     "k12-02": "MVME", "k12-25": "MVAME", "k12-34": "MVAE", "k12-47": "SMXDVM",
+    "k13-10": "MVAM", "k13-16": "MVAM", "k13-27": "MVMM",
     "kas1-39": "MVM", "kas1-40": "MVMAE", "kas2-42": "MVMMA", "kas2-43": "MVMM",
 }
 
@@ -156,6 +157,9 @@ WENIGER = {
     "k11-11": ["Seine Methode erklärt Ariel dem Praktikanten.", "Dem Praktikanten erklärt Ariel seine Methode."],
     "k12-25": ["Ariel hat die B1-Prüfung im Juli bestanden."],
     "k12-34": ["Sofort wird der Sensor ausgetauscht."],
+    "k13-10": ["Zum Schaltschrank ging ich sofort."],
+    "k13-16": ["In der Schublade liegen jetzt die Sicherungen."],
+    "k13-27": ["Fertig war das Lager am Donnerstag."],
 }
 
 # Gesprochen richtig, geschrieben nur mit Komma: „bitte“ vor einer Ja/Nein-Frage

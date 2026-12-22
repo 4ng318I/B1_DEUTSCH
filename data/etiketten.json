@@ -1470,5 +1470,109 @@
    "genus": "f",
    "wortart": "best"
   }
+ ],
+ "k13-01": [
+  {
+   "wort": "dem",
+   "fall": "D",
+   "genus": "m",
+   "wortart": "best"
+  }
+ ],
+ "k13-02": [
+  {
+   "wort": "der",
+   "fall": "D",
+   "genus": "f",
+   "wortart": "best"
+  }
+ ],
+ "k13-03": [
+  {
+   "wort": "den",
+   "fall": "A",
+   "genus": "m",
+   "wortart": "best"
+  }
+ ],
+ "k13-05": [
+  {
+   "wort": "den",
+   "fall": "A",
+   "genus": "m",
+   "wortart": "best"
+  }
+ ],
+ "k13-13": [
+  {
+   "wort": "die",
+   "fall": "A",
+   "genus": "f",
+   "wortart": "best"
+  }
+ ],
+ "k13-14": [
+  {
+   "wort": "der",
+   "fall": "D",
+   "genus": "f",
+   "wortart": "best"
+  }
+ ],
+ "k13-17": [
+  {
+   "wort": "dem",
+   "fall": "D",
+   "genus": "m",
+   "wortart": "rel"
+  }
+ ],
+ "k13-18": [
+  {
+   "wort": "schweren",
+   "fall": "A",
+   "genus": "pl",
+   "wortart": "adj"
+  }
+ ],
+ "k13-19": [
+  {
+   "wort": "den",
+   "fall": "A",
+   "genus": "m",
+   "wortart": "best"
+  }
+ ],
+ "k13-28": [
+  {
+   "wort": "den",
+   "fall": "A",
+   "genus": "m",
+   "wortart": "best"
+  }
+ ],
+ "k13-29": [
+  {
+   "wort": "dem",
+   "fall": "D",
+   "genus": "m",
+   "wortart": "best"
+  }
+ ],
+ "k13-31": [
+  {
+   "wort": "des",
+   "fall": "G",
+   "genus": "m",
+   "wortart": "best"
+  }
+ ],
+ "k13-32": [
+  {
+   "wort": "der",
+   "fall": "G",
+   "genus": "f",
+   "wortart": "best"
+  }
  ]
 }
