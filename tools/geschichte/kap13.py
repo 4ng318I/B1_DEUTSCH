@@ -29,21 +29,22 @@ KAPITEL = dict(
                 "aprenderlos: blieb, ging, fand, half, roch. En ich y er/sie/es no llevan terminación: ich ging, er ging. "
                 "Ojo: sein, haben y los modales se usan en Präteritum también al hablar: «Ich war allein», «Ich hatte keine "
                 "Hilfe», «Ich konnte nichts machen». No confundas konnte (pude) con könnte (podría). "
-                "El prefijo separable va al final, como en presente: «Am Mittwoch räumten wir alles auf». "
+                "El prefijo separable va al final, como en presente: «Ich schaltete die Linie aus». "
+                "En una carta o un mensaje personal se cuenta en Perfekt, como al hablar: «Am Mittwoch haben wir alles aufgeräumt». "
                 "Regla general en Nachschlagen: «Präteritum: war, hatte und die Modalverben»."),
             beispiele=[
                 "Am Freitag um zwanzig vor zehn blieb die Linie 2 plötzlich stehen.",
                 "Zuerst prüfte ich die Sicherungen.",
                 "Leider konnte ich kein Ersatzteil finden.",
                 "Wenn wir sprechen, benutzen wir meistens das Perfekt.",
-                "Am Mittwoch räumten wir alles auf.",
+                "Ich ging sofort zum Schaltschrank.",
             ],
             fehler=[
                 dict(falsch="Die Linie bleibte plötzlich stehen.", richtig="Die Linie blieb plötzlich stehen.",
                      warum="bleiben es irregular: el Präteritum es blieb, no bleibte."),
                 dict(falsch="Leider könnte ich kein Ersatzteil finden. (= no pude)", richtig="Leider konnte ich kein Ersatzteil finden.",
                      warum="könnte (con Umlaut) es Konjunktiv II = podría. El pasado de können es konnte."),
-                dict(falsch="Am Mittwoch aufräumten wir alles.", richtig="Am Mittwoch räumten wir alles auf.",
+                dict(falsch="Dann ausschaltete ich die Linie.", richtig="Dann schaltete ich die Linie aus.",
                      warum="También en Präteritum el verbo va en posición 2 y el prefijo separable al final."),
             ],
         ),
@@ -230,12 +231,12 @@ KAPITEL = dict(
                   "sagt Frau Haas. Ana setzt sich und erzählt von ihrer Woche, während Frau Haas die Suppe auf den Tisch stellt.",
                   "Por la noche, Ana está sentada en la cocina de la señora Haas. —Siéntese a la mesa, la comida está casi lista "
                   "—dice la señora Haas. Ana se sienta y cuenta cómo ha ido su semana mientras la señora Haas pone la sopa en la mesa."),
-                P("Später schreibt sie ihrem Bruder in Lissabon: „Am Montag fanden wir nichts im Lager. Am Mittwoch räumten wir "
-                  "alles auf, und am Donnerstag war alles fertig. Ein Kollege half uns, obwohl er zuerst keine Lust hatte. Heute "
-                  "lobte die Chefin meinen Bericht.“",
-                  "Más tarde le escribe a su hermano en Lisboa: «El lunes no encontrábamos nada en el almacén. El miércoles lo "
-                  "ordenamos todo y el jueves estaba todo listo. Un compañero nos ayudó, aunque al principio no tenía ganas. Hoy la "
-                  "jefa ha elogiado mi informe»."),
+                P("Später schreibt sie ihrem Bruder in Lissabon: „Am Montag haben wir nichts im Lager gefunden. Am Mittwoch haben "
+                  "wir alles aufgeräumt, und am Donnerstag war alles fertig. Ein Kollege hat uns geholfen, obwohl er zuerst keine "
+                  "Lust hatte. Heute hat die Chefin meinen Bericht gelobt.“",
+                  "Más tarde le escribe a su hermano en Lisboa: «El lunes no encontramos nada en el almacén. El miércoles lo "
+                  "ordenamos todo y el jueves ya estaba todo listo. Un compañero nos ha ayudado, aunque al principio no tenía ganas. "
+                  "Hoy la jefa ha elogiado mi informe»."),
                 P("Dann geht sie auf den Balkon. Vor einem Jahr saß Ariel hier und schaute auf die Lichter der Stadt. Jetzt sitzt "
                   "Ana auf demselben Stuhl. Unten im Park geht ein Mann mit seinem Hund spazieren. Ana denkt an ihre Familie "
                   "und an das Meer. Sie ist müde, aber zufrieden. Morgen ist Samstag, und sie wird lange schlafen.",
@@ -250,12 +251,12 @@ KAPITEL = dict(
                 L("Am Abend [sitzt] Ana bei Frau Haas in der Küche.", falsch=["setzt", "sitzen", "gesessen"],
                   hinweis="sitzen = estar sentado (estado, ¿dónde?). setzen = sentar(se) (acción).",
                   es="Por la noche, Ana está sentada en la cocina de la señora Haas.", gram=WE, neu=True),
-                L("Am Mittwoch [räumten] wir alles auf.", falsch=["räumtet", "räumte", "geräumt"],
-                  hinweis="Präteritum regular, plural (wir): räum + -ten → räumten; el prefijo auf va al final.",
-                  es="El miércoles lo ordenamos todo.", gram=PR, neu=True),
-                L("Ein Kollege [half] uns, obwohl er zuerst keine Lust hatte.", falsch=["helfte", "hilfte", "halfen"],
-                  hinweis="helfen es irregular: Präteritum half (er half).",
-                  es="Un compañero nos ayudó, aunque al principio no tenía ganas.", gram=PR, neu=True),
+                L("In ihrem Brief schreibt Ana im Perfekt: Am Mittwoch haben wir alles [aufgeräumt].", falsch=["aufräumten", "geaufräumt", "aufgeräumen"],
+                  hinweis="En una carta personal se cuenta en Perfekt, como al hablar: haben + Partizip II; separable → auf-ge-räumt.",
+                  es="En su carta, Ana escribe en Perfekt: el miércoles lo hemos ordenado todo.", gram=PR + ["k-perfekt"], neu=True),
+                L("Ein Kollege hat uns [geholfen], obwohl er zuerst keine Lust hatte.", falsch=["gehelft", "geholft", "half"],
+                  hinweis="helfen es irregular: Präteritum half, Partizip II geholfen. En la carta, Perfekt: hat … geholfen.",
+                  es="Un compañero nos ha ayudado, aunque al principio no tenía ganas.", gram=PR + ["k-perfekt"], neu=True),
                 L("Der Bericht [wird] nächste Woche an alle Schichtleiter geschickt.", falsch=["werden", "wurde", "worden"],
                   hinweis="Passiv Präsens: wird + Partizip II (geschickt) al final; der Bericht → wird.",
                   es="La semana que viene el informe se envía a todos los jefes de turno.", gram=["k-passiv", "k-werden"], neu=False),
@@ -307,11 +308,11 @@ KAPITEL = dict(
         W("", "plötzlich", "", "de repente", "Die Linie 2 blieb plötzlich stehen."),
         W("", "riechen nach (roch, hat gerochen)", "", "oler a", "Es roch nach Kabel."),
         W("", "ausschalten", "", "apagar, desconectar", "Deshalb musste ich die Linie ausschalten."),
-        W("", "aufräumen", "", "ordenar, recoger", "Am Mittwoch räumten wir alles auf."),
+        W("", "aufräumen", "", "ordenar, recoger", "Am Mittwoch haben wir alles aufgeräumt."),
         W("das", "Etikett", "Etiketten", "etiqueta", "Die kleinen Teile kommen in Kisten mit Etiketten."),
         W("die", "Leiter", "Leitern", "escalera (de mano)", "Er stellt eine Leiter an das Regal."),
         W("", "ordentlich", "", "ordenado", "Die Kabel hängen ordentlich an der Wand."),
-        W("", "loben", "", "elogiar", "Heute lobte die Chefin meinen Bericht."),
+        W("", "loben", "", "elogiar", "Heute hat die Chefin meinen Bericht gelobt."),
         W("der", "Schichtleiter", "Schichtleiter", "jefe de turno", "Er wird an alle Schichtleiter geschickt."),
     ],
 )

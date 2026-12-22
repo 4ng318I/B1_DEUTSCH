@@ -31,13 +31,13 @@
    "id": "k-praeteritum",
    "titel": "Präteritum: erzählen und berichten",
    "muster": "regular:    prüfen → ich prüfte · wir prüften        (raíz + -te)\nirregular:  bleiben → blieb · gehen → ging · finden → fand · helfen → half\nsein → war · haben → hatte · können → konnte · müssen → musste\nhablando:            Ich habe die Sicherungen geprüft.   (Perfekt)\nescrito / narrado:   Zuerst prüfte ich die Sicherungen.  (Präteritum)",
-   "erklaerung_es": "El Präteritum es el pasado de los textos escritos: informes, noticias, cuentos y novelas. Al hablar se usa casi siempre el Perfekt («Ich bin zum Schaltschrank gegangen»), pero en un informe se escribe en Präteritum («Ich ging sofort zum Schaltschrank»). Los dos cuentan lo mismo. Verbos regulares: raíz + -te (ich prüfte, wir räumten auf). Los irregulares cambian la vocal y hay que aprenderlos: blieb, ging, fand, half, roch. En ich y er/sie/es no llevan terminación: ich ging, er ging. Ojo: sein, haben y los modales se usan en Präteritum también al hablar: «Ich war allein», «Ich hatte keine Hilfe», «Ich konnte nichts machen». No confundas konnte (pude) con könnte (podría). El prefijo separable va al final, como en presente: «Am Mittwoch räumten wir alles auf». Regla general en Nachschlagen: «Präteritum: war, hatte und die Modalverben».",
+   "erklaerung_es": "El Präteritum es el pasado de los textos escritos: informes, noticias, cuentos y novelas. Al hablar se usa casi siempre el Perfekt («Ich bin zum Schaltschrank gegangen»), pero en un informe se escribe en Präteritum («Ich ging sofort zum Schaltschrank»). Los dos cuentan lo mismo. Verbos regulares: raíz + -te (ich prüfte, wir räumten auf). Los irregulares cambian la vocal y hay que aprenderlos: blieb, ging, fand, half, roch. En ich y er/sie/es no llevan terminación: ich ging, er ging. Ojo: sein, haben y los modales se usan en Präteritum también al hablar: «Ich war allein», «Ich hatte keine Hilfe», «Ich konnte nichts machen». No confundas konnte (pude) con könnte (podría). El prefijo separable va al final, como en presente: «Ich schaltete die Linie aus». En una carta o un mensaje personal se cuenta en Perfekt, como al hablar: «Am Mittwoch haben wir alles aufgeräumt». Regla general en Nachschlagen: «Präteritum: war, hatte und die Modalverben».",
    "beispiele": [
     "Am Freitag um zwanzig vor zehn blieb die Linie 2 plötzlich stehen.",
     "Zuerst prüfte ich die Sicherungen.",
     "Leider konnte ich kein Ersatzteil finden.",
     "Wenn wir sprechen, benutzen wir meistens das Perfekt.",
-    "Am Mittwoch räumten wir alles auf."
+    "Ich ging sofort zum Schaltschrank."
    ],
    "fehler": [
     {
@@ -51,8 +51,8 @@
      "warum": "könnte (con Umlaut) es Konjunktiv II = podría. El pasado de können es konnte."
     },
     {
-     "falsch": "Am Mittwoch aufräumten wir alles.",
-     "richtig": "Am Mittwoch räumten wir alles auf.",
+     "falsch": "Dann ausschaltete ich die Linie.",
+     "richtig": "Dann schaltete ich die Linie aus.",
      "warum": "También en Präteritum el verbo va en posición 2 y el prefijo separable al final."
     }
    ],
@@ -573,8 +573,8 @@
      "es": "Por la noche, Ana está sentada en la cocina de la señora Haas. —Siéntese a la mesa, la comida está casi lista —dice la señora Haas. Ana se sienta y cuenta cómo ha ido su semana mientras la señora Haas pone la sopa en la mesa."
     },
     {
-     "de": "Später schreibt sie ihrem Bruder in Lissabon: „Am Montag fanden wir nichts im Lager. Am Mittwoch räumten wir alles auf, und am Donnerstag war alles fertig. Ein Kollege half uns, obwohl er zuerst keine Lust hatte. Heute lobte die Chefin meinen Bericht.“",
-     "es": "Más tarde le escribe a su hermano en Lisboa: «El lunes no encontrábamos nada en el almacén. El miércoles lo ordenamos todo y el jueves estaba todo listo. Un compañero nos ayudó, aunque al principio no tenía ganas. Hoy la jefa ha elogiado mi informe»."
+     "de": "Später schreibt sie ihrem Bruder in Lissabon: „Am Montag haben wir nichts im Lager gefunden. Am Mittwoch haben wir alles aufgeräumt, und am Donnerstag war alles fertig. Ein Kollege hat uns geholfen, obwohl er zuerst keine Lust hatte. Heute hat die Chefin meinen Bericht gelobt.“",
+     "es": "Más tarde le escribe a su hermano en Lisboa: «El lunes no encontramos nada en el almacén. El miércoles lo ordenamos todo y el jueves ya estaba todo listo. Un compañero nos ha ayudado, aunque al principio no tenía ganas. Hoy la jefa ha elogiado mi informe»."
     },
     {
      "de": "Dann geht sie auf den Balkon. Vor einem Jahr saß Ariel hier und schaute auf die Lichter der Stadt. Jetzt sitzt Ana auf demselben Stuhl. Unten im Park geht ein Mann mit seinem Hund spazieren. Ana denkt an ihre Familie und an das Meer. Sie ist müde, aber zufrieden. Morgen ist Samstag, und sie wird lange schlafen.",
@@ -630,47 +630,49 @@
     },
     {
      "id": "k13-21",
-     "es": "El miércoles lo ordenamos todo.",
+     "es": "En su carta, Ana escribe en Perfekt: el miércoles lo hemos ordenado todo.",
      "chunks": [
-      "Am Mittwoch",
-      "räumten wir alles auf"
+      "In ihrem Brief schreibt Ana im Perfekt: Am Mittwoch haben wir alles",
+      "aufgeräumt"
      ],
      "luecke": {
       "i": 1,
-      "wort": "räumten",
+      "wort": "aufgeräumt",
       "falsch": [
-       "räumtet",
-       "räumte",
-       "geräumt"
+       "aufräumten",
+       "geaufräumt",
+       "aufgeräumen"
       ],
-      "hinweis": "Präteritum regular, plural (wir): räum + -ten → räumten; el prefijo auf va al final."
+      "hinweis": "En una carta personal se cuenta en Perfekt, como al hablar: haben + Partizip II; separable → auf-ge-räumt."
      },
      "gram": [
       "k-praeteritum",
-      "g-praeteritum"
+      "g-praeteritum",
+      "k-perfekt"
      ],
      "neu": true
     },
     {
      "id": "k13-22",
-     "es": "Un compañero nos ayudó, aunque al principio no tenía ganas.",
+     "es": "Un compañero nos ha ayudado, aunque al principio no tenía ganas.",
      "chunks": [
-      "Ein Kollege",
-      "half uns, obwohl er zuerst keine Lust hatte"
+      "Ein Kollege hat uns",
+      "geholfen, obwohl er zuerst keine Lust hatte"
      ],
      "luecke": {
       "i": 1,
-      "wort": "half",
+      "wort": "geholfen",
       "falsch": [
-       "helfte",
-       "hilfte",
-       "halfen"
+       "gehelft",
+       "geholft",
+       "half"
       ],
-      "hinweis": "helfen es irregular: Präteritum half (er half)."
+      "hinweis": "helfen es irregular: Präteritum half, Partizip II geholfen. En la carta, Perfekt: hat … geholfen."
      },
      "gram": [
       "k-praeteritum",
-      "g-praeteritum"
+      "g-praeteritum",
+      "k-perfekt"
      ],
      "neu": true
     },
@@ -1026,7 +1028,7 @@
    "de": "aufräumen",
    "pl": "",
    "es": "ordenar, recoger",
-   "bsp": "Am Mittwoch räumten wir alles auf."
+   "bsp": "Am Mittwoch haben wir alles aufgeräumt."
   },
   {
    "id": "k13-w11",
@@ -1058,7 +1060,7 @@
    "de": "loben",
    "pl": "",
    "es": "elogiar",
-   "bsp": "Heute lobte die Chefin meinen Bericht."
+   "bsp": "Heute hat die Chefin meinen Bericht gelobt."
   },
   {
    "id": "k13-w15",
