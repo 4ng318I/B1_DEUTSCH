@@ -1,0 +1,741 @@
+[
+ {
+  "id": "feh-01",
+  "block": "abteilung",
+  "es": "Ayer revisé el motor.",
+  "gram": [
+   "g-verb2"
+  ],
+  "satz": "Gestern ich habe den Motor geprüft.",
+  "stelle": "ich habe",
+  "richtig": "habe ich",
+  "falsch": [
+   "ich hab",
+   "hat ich",
+   "bin ich"
+  ],
+  "warum": "El verbo conjugado va en posición 2. Si la frase empieza por «Gestern», el sujeto va detrás del verbo: Gestern habe ich …",
+  "korrekt": "Gestern habe ich den Motor geprüft."
+ },
+ {
+  "id": "feh-02",
+  "block": "abteilung",
+  "es": "Ayer trabajé mucho tiempo en la oficina.",
+  "gram": [
+   "g-perfekt"
+  ],
+  "satz": "Ich bin gestern lange im Büro gearbeitet.",
+  "stelle": "bin",
+  "richtig": "habe",
+  "falsch": [
+   "war",
+   "wurde",
+   "hat"
+  ],
+  "warum": "arbeiten forma el Perfekt con haben. sein es para movimiento o cambio de estado (gehen, fahren, aufstehen).",
+  "korrekt": "Ich habe gestern lange im Büro gearbeitet."
+ },
+ {
+  "id": "feh-03",
+  "block": "dienstleister",
+  "es": "El técnico ha venido a las ocho.",
+  "gram": [
+   "g-perfekt",
+   "k-perfekt"
+  ],
+  "satz": "Der Techniker hat um acht Uhr gekommen.",
+  "stelle": "hat",
+  "richtig": "ist",
+  "falsch": [
+   "wurde",
+   "wird",
+   "habe"
+  ],
+  "warum": "kommen es un verbo de movimiento: Perfekt con sein → ist gekommen.",
+  "korrekt": "Der Techniker ist um acht Uhr gekommen."
+ },
+ {
+  "id": "feh-04",
+  "block": "dienstleister",
+  "es": "Llevo una hora esperando al proveedor.",
+  "gram": [
+   "g-rektion"
+  ],
+  "satz": "Ich warte seit einer Stunde für den Lieferanten.",
+  "stelle": "für",
+  "richtig": "auf",
+  "falsch": [
+   "an",
+   "um",
+   "nach"
+  ],
+  "warum": "warten va siempre con auf + Akkusativ: auf den Lieferanten. «für» es la traducción de «para».",
+  "korrekt": "Ich warte seit einer Stunde auf den Lieferanten."
+ },
+ {
+  "id": "feh-05",
+  "block": "abteilung",
+  "es": "No tengo tiempo para escribir el informe.",
+  "gram": [
+   "g-zuinf"
+  ],
+  "satz": "Ich habe keine Zeit, den Bericht schreiben.",
+  "stelle": "schreiben",
+  "richtig": "zu schreiben",
+  "falsch": [
+   "schreibe",
+   "geschrieben",
+   "zu schreibt"
+  ],
+  "warum": "Después de «keine Zeit haben» va zu + infinitivo al final: den Bericht zu schreiben.",
+  "korrekt": "Ich habe keine Zeit, den Bericht zu schreiben."
+ },
+ {
+  "id": "feh-06",
+  "block": "telefon",
+  "es": "Llamo porque necesito una cita.",
+  "gram": [
+   "g-nebensatz"
+  ],
+  "satz": "Ich rufe an, weil ich brauche einen Termin.",
+  "stelle": "brauche einen Termin",
+  "richtig": "einen Termin brauche",
+  "falsch": [
+   "brauche ich einen Termin",
+   "einen brauche Termin",
+   "einen Termin brauchen"
+  ],
+  "warum": "weil abre una subordinada: el verbo conjugado va al final (… einen Termin brauche).",
+  "korrekt": "Ich rufe an, weil ich einen Termin brauche."
+ },
+ {
+  "id": "feh-07",
+  "block": "abteilung",
+  "es": "¿Me puedes dar el destornillador?",
+  "gram": [
+   "g-zuinf",
+   "g-klammer"
+  ],
+  "satz": "Kannst du mir den Schraubenzieher zu geben?",
+  "stelle": "zu geben",
+  "richtig": "geben",
+  "falsch": [
+   "gibst",
+   "gegeben",
+   "zu gibst"
+  ],
+  "warum": "Después de un verbo modal (kannst) el infinitivo va sin zu.",
+  "korrekt": "Kannst du mir den Schraubenzieher geben?"
+ },
+ {
+  "id": "feh-08",
+  "block": "abteilung",
+  "es": "Te ayudo con gusto.",
+  "gram": [
+   "k-verben-dativ"
+  ],
+  "satz": "Ich helfe dich gern.",
+  "stelle": "dich",
+  "richtig": "dir",
+  "falsch": [
+   "du",
+   "dein",
+   "deiner"
+  ],
+  "warum": "helfen va con Dativ: ich helfe dir. Es un error típico porque en español se dice «te ayudo».",
+  "korrekt": "Ich helfe dir gern."
+ },
+ {
+  "id": "feh-09",
+  "block": "abteilung",
+  "es": "Le doy la herramienta al compañero.",
+  "gram": [
+   "k-n-dekl",
+   "k-kasus"
+  ],
+  "satz": "Ich gebe der Kollege das Werkzeug.",
+  "stelle": "der Kollege",
+  "richtig": "dem Kollegen",
+  "falsch": [
+   "den Kollege",
+   "dem Kollege",
+   "des Kollegen"
+  ],
+  "warum": "geben: a quién → Dativ. Kollege es de la N-Deklination: dem Kollegen (con -n).",
+  "korrekt": "Ich gebe dem Kollegen das Werkzeug."
+ },
+ {
+  "id": "feh-10",
+  "block": "abteilung",
+  "es": "Mañana hablamos con el jefe.",
+  "gram": [
+   "k-kasus"
+  ],
+  "satz": "Wir sprechen morgen mit den Chef.",
+  "stelle": "den",
+  "richtig": "dem",
+  "falsch": [
+   "der",
+   "des",
+   "die"
+  ],
+  "warum": "mit va siempre con Dativ: mit dem Chef.",
+  "korrekt": "Wir sprechen morgen mit dem Chef."
+ },
+ {
+  "id": "feh-11",
+  "block": "abteilung",
+  "es": "Los fusibles están en el cajón.",
+  "gram": [
+   "g-wechsel",
+   "k-wechsel"
+  ],
+  "satz": "Die Sicherungen liegen in die Schublade.",
+  "stelle": "die Schublade",
+  "richtig": "der Schublade",
+  "falsch": [
+   "den Schublade",
+   "dem Schublade",
+   "das Schublade"
+  ],
+  "warum": "liegen = estar (¿dónde?) → Dativ: in der Schublade.",
+  "korrekt": "Die Sicherungen liegen in der Schublade."
+ },
+ {
+  "id": "feh-12",
+  "block": "abteilung",
+  "es": "Pon la caja en la estantería, por favor.",
+  "gram": [
+   "g-wechsel"
+  ],
+  "satz": "Stell bitte die Kiste auf dem Regal.",
+  "stelle": "dem",
+  "richtig": "das",
+  "falsch": [
+   "der",
+   "den",
+   "des"
+  ],
+  "warum": "stellen = poner (¿adónde?) → Akkusativ: auf das Regal.",
+  "korrekt": "Stell bitte die Kiste auf das Regal."
+ },
+ {
+  "id": "feh-13",
+  "block": "termin",
+  "es": "Cuando tenga tiempo, te llamo.",
+  "gram": [
+   "g-wennals"
+  ],
+  "satz": "Als ich Zeit habe, rufe ich dich an.",
+  "stelle": "Als",
+  "richtig": "Wenn",
+  "falsch": [
+   "Wann",
+   "Ob",
+   "Wie"
+  ],
+  "warum": "als solo para una vez en el pasado. Para el presente o el futuro: wenn.",
+  "korrekt": "Wenn ich Zeit habe, rufe ich dich an."
+ },
+ {
+  "id": "feh-14",
+  "block": "abteilung",
+  "es": "Cuando llegué ayer a casa, no había nadie.",
+  "gram": [
+   "g-wennals"
+  ],
+  "satz": "Wenn ich gestern nach Hause kam, war niemand da.",
+  "stelle": "Wenn",
+  "richtig": "Als",
+  "falsch": [
+   "Wann",
+   "Ob",
+   "Dass"
+  ],
+  "warum": "Una sola vez en el pasado (gestern) → als. wenn en pasado significa «cada vez que».",
+  "korrekt": "Als ich gestern nach Hause kam, war niemand da."
+ },
+ {
+  "id": "feh-15",
+  "block": "dienstleister",
+  "es": "No sé si la entrega llega hoy.",
+  "gram": [
+   "g-ob"
+  ],
+  "satz": "Ich weiß nicht, wenn die Lieferung heute kommt.",
+  "stelle": "wenn",
+  "richtig": "ob",
+  "falsch": [
+   "als",
+   "denn",
+   "weil"
+  ],
+  "warum": "Pregunta indirecta de sí o no → ob («si» de duda). wenn es el «si» de una condición.",
+  "korrekt": "Ich weiß nicht, ob die Lieferung heute kommt."
+ },
+ {
+  "id": "feh-16",
+  "block": "abteilung",
+  "es": "Estoy cansado, por eso me voy a casa.",
+  "gram": [
+   "k-deshalb-da",
+   "g-konn1"
+  ],
+  "satz": "Ich bin müde, deshalb ich gehe nach Hause.",
+  "stelle": "ich gehe",
+  "richtig": "gehe ich",
+  "falsch": [
+   "ich gehen",
+   "gehen ich",
+   "ich ging"
+  ],
+  "warum": "deshalb ocupa la posición 1: el verbo va justo detrás → deshalb gehe ich.",
+  "korrekt": "Ich bin müde, deshalb gehe ich nach Hause."
+ },
+ {
+  "id": "feh-17",
+  "block": "abteilung",
+  "es": "Aunque llueve, trabajamos fuera.",
+  "gram": [
+   "g-obwohl",
+   "k-obwohl"
+  ],
+  "satz": "Obwohl es regnet, wir arbeiten draußen.",
+  "stelle": "wir arbeiten",
+  "richtig": "arbeiten wir",
+  "falsch": [
+   "wir arbeitet",
+   "arbeiten",
+   "wir gearbeitet"
+  ],
+  "warum": "La subordinada (Obwohl es regnet) ocupa la posición 1; después viene el verbo: arbeiten wir.",
+  "korrekt": "Obwohl es regnet, arbeiten wir draußen."
+ },
+ {
+  "id": "feh-18",
+  "block": "abteilung",
+  "es": "Aprendo alemán para hablar con los compañeros.",
+  "gram": [
+   "g-damit"
+  ],
+  "satz": "Ich lerne Deutsch, für mit den Kollegen zu sprechen.",
+  "stelle": "für",
+  "richtig": "um",
+  "falsch": [
+   "damit",
+   "dass",
+   "zu"
+  ],
+  "warum": "Finalidad con el mismo sujeto: um … zu + infinitivo. «für» es la traducción literal de «para».",
+  "korrekt": "Ich lerne Deutsch, um mit den Kollegen zu sprechen."
+ },
+ {
+  "id": "feh-19",
+  "block": "abteilung",
+  "es": "Este es el compañero al que le he dado la herramienta.",
+  "gram": [
+   "k-relativ-dativ",
+   "g-relativ"
+  ],
+  "satz": "Das ist der Kollege, der ich das Werkzeug gegeben habe.",
+  "stelle": "der ich",
+  "richtig": "dem ich",
+  "falsch": [
+   "den ich",
+   "dessen ich",
+   "die ich"
+  ],
+  "warum": "geben: a quién → Dativ. El pronombre relativo masculino en Dativ es dem.",
+  "korrekt": "Das ist der Kollege, dem ich das Werkzeug gegeben habe."
+ },
+ {
+  "id": "feh-20",
+  "block": "abteilung",
+  "es": "Esta es la máquina que está estropeada.",
+  "gram": [
+   "g-relativ"
+  ],
+  "satz": "Das ist die Maschine, das kaputt ist.",
+  "stelle": "das kaputt",
+  "richtig": "die kaputt",
+  "falsch": [
+   "der kaputt",
+   "den kaputt",
+   "was kaputt"
+  ],
+  "warum": "El pronombre relativo tiene el género de la palabra a la que se refiere: die Maschine → die.",
+  "korrekt": "Das ist die Maschine, die kaputt ist."
+ },
+ {
+  "id": "feh-21",
+  "block": "dienstleister",
+  "es": "Hemos pedido un motor nuevo.",
+  "gram": [
+   "g-adjektiv",
+   "k-adjektiv"
+  ],
+  "satz": "Wir haben einen neue Motor bestellt.",
+  "stelle": "neue",
+  "richtig": "neuen",
+  "falsch": [
+   "neuer",
+   "neues",
+   "neuem"
+  ],
+  "warum": "Akkusativ masculino después de einen: -en → einen neuen Motor.",
+  "korrekt": "Wir haben einen neuen Motor bestellt."
+ },
+ {
+  "id": "feh-22",
+  "block": "abteilung",
+  "es": "Es una idea muy buena.",
+  "gram": [
+   "k-kasus",
+   "g-adjektiv"
+  ],
+  "satz": "Das ist ein sehr gute Idee.",
+  "stelle": "ein",
+  "richtig": "eine",
+  "falsch": [
+   "einen",
+   "einer",
+   "einem"
+  ],
+  "warum": "Idee es femenino: eine sehr gute Idee (Nominativ).",
+  "korrekt": "Das ist eine sehr gute Idee."
+ },
+ {
+  "id": "feh-23",
+  "block": "abteilung",
+  "es": "Con la herramienta nueva va más rápido que antes.",
+  "gram": [
+   "g-komparativ",
+   "k-komparativ"
+  ],
+  "satz": "Mit dem neuen Werkzeug geht es schneller wie früher.",
+  "stelle": "wie",
+  "richtig": "als",
+  "falsch": [
+   "dann",
+   "so",
+   "wenn"
+  ],
+  "warum": "Después de un comparativo (schneller) se usa als. wie es para la igualdad (so schnell wie).",
+  "korrekt": "Mit dem neuen Werkzeug geht es schneller als früher."
+ },
+ {
+  "id": "feh-24",
+  "block": "dienstleister",
+  "es": "Mañana se repara la máquina.",
+  "gram": [
+   "g-passiv",
+   "k-passiv"
+  ],
+  "satz": "Die Maschine wird morgen reparieren.",
+  "stelle": "reparieren",
+  "richtig": "repariert",
+  "falsch": [
+   "reparierte",
+   "zu reparieren",
+   "reparierten"
+  ],
+  "warum": "Pasiva: werden + Partizip II (repariert). Con el infinitivo significaría «la máquina reparará».",
+  "korrekt": "Die Maschine wird morgen repariert."
+ },
+ {
+  "id": "feh-25",
+  "block": "abteilung",
+  "es": "El informe fue leído por la jefa.",
+  "gram": [
+   "g-passiv",
+   "k-kasus"
+  ],
+  "satz": "Der Bericht wurde von die Chefin gelesen.",
+  "stelle": "die Chefin",
+  "richtig": "der Chefin",
+  "falsch": [
+   "den Chefin",
+   "dem Chefin",
+   "des Chefin"
+  ],
+  "warum": "von va siempre con Dativ: von der Chefin.",
+  "korrekt": "Der Bericht wurde von der Chefin gelesen."
+ },
+ {
+  "id": "feh-26",
+  "block": "abteilung",
+  "es": "Si tuviera más tiempo, haría un curso.",
+  "gram": [
+   "g-konj2"
+  ],
+  "satz": "Wenn ich mehr Zeit hatte, würde ich einen Kurs machen.",
+  "stelle": "hatte",
+  "richtig": "hätte",
+  "falsch": [
+   "habe",
+   "haben",
+   "hat"
+  ],
+  "warum": "Condición irreal → Konjunktiv II: hätte (con Umlaut). hatte es pasado.",
+  "korrekt": "Wenn ich mehr Zeit hätte, würde ich einen Kurs machen."
+ },
+ {
+  "id": "feh-27",
+  "block": "dienstleister",
+  "es": "Ayer llamé al proveedor.",
+  "gram": [
+   "k-kasus",
+   "k-n-dekl"
+  ],
+  "satz": "Ich habe gestern dem Lieferanten angerufen.",
+  "stelle": "dem Lieferanten",
+  "richtig": "den Lieferanten",
+  "falsch": [
+   "der Lieferant",
+   "dem Lieferant",
+   "des Lieferanten"
+  ],
+  "warum": "anrufen va con Akkusativ (no con Dativ, como «llamar a alguien»): den Lieferanten.",
+  "korrekt": "Ich habe gestern den Lieferanten angerufen."
+ },
+ {
+  "id": "feh-28",
+  "block": "abteilung",
+  "es": "Le he preguntado al compañero dónde está la llave.",
+  "gram": [
+   "g-ob",
+   "g-nebensatz"
+  ],
+  "satz": "Ich habe den Kollegen gefragt, wo ist der Schlüssel.",
+  "stelle": "ist der Schlüssel",
+  "richtig": "der Schlüssel ist",
+  "falsch": [
+   "der Schlüssel",
+   "ist Schlüssel der",
+   "der ist Schlüssel"
+  ],
+  "warum": "Una pregunta indirecta (wo …) es una subordinada: el verbo va al final.",
+  "korrekt": "Ich habe den Kollegen gefragt, wo der Schlüssel ist."
+ },
+ {
+  "id": "feh-29",
+  "block": "abteilung",
+  "es": "Hoy tenemos que revisar la instalación.",
+  "gram": [
+   "g-klammer"
+  ],
+  "satz": "Wir müssen heute die Anlage prüfen müssen.",
+  "stelle": "prüfen müssen",
+  "richtig": "prüfen",
+  "falsch": [
+   "zu prüfen",
+   "geprüft",
+   "prüft"
+  ],
+  "warum": "Un solo modal basta: müssen en posición 2 y el infinitivo al final (Satzklammer).",
+  "korrekt": "Wir müssen heute die Anlage prüfen."
+ },
+ {
+  "id": "feh-30",
+  "block": "abteilung",
+  "es": "No tengo herramientas aquí.",
+  "gram": [
+   "k-kasus"
+  ],
+  "satz": "Ich habe hier nicht Werkzeug.",
+  "stelle": "nicht",
+  "richtig": "kein",
+  "falsch": [
+   "keine",
+   "keinen",
+   "nichts"
+  ],
+  "warum": "Un sustantivo sin artículo se niega con kein: kein Werkzeug (neutro).",
+  "korrekt": "Ich habe hier kein Werkzeug."
+ },
+ {
+  "id": "feh-31",
+  "block": "dienstleister",
+  "es": "Mañana llamo al proveedor.",
+  "gram": [
+   "g-klammer"
+  ],
+  "satz": "Ich rufe morgen an den Lieferanten.",
+  "stelle": "an den Lieferanten",
+  "richtig": "den Lieferanten an",
+  "falsch": [
+   "an dem Lieferanten",
+   "den Lieferant an",
+   "an den Lieferant"
+  ],
+  "warum": "anrufen es separable: el prefijo an va al final (Satzklammer) y el objeto va en Akkusativ, sin preposición.",
+  "korrekt": "Ich rufe morgen den Lieferanten an."
+ },
+ {
+  "id": "feh-32",
+  "block": "abteilung",
+  "es": "Me ha dicho que viene mañana.",
+  "gram": [
+   "g-nebensatz"
+  ],
+  "satz": "Er hat mir gesagt, dass er kommt morgen.",
+  "stelle": "kommt morgen",
+  "richtig": "morgen kommt",
+  "falsch": [
+   "kommen morgen",
+   "morgen kommen",
+   "kam morgen"
+  ],
+  "warum": "Después de dass, el verbo conjugado va al final: dass er morgen kommt.",
+  "korrekt": "Er hat mir gesagt, dass er morgen kommt."
+ },
+ {
+  "id": "feh-33",
+  "block": "anfrage",
+  "es": "Me interesa el puesto.",
+  "gram": [
+   "g-rektion"
+  ],
+  "satz": "Ich interessiere mich an der Stelle.",
+  "stelle": "an der",
+  "richtig": "für die",
+  "falsch": [
+   "auf die",
+   "über die",
+   "für der"
+  ],
+  "warum": "sich interessieren für + Akkusativ: für die Stelle.",
+  "korrekt": "Ich interessiere mich für die Stelle."
+ },
+ {
+  "id": "feh-34",
+  "block": "abteilung",
+  "es": "Tengo ganas de que llegue el fin de semana.",
+  "gram": [
+   "g-rektion",
+   "k-rektion"
+  ],
+  "satz": "Ich freue mich für das Wochenende.",
+  "stelle": "für",
+  "richtig": "auf",
+  "falsch": [
+   "an",
+   "um",
+   "mit"
+  ],
+  "warum": "sich freuen auf = alegrarse por algo que va a llegar.",
+  "korrekt": "Ich freue mich auf das Wochenende."
+ },
+ {
+  "id": "feh-35",
+  "block": "abteilung",
+  "es": "Se me olvidó cerrar la puerta con llave.",
+  "gram": [
+   "g-zuinf",
+   "k-zuinf"
+  ],
+  "satz": "Ich habe vergessen, die Tür abschließen.",
+  "stelle": "abschließen",
+  "richtig": "abzuschließen",
+  "falsch": [
+   "zu abschließen",
+   "abgeschlossen",
+   "abschließt"
+  ],
+  "warum": "Después de vergessen va zu + infinitivo. En los separables, zu va en medio: abzuschließen.",
+  "korrekt": "Ich habe vergessen, die Tür abzuschließen."
+ },
+ {
+  "id": "feh-36",
+  "block": "abteilung",
+  "es": "Después de encontrar el fallo, llamé al jefe.",
+  "gram": [
+   "k-bevor-nachdem",
+   "k-plusquam"
+  ],
+  "satz": "Nachdem ich den Fehler gefunden habe, rief ich den Chef an.",
+  "stelle": "habe",
+  "richtig": "hatte",
+  "falsch": [
+   "hätte",
+   "bin",
+   "war"
+  ],
+  "warum": "nachdem + Plusquamperfekt cuando la principal está en Präteritum: gefunden hatte → rief … an.",
+  "korrekt": "Nachdem ich den Fehler gefunden hatte, rief ich den Chef an."
+ },
+ {
+  "id": "feh-37",
+  "block": "telefon",
+  "es": "Por el atasco llega más tarde.",
+  "gram": [
+   "k-wegen-trotz",
+   "k-genitiv"
+  ],
+  "satz": "Wegen der Stau kommt er später.",
+  "stelle": "der Stau",
+  "richtig": "des Staus",
+  "falsch": [
+   "den Stau",
+   "der Staus",
+   "des Stau"
+  ],
+  "warum": "wegen + Genitiv: der Stau → des Staus (masculino, con -s).",
+  "korrekt": "Wegen des Staus kommt er später."
+ },
+ {
+  "id": "feh-38",
+  "block": "abteilung",
+  "es": "Ayer la línea se paró.",
+  "gram": [
+   "g-perfekt"
+  ],
+  "satz": "Die Linie ist gestern stehen gebleibt.",
+  "stelle": "gebleibt",
+  "richtig": "geblieben",
+  "falsch": [
+   "geblieb",
+   "gebliebt",
+   "bleibt"
+  ],
+  "warum": "bleiben es irregular: Partizip II geblieben.",
+  "korrekt": "Die Linie ist gestern stehen geblieben."
+ },
+ {
+  "id": "feh-39",
+  "block": "abteilung",
+  "es": "El motor funcionó toda la noche.",
+  "gram": [
+   "g-praeteritum",
+   "k-praeteritum"
+  ],
+  "satz": "Der Motor laufte die ganze Nacht.",
+  "stelle": "laufte",
+  "richtig": "lief",
+  "falsch": [
+   "läufte",
+   "liefte",
+   "gelaufen"
+  ],
+  "warum": "laufen es irregular: Präteritum lief.",
+  "korrekt": "Der Motor lief die ganze Nacht."
+ },
+ {
+  "id": "feh-40",
+  "block": "abteilung",
+  "es": "Te lo explico más tarde, ¿vale?",
+  "gram": [
+   "k-kasus"
+  ],
+  "satz": "Ich erkläre dir es später, okay?",
+  "stelle": "dir es",
+  "richtig": "es dir",
+  "falsch": [
+   "dich es",
+   "es dich",
+   "dir ihn"
+  ],
+  "warum": "Con dos pronombres, primero el Akkusativ (es) y después el Dativ (dir).",
+  "korrekt": "Ich erkläre es dir später, okay?"
+ }
+]

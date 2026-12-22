@@ -404,6 +404,49 @@ kas_lines.append(f"Satzbau: {len(sb_soll)} Aufgaben mit Rollen, {sum(len(e.get('
 kas_lines.append(f"Etiketten (Fall × Genus × Wortart): {len(etik)} Lückentexte aus Üben und Geschichte, "
                  f"{len(etk.OHNE)} ohne Deklination")
 
+# ---------- Weitere Übungstypen (data/uebungen-<typ>.json, erzeugt von tools/gen_uebungen.py) ----------
+import gen_uebungen as gue  # noqa: E402
+from uebnorm import MODAL, norm, saetze as satzzahl  # noqa: E402
+
+m_typen = re.search(r"NEUE_TYPEN = \[([^\]]*)\]", (ROOT / "js" / "content.js").read_text(encoding="utf-8"))
+neue_typen = re.findall(r"'(\w+)'", m_typen.group(1)) if m_typen else []
+ue_soll, ue_fehler = gue.bauen()
+errors.extend("übungen: " + f for f in ue_fehler)
+ue_zahl = {}
+for t in neue_typen:
+    if not (DATA / f"uebungen-{t}.json").exists():
+        errors.append(f"data/uebungen-{t}.json fehlt (python tools/gen_uebungen.py {t})")
+        continue
+    items = load(f"uebungen-{t}")
+    ue_zahl[t] = len(items)
+    if not ue_fehler and items != ue_soll[t]:
+        errors.append(f"data/uebungen-{t}.json passt nicht zu tools/uebungen/{t}.py – python tools/gen_uebungen.py {t} ausführen")
+    for it in items:
+        if t in ("umformen", "kurz"):
+            akz = it["aceptadas"]
+            if it["modelo"] not in akz:
+                errors.append(f"{it['id']}: modelo steht nicht in aceptadas")
+            if len(akz) < 3:
+                errors.append(f"{it['id']}: weniger als 3 akzeptierte Antworten")
+            if len({norm(a) for a in akz}) != len(akz) or any(not norm(a) or norm(norm(a)) != norm(a) for a in akz):
+                errors.append(f"{it['id']}: akzeptierte Antworten bestehen die eigene Normalisierung nicht (leer, instabil oder doppelt)")
+            if it.get("modo") == "ohne" and any(MODAL.search(a) for a in akz):
+                errors.append(f"{it['id']}: akzeptierte Antwort mit Modalverb, obwohl „sin modal“")
+            if it.get("modo") == "teilen" and any(satzzahl(a) != 2 for a in akz):
+                errors.append(f"{it['id']}: akzeptierte Antwort nicht in zwei Sätze geteilt")
+for path in DATA.glob("uebungen-*.json"):
+    if path.stem.split("-", 1)[1] not in neue_typen:
+        errors.append(f"{path.name}: Typ fehlt in NEUE_TYPEN (js/content.js)")
+# Spanische Übersetzungen über alle Quellen: die neuen Typen prüft gue.bauen() (Fehler); ältere Doppelungen nur als Warnung
+alle_es = {}
+for s in all_s + kas_all + [x for k in [load(f"geschichte-{m['id']}") for m in index["geschichte"]["kapitel"] if m.get("bereit")]
+                            for x in [y for sz in k["szenen"] for y in sz["saetze"]] + k["abschluss"]]:
+    alle_es.setdefault(s["es"], []).append(s["id"])
+for cue, ids in alle_es.items():
+    if len(ids) > 1 and not all(i.startswith("k") and i[1:3].isdigit() for i in ids):
+        warnings.append(f"gleiche Übersetzung in mehreren Quellen: {', '.join(ids)} („{cue}“)")
+kas_lines.append("Weitere Übungstypen: " + (", ".join(f"{t} {n}" for t, n in ue_zahl.items()) or "keine"))
+
 ui = load("ui")
 for path in (ROOT / "js").rglob("*.js"):
     for key in re.findall(r"\b[TGL]\('([a-z_]+)'\)", path.read_text(encoding="utf-8")):

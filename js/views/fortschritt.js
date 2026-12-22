@@ -7,7 +7,7 @@
 //  6. Geschichte pro Kapitel: Ergebnis und schwache Themen
 //  7. Verlauf pro Übungstyp, weitere Schwachstellen, Anrufe (selbst eingeschätzt)
 import { h, pct, add, put } from '../dom.js';
-import { C, blockById } from '../content.js';
+import { C, blockById, NEUE_TYPEN } from '../content.js';
 import { S, kapState } from '../store.js';
 import { lineChart, hbars, stack, legend } from '../charts.js';
 import { L, T } from '../i18n.js';
@@ -18,7 +18,8 @@ import {
   pfeilText, nachRegel, nachEtikett, faellig, itemsZuRegel, itemsZuEtikett, regelTitel, loesung
 } from '../auswertung.js';
 
-const TYPEN = [['satzbau', 'var(--s1)'], ['konnektor', 'var(--s2)'], ['luecke', 'var(--s3)'], ['detektiv', '#9cc33b']];
+const TYPEN = [['satzbau', 'var(--s1)'], ['konnektor', 'var(--s2)'], ['luecke', 'var(--s3)'], ['detektiv', '#9cc33b'],
+  ...NEUE_TYPEN.map(t => [t, `var(--t-${t})`])];
 const SELBST = [
   { val: 2, label: '✓ Saß', color: 'var(--good)' },
   { val: 1, label: '~ Fast', color: 'var(--warn)' },
@@ -224,7 +225,8 @@ function verlauf(root) {
     add(root, h('p', { class: 'muted small' }, 'Ab dem zweiten Übungstag erscheint hier der Verlauf.'));
   } else if (dates.length) {
     const lab = d => d.slice(8) + '.' + d.slice(5, 7) + '.';
-    const series = TYPEN.map(([t, color]) => ({
+    const mit = TYPEN.filter(([t]) => dates.some(d => S.tage[d][t])); // nur Typen mit Antworten im Zeitraum
+    const series = mit.map(([t, color]) => ({
       name: T(t), color,
       vals: dates.map(d => { const v = S.tage[d][t]; return v ? { n: v[0], ok: v[1], p: pct(v[1], v[0]) } : null; })
     }));
@@ -233,9 +235,9 @@ function verlauf(root) {
       lineChart({ days: dates.map(lab), series }),
       h('details', {}, h('summary', { class: 'small' }, 'Als Tabelle'),
         h('table', { class: 't' },
-          h('tr', {}, h('th', {}, 'Tag'), TYPEN.map(([t]) => h('th', {}, T(t)))),
+          h('tr', {}, h('th', {}, 'Tag'), mit.map(([t]) => h('th', {}, T(t)))),
           dates.map(d => h('tr', {}, h('td', {}, lab(d)),
-            TYPEN.map(([t]) => { const v = S.tage[d][t]; return h('td', {}, v ? `${v[1]}/${v[0]}` : '–'); })))))));
+            mit.map(([t]) => { const v = S.tage[d][t]; return h('td', {}, v ? `${v[1]}/${v[0]}` : '–'); })))))));
   } else add(root, h('p', { class: 'muted small' }, 'Noch keine Übungstage.'));
 }
 

@@ -33,7 +33,7 @@
  },
  "gemischt": {
   "de": "Gemischte Runde",
-  "es": "Ronda mixta: los tres tipos"
+  "es": "Ronda mixta: todos los tipos"
  },
  "satzbau": {
   "de": "Satzbau",
@@ -148,5 +148,47 @@
  },
  "aufgabe_detektiv": {
   "de": "Finde zuerst den Fall, dann die Form."
+ },
+ "natuerlich": {
+  "de": "Natürlich?",
+  "es": "¿Natural o calco?"
+ },
+ "fehler": {
+  "de": "Fehlersuche",
+  "es": "Cazaerrores"
+ },
+ "umformen": {
+  "de": "Umformen",
+  "es": "Transformar la frase"
+ },
+ "kurz": {
+  "de": "Kurz & klar",
+  "es": "Sin modal / frases cortas"
+ },
+ "cloze": {
+  "de": "Texte mit Lücken",
+  "es": "Texto con huecos"
+ },
+ "diktat": {
+  "de": "Diktat",
+  "es": "Dictado con voz"
+ },
+ "aufgabe_natuerlich": {
+  "de": "Welche Version klingt natürlich?"
+ },
+ "aufgabe_fehler": {
+  "de": "Finde den Fehler und korrigiere ihn."
+ },
+ "aufgabe_umformen": {
+  "de": "Forme den Satz um."
+ },
+ "aufgabe_kurz": {
+  "de": "Sag es kürzer und einfacher."
+ },
+ "aufgabe_cloze": {
+  "de": "Wähle in jeder Lücke das richtige Wort."
+ },
+ "aufgabe_diktat": {
+  "de": "Hör zu und lege die Satzteile in die gehörte Reihenfolge."
  }
 }

@@ -1,5 +1,5 @@
 import { h, pct, rerender, add } from '../dom.js';
-import { C } from '../content.js';
+import { C, NEUE_TYPEN } from '../content.js';
 import { S, save } from '../store.js';
 import { pool } from '../scheduler.js';
 import { aktuellesKapitel, naechster, href, schrittText } from '../kapitel.js';
@@ -7,7 +7,8 @@ import { L, T, G } from '../i18n.js';
 import { aktuelleStufe, stufeStatus } from '../kasus.js';
 import { stufeState } from '../store.js';
 
-export const TYP_EMOJI = { '': '🎲', satzbau: '🧩', konnektor: '🔗', luecke: '✏️', detektiv: '🔍' };
+export const TYP_EMOJI = { '': '🎲', satzbau: '🧩', konnektor: '🔗', luecke: '✏️', detektiv: '🔍',
+  natuerlich: '🌿', fehler: '🐞', umformen: '🔄', kurz: '✂️', cloze: '📄', diktat: '🎧' };
 
 function stats(items) {
   let seen = 0, n = 0, ok = 0;
@@ -65,7 +66,8 @@ export function startView(root) {
     h('h1', {}, '👋 ', L('start_titel')),
     runde,
     h('div', { class: 'grid', style: 'margin-top:14px' },
-      typBtn('', 'gemischt'), typBtn('satzbau', 'satzbau'), typBtn('konnektor', 'konnektor'), typBtn('luecke', 'luecke')),
+      typBtn('', 'gemischt'), typBtn('satzbau', 'satzbau'), typBtn('konnektor', 'konnektor'), typBtn('luecke', 'luecke'),
+      NEUE_TYPEN.map(t => typBtn(t, t))),
     kasusKarte(),
     geschichteKarte(),
     h('h2', {}, '🗂️ ', L('bloecke')),

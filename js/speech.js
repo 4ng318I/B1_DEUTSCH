@@ -15,19 +15,23 @@ if (hasTTS) {
 
 export const deVoices = () => { if (hasTTS && !voices.length) loadVoices(); return voices; };
 
-function utter(text) {
+// Gibt es eine deutsche Stimme? (Ohne sie wird das Diktat ausgeblendet.)
+export const hatDeutscheStimme = () => hasTTS && deVoices().length > 0;
+
+// rate: eigenes Tempo (z. B. „langsamer“ im Diktat), sonst das aus den Einstellungen
+function utter(text, rate) {
   const u = new SpeechSynthesisUtterance(text);
   u.lang = 'de-DE';
   const v = deVoices().find(x => x.name === S.settings.stimme) || voices[0];
   if (v) u.voice = v;
-  u.rate = S.settings.tempo || 1;
+  u.rate = rate || S.settings.tempo || 1;
   return u;
 }
 
-export function speak(text) {
+export function speak(text, rate) {
   if (!hasTTS) return;
   speechSynthesis.cancel();
-  speechSynthesis.speak(utter(text));
+  speechSynthesis.speak(utter(text, rate));
 }
 
 // Längere Texte Satz für Satz in die Warteschlange: Manche Stimmen (u. a. in Chrome)

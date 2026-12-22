@@ -6,7 +6,12 @@
 // in C.wortschatz (beides für „Nachschlagen“).
 // Das Kasus-Training (data/kasus.json) liegt ebenfalls getrennt: C.kasus, Aufgaben in C.kItems,
 // Regeln (Feld "kasus") in C.grammatik.
+// Weitere Übungstypen (data/uebungen-<typ>.json, erzeugt von tools/gen_uebungen.py) gehören zu „Üben“:
+// Sie landen in C.items, mit Themenblock und Regeln wie die übrigen Aufgaben.
 import { cap } from './dom.js';
+
+// Natürlich oder Lehnübersetzung · Fehler finden · Umformen · Kurz & klar · Texte mit Lücken · Diktat
+export const NEUE_TYPEN = ['natuerlich', 'fehler'];
 
 export const C = { index: null, bloecke: [], saetze: [], items: [], wortschatz: [], redemittel: [], anrufe: [], grammatik: [], ui: {},
   kapitel: [], gItems: [], kasus: null, kItems: [] };
@@ -32,6 +37,14 @@ export async function loadContent() {
       C.items.push(...itemsOf(s));
     }
   });
+  const neu = await Promise.all(NEUE_TYPEN.map(t => j('uebungen-' + t)));
+  NEUE_TYPEN.forEach((typ, i) => {
+    for (const s of neu[i]) {
+      s.gram = s.gram || [];
+      s.de = deutsch(typ, s);
+      C.items.push({ key: s.id + ':' + typ, typ, s });
+    }
+  });
   await loadGeschichte();
   await loadKasus();
   // Deklinations-Etiketten (Fall × Genus × Wortart) für Üben und Geschichte; Kasus bringt sie selbst mit
@@ -46,6 +59,16 @@ export async function loadContent() {
     s.weniger = weniger;
     s.gesprochen = x.gesprochen || [];
   }
+}
+
+// Der richtige deutsche Satz (für „Noch einmal ansehen“, „Meine Fehler“ und zum Anhören)
+function deutsch(typ, s) {
+  if (typ === 'natuerlich') return s.natuerlich;
+  if (typ === 'fehler') return s.korrekt;
+  if (typ === 'umformen' || typ === 'kurz') return s.modelo;
+  if (typ === 'cloze') return s.voll;
+  if (typ === 'diktat') return satzText(s);
+  return '';
 }
 
 function itemsOf(s) {

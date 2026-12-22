@@ -336,3 +336,40 @@ ul.meine .deine { color: var(--crit); } ul.meine .richtig { color: var(--good); 
   .azeile .track { grid-column: 2 / -1; order: 3; }
   .azeile .btn { grid-column: 2 / -1; order: 4; justify-self: start; }
 }
+
+/* ---------- Weitere Übungstypen ---------- */
+:root { --t-natuerlich: #7cb342; --t-fehler: #e05d5d; --t-umformen: #4fb8b0; --t-kurz: #c58af9; --t-cloze: #e0a03a; --t-diktat: #5c8df6; }
+.c-natuerlich { --c: var(--t-natuerlich); }
+.c-fehler     { --c: var(--t-fehler); }
+.c-umformen   { --c: var(--t-umformen); }
+.c-kurz       { --c: var(--t-kurz); }
+.c-cloze      { --c: var(--t-cloze); }
+.c-diktat     { --c: var(--t-diktat); }
+/* Natürlich: zwei ganze Sätze untereinander; der Lehnübersetzung nicht durchstreichen (sie ist ja korrekt) */
+.opts.nat { grid-template-columns: 1fr; }
+.opts.nat .btn { text-align: left; white-space: normal; line-height: 1.4; }
+.opts.nat .btn.wrong { text-decoration: none; }
+/* Fehler finden: jedes Wort ist ein Knopf */
+.satz.woerter { line-height: 2.3; }
+.wort { font: inherit; color: var(--ink); background: var(--surface-2); border: 1px solid var(--line, transparent); border-radius: 8px;
+  padding: 2px 8px; cursor: pointer; }
+.wort:hover:not(:disabled) { border-color: var(--c, var(--accent)); }
+.wort:disabled { cursor: default; }
+.wort.stelle { background: var(--warn-bg, rgba(237,161,0,.18)); border-color: var(--warn); font-weight: 600; }
+.wort.wrong { background: var(--crit-bg); border-color: var(--crit); text-decoration: line-through; }
+/* Umformen / Kurz: Auftrag, Ausgangssatz, Eingabe */
+.auftrag { font-weight: 600; margin: 4px 0; }
+.satz.ausgang { display: flex; gap: 8px; align-items: baseline; }
+.ex textarea { font-size: 1.1rem; line-height: 1.4; min-height: 96px; scroll-margin: 90px 0 140px; }
+.note.warn { border-color: var(--warn); }
+.verdict.neutral { font-weight: 700; }
+.verdict.neutral::before { content: "🤔 "; }
+.auch { margin-top: 6px; }
+/* Texte mit Lücken */
+.satz.cloze { line-height: 2.4; }
+.satz.cloze select { font: inherit; padding: 2px 6px; margin: 0 2px; max-width: 100%; border-color: var(--c, var(--accent)); }
+.satz.cloze .gap { white-space: nowrap; }
+.gap .war { text-decoration: line-through; color: var(--muted); margin-right: 4px; font-weight: 400; }
+ul.hinweise { margin: 6px 0 0; padding-left: 1.2em; }
+/* Diktat */
+.hoeren { display: flex; flex-wrap: wrap; gap: 8px; margin: 4px 0 14px; }

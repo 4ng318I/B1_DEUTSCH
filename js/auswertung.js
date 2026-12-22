@@ -82,7 +82,9 @@ export function loesung(it) {
   if (it.typ === 'konnektor') return s.chunks[s.konnektor.i];
   if (it.typ === 'luecke') return s.luecke.wort;
   if (it.typ === 'detektiv') return `${FALL[s.detektiv.fall]} · ${s.detektiv.wort}`;
-  return '';
+  if (it.typ === 'fehler') return `${s.stelle} → ${s.richtig}`;
+  if (it.typ === 'cloze') return s.luecken.map(l => l.wort).join(' · ');
+  return s.de || '';
 }
 
 // Hinweis am Ende einer Runde: das Schwächste von heute (ein Fall oder eine Regel, ab 3 Versuchen, unter 80 %)

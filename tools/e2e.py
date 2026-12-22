@@ -123,7 +123,7 @@ async () => {
           out.falschAkzeptiert.push(s.id + ' ohne Regel zum Fehler');
         out.satzbau++;
       });
-    } else {
+    } else if (it.typ === 'konnektor' || it.typ === 'luecke') {
       const mod = it.typ === 'konnektor' ? ko : lu;
       for (const pickRight of [true, false]) {
         const box = document.createElement('div');
@@ -147,6 +147,82 @@ async () => {
   return out;
 }
 """
+
+# Die neuen Übungstypen (natuerlich, fehler, …): jede Aufgabe richtig und falsch durchspielen.
+IN_PAGE_NEU = r"""
+async () => {
+  const { C, NEUE_TYPEN } = await import('/js/content.js');
+  const out = { typen: NEUE_TYPEN, n: {}, err: [] };
+  const mods = {};
+  for (const t of NEUE_TYPEN) mods[t] = await import('/js/exercises/' + t + '.js');
+  const err = (it, m) => out.err.push(it.key + ' ' + m);
+  const gramOk = it => (it.s.gram || []).length && it.s.gram.every(g => C.grammatik.some(x => x.id === g)
+    || C.gItems.some(x => (x.s.gram || []).includes(g)) || C.kItems.some(x => (x.s.gram || []).includes(g)));
+  for (const it of C.items.filter(i => NEUE_TYPEN.includes(i.typ))) {
+    const s = it.s;
+    out.n[it.typ] = (out.n[it.typ] || 0) + 1;
+    if (!s.es || !s.de) err(it, 'ohne es/de');
+    if (it.typ === 'natuerlich') {
+      for (const right of [true, false]) {
+        const box = document.createElement('div');
+        let res = null, ant = null;
+        mods.natuerlich.render(box, it, (ok, a) => { res = ok; ant = a; });
+        const bs = [...box.querySelectorAll('.opts.nat button')];
+        if (bs.length !== 2 || bs.filter(b => b.dataset.nat).length !== 1) err(it, 'Optionen');
+        if (!bs.some(b => b.textContent === s.natuerlich) || !bs.some(b => b.textContent === s.calco)) err(it, 'Texte fehlen');
+        bs.find(b => !!b.dataset.nat === right).click();
+        bs[0].click(); bs[1].click();
+        const v = box.querySelector('.verdict');
+        if (res !== right) err(it, 'Bewertung ' + right);
+        if (ant !== (right ? s.natuerlich : s.calco)) err(it, 'Antwort ' + ant);
+        if (!v || !v.classList.contains(right ? 'ok' : 'bad')) err(it, 'Rückmeldung');
+        if (!box.textContent.includes(s.warum)) err(it, 'Erklärung fehlt');
+        if (!bs.every(b => b.disabled)) err(it, 'nicht gesperrt');
+      }
+    } else if (it.typ === 'fehler') {
+      for (const [a, b] of [[true, true], [false, true], [true, false], [false, false]]) {
+        const box = document.createElement('div');
+        let res = null, calls = 0;
+        mods.fehler.render(box, it, ok => { res = ok; calls++; });
+        const w = [...box.querySelectorAll('button.wort')];
+        const markiert = w.filter(x => x.dataset.fehler).map(x => x.textContent).join(' ');
+        if (!markiert.includes(s.stelle.split(' ')[0]) || w.filter(x => !x.dataset.fehler).length === 0) err(it, 'Fehlerstelle ' + markiert);
+        const o = () => [...box.querySelectorAll('.opts button')];
+        const t = o().map(x => x.textContent);
+        if (t.length !== 4 || new Set(t).size !== 4 || !t.includes(s.richtig)) err(it, 'Optionen ' + t.join('|'));
+        o()[0].click();
+        if (res !== null || !box.querySelector('.step[hidden]')) err(it, 'Schritt 2 vor Schritt 1 möglich');
+        (a ? w.find(x => x.dataset.fehler) : w.find(x => !x.dataset.fehler)).click();
+        if (box.querySelector('.step[hidden]')) err(it, 'Schritt 2 bleibt verborgen');
+        o().find(x => (x.textContent === s.richtig) === b).click();
+        o()[0].click();
+        if (res !== (a && b) || calls !== 1) err(it, `Bewertung ${a}/${b}`);
+        const v = box.querySelector('.verdict').textContent;
+        if (!a && !v.includes('Schritt 1')) err(it, 'Rückmeldung nennt Schritt 1 nicht');
+        if (a && !b && !v.includes('Schritt 2')) err(it, 'Rückmeldung nennt Schritt 2 nicht');
+        if (!box.textContent.includes(s.korrekt) || !box.textContent.includes(s.warum)) err(it, 'Lösung/Erklärung fehlt');
+      }
+    }
+  }
+  return out;
+}
+"""
+
+# Beantwortet die angezeigte Aufgabe in einer Üben-Runde, gleich welcher Typ (erkannt an der Oberfläche).
+def answer_any(page, wrong=False):
+    if page.locator(".ex .bank").count():
+        bs = page.locator(".bank button")
+        while bs.count():
+            (bs.first if wrong else bs.last).click()
+        page.locator(".ex .btn.primary").click()
+    elif page.locator(".ex .opts.nat").count():
+        page.locator(".opts.nat button" + (":not([data-nat])" if wrong else "[data-nat]")).click()
+    elif page.locator(".ex button.wort").count():
+        page.locator("button.wort" + (":not([data-fehler])" if wrong else "[data-fehler]")).first.click()
+        page.locator(".ex .opts button").first.click()
+    else:
+        page.locator(".ex .opts button").first.click()
+
 
 # Beantwortet die gerade angezeigte Aufgabe der Geschichte (erkannt an der spanischen Übersetzung).
 ANSWER = r"""
@@ -348,6 +424,33 @@ with sync_playwright() as p:
     check(r["detektiv"] > 0 and not r["detektivErr"],
           f"Kasus-Detektiv: {r['detektiv']} Durchläufe (beide Schritte richtig/falsch); Probleme: {r['detektivErr'][:8]}")
 
+    rn = page.evaluate(IN_PAGE_NEU)
+    soll = {"natuerlich": 40, "fehler": 40, "umformen": 40, "kurz": 40, "cloze": 12, "diktat": 40}
+    check(all(rn["n"].get(t) == soll[t] for t in rn["typen"]) and not rn["err"],
+          f"Neue Übungstypen {rn['n']}: jede Aufgabe richtig und falsch bewertet, mit Erklärung; Probleme: {rn['err'][:8]}")
+    for t in rn["typen"]:
+        page.goto(base + "#/")
+        page.wait_for_selector(".ex-grid, .card")
+        check(page.locator(f"a[href='#/ueben?typ={t}']").count() >= 1, f"Start: Knopf für {t}")
+        page.goto(base + f"#/ueben?typ={t}")
+        page.wait_for_selector(".ex")
+        cues = []
+        n = 0
+        while page.locator(".ex").count() and n < 25:
+            cues.append(page.locator("main .cue").inner_text())
+            answer_any(page, wrong=(n == 0))
+            if n == 0:
+                page.wait_for_selector(".rule")
+                check(page.locator(".rule details").count() >= 1, f"{t}: nach einem Fehler steht die Regel da")
+            n += 1
+            page.locator("button.next").click()
+            page.wait_for_selector(".ex, .result-emo")
+        check(page.locator("h1", has_text="richtig").count() == 1 and len(set(cues)) == n == 10,
+              f"{t}: Runde mit 10 verschiedenen Aufgaben bis zur Auswertung ({n})")
+    st = page.evaluate("""() => import('/js/store.js').then(m => ({ tage: Object.values(m.S.tage).at(-1),
+        items: Object.keys(m.S.items).filter(k => k.endsWith(':natuerlich') || k.endsWith(':fehler')).length }))""")
+    check(all(st["tage"].get(t) for t in rn["typen"]) and st["items"] >= 20, f"Neue Typen in Statistik und Wiederholung gespeichert {st}")
+
     # Satzbau in der Oberfläche: falsche Reihenfolge → nur die Regel des Fehlers, offen; im Verlauf gespeichert
     page.goto(base + "#/ueben?typ=satzbau")
     page.wait_for_selector(".ex .bank")
@@ -377,12 +480,7 @@ with sync_playwright() as p:
     page.goto(base + "#/ueben")
     for _ in range(10):
         page.wait_for_selector(".ex")
-        if page.locator(".bank").count():
-            while page.locator(".bank button").count():
-                page.locator(".bank button").first.click()
-            page.locator(".ex .btn.primary").click()
-        else:
-            page.locator(".opts button").first.click()
+        answer_any(page, wrong=True)
         if SHOTS and not (SHOTS / "uebung.png").exists():
             page.screenshot(path=str(SHOTS / "uebung.png"), full_page=True)
         page.locator("button.next").click()
@@ -716,8 +814,8 @@ with sync_playwright() as p:
     page.wait_for_selector("text=Selbst eingeschätzt")
     check(page.locator(".chart svg").count() == 1, "Fortschritt: Liniendiagramm ab zwei Übungstagen")
     tiles = page.locator(".tile .big").all_inner_texts()
-    check(len(tiles) == 4 and all(t.endswith("%") for t in tiles),
-          f"Fortschritt: vier Übungstypen (auch Kasus-Detektiv) mit Quote {tiles}")
+    check(len(tiles) == 4 + len(rn["typen"]) and all(t.endswith("%") or t == "–" for t in tiles),
+          f"Fortschritt: alle Übungstypen (auch Kasus-Detektiv und die neuen) mit Quote {tiles}")
     src = page.locator(".card.src .big").all_inner_texts()
     check(len(src) == 4 and all(t.endswith("%") for t in src[:3]),
           f"Fortschritt: Üben, Geschichte und Kasus mit Quote, Anrufe nur gezählt {src}")
@@ -752,12 +850,8 @@ with sync_playwright() as p:
                 page.locator("button", has_text="Mit Modell vergleichen").click()
             if route == "#/ueben":
                 for _ in range(10):
-                    if page.locator(".bank").count():
-                        while page.locator(".bank button").count():
-                            page.locator(".bank button").last.click()
-                        page.locator(".ex .btn.primary").click()
-                    else:
-                        page.locator(".opts button").first.click()
+                    page.wait_for_selector(".ex")
+                    answer_any(page)
                     page.locator("button.next").click()
             txt = page.locator("main").inner_text()
             if "[object" in txt or __import__("re").search(r"(^|\s)null(\s|$)", txt):

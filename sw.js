@@ -7,7 +7,7 @@
 // Der Ursprung (4ng318i.github.io) wird von allen Pages-Projekten geteilt. Deshalb
 // trägt der Cache ein eigenes Präfix und es werden NUR eigene Caches gelöscht.
 const PREFIX = 'deutschb1-';
-const VERSION = 17;
+const VERSION = 18;
 const CACHE = PREFIX + 'v' + VERSION;
 const LEGACY_CACHES = []; // Cache-Namen früherer Veröffentlichungen (für B1 keine)
 const ASSETS = [
@@ -18,6 +18,7 @@ const ASSETS = [
   'js/i18n.js', 'js/speech.js', 'js/charts.js', 'js/kapitel.js', 'js/kasus.js', 'js/auswertung.js', 'js/satzfehler.js',
   'js/exercises/choice.js', 'js/exercises/satzbau.js', 'js/exercises/konnektor.js',
   'js/exercises/luecke.js', 'js/exercises/detektiv.js',
+  'js/exercises/natuerlich.js', 'js/exercises/fehler.js',
   'js/views/start.js', 'js/views/session.js', 'js/views/anrufe.js',
   'js/views/nachschlagen.js', 'js/views/fortschritt.js', 'js/views/einstellungen.js',
   'js/views/geschichte.js', 'js/views/kasus.js',
@@ -30,7 +31,8 @@ const ASSETS = [
   'data/geschichte-kap05.json', 'data/geschichte-kap06.json',
   'data/geschichte-kap07.json', 'data/geschichte-kap08.json',
   'data/geschichte-kap09.json', 'data/geschichte-kap10.json', 'data/geschichte-kap11.json', 'data/geschichte-kap12.json',
-  'data/geschichte-kap13.json', 'data/geschichte-kap14.json'
+  'data/geschichte-kap13.json', 'data/geschichte-kap14.json',
+  'data/uebungen-natuerlich.json', 'data/uebungen-fehler.json'
 ];
 
 // Kein skipWaiting bei der Installation: Eine neue Version wartet, bis die App

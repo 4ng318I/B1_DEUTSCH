@@ -1,0 +1,452 @@
+[
+ {
+  "id": "nat-01",
+  "block": "abteilung",
+  "es": "Quería decirte que la línea ya funciona.",
+  "gram": [
+   "g-nebensatz"
+  ],
+  "natuerlich": "Die Linie läuft wieder.",
+  "calco": "Ich wollte dir sagen, dass die Linie wieder läuft.",
+  "warum": "En alemán se va directo al dato. «Ich wollte dir sagen, dass …» copia «quería decirte que …»: alarga la frase y añade un modal que no aporta nada."
+ },
+ {
+  "id": "nat-02",
+  "block": "abteilung",
+  "es": "¿Sería posible que me ayudaras con el armario eléctrico?",
+  "gram": [
+   "g-konj2"
+  ],
+  "natuerlich": "Kannst du mir mit dem Schaltschrank helfen?",
+  "calco": "Wäre es möglich, dass du mir mit dem Schaltschrank hilfst?",
+  "warum": "«¿Sería posible que …?» suena muy formal entre compañeros. Basta con «Kannst du mir … helfen?»."
+ },
+ {
+  "id": "nat-03",
+  "block": "dienstleister",
+  "es": "Le escribo para informarle de que la entrega se retrasa.",
+  "gram": [
+   "g-damit"
+  ],
+  "natuerlich": "Leider verzögert sich die Lieferung.",
+  "calco": "Ich schreibe Ihnen, um Sie darüber zu informieren, dass sich die Lieferung verzögert.",
+  "warum": "En un correo alemán lo importante va primero. «Ich schreibe Ihnen, um Sie darüber zu informieren, dass …» copia la fórmula española y no da información."
+ },
+ {
+  "id": "nat-04",
+  "block": "termin",
+  "es": "Nos vemos mañana por la mañana.",
+  "gram": [
+   "g-tekamolo"
+  ],
+  "natuerlich": "Wir sehen uns morgen früh.",
+  "calco": "Wir sehen uns morgen am Morgen.",
+  "warum": "«Mañana por la mañana» es «morgen früh». «morgen am Morgen» repite la palabra y suena a traducción."
+ },
+ {
+  "id": "nat-05",
+  "block": "abteilung",
+  "es": "Hemos tenido un problema con la máquina.",
+  "gram": [
+   "g-praeteritum"
+  ],
+  "natuerlich": "Wir hatten ein Problem mit der Maschine.",
+  "calco": "Wir haben ein Problem mit der Maschine gehabt.",
+  "warum": "Con haben y sein el alemán prefiere el Präteritum también al hablar: «wir hatten», «ich war». «haben … gehabt» es correcto, pero pesado."
+ },
+ {
+  "id": "nat-06",
+  "block": "abteilung",
+  "es": "Estuve tres días enfermo.",
+  "gram": [
+   "g-praeteritum"
+  ],
+  "natuerlich": "Ich war drei Tage krank.",
+  "calco": "Ich bin drei Tage krank gewesen.",
+  "warum": "De sein se usa casi siempre el Präteritum (war). «bin … gewesen» es correcto, pero largo."
+ },
+ {
+  "id": "nat-07",
+  "block": "abteilung",
+  "es": "Tuve que terminar el informe.",
+  "gram": [
+   "g-praeteritum",
+   "k-praeteritum"
+  ],
+  "natuerlich": "Ich musste den Bericht fertig machen.",
+  "calco": "Ich habe den Bericht fertig machen müssen.",
+  "warum": "Los modales en pasado van casi siempre en Präteritum: «ich musste». El Perfekt con dos infinitivos («habe … machen müssen») es correcto, pero complicado."
+ },
+ {
+  "id": "nat-08",
+  "block": "termin",
+  "es": "No pude venir porque estaba enfermo.",
+  "gram": [
+   "g-praeteritum",
+   "g-nebensatz"
+  ],
+  "natuerlich": "Ich konnte nicht kommen, weil ich krank war.",
+  "calco": "Ich habe nicht kommen können, weil ich krank gewesen bin.",
+  "warum": "Con modales y con sein, el Präteritum (konnte, war) es lo normal también al hablar. La otra versión acumula verbos al final."
+ },
+ {
+  "id": "nat-09",
+  "block": "abteilung",
+  "es": "Llevo cinco años en la empresa.",
+  "gram": [
+   "g-tekamolo"
+  ],
+  "natuerlich": "Ich bin seit fünf Jahren in der Firma.",
+  "calco": "Ich bin in der Firma seit fünf Jahren.",
+  "warum": "TeKaMoLo: el tiempo (seit fünf Jahren) va antes que el lugar (in der Firma). Al revés solo si quieres destacar el tiempo."
+ },
+ {
+  "id": "nat-10",
+  "block": "dienstleister",
+  "es": "Voy a Múnich mañana en coche.",
+  "gram": [
+   "g-tekamolo"
+  ],
+  "natuerlich": "Ich fahre morgen mit dem Auto nach München.",
+  "calco": "Ich fahre morgen nach München mit dem Auto.",
+  "warum": "TeKaMoLo: tiempo (morgen) – modo (mit dem Auto) – lugar (nach München). El destino suele ir al final; «mit dem Auto» detrás suena a añadido, como en español."
+ },
+ {
+  "id": "nat-11",
+  "block": "abteilung",
+  "es": "Creo que es mejor que esperemos.",
+  "gram": [
+   "g-nebensatz"
+  ],
+  "natuerlich": "Ich glaube, wir warten besser.",
+  "calco": "Ich denke, dass es besser ist, dass wir warten.",
+  "warum": "Dos «dass» seguidos traducen «que … que». En alemán se dice más corto: «Ich glaube, wir warten besser»."
+ },
+ {
+  "id": "nat-12",
+  "block": "abteilung",
+  "es": "La línea fue parada por el jefe de turno.",
+  "gram": [
+   "g-passiv"
+  ],
+  "natuerlich": "Der Schichtleiter hat die Linie gestoppt.",
+  "calco": "Die Linie wurde von dem Schichtleiter gestoppt.",
+  "warum": "Si sabes quién lo ha hecho y es importante, la activa es más natural. La pasiva con «von dem …» suena a informe oficial."
+ },
+ {
+  "id": "nat-13",
+  "block": "email",
+  "es": "¿Has leído el informe del lunes?",
+  "gram": [
+   "k-genitiv"
+  ],
+  "natuerlich": "Hast du den Bericht vom Montag gelesen?",
+  "calco": "Hast du den Bericht des Montags gelesen?",
+  "warum": "Con días y fechas se usa von + Dativ: der Bericht vom Montag. El Genitiv «des Montags» es correcto, pero muy raro aquí."
+ },
+ {
+  "id": "nat-14",
+  "block": "abteilung",
+  "es": "Mi profesión es electricista.",
+  "gram": [
+   "k-kasus"
+  ],
+  "natuerlich": "Ich bin Elektriker.",
+  "calco": "Ich bin ein Elektriker.",
+  "warum": "Con profesiones y nacionalidades no se pone artículo: «Ich bin Elektriker». Con «ein» suena a que destacas algo («un electricista, no un ingeniero»)."
+ },
+ {
+  "id": "nat-15",
+  "block": "abteilung",
+  "es": "Cada vez hay más pedidos.",
+  "gram": [
+   "g-komparativ"
+  ],
+  "natuerlich": "Es kommen immer mehr Aufträge.",
+  "calco": "Es kommen jedes Mal mehr Aufträge.",
+  "warum": "«Cada vez más» es immer + comparativo: immer mehr. «jedes Mal» significa «cada vez que pasa algo»."
+ },
+ {
+  "id": "nat-16",
+  "block": "anfrage",
+  "es": "Si tuviera tiempo, te ayudaría.",
+  "gram": [
+   "g-konj2"
+  ],
+  "natuerlich": "Wenn ich Zeit hätte, würde ich dir helfen.",
+  "calco": "Wenn ich Zeit haben würde, würde ich dir helfen.",
+  "warum": "Con haben y sein se usa la forma corta del Konjunktiv II: hätte, wäre. «haben würde» se oye, pero es torpe, y dos «würde» pesan."
+ },
+ {
+  "id": "nat-17",
+  "block": "telefon",
+  "es": "Me gustaría hablar con el señor Brenner.",
+  "gram": [
+   "g-konj2",
+   "k-n-dekl"
+  ],
+  "natuerlich": "Ich möchte Herrn Brenner sprechen.",
+  "calco": "Es würde mir gefallen, mit Herrn Brenner zu sprechen.",
+  "warum": "«Me gustaría» es «ich möchte» o «ich hätte gern». «Es würde mir gefallen» traduce palabra por palabra y suena raro."
+ },
+ {
+  "id": "nat-18",
+  "block": "termin",
+  "es": "Mañana empezamos a las seis.",
+  "gram": [
+   "k-futur",
+   "g-klammer"
+  ],
+  "natuerlich": "Morgen fangen wir um sechs an.",
+  "calco": "Morgen werden wir um sechs anfangen.",
+  "warum": "Para el futuro basta el presente con una expresión de tiempo (morgen). El Futur con werden suena a promesa o a anuncio."
+ },
+ {
+  "id": "nat-19",
+  "block": "abteilung",
+  "es": "Quiero decir que tenemos que poder trabajar más rápido.",
+  "gram": [
+   "g-klammer",
+   "k-konj2-modal"
+  ],
+  "natuerlich": "Wir müssen schneller arbeiten.",
+  "calco": "Ich will sagen, dass wir schneller arbeiten können müssen.",
+  "warum": "Tres modales en una frase (will, können, müssen) es demasiado. Di la idea con un solo modal."
+ },
+ {
+  "id": "nat-20",
+  "block": "abteilung",
+  "es": "Podrías intentar reiniciar el sistema.",
+  "gram": [
+   "g-zuinf",
+   "k-konj2-modal"
+  ],
+  "natuerlich": "Starte das System doch mal neu.",
+  "calco": "Du könntest versuchen, das System neu zu starten.",
+  "warum": "Es correcta, pero copia «podrías intentar». Entre compañeros, un consejo se dice con imperativo y «doch mal»: más corto y más directo."
+ },
+ {
+  "id": "nat-21",
+  "block": "abteilung",
+  "es": "Deberíamos poder terminar hoy.",
+  "gram": [
+   "k-konj2-modal"
+  ],
+  "natuerlich": "Wir schaffen das heute.",
+  "calco": "Wir sollten heute fertig werden können.",
+  "warum": "«schaffen» (conseguir, terminar a tiempo) evita encadenar sollten + können."
+ },
+ {
+  "id": "nat-22",
+  "block": "telefon",
+  "es": "Encantado de conocerle.",
+  "gram": [
+   "g-zuinf"
+  ],
+  "natuerlich": "Freut mich, Sie kennenzulernen.",
+  "calco": "Ich bin bezaubert, Sie kennenzulernen.",
+  "warum": "«bezaubert» significa «hechizado», no el «encantado» del saludo. Se dice «Freut mich» o «Schön, Sie kennenzulernen»."
+ },
+ {
+  "id": "nat-23",
+  "block": "abteilung",
+  "es": "¿Qué significa esta luz roja?",
+  "gram": [
+   "g-adjektiv"
+  ],
+  "natuerlich": "Was bedeutet die rote Lampe?",
+  "calco": "Was will diese rote Lampe sagen?",
+  "warum": "«Querer decir» es «bedeuten». «Was will … sagen?» suena a que la lámpara habla."
+ },
+ {
+  "id": "nat-24",
+  "block": "abteilung",
+  "es": "Tengo prisa, hablamos luego.",
+  "gram": [
+   "g-verb2"
+  ],
+  "natuerlich": "Ich habe es eilig, wir sprechen später.",
+  "calco": "Ich habe Eile, wir sprechen später.",
+  "warum": "«Tener prisa» es «es eilig haben». «Eile» casi solo aparece en frases como «Die Sache hat keine Eile»."
+ },
+ {
+  "id": "nat-25",
+  "block": "dienstleister",
+  "es": "Hace dos semanas que pedimos la pieza.",
+  "gram": [
+   "g-perfekt"
+  ],
+  "natuerlich": "Wir haben das Teil vor zwei Wochen bestellt.",
+  "calco": "Es ist zwei Wochen her, dass wir das Teil bestellt haben.",
+  "warum": "«Hace … que» se dice con vor + Dativ: vor zwei Wochen. La versión con «Es ist … her, dass» es correcta, pero larga."
+ },
+ {
+  "id": "nat-26",
+  "block": "email",
+  "es": "Me gustaría que me enviara la factura.",
+  "gram": [
+   "g-nebensatz"
+  ],
+  "natuerlich": "Bitte schicken Sie mir die Rechnung.",
+  "calco": "Ich möchte gern, dass Sie mir die Rechnung schicken.",
+  "warum": "En una petición basta «Bitte schicken Sie mir …». «Ich möchte, dass Sie …» suena a orden indirecta y es más largo."
+ },
+ {
+  "id": "nat-27",
+  "block": "abteilung",
+  "es": "Es la primera vez que trabajo con este sistema.",
+  "gram": [
+   "g-nebensatz"
+  ],
+  "natuerlich": "Ich arbeite zum ersten Mal mit diesem System.",
+  "calco": "Es ist das erste Mal, dass ich mit diesem System arbeite.",
+  "warum": "«Es la primera vez que …» = «zum ersten Mal». La construcción con «Es ist das erste Mal, dass …» es correcta, pero más larga."
+ },
+ {
+  "id": "nat-28",
+  "block": "abteilung",
+  "es": "Lo que necesito es un esquema eléctrico.",
+  "gram": [
+   "g-relativ"
+  ],
+  "natuerlich": "Ich brauche einen Schaltplan.",
+  "calco": "Was ich brauche, ist ein Schaltplan.",
+  "warum": "El alemán marca lo importante con la posición y la entonación, no con «lo que … es». La versión larga solo sirve para contrastar."
+ },
+ {
+  "id": "nat-29",
+  "block": "abteilung",
+  "es": "Fue Jonas quien encontró el fallo.",
+  "gram": [
+   "g-relativ",
+   "g-perfekt"
+  ],
+  "natuerlich": "Jonas hat den Fehler gefunden.",
+  "calco": "Es war Jonas, der den Fehler gefunden hat.",
+  "warum": "Para destacar a Jonas basta con ponerlo en la posición 1 y acentuarlo al hablar. «Es war …, der …» copia la estructura española."
+ },
+ {
+  "id": "nat-30",
+  "block": "abteilung",
+  "es": "El café está en la mesa.",
+  "gram": [
+   "g-wechsel",
+   "k-wechsel"
+  ],
+  "natuerlich": "Der Kaffee steht auf dem Tisch.",
+  "calco": "Der Kaffee ist auf dem Tisch.",
+  "warum": "El alemán dice cómo está la cosa: de pie (stehen), tumbada (liegen) o colgada (hängen). Una taza «steht». Con «ist» se entiende, pero suena pobre."
+ },
+ {
+  "id": "nat-31",
+  "block": "abteilung",
+  "es": "Las llaves están en el cajón.",
+  "gram": [
+   "g-wechsel"
+  ],
+  "natuerlich": "Die Schlüssel liegen in der Schublade.",
+  "calco": "Die Schlüssel sind in der Schublade.",
+  "warum": "Las llaves están tumbadas: liegen. En alemán se prefiere el verbo de posición a sein."
+ },
+ {
+  "id": "nat-32",
+  "block": "abteilung",
+  "es": "Estoy en ello, jefa.",
+  "gram": [
+   "g-rektion",
+   "k-rektion"
+  ],
+  "natuerlich": "Ich kümmere mich darum.",
+  "calco": "Ich bin mit der Sache beschäftigt.",
+  "warum": "«Estoy en ello» = «Ich kümmere mich darum» (o, coloquial, «Ich bin dran»). «Ich bin mit der Sache beschäftigt» es correcto, pero suena rígido, como un informe."
+ },
+ {
+  "id": "nat-33",
+  "block": "termin",
+  "es": "El técnico viene el lunes que viene.",
+  "gram": [
+   "k-kasus"
+  ],
+  "natuerlich": "Der Techniker kommt nächsten Montag.",
+  "calco": "Der Techniker kommt am Montag, der kommt.",
+  "warum": "«El lunes que viene» = «nächsten Montag» (Akkusativ, sin preposición). La frase relativa es una traducción literal."
+ },
+ {
+  "id": "nat-34",
+  "block": "abteilung",
+  "es": "Estoy harto de esperar.",
+  "gram": [
+   "k-kasus"
+  ],
+  "natuerlich": "Ich habe das Warten satt.",
+  "calco": "Ich bin satt vom Warten.",
+  "warum": "«satt sein» = estar lleno (de comida). «Estar harto de algo» es «etwas satt haben»."
+ },
+ {
+  "id": "nat-35",
+  "block": "telefon",
+  "es": "Perdone, me he equivocado de número.",
+  "gram": [
+   "g-perfekt"
+  ],
+  "natuerlich": "Entschuldigung, ich habe mich verwählt.",
+  "calco": "Entschuldigung, ich habe mich mit der Nummer geirrt.",
+  "warum": "Para el teléfono hay un verbo propio: sich verwählen. La otra frase se entiende, pero es una explicación, no la expresión normal."
+ },
+ {
+  "id": "nat-36",
+  "block": "abteilung",
+  "es": "Ese nombre no me suena.",
+  "gram": [
+   "k-verben-dativ"
+  ],
+  "natuerlich": "Der Name sagt mir nichts.",
+  "calco": "Der Name klingt für mich nicht bekannt.",
+  "warum": "«No me suena» = «sagt mir nichts» (Dativ: mir). «klingt für mich nicht bekannt» copia el «sonar» español y suena traducido."
+ },
+ {
+  "id": "nat-37",
+  "block": "abteilung",
+  "es": "Me he quedado sin batería en el móvil.",
+  "gram": [
+   "g-perfekt"
+  ],
+  "natuerlich": "Mein Handy-Akku ist leer.",
+  "calco": "Ich bin ohne Batterie im Handy geblieben.",
+  "warum": "«Quedarse sin …» se dice con el resultado: «Der Akku ist leer». La traducción literal suena a que te has quedado en algún sitio."
+ },
+ {
+  "id": "nat-38",
+  "block": "abteilung",
+  "es": "Saca una foto de la placa de características.",
+  "gram": [
+   "g-klammer"
+  ],
+  "natuerlich": "Mach ein Foto vom Typenschild.",
+  "calco": "Nimm ein Foto vom Typenschild auf.",
+  "warum": "«Sacar una foto» = «ein Foto machen». «ein Foto aufnehmen» es correcto, pero suena técnico; en el taller se dice «machen»."
+ },
+ {
+  "id": "nat-39",
+  "block": "termin",
+  "es": "¿A qué hora terminas hoy de trabajar?",
+  "gram": [
+   "g-verb2"
+  ],
+  "natuerlich": "Wann hast du heute Feierabend?",
+  "calco": "Zu welcher Uhrzeit ist heute das Ende von deiner Schicht?",
+  "warum": "«Feierabend haben» es la forma normal de decir que terminas de trabajar. La otra frase es correcta, pero larguísima."
+ },
+ {
+  "id": "nat-40",
+  "block": "email",
+  "es": "Que tengas buen fin de semana.",
+  "gram": [
+   "g-adjektiv",
+   "g-nebensatz"
+  ],
+  "natuerlich": "Schönes Wochenende!",
+  "calco": "Ich wünsche dir, dass du ein schönes Wochenende hast.",
+  "warum": "Las despedidas son fórmulas cortas: «Schönes Wochenende!». El «que + subjuntivo» español no se traduce con «dass»."
+ }
+]

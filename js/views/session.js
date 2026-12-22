@@ -9,9 +9,11 @@ import * as satzbau from '../exercises/satzbau.js';
 import * as konnektor from '../exercises/konnektor.js';
 import * as luecke from '../exercises/luecke.js';
 import * as detektiv from '../exercises/detektiv.js';
+import * as natuerlich from '../exercises/natuerlich.js';
+import * as fehler from '../exercises/fehler.js';
 
-const EX = { satzbau, konnektor, luecke, detektiv };
-const AUFGABE = { satzbau: 'aufgabe_satzbau', konnektor: 'aufgabe_konnektor', luecke: 'aufgabe_luecke', detektiv: 'aufgabe_detektiv' };
+const EX = { satzbau, konnektor, luecke, detektiv, natuerlich, fehler };
+const AUFGABE = Object.fromEntries(Object.keys(EX).map(t => [t, 'aufgabe_' + t]));
 
 // regel: bei einem Satzbau-Fehler die verletzte Regel – dann wird nur sie gezeigt (offen)
 export function ruleBox(s, open, regel) {
