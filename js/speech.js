@@ -17,6 +17,17 @@ export const deVoices = () => { if (hasTTS && !voices.length) loadVoices(); retu
 
 // Gibt es eine deutsche Stimme? (Ohne sie wird das Diktat ausgeblendet.)
 export const hatDeutscheStimme = () => hasTTS && deVoices().length > 0;
+export const KEINE_STIMME = 'Dieses Gerät bietet keine deutsche Sprachausgabe. Das Diktat ist ausgeblendet.';
+
+// Manche Browser laden die Stimmen erst nach dem Start: Kommt eine deutsche Stimme dazu, wird die Übersicht
+// (nur sie, keine laufende Runde) neu gezeichnet, damit das Diktat erscheint.
+if (hasTTS && speechSynthesis.addEventListener) {
+  speechSynthesis.addEventListener('voiceschanged', () => {
+    if (voices.length && document.querySelector('.keine-stimme') && ['', '#', '#/'].includes(location.hash)) {
+      window.dispatchEvent(new Event('hashchange'));
+    }
+  });
+}
 
 // rate: eigenes Tempo (z. B. „langsamer“ im Diktat), sonst das aus den Einstellungen
 function utter(text, rate) {

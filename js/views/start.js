@@ -2,6 +2,7 @@ import { h, pct, rerender, add } from '../dom.js';
 import { C, NEUE_TYPEN } from '../content.js';
 import { S, save } from '../store.js';
 import { pool } from '../scheduler.js';
+import { hatDeutscheStimme, KEINE_STIMME } from '../speech.js';
 import { aktuellesKapitel, naechster, href, schrittText } from '../kapitel.js';
 import { L, T, G } from '../i18n.js';
 import { aktuelleStufe, stufeStatus } from '../kasus.js';
@@ -67,7 +68,8 @@ export function startView(root) {
     runde,
     h('div', { class: 'grid', style: 'margin-top:14px' },
       typBtn('', 'gemischt'), typBtn('satzbau', 'satzbau'), typBtn('konnektor', 'konnektor'), typBtn('luecke', 'luecke'),
-      NEUE_TYPEN.map(t => typBtn(t, t))),
+      NEUE_TYPEN.filter(t => t !== 'diktat' || hatDeutscheStimme()).map(t => typBtn(t, t))),
+    hatDeutscheStimme() ? null : h('p', { class: 'note keine-stimme' }, '🎧 ', KEINE_STIMME),
     kasusKarte(),
     geschichteKarte(),
     h('h2', {}, '🗂️ ', L('bloecke')),

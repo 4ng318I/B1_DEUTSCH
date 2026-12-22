@@ -252,6 +252,33 @@ async (pyNorm) => {
         store.removeExtra(it.key, falsch);
         out.extraTest = out.extraTest && !store.S.extras[it.key];
       }
+    } else if (it.typ === 'diktat') {
+      const text = s.de;
+      for (const right of [true, false]) {
+        const box = document.createElement('div');
+        document.body.append(box);
+        let res = null, ant = null;
+        window.__gesprochen.length = 0;
+        mods.diktat.render(box, it, (ok, a) => { res = ok; ant = a; });
+        if (out.n.diktat <= 2) {
+          await new Promise(r => setTimeout(r, 400));
+          if (!window.__gesprochen.some(g => g[0] === text)) err(it, 'nicht automatisch vorgelesen');
+        }
+        const [wied, langsam] = box.querySelectorAll('.hoeren button');
+        window.__gesprochen.length = 0;
+        wied.click(); langsam.click();
+        const g = window.__gesprochen;
+        if (g.length !== 2 || g[0][0] !== text || g[1][0] !== text || !(g[1][1] < g[0][1])) err(it, 'Wiederholen/Langsamer ' + JSON.stringify(g));
+        const bank = () => [...box.querySelectorAll('.bank button')];
+        if (bank().length !== s.chunks.length || bank().map(b => b.textContent).join('|') === s.chunks.join('|')) err(it, 'Satzteile');
+        const ord = right ? s.chunks : [...s.chunks.slice(1), s.chunks[0]];
+        for (const c of ord) bank().find(b => b.textContent === c).click();
+        box.querySelector('.btn.primary').click();
+        if (res !== right) err(it, 'Bewertung ' + right);
+        if (!box.querySelector('.fb').textContent.includes(text)) err(it, 'Lösung fehlt');
+        if (right && ant !== text) err(it, 'Antwort ' + ant + ' statt ' + text);
+        box.remove();
+      }
     } else if (it.typ === 'cloze') {
       const L = s.luecken;
       for (const fall of ['alle', 'eine', 'keine']) {
@@ -291,7 +318,14 @@ async (pyNorm) => {
 
 # Beantwortet die angezeigte Aufgabe in einer Üben-Runde, gleich welcher Typ (erkannt an der Oberfläche).
 def answer_any(page, wrong=False):
-    if page.locator(".ex .bank").count():
+    if page.locator(".ex .hoeren").count():
+        chunks = page.evaluate("""async () => { const { C } = await import('/js/content.js');
+            const key = document.querySelector('.ex').dataset.key;
+            return C.items.find(i => i.key === key).s.chunks; }""")
+        for c in (chunks[1:] + chunks[:1] if wrong else chunks):
+            page.locator(".bank button", has_text=c).first.click()
+        page.locator(".ex .btn.primary").click()
+    elif page.locator(".ex .bank").count():
         bs = page.locator(".bank button")
         while bs.count():
             (bs.first if wrong else bs.last).click()
@@ -385,6 +419,22 @@ def answer_round(page, wrong=False, limit=None, js=ANSWER):
     return n
 
 
+# Sprachausgabe im Test: eine deutsche Test-Stimme; mit sessionStorage 'test-stimme' = 'keine' nur eine englische.
+# Gesprochenes landet in window.__gesprochen ([Text, Tempo]).
+STIMME = r"""
+(() => {
+  if (!('speechSynthesis' in window)) return;
+  let keine = false;
+  try { keine = sessionStorage.getItem('test-stimme') === 'keine'; } catch (e) { /* about:blank */ }
+  const v = (name, lang) => ({ name, lang, default: false, localService: true, voiceURI: name });
+  window.__gesprochen = [];
+  speechSynthesis.getVoices = () => keine ? [v('Test English', 'en-US')] : [v('Test Deutsch', 'de-DE'), v('Test English', 'en-US')];
+  speechSynthesis.speak = u => window.__gesprochen.push([u.text, u.rate]);
+  speechSynthesis.cancel = () => {};
+  window.SpeechSynthesisUtterance = class { constructor(t) { this.text = t; this.lang = ''; this.rate = 1; this.voice = null; } };
+})();
+"""
+
 srv = serve()
 base = f"http://127.0.0.1:{srv.server_address[1]}/"
 profile = tempfile.mkdtemp(prefix="satzbau-e2e-")
@@ -392,6 +442,7 @@ errors = []
 
 with sync_playwright() as p:
     ctx = p.chromium.launch_persistent_context(profile, headless=True, viewport={"width": 1280, "height": 860})
+    ctx.add_init_script(STIMME)
     page = ctx.pages[0] if ctx.pages else ctx.new_page()
     page.on("pageerror", lambda e: errors.append(str(e)))
     page.on("console", lambda m: m.type == "error" and errors.append(m.text))
@@ -551,11 +602,13 @@ with sync_playwright() as p:
         n_ex = page.evaluate("import('/js/store.js').then(m => Object.keys(m.S.extras).length)")
         check(n_ex == 0 and page.locator("ul.extras li").count() == 0, "Fortschritt: eigene Antwort lässt sich wieder entfernen")
         # Kurz & klar über die Oberfläche: Modalverb → Hinweis, keine Wertung
-        for _ in range(30):
-            page.goto(base + "#/ueben?typ=kurz")
+        page.goto(base + "#/ueben?typ=kurz")
+        for _ in range(20):
             page.wait_for_selector(".ex textarea")
             if page.locator(".auftrag", has_text="sin verbo modal").count():
                 break
+            answer_any(page)
+            page.locator("button.next").click()
         page.locator(".ex textarea").fill(page.locator(".satz.ausgang").inner_text())
         page.locator(".ex .btn.primary", has_text="Prüfen").click()
         check(page.locator(".note.warn", has_text="verbo modal").is_visible() and not page.locator("button.next").is_visible(),
@@ -579,6 +632,36 @@ with sync_playwright() as p:
             page.wait_for_selector(".ex, .result-emo")
         check(page.locator("h1", has_text="richtig").count() == 1 and len(set(cues)) == n == 10,
               f"{t}: Runde mit 10 verschiedenen Aufgaben bis zur Auswertung ({n})")
+    if "diktat" in rn["typen"]:
+        # Ohne deutsche Stimme: Diktat ausgeblendet, Hinweis wie bei den Anrufen
+        page.evaluate("sessionStorage.setItem('test-stimme', 'keine')")
+        page.goto(base + "#/")
+        page.reload()
+        page.wait_for_selector(".card")
+        ohne = page.evaluate("""async () => {
+            const sc = await import('/js/scheduler.js'), a = await import('/js/auswertung.js'), { C } = await import('/js/content.js');
+            const d = C.items.filter(i => i.typ === 'diktat');
+            return { pool: sc.pool({}).some(i => i.typ === 'diktat'), pick: sc.pick({}, 500).some(i => i.typ === 'diktat'),
+                     offen: d.some(a.offen), regel: a.itemsZuRegel(d[0].s.gram[0]).some(i => i.typ === 'diktat') }; }""")
+        check(page.locator("a[href='#/ueben?typ=diktat']").count() == 0
+              and page.locator(".note.keine-stimme", has_text="keine deutsche Sprachausgabe").count() == 1,
+              "Ohne deutsche Stimme: kein Diktat-Knopf, Hinweis auf der Startseite")
+        check(not any(ohne.values()), f"Ohne deutsche Stimme: Diktat in keiner Runde (gemischt, Thema, Regel, fällig) {ohne}")
+        page.goto(base + "#/ueben?typ=diktat")
+        page.wait_for_selector("main .note")
+        check(page.locator(".ex").count() == 0 and page.locator("main .note", has_text="keine deutsche Sprachausgabe").count() == 1,
+              "Ohne deutsche Stimme: #/ueben?typ=diktat zeigt nur den Hinweis")
+        page.goto(base + "#/ueben")
+        mit_diktat = 0
+        for _ in range(10):
+            page.wait_for_selector(".ex")
+            mit_diktat += page.locator(".ex .hoeren").count()
+            answer_any(page)
+            page.locator("button.next").click()
+        check(mit_diktat == 0, "Ohne deutsche Stimme: gemischte Runde ohne Diktat")
+        page.evaluate("sessionStorage.removeItem('test-stimme')")
+        page.reload()
+        page.wait_for_selector("main")
     st = page.evaluate("""() => import('/js/store.js').then(m => ({ tage: Object.values(m.S.tage).at(-1),
         items: Object.keys(m.S.items).filter(k => k.endsWith(':natuerlich') || k.endsWith(':fehler')).length }))""")
     check(all(st["tage"].get(t) for t in rn["typen"]) and st["items"] >= 20, f"Neue Typen in Statistik und Wiederholung gespeichert {st}")

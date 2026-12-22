@@ -6,10 +6,14 @@
 import { C } from './content.js';
 import { S, BOX_DAYS } from './store.js';
 import { shuffle } from './dom.js';
+import { hatDeutscheStimme } from './speech.js';
+
+// Diktat nur mit deutscher Stimme; sonst kommt der Typ in keiner Runde vor
+export const verfuegbar = it => it.typ !== 'diktat' || hatDeutscheStimme();
 
 // list: Aufgabenliste (Standard: die Aufgaben aus „Üben“; die Geschichte übergibt C.gItems)
 export function pool({ typ, block, gram } = {}, list = C.items) {
-  return list.filter(i =>
+  return list.filter(i => verfuegbar(i) &&
     (!typ || i.typ === typ) &&
     (!block || i.s.block === block) &&
     (!gram || i.s.gram.includes(gram)));

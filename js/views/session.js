@@ -1,7 +1,7 @@
 import { h, add, put, shuffle } from '../dom.js';
 import { gramById, blockById } from '../content.js';
 import { S, record } from '../store.js';
-import { pick } from '../scheduler.js';
+import { pick, verfuegbar } from '../scheduler.js';
 import { T, cue } from '../i18n.js';
 import { TYP_EMOJI } from './start.js';
 import { tagesHinweis } from '../auswertung.js';
@@ -14,8 +14,11 @@ import * as fehler from '../exercises/fehler.js';
 import * as umformen from '../exercises/umformen.js';
 import * as kurz from '../exercises/kurz.js';
 import * as cloze from '../exercises/cloze.js';
+import * as diktat from '../exercises/diktat.js';
 
-const EX = { satzbau, konnektor, luecke, detektiv, natuerlich, fehler, umformen, kurz, cloze };
+import { hatDeutscheStimme, KEINE_STIMME } from '../speech.js';
+
+const EX = { satzbau, konnektor, luecke, detektiv, natuerlich, fehler, umformen, kurz, cloze, diktat };
 const AUFGABE = Object.fromEntries(Object.keys(EX).map(t => [t, 'aufgabe_' + t]));
 
 // regel: bei einem Satzbau-Fehler die verletzte Regel – dann wird nur sie gezeigt (offen)
@@ -56,7 +59,12 @@ function listeRunde(root) {
     add(root, h('p', {}, 'Diese Auswahl ist nicht mehr da.'), h('a', { class: 'btn', href: '#/fortschritt' }, 'Zum Fortschritt'));
     return;
   }
-  const { items, titel, alle } = liste;
+  const { titel, alle } = liste;
+  const items = liste.items.filter(verfuegbar);
+  if (!items.length) {
+    add(root, h('p', { class: 'note' }, KEINE_STIMME), h('a', { class: 'btn', href: '#/fortschritt' }, 'Zum Fortschritt'));
+    return;
+  }
   const runde = alle ? shuffle(items).slice(0, 20) : pick({}, S.settings.runde, items);
   runRound(root, runde, { tag: quelleTag, exit: '#/fortschritt',
     end: results => roundEnd(root, results, () => { put(root); listeRunde(root); }, titel) });
@@ -77,6 +85,10 @@ export function hinweisBox() {
 export function sessionView(root, _arg, params) {
   if (params.liste) return listeRunde(root);
   const filter = { typ: params.typ || '', block: params.block || '', gram: params.gram || '' };
+  if (filter.typ === 'diktat' && !hatDeutscheStimme()) {
+    add(root, h('p', { class: 'note' }, KEINE_STIMME), h('a', { class: 'btn', href: '#/' }, 'Zur Übersicht'));
+    return;
+  }
   const items = pick(filter, S.settings.runde);
   if (!items.length) {
     add(root, h('p', {}, 'Für diese Auswahl gibt es keine Aufgaben.'), h('a', { class: 'btn', href: '#/' }, 'Zur Übersicht'));

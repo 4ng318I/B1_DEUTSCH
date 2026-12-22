@@ -5,7 +5,7 @@
 // fließen in keine Quote ein.
 import { C, gramById, kapById } from './content.js';
 import { S } from './store.js';
-import { isDue } from './scheduler.js';
+import { isDue, verfuegbar } from './scheduler.js';
 import { kapOffen } from './kapitel.js';
 import { stufeOffen } from './kasus.js';
 
@@ -30,6 +30,7 @@ export const quelle = it => (it.s.block === 'geschichte' ? 'geschichte' : it.s.b
 
 // Erreichbar: Geschichte nur aus offenen Kapiteln, Kasus nur aus offenen Stufen
 export function offen(it) {
+  if (!verfuegbar(it)) return false;
   if (it.s.block === 'geschichte') return kapOffen(kapById(it.s.kap));
   if (it.s.block === 'kasus') return stufeOffen(C.kasus.stufen.find(s => s.nr === it.s.stufe));
   return true;

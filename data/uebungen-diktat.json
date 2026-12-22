@@ -1,0 +1,626 @@
+[
+ {
+  "id": "dik-01",
+  "block": "dienstleister",
+  "es": "El técnico viene mañana a las ocho.",
+  "gram": [
+   "g-verb2",
+   "g-tekamolo"
+  ],
+  "chunks": [
+   "der Techniker",
+   "kommt",
+   "morgen",
+   "um acht Uhr"
+  ],
+  "ende": "."
+ },
+ {
+  "id": "dik-02",
+  "block": "telefon",
+  "es": "¿Puede devolverme la llamada más tarde?",
+  "gram": [
+   "g-klammer"
+  ],
+  "chunks": [
+   "können Sie",
+   "mich",
+   "bitte",
+   "später",
+   "zurückrufen"
+  ],
+  "ende": "?"
+ },
+ {
+  "id": "dik-03",
+  "block": "abteilung",
+  "es": "La línea 2 está parada desde esta mañana.",
+  "gram": [
+   "g-verb2",
+   "g-klammer"
+  ],
+  "chunks": [
+   "die Linie 2",
+   "steht",
+   "seit heute Morgen",
+   "still"
+  ],
+  "ende": "."
+ },
+ {
+  "id": "dik-04",
+  "block": "dienstleister",
+  "es": "Seguimos esperando el repuesto.",
+  "gram": [
+   "g-rektion"
+  ],
+  "chunks": [
+   "wir warten",
+   "noch immer",
+   "auf",
+   "das Ersatzteil"
+  ],
+  "ende": "."
+ },
+ {
+  "id": "dik-05",
+  "block": "abteilung",
+  "es": "Ya he revisado los fusibles.",
+  "gram": [
+   "g-perfekt"
+  ],
+  "chunks": [
+   "ich habe",
+   "die Sicherungen",
+   "schon",
+   "geprüft"
+  ],
+  "ende": "."
+ },
+ {
+  "id": "dik-06",
+  "block": "abteilung",
+  "es": "Antes de abrir el armario, desconecta la corriente.",
+  "gram": [
+   "k-bevor-nachdem",
+   "g-nebensatz"
+  ],
+  "chunks": [
+   "bevor du",
+   "den Schrank öffnest,",
+   "schalte",
+   "den Strom ab"
+  ],
+  "ende": "."
+ },
+ {
+  "id": "dik-07",
+  "block": "email",
+  "es": "En el adjunto encontrará el informe de prueba del lunes.",
+  "gram": [
+   "g-verb2"
+  ],
+  "chunks": [
+   "im Anhang",
+   "finden Sie",
+   "den Prüfbericht",
+   "vom Montag"
+  ],
+  "ende": "."
+ },
+ {
+  "id": "dik-08",
+  "block": "termin",
+  "es": "La cita se ha aplazado al jueves.",
+  "gram": [
+   "g-passiv"
+  ],
+  "chunks": [
+   "der Termin",
+   "wurde",
+   "auf Donnerstag",
+   "verschoben"
+  ],
+  "ende": "."
+ },
+ {
+  "id": "dik-09",
+  "block": "abteilung",
+  "es": "Hoy llego más tarde porque mi tren va con retraso.",
+  "gram": [
+   "g-nebensatz"
+  ],
+  "chunks": [
+   "ich komme",
+   "heute später,",
+   "weil",
+   "mein Zug",
+   "Verspätung hat"
+  ],
+  "ende": "."
+ },
+ {
+  "id": "dik-10",
+  "block": "abteilung",
+  "es": "Aunque la máquina es nueva, se para a menudo.",
+  "gram": [
+   "g-obwohl",
+   "k-obwohl"
+  ],
+  "chunks": [
+   "obwohl",
+   "die Maschine neu ist,",
+   "bleibt sie",
+   "oft stehen"
+  ],
+  "ende": "."
+ },
+ {
+  "id": "dik-11",
+  "block": "anfrage",
+  "es": "¿Podría enviarme un presupuesto?",
+  "gram": [
+   "g-konj2",
+   "k-konj2-modal"
+  ],
+  "chunks": [
+   "könnten Sie",
+   "mir",
+   "ein Angebot",
+   "schicken"
+  ],
+  "ende": "?"
+ },
+ {
+  "id": "dik-12",
+  "block": "abteilung",
+  "es": "El compañero con el que trabajo es de Polonia.",
+  "gram": [
+   "k-relativ-dativ",
+   "g-relativ"
+  ],
+  "chunks": [
+   "der Kollege,",
+   "mit dem",
+   "ich arbeite,",
+   "kommt aus Polen"
+  ],
+  "ende": "."
+ },
+ {
+  "id": "dik-13",
+  "block": "abteilung",
+  "es": "Los cables nuevos ahora están en la caja gris.",
+  "gram": [
+   "g-wechsel",
+   "g-adjektiv"
+  ],
+  "chunks": [
+   "die neuen Kabel",
+   "liegen",
+   "jetzt",
+   "in der grauen Kiste"
+  ],
+  "ende": "."
+ },
+ {
+  "id": "dik-14",
+  "block": "abteilung",
+  "es": "Apoya la escalera en la pared, por favor.",
+  "gram": [
+   "g-wechsel",
+   "k-wechsel"
+  ],
+  "chunks": [
+   "stell",
+   "die Leiter",
+   "bitte",
+   "an die Wand"
+  ],
+  "ende": "."
+ },
+ {
+  "id": "dik-15",
+  "block": "abteilung",
+  "es": "Hoy no tengo ganas de hacer horas extra.",
+  "gram": [
+   "g-zuinf",
+   "k-zuinf"
+  ],
+  "chunks": [
+   "ich habe",
+   "keine Lust,",
+   "heute",
+   "Überstunden",
+   "zu machen"
+  ],
+  "ende": "."
+ },
+ {
+  "id": "dik-16",
+  "block": "abteilung",
+  "es": "Ayer el motor se apagó de repente.",
+  "gram": [
+   "g-praeteritum",
+   "k-praeteritum"
+  ],
+  "chunks": [
+   "gestern",
+   "ging",
+   "der Motor",
+   "plötzlich aus"
+  ],
+  "ende": "."
+ },
+ {
+  "id": "dik-17",
+  "block": "dienstleister",
+  "es": "Por la tormenta hubo un corte de luz.",
+  "gram": [
+   "k-wegen-trotz",
+   "k-genitiv"
+  ],
+  "chunks": [
+   "wegen",
+   "des Sturms",
+   "gab es",
+   "einen Stromausfall"
+  ],
+  "ende": "."
+ },
+ {
+  "id": "dik-18",
+  "block": "termin",
+  "es": "¿Le viene bien el martes a las diez?",
+  "gram": [
+   "k-verben-dativ"
+  ],
+  "chunks": [
+   "passt",
+   "Ihnen",
+   "Dienstag",
+   "um zehn Uhr"
+  ],
+  "ende": "?"
+ },
+ {
+  "id": "dik-19",
+  "block": "abteilung",
+  "es": "Cuanto antes empecemos, antes terminamos.",
+  "gram": [
+   "k-je-desto"
+  ],
+  "chunks": [
+   "je früher",
+   "wir anfangen,",
+   "desto früher",
+   "sind wir fertig"
+  ],
+  "ende": "."
+ },
+ {
+  "id": "dik-20",
+  "block": "abteilung",
+  "es": "¿Sabes si el proveedor ya ha llamado?",
+  "gram": [
+   "g-ob"
+  ],
+  "chunks": [
+   "weißt du,",
+   "ob",
+   "der Lieferant",
+   "schon angerufen hat"
+  ],
+  "ende": "?"
+ },
+ {
+  "id": "dik-21",
+  "block": "dienstleister",
+  "es": "Después del mantenimiento la bomba vuelve a hacer menos ruido.",
+  "gram": [
+   "g-komparativ"
+  ],
+  "chunks": [
+   "nach der Wartung",
+   "läuft",
+   "die Pumpe",
+   "wieder leiser"
+  ],
+  "ende": "."
+ },
+ {
+  "id": "dik-22",
+  "block": "email",
+  "es": "Le agradezco la rápida respuesta.",
+  "gram": [
+   "k-verben-dativ",
+   "g-adjektiv"
+  ],
+  "chunks": [
+   "ich danke",
+   "Ihnen",
+   "für die schnelle",
+   "Antwort"
+  ],
+  "ende": "."
+ },
+ {
+  "id": "dik-23",
+  "block": "abteilung",
+  "es": "No tiene ni tiempo ni ganas.",
+  "gram": [
+   "k-doppelkonj"
+  ],
+  "chunks": [
+   "sie hat",
+   "weder",
+   "Zeit",
+   "noch Lust"
+  ],
+  "ende": "."
+ },
+ {
+  "id": "dik-24",
+  "block": "abteilung",
+  "es": "Mientras hablas por teléfono, reviso los valores.",
+  "gram": [
+   "k-temporal"
+  ],
+  "chunks": [
+   "während",
+   "du telefonierst,",
+   "prüfe ich",
+   "die Werte"
+  ],
+  "ende": "."
+ },
+ {
+  "id": "dik-25",
+  "block": "abteilung",
+  "es": "Después de comer, volvimos a la nave.",
+  "gram": [
+   "k-plusquam",
+   "k-bevor-nachdem"
+  ],
+  "chunks": [
+   "nachdem",
+   "wir gegessen hatten,",
+   "gingen wir",
+   "zurück in die Halle"
+  ],
+  "ende": "."
+ },
+ {
+  "id": "dik-26",
+  "block": "dienstleister",
+  "es": "La factura se paga mañana.",
+  "gram": [
+   "g-passiv",
+   "k-passiv"
+  ],
+  "chunks": [
+   "die Rechnung",
+   "wird",
+   "morgen",
+   "bezahlt"
+  ],
+  "ende": "."
+ },
+ {
+  "id": "dik-27",
+  "block": "telefon",
+  "es": "Le paso con mi compañero de compras.",
+  "gram": [
+   "k-n-dekl"
+  ],
+  "chunks": [
+   "ich verbinde Sie",
+   "mit",
+   "meinem Kollegen",
+   "aus dem Einkauf"
+  ],
+  "ende": "."
+ },
+ {
+  "id": "dik-28",
+  "block": "abteilung",
+  "es": "¿Has visto el esquema eléctrico en algún sitio?",
+  "gram": [
+   "g-perfekt"
+  ],
+  "chunks": [
+   "hast du",
+   "den Schaltplan",
+   "irgendwo",
+   "gesehen"
+  ],
+  "ende": "?"
+ },
+ {
+  "id": "dik-29",
+  "block": "abteilung",
+  "es": "Tenemos que ordenar la nave antes del viernes.",
+  "gram": [
+   "g-klammer"
+  ],
+  "chunks": [
+   "wir müssen",
+   "die Halle",
+   "bis Freitag",
+   "aufräumen"
+  ],
+  "ende": "."
+ },
+ {
+  "id": "dik-30",
+  "block": "termin",
+  "es": "Si tiene tiempo, llámeme.",
+  "gram": [
+   "g-wennals"
+  ],
+  "chunks": [
+   "wenn",
+   "Sie Zeit haben,",
+   "rufen Sie",
+   "mich an"
+  ],
+  "ende": "."
+ },
+ {
+  "id": "dik-31",
+  "block": "abteilung",
+  "es": "Aprendo alemán para hablar con los clientes.",
+  "gram": [
+   "g-damit"
+  ],
+  "chunks": [
+   "ich lerne Deutsch,",
+   "um",
+   "mit den Kunden",
+   "zu sprechen"
+  ],
+  "ende": "."
+ },
+ {
+  "id": "dik-32",
+  "block": "abteilung",
+  "es": "Esta es la compañera que ha escrito el informe.",
+  "gram": [
+   "g-relativ"
+  ],
+  "chunks": [
+   "das ist",
+   "die Kollegin,",
+   "die",
+   "den Bericht",
+   "geschrieben hat"
+  ],
+  "ende": "."
+ },
+ {
+  "id": "dik-33",
+  "block": "dienstleister",
+  "es": "El proveedor ha enviado las piezas equivocadas.",
+  "gram": [
+   "g-adjektiv",
+   "g-perfekt"
+  ],
+  "chunks": [
+   "der Lieferant",
+   "hat",
+   "die falschen Teile",
+   "geschickt"
+  ],
+  "ende": "."
+ },
+ {
+  "id": "dik-34",
+  "block": "abteilung",
+  "es": "Neo habla de sus vacaciones.",
+  "gram": [
+   "g-rektion"
+  ],
+  "chunks": [
+   "Neo",
+   "erzählt",
+   "von",
+   "seinem Urlaub"
+  ],
+  "ende": "."
+ },
+ {
+  "id": "dik-35",
+  "block": "abteilung",
+  "es": "Nadie puede entrar en la nave sin casco.",
+  "gram": [
+   "g-verb2",
+   "g-klammer"
+  ],
+  "chunks": [
+   "ohne Helm",
+   "darf",
+   "niemand",
+   "die Halle betreten"
+  ],
+  "ende": "."
+ },
+ {
+  "id": "dik-36",
+  "block": "abteilung",
+  "es": "Es importante llevar siempre guantes.",
+  "gram": [
+   "g-zuinf"
+  ],
+  "chunks": [
+   "es ist wichtig,",
+   "immer",
+   "Handschuhe",
+   "zu tragen"
+  ],
+  "ende": "."
+ },
+ {
+  "id": "dik-37",
+  "block": "abteilung",
+  "es": "La máquina se reparó ayer.",
+  "gram": [
+   "g-passiv",
+   "g-praeteritum"
+  ],
+  "chunks": [
+   "die Maschine",
+   "wurde",
+   "gestern",
+   "repariert"
+  ],
+  "ende": "."
+ },
+ {
+  "id": "dik-38",
+  "block": "abteilung",
+  "es": "El fin de semana estuve con amigos en Stuttgart.",
+  "gram": [
+   "g-praeteritum",
+   "g-tekamolo"
+  ],
+  "chunks": [
+   "am Wochenende",
+   "war ich",
+   "mit Freunden",
+   "in Stuttgart"
+  ],
+  "ende": "."
+ },
+ {
+  "id": "dik-39",
+  "block": "email",
+  "es": "Por favor, envíeme los documentos antes del viernes.",
+  "gram": [
+   "g-verb2"
+  ],
+  "chunks": [
+   "bitte",
+   "schicken Sie",
+   "mir",
+   "die Unterlagen",
+   "bis Freitag"
+  ],
+  "ende": "."
+ },
+ {
+  "id": "dik-40",
+  "block": "abteilung",
+  "es": "El sistema nuevo es mucho más rápido que el viejo.",
+  "gram": [
+   "g-komparativ",
+   "k-komparativ"
+  ],
+  "chunks": [
+   "das neue System",
+   "ist",
+   "viel schneller",
+   "als das alte"
+  ],
+  "ende": "."
+ }
+]
