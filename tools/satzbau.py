@@ -94,6 +94,7 @@ ROLLEN = {
     "k11-01": "AVMM", "k11-11": "MVMM", "k11-17": "SMXDVM", "k11-25": "AVMM", "k11-27": "MVAME", "k11-39": "MVMSMMX",
     "k12-02": "MVME", "k12-25": "MVAME", "k12-34": "MVAE", "k12-47": "SMXDVM",
     "k13-10": "MVAM", "k13-16": "MVAM", "k13-27": "MVMM",
+    "k14-04": "MVMA", "k14-09": "CMZ", "k14-14": "MVMMZ", "k14-21": "CMAZ", "k14-27": "MVMM",
     "kas1-39": "MVM", "kas1-40": "MVMAE", "kas2-42": "MVMMA", "kas2-43": "MVMM",
 }
 
@@ -110,6 +111,7 @@ AUCH = {
                 "Wenden Sie sich bitte in dringenden Fällen an meinen Kollegen."],
     "tel-18": ["Wie war Ihr Name noch mal?"],
     "k03-08": ["Wir werden früher Probleme erkennen."],
+    "k14-04": ["Jeden Tag denke ich daran."],
 }
 
 # Richtig, aber weniger üblich: wird akzeptiert, mit Hinweis auf die natürlichere Reihenfolge
@@ -160,6 +162,8 @@ WENIGER = {
     "k13-10": ["Zum Schaltschrank ging ich sofort."],
     "k13-16": ["In der Schublade liegen jetzt die Sicherungen."],
     "k13-27": ["Fertig war das Lager am Donnerstag."],
+    "k14-21": ["Es ist wichtig, früher wichtige Teile zu bestellen."],
+    "k14-27": ["Jonas spricht über den Lauf mit Neo."],
 }
 
 # Gesprochen richtig, geschrieben nur mit Komma: „bitte“ vor einer Ja/Nein-Frage

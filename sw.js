@@ -30,7 +30,7 @@ const ASSETS = [
   'data/geschichte-kap05.json', 'data/geschichte-kap06.json',
   'data/geschichte-kap07.json', 'data/geschichte-kap08.json',
   'data/geschichte-kap09.json', 'data/geschichte-kap10.json', 'data/geschichte-kap11.json', 'data/geschichte-kap12.json',
-  'data/geschichte-kap13.json'
+  'data/geschichte-kap13.json', 'data/geschichte-kap14.json'
 ];
 
 // Kein skipWaiting bei der Installation: Eine neue Version wartet, bis die App

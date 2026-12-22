@@ -1,0 +1,1052 @@
+{
+ "id": "kap14",
+ "nr": 14,
+ "titel": "Warten auf den Umrichter",
+ "es": "Esperando el variador",
+ "zeit": "November",
+ "emoji": "⏳",
+ "neu": [
+  "k-rektion",
+  "k-zuinf"
+ ],
+ "wiederholung": [
+  "k-praeteritum",
+  "k-wechsel",
+  "k-komparativ",
+  "k-n-dekl",
+  "k-obwohl",
+  "k-doppelkonj",
+  "k-partizip-adj",
+  "k-konj2-modal",
+  "k-waehrend-dank",
+  "k-verben-dativ",
+  "k-passiv",
+  "k-relativ-dativ"
+ ],
+ "regeln": [
+  {
+   "id": "k-rektion",
+   "titel": "Verben mit Präposition: warten auf, denken an … – darauf, worauf",
+   "muster": "warten auf + Akk · sich freuen auf + Akk (lo que viene) · sich freuen über + Akk (lo que ya hay)\ndenken an + Akk · sprechen über + Akk · sich kümmern um + Akk · sich ärgern über + Akk\nAngst haben vor + Dat · sprechen mit + Dat\ncosas:    darauf · daran · darüber · darum · davor   (da + r + preposición que empieza por vocal)\npregunta: Worauf? · Woran? · Worüber? · Wovor?       (personas: Auf wen? An wen? Mit wem?)",
+   "erklaerung_es": "Muchos verbos van siempre con la misma preposición, y a menudo no es la del español: esperar algo → warten auf («Wir warten seit drei Wochen auf den neuen Umrichter»), pensar en → denken an, hablar de → sprechen über, tener miedo de → Angst haben vor. Apréndelos con la preposición y el caso, como una sola palabra. Ojo con sich freuen: auf = algo que va a llegar («Ich freue mich schon auf den Lauf im April»); über = algo que ya ha pasado o que ya tienes. Si hablas de una cosa ya mencionada, no digas «auf es» ni «um es»: usa da- + preposición: «Ich kümmere mich sofort darum». Si la preposición empieza por vocal, se añade una r: darauf, daran, darüber. Para preguntar por una cosa, wo- + preposición: «Worauf warten wir noch?». Para personas se usa la preposición con el pronombre: «Auf wen wartest du? – Auf Jonas».",
+   "beispiele": [
+    "Wir warten seit drei Wochen auf den neuen Umrichter",
+    "Worauf warten wir noch, Herr Martínez?",
+    "Ich kümmere mich sofort darum.",
+    "Ich freue mich schon auf den Lauf im April.",
+    "Ich habe ein bisschen Angst vor dem Wochenende."
+   ],
+   "fehler": [
+    {
+     "falsch": "Wir warten seit drei Wochen für den Umrichter.",
+     "richtig": "Wir warten seit drei Wochen auf den Umrichter.",
+     "warum": "esperar algo = warten auf + Akkusativ (no für)."
+    },
+    {
+     "falsch": "Ich kümmere mich sofort um es.",
+     "richtig": "Ich kümmere mich sofort darum.",
+     "warum": "Para una cosa no se dice preposición + es: da- + preposición → darum."
+    },
+    {
+     "falsch": "Was warten wir noch?",
+     "richtig": "Worauf warten wir noch?",
+     "warum": "La pregunta lleva la preposición del verbo: wo- + r + auf → worauf."
+    }
+   ],
+   "kap": "kap14"
+  },
+  {
+   "id": "k-zuinf",
+   "titel": "zu + Infinitiv: Ich habe keine Lust, … zu …",
+   "muster": "Ich habe keine Lust,          | den Monatsbericht zu schreiben.\nEs ist nicht leicht,          | nach zehn Jahren aufzuhören.     (separable: auf-zu-hören)\nVergessen Sie nicht,          | den Bericht bis Freitag zu schicken.\ntras: Lust / Zeit / Angst haben · versuchen · vergessen · beschließen · anfangen · aufhören ·\n      es ist wichtig / leicht / schwer\nSIN zu: modales y werden →   Ariel muss den Bericht schicken.",
+   "erklaerung_es": "Donde el español pone «de / para + infinitivo» («no tengo ganas de escribir el informe»), el alemán pone coma, el resto de la frase y zu + infinitivo al final: «Ich habe keine Lust, den Monatsbericht zu schreiben». En los verbos separables, zu va en medio y se escribe junto: aufhören → aufzuhören, anrufen → anzurufen («Ich habe beschlossen, mit dem Rauchen aufzuhören»). Aparece después de expresiones como keine Lust / keine Zeit haben, versuchen, vergessen, beschließen y es ist wichtig / leicht / schwer. El infinitivo con zu no tiene sujeto propio: es el mismo de la frase principal. Con los modales (müssen, können, wollen…) y con werden NO hay zu: «Ariel muss den Bericht schicken». Consejo: en vez de encadenar modales («Ich muss versuchen können…»), usa una frase con zu, corta y clara.",
+   "beispiele": [
+    "Ich habe beschlossen, mit dem Rauchen aufzuhören",
+    "Es ist nicht leicht, nach zehn Jahren aufzuhören.",
+    "Ich habe keine Lust, den Monatsbericht zu schreiben",
+    "vergessen Sie nicht, den Bericht bis Freitag zu schicken."
+   ],
+   "fehler": [
+    {
+     "falsch": "Ich habe keine Lust, zu schreiben den Bericht.",
+     "richtig": "Ich habe keine Lust, den Bericht zu schreiben.",
+     "warum": "zu + infinitivo va siempre al final de la frase."
+    },
+    {
+     "falsch": "Ich habe beschlossen, mit dem Rauchen zu aufhören.",
+     "richtig": "Ich habe beschlossen, mit dem Rauchen aufzuhören.",
+     "warum": "En los verbos separables, zu va entre el prefijo y el verbo, todo junto: aufzuhören."
+    },
+    {
+     "falsch": "Ariel muss den Bericht bis Freitag zu schicken.",
+     "richtig": "Ariel muss den Bericht bis Freitag schicken.",
+     "warum": "Después de un modal (müssen, können …) el infinitivo va sin zu."
+    }
+   ],
+   "kap": "kap14"
+  }
+ ],
+ "szenen": [
+  {
+   "titel": "Worauf warten wir?",
+   "absaetze": [
+    {
+     "de": "Anfang November liegt jeden Morgen Nebel über der Stadt. In der Halle läuft die Linie 3 seit zwei Wochen langsamer als normal. KIRA hatte den Fehler früh gemeldet: Der Umrichter einer Pumpe wird zu heiß. Die Linie schafft nur noch achtzig Prozent.",
+     "es": "A principios de noviembre, cada mañana hay niebla sobre la ciudad. En la nave, la línea 3 funciona desde hace dos semanas más despacio de lo normal. KIRA había avisado pronto del fallo: el variador de una bomba se calienta demasiado. La línea solo llega ya al ochenta por ciento."
+    },
+    {
+     "de": "Am Montag kommt Frau Krüger in die Werkstatt. „Worauf warten wir noch, Herr Martínez?“ – „Auf das Ersatzteil. Ich habe es schon im Oktober bestellt, aber der Lieferant schickt es nicht.“ Frau Krüger seufzt. „Bitte rufen Sie heute noch einmal dort an.“",
+     "es": "El lunes, la señora Krüger entra en el taller. —¿A qué estamos esperando todavía, señor Martínez? —Al repuesto. Lo pedí ya en octubre, pero el proveedor no lo envía. La señora Krüger suspira. —Por favor, llame hoy otra vez."
+    },
+    {
+     "de": "Ariel ruft sofort beim Lieferanten an. „Wir warten seit drei Wochen auf den neuen Umrichter“, sagt er. Herr Wolf ist freundlich. „Das tut mir leid. Ich kümmere mich sofort darum. Sie bekommen ihn bis Freitag.“ Das hat er schon zweimal gesagt.",
+     "es": "Ariel llama enseguida al proveedor. —Llevamos tres semanas esperando el variador nuevo —dice. El señor Wolf es amable. —Lo siento. Me ocupo de ello ahora mismo. Lo recibirán antes del viernes. Eso ya lo ha dicho dos veces."
+    },
+    {
+     "de": "Ana sieht, dass Ariel wütend ist. „Ärgerst du dich über Herrn Wolf?“ – „Nein, er kann nichts dafür. Ich ärgere mich über die lange Lieferzeit. Ohne das Teil kann die Linie nicht schneller laufen.“ – „Und wenn KIRA wieder warnt?“ – „Dann müssen wir die Linie stoppen. Daran denke ich jeden Tag.“",
+     "es": "Ana ve que Ariel está enfadado. —¿Te enfadas con el señor Wolf? —No, él no tiene la culpa. Me enfado por el largo plazo de entrega. Sin la pieza, la línea no puede ir más rápido. —¿Y si KIRA vuelve a avisar? —Entonces tenemos que parar la línea. Pienso en eso todos los días."
+    }
+   ],
+   "saetze": [
+    {
+     "id": "k14-01",
+     "es": "Llevamos tres semanas esperando el variador nuevo.",
+     "chunks": [
+      "Wir warten seit drei Wochen",
+      "auf den neuen Umrichter"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "auf",
+      "falsch": [
+       "für",
+       "an",
+       "um"
+      ],
+      "hinweis": "esperar algo = warten auf + Akkusativ."
+     },
+     "gram": [
+      "k-rektion",
+      "g-rektion"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k14-02",
+     "es": "¿A qué estamos esperando todavía, señor Martínez?",
+     "chunks": [
+      "Worauf warten wir noch, Herr Martínez"
+     ],
+     "luecke": {
+      "i": 0,
+      "wort": "Worauf",
+      "falsch": [
+       "Was",
+       "Wofür",
+       "Woran"
+      ],
+      "hinweis": "warten auf → la pregunta por una cosa es wo + r + auf: Worauf?"
+     },
+     "ende": "?",
+     "gram": [
+      "k-rektion",
+      "g-rektion"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k14-03",
+     "es": "Me ocupo de ello ahora mismo.",
+     "chunks": [
+      "Ich kümmere mich sofort",
+      "darum"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "darum",
+      "falsch": [
+       "um es",
+       "dafür",
+       "darauf"
+      ],
+      "hinweis": "sich kümmern um + cosa ya mencionada → da + r + um: darum (nunca «um es»)."
+     },
+     "gram": [
+      "k-rektion",
+      "g-rektion"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k14-04",
+     "es": "Pienso en eso todos los días.",
+     "chunks": [
+      "daran",
+      "denke",
+      "ich",
+      "jeden Tag"
+     ],
+     "loesungen": [
+      "0123",
+      "2130"
+     ],
+     "gram": [
+      "k-rektion",
+      "g-rektion"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k14-05",
+     "es": "Desde hace dos semanas, la línea 3 funciona más despacio de lo normal.",
+     "chunks": [
+      "Die Linie 3 läuft seit zwei Wochen langsamer",
+      "als",
+      "normal"
+     ],
+     "konnektor": {
+      "i": 1,
+      "falsch": [
+       "wie",
+       "dann",
+       "so"
+      ],
+      "warum": "Después de un comparativo (langsamer) se compara con als."
+     },
+     "gram": [
+      "k-komparativ"
+     ],
+     "neu": false
+    },
+    {
+     "id": "k14-06",
+     "es": "Ariel no se enfada con el señor Wolf.",
+     "chunks": [
+      "Ariel ärgert sich nicht über",
+      "Herrn Wolf"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "Herrn",
+      "falsch": [
+       "Herr",
+       "Herren",
+       "Herrns"
+      ],
+      "hinweis": "Herr es de la N-Deklination: en Akkusativ (über + Akk) → Herrn."
+     },
+     "gram": [
+      "k-n-dekl"
+     ],
+     "neu": false
+    }
+   ]
+  },
+  {
+   "titel": "Jonas hört auf",
+   "absaetze": [
+    {
+     "de": "In der Mittagspause sitzt Jonas nicht draußen auf seiner Bank, sondern in der Kantine. Seit Montag hat er keine einzige Zigarette geraucht. Er kaut Kaugummi und sieht nervös aus. „Ich habe beschlossen, mit dem Rauchen aufzuhören“, erklärt er. Neo lacht. „Das hast du schon dreimal versucht.“",
+     "es": "En la pausa del mediodía, Jonas no está sentado fuera en su banco, sino en la cantina. Desde el lunes no ha fumado ni un solo cigarrillo. Masca chicle y parece nervioso. —He decidido dejar de fumar —explica. Neo se ríe. —Eso ya lo has intentado tres veces."
+    },
+    {
+     "de": "„Diesmal ist es anders“, sagt Jonas. „Im April laufe ich beim Halbmarathon in Stuttgart mit. Ich freue mich schon auf den Lauf im April. Aber mit Zigaretten bin ich langsamer als meine Freundin.“ Alle lachen.",
+     "es": "—Esta vez es distinto —dice Jonas—. En abril corro la media maratón de Stuttgart. Ya tengo ganas de que llegue la carrera de abril. Pero con los cigarrillos soy más lento que mi novia. Todos se ríen."
+    },
+    {
+     "de": "Ana ist neugierig. „Woran denkst du, wenn du eine Zigarette willst?“ – „An den Lauf. Und an das Geld: Ich spare jeden Monat fast zweihundert Euro.“ Neo wird ernst. „Mein Vater hat auch geraucht. Es ist nicht leicht, nach zehn Jahren aufzuhören. Aber du schaffst das.“",
+     "es": "Ana tiene curiosidad. —¿En qué piensas cuando te apetece un cigarrillo? —En la carrera. Y en el dinero: ahorro casi doscientos euros al mes. Neo se pone serio. —Mi padre también fumaba. No es fácil dejarlo después de diez años. Pero tú lo vas a conseguir."
+    },
+    {
+     "de": "Nach der Pause geht Jonas direkt zurück in die Halle. „Weder Kaffee noch Kaugummi helfen wirklich“, sagt er zu Ariel. „Ich habe ein bisschen Angst vor dem Wochenende. Am Samstag gehe ich mit Freunden zum Fußball.“ Ariel klopft ihm auf die Schulter. „Dann trinkst du eben Apfelschorle.“",
+     "es": "Después de la pausa, Jonas vuelve directamente a la nave. —Ni el café ni el chicle ayudan de verdad —le dice a Ariel—. Tengo un poco de miedo al fin de semana. El sábado voy al fútbol con unos amigos. Ariel le da una palmada en el hombro. —Pues entonces bebes zumo de manzana con gas."
+    }
+   ],
+   "saetze": [
+    {
+     "id": "k14-07",
+     "es": "He decidido dejar de fumar.",
+     "chunks": [
+      "Ich habe beschlossen, mit dem Rauchen",
+      "aufzuhören"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "aufzuhören",
+      "falsch": [
+       "zu aufhören",
+       "aufhören",
+       "aufzuhört"
+      ],
+      "hinweis": "Verbo separable: zu va en medio y todo junto → aufzuhören."
+     },
+     "gram": [
+      "k-zuinf",
+      "g-zuinf"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k14-08",
+     "es": "Ya tengo ganas de que llegue la carrera de abril.",
+     "chunks": [
+      "Ich freue mich schon",
+      "auf den Lauf im April"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "auf",
+      "falsch": [
+       "über",
+       "an",
+       "für"
+      ],
+      "hinweis": "sich freuen auf = alegrarse por algo que va a llegar (la carrera es en abril)."
+     },
+     "gram": [
+      "k-rektion",
+      "g-rektion"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k14-09",
+     "es": "No es fácil dejarlo después de diez años.",
+     "chunks": [
+      "es ist nicht leicht,",
+      "nach zehn Jahren",
+      "aufzuhören"
+     ],
+     "loesungen": [
+      "012"
+     ],
+     "gram": [
+      "k-zuinf",
+      "g-zuinf"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k14-10",
+     "es": "Tengo un poco de miedo al fin de semana.",
+     "chunks": [
+      "Ich habe ein bisschen Angst",
+      "vor dem Wochenende"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "vor",
+      "falsch": [
+       "für",
+       "von",
+       "über"
+      ],
+      "hinweis": "tener miedo de = Angst haben vor + Dativ."
+     },
+     "gram": [
+      "k-rektion",
+      "g-rektion"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k14-11",
+     "es": "Jonas ya no fuma, aunque todavía le apetece a menudo un cigarrillo.",
+     "chunks": [
+      "Jonas raucht nicht mehr,",
+      "obwohl",
+      "er noch oft Lust auf eine Zigarette hat"
+     ],
+     "konnektor": {
+      "i": 1,
+      "falsch": [
+       "trotz",
+       "deshalb",
+       "denn"
+      ],
+      "warum": "Contraste (aunque) con el verbo al final → obwohl. trotz es preposición; deshalb y denn no llevan el verbo al final."
+     },
+     "gram": [
+      "k-obwohl"
+     ],
+     "neu": false
+    },
+    {
+     "id": "k14-12",
+     "es": "Ni el café ni el chicle ayudan de verdad.",
+     "chunks": [
+      "Weder",
+      "Kaffee noch Kaugummi helfen wirklich"
+     ],
+     "konnektor": {
+      "i": 0,
+      "falsch": [
+       "Nicht",
+       "Entweder",
+       "Sowohl"
+      ],
+      "warum": "weder … noch = ni … ni. Entweder va con oder, sowohl con als auch."
+     },
+     "gram": [
+      "k-doppelkonj"
+     ],
+     "neu": false
+    }
+   ]
+  },
+  {
+   "titel": "Keine Lust",
+   "absaetze": [
+    {
+     "de": "Auf Ariels Schreibtisch liegt ein hoher Stapel Papier: Prüfprotokolle, Rechnungen und der Monatsbericht für Herrn Brenner. Seit Montag schiebt Ariel die Arbeit vor sich her. Er sortiert lieber Kabel oder repariert eine Lampe. „Ich habe keine Lust, den Monatsbericht zu schreiben“, sagt er zu Ana.",
+     "es": "Encima del escritorio de Ariel hay una pila alta de papeles: protocolos de prueba, facturas y el informe mensual para el señor Brenner. Desde el lunes, Ariel va dejando el trabajo para más tarde. Prefiere ordenar cables o arreglar una lámpara. —No tengo ganas de escribir el informe mensual —le dice a Ana."
+    },
+    {
+     "de": "Ana schaut ihn an. „Gestern hattest du keine Zeit, die Protokolle zu prüfen. Aber du hattest Zeit, mit Jonas über Fußball zu sprechen.“ Ariel lacht. „Erwischt.“",
+     "es": "Ana lo mira. —Ayer no tenías tiempo para revisar los protocolos. Pero sí tenías tiempo para hablar de fútbol con Jonas. Ariel se ríe. —Me has pillado."
+    },
+    {
+     "de": "Lena kommt mit zwei Tassen Kaffee vorbei. „Kennst du den Trick mit dem Wecker? Du stellst ihn auf fünfundzwanzig Minuten und arbeitest nur an einer Sache. Danach machst du fünf Minuten Pause.“ – „Und das funktioniert?“ – „Bei mir schon. Du solltest es einfach versuchen.“ Ariel ist skeptisch, aber er probiert es.",
+     "es": "Lena pasa con dos tazas de café. —¿Conoces el truco del despertador? Lo pones a veinticinco minutos y trabajas solo en una cosa. Después haces cinco minutos de pausa. —¿Y eso funciona? —A mí sí. Deberías probarlo, sin más. Ariel no está convencido, pero lo prueba."
+    },
+    {
+     "de": "Am Nachmittag ruft Frau Krüger an. „Herr Martínez, vergessen Sie nicht, den Bericht bis Freitag zu schicken. Herr Brenner möchte über die Linie 3 sprechen.“ Ariel stellt den Wecker. Nach drei Runden liegen die geprüften Protokolle im Ordner, und der Bericht hat schon zwei Seiten.",
+     "es": "Por la tarde llama la señora Krüger. —Señor Martínez, no olvide enviar el informe antes del viernes. El señor Brenner quiere hablar de la línea 3. Ariel pone el despertador. Después de tres rondas, los protocolos revisados están en la carpeta y el informe ya tiene dos páginas."
+    }
+   ],
+   "saetze": [
+    {
+     "id": "k14-13",
+     "es": "No tengo ganas de escribir el informe mensual.",
+     "chunks": [
+      "Ich habe keine Lust, den Monatsbericht zu",
+      "schreiben"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "schreiben",
+      "falsch": [
+       "schreibe",
+       "geschrieben",
+       "schreibt"
+      ],
+      "hinweis": "Después de zu va siempre el infinitivo: zu schreiben."
+     },
+     "gram": [
+      "k-zuinf",
+      "g-zuinf"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k14-14",
+     "es": "No tenías tiempo para revisar los protocolos.",
+     "chunks": [
+      "du",
+      "hattest",
+      "keine Zeit,",
+      "die Protokolle",
+      "zu prüfen"
+     ],
+     "loesungen": [
+      "01234"
+     ],
+     "gram": [
+      "k-zuinf",
+      "g-zuinf"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k14-15",
+     "es": "No olvide enviar el informe antes del viernes.",
+     "chunks": [
+      "Vergessen Sie nicht, den Bericht bis Freitag",
+      "zuzuschicken"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "zuzuschicken",
+      "falsch": [
+       "zu zuschicken",
+       "zuschicken",
+       "zugeschickt"
+      ],
+      "hinweis": "zuschicken es separable (zu-schicken): el zu del infinitivo va en medio → zuzuschicken."
+     },
+     "gram": [
+      "k-zuinf",
+      "g-zuinf"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k14-16",
+     "es": "El señor Brenner quiere hablar de la línea 3.",
+     "chunks": [
+      "Herr Brenner möchte",
+      "über die Linie 3 sprechen"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "über",
+      "falsch": [
+       "von",
+       "für",
+       "an"
+      ],
+      "hinweis": "hablar de un tema = sprechen über + Akkusativ (die Linie)."
+     },
+     "gram": [
+      "k-rektion",
+      "g-rektion"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k14-17",
+     "es": "Los protocolos revisados están en la carpeta.",
+     "chunks": [
+      "Die",
+      "geprüften Protokolle liegen im Ordner"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "geprüften",
+      "falsch": [
+       "geprüfte",
+       "geprüft",
+       "geprüftes"
+      ],
+      "hinweis": "Participio como adjetivo: die + plural → -en (die geprüften Protokolle)."
+     },
+     "gram": [
+      "k-partizip-adj"
+     ],
+     "neu": false
+    },
+    {
+     "id": "k14-18",
+     "es": "Deberías probarlo, sin más.",
+     "chunks": [
+      "Du",
+      "solltest es einfach versuchen"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "solltest",
+      "falsch": [
+       "solltet",
+       "sollten",
+       "sollte"
+      ],
+      "hinweis": "Consejo → Konjunktiv II de sollen; con du: solltest."
+     },
+     "gram": [
+      "k-konj2-modal"
+     ],
+     "neu": false
+    }
+   ]
+  },
+  {
+   "titel": "Endlich da",
+   "absaetze": [
+    {
+     "de": "Am Freitag um acht Uhr steht ein kleiner Lieferwagen vor dem Tor. Endlich! Ana unterschreibt den Lieferschein, und Ariel öffnet den Karton. „Darauf haben wir drei Wochen gewartet“, sagt er.",
+     "es": "El viernes a las ocho hay una furgoneta pequeña delante de la puerta. ¡Por fin! Ana firma el albarán y Ariel abre la caja. —Hemos esperado esto tres semanas —dice."
+    },
+    {
+     "de": "Die beiden schalten die Pumpe aus. Während Ana die Kabel markiert, liest Ariel die Anleitung. Dann legt er den alten Umrichter in den Karton. Um zehn Uhr hängt der neue im Schaltschrank, und die Linie 3 läuft wieder normal. Ana prüft noch einmal alle Werte. Dank des neuen Teils ist der Motor nicht mehr heiß.",
+     "es": "Los dos apagan la bomba. Mientras Ana marca los cables, Ariel lee las instrucciones. Luego mete el variador viejo en la caja. A las diez, el nuevo ya está colgado en el armario eléctrico y la línea 3 vuelve a funcionar normal. Ana revisa otra vez todos los valores. Gracias a la pieza nueva, el motor ya no se calienta."
+    },
+    {
+     "de": "Am Mittag kommt Herr Brenner in die Halle. Er dankt dem ganzen Team. „Worüber haben Sie mit dem Lieferanten gesprochen, Herr Martínez?“ – „Über die Lieferzeit. In Zukunft bestellen wir wichtige Teile früher.“ Herr Brenner nickt. „Gute Idee.“",
+     "es": "A mediodía, el señor Brenner entra en la nave. Da las gracias a todo el equipo. —¿De qué ha hablado con el proveedor, señor Martínez? —Del plazo de entrega. En el futuro pediremos antes las piezas importantes. El señor Brenner asiente. —Buena idea."
+    },
+    {
+     "de": "Am Abend schreibt Ana den Störungsbericht: „Im Oktober meldete KIRA einen heißen Umrichter. Wir bestellten das Teil und warteten drei Wochen. Am Freitag kam es endlich.“ Jonas kommt vorbei und ist stolz: „Fünf Tage ohne Zigarette!“ Ana lacht. „Und Ariel hat den ganzen Bericht geschrieben. Heute ist ein guter Tag.“ Draußen ist es schon dunkel, aber in der Werkstatt ist die Stimmung gut.",
+     "es": "Por la tarde, Ana escribe el informe de avería: «En octubre, KIRA avisó de un variador caliente. Pedimos la pieza y esperamos tres semanas. El viernes llegó por fin». Jonas pasa por allí, orgulloso: —¡Cinco días sin un cigarrillo! Ana se ríe. —Y Ariel ha escrito el informe entero. Hoy es un buen día. Fuera ya es de noche, pero en el taller hay muy buen ambiente."
+    }
+   ],
+   "saetze": [
+    {
+     "id": "k14-19",
+     "es": "Hemos esperado esto tres semanas.",
+     "chunks": [
+      "Darauf haben wir drei Wochen gewartet"
+     ],
+     "luecke": {
+      "i": 0,
+      "wort": "Darauf",
+      "falsch": [
+       "Auf es",
+       "Dafür",
+       "Worauf"
+      ],
+      "hinweis": "warten auf + cosa ya mencionada → darauf (nunca «auf es»)."
+     },
+     "gram": [
+      "k-rektion",
+      "g-rektion"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k14-20",
+     "es": "¿De qué ha hablado con el proveedor?",
+     "chunks": [
+      "Worüber haben Sie mit dem Lieferanten gesprochen"
+     ],
+     "luecke": {
+      "i": 0,
+      "wort": "Worüber",
+      "falsch": [
+       "Was",
+       "Woran",
+       "Wofür"
+      ],
+      "hinweis": "sprechen über → la pregunta por el tema es wo + r + über: Worüber?"
+     },
+     "ende": "?",
+     "gram": [
+      "k-rektion",
+      "g-rektion"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k14-21",
+     "es": "Es importante pedir antes las piezas importantes.",
+     "chunks": [
+      "es ist wichtig,",
+      "wichtige Teile",
+      "früher",
+      "zu bestellen"
+     ],
+     "loesungen": [
+      "0123"
+     ],
+     "gram": [
+      "k-zuinf",
+      "g-zuinf"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k14-22",
+     "es": "Ariel mete el variador viejo en la caja.",
+     "chunks": [
+      "Ariel legt den alten Umrichter in",
+      "den Karton"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "den",
+      "falsch": [
+       "dem",
+       "der",
+       "das"
+      ],
+      "hinweis": "legen → ¿adónde? → Akkusativ; der Karton → in den Karton."
+     },
+     "gram": [
+      "k-wechsel"
+     ],
+     "neu": false
+    },
+    {
+     "id": "k14-23",
+     "es": "Gracias a la pieza nueva, el motor ya no se calienta.",
+     "chunks": [
+      "Dank",
+      "des neuen Teils ist der Motor nicht mehr heiß"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "des",
+      "falsch": [
+       "die",
+       "der",
+       "den"
+      ],
+      "hinweis": "dank + Genitiv; das Teil → des neuen Teils."
+     },
+     "gram": [
+      "k-waehrend-dank"
+     ],
+     "neu": false
+    },
+    {
+     "id": "k14-24",
+     "es": "El señor Brenner da las gracias a todo el equipo.",
+     "chunks": [
+      "Herr Brenner dankt",
+      "dem ganzen Team"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "dem",
+      "falsch": [
+       "das",
+       "den",
+       "des"
+      ],
+      "hinweis": "danken + Dativ; das Team → dem Team."
+     },
+     "gram": [
+      "k-verben-dativ"
+     ],
+     "neu": false
+    }
+   ]
+  }
+ ],
+ "abschluss": [
+  {
+   "id": "k14-25",
+   "es": "¿En qué piensas cuando te apetece un cigarrillo?",
+   "chunks": [
+    "Woran denkst du, wenn du eine Zigarette willst"
+   ],
+   "luecke": {
+    "i": 0,
+    "wort": "Woran",
+    "falsch": [
+     "Was",
+     "Wovon",
+     "Worauf"
+    ],
+    "hinweis": "denken an → la pregunta por una cosa es wo + r + an: Woran?"
+   },
+   "ende": "?",
+   "gram": [
+    "k-rektion",
+    "g-rektion"
+   ],
+   "neu": true
+  },
+  {
+   "id": "k14-26",
+   "es": "Ya está aquí: estamos muy contentos con el variador nuevo.",
+   "chunks": [
+    "Jetzt ist er da: Wir freuen uns sehr",
+    "über den neuen Umrichter"
+   ],
+   "luecke": {
+    "i": 1,
+    "wort": "über",
+    "falsch": [
+     "auf",
+     "an",
+     "für"
+    ],
+    "hinweis": "sich freuen über = alegrarse por algo que ya ha llegado. auf = algo que todavía va a llegar."
+   },
+   "gram": [
+    "k-rektion",
+    "g-rektion"
+   ],
+   "neu": true
+  },
+  {
+   "id": "k14-27",
+   "es": "Jonas habla con Neo de la carrera.",
+   "chunks": [
+    "Jonas",
+    "spricht",
+    "mit Neo",
+    "über den Lauf"
+   ],
+   "loesungen": [
+    "0123",
+    "0132"
+   ],
+   "gram": [
+    "k-rektion",
+    "g-rektion"
+   ],
+   "neu": true
+  },
+  {
+   "id": "k14-28",
+   "es": "Jonas intenta no fumar ni un cigarrillo más.",
+   "chunks": [
+    "Jonas versucht, keine Zigarette mehr zu",
+    "rauchen"
+   ],
+   "luecke": {
+    "i": 1,
+    "wort": "rauchen",
+    "falsch": [
+     "raucht",
+     "geraucht",
+     "rauchte"
+    ],
+    "hinweis": "versuchen + zu + infinitivo (sin terminación) al final: zu rauchen."
+   },
+   "gram": [
+    "k-zuinf",
+    "g-zuinf"
+   ],
+   "neu": true
+  },
+  {
+   "id": "k14-29",
+   "es": "¿Tienes tiempo de llamarme mañana?",
+   "chunks": [
+    "Hast du Zeit, mich morgen",
+    "anzurufen"
+   ],
+   "luecke": {
+    "i": 1,
+    "wort": "anzurufen",
+    "falsch": [
+     "zu anrufen",
+     "anrufen",
+     "anzuruft"
+    ],
+    "hinweis": "anrufen es separable: zu va en medio → anzurufen."
+   },
+   "ende": "?",
+   "gram": [
+    "k-zuinf",
+    "g-zuinf"
+   ],
+   "neu": true
+  },
+  {
+   "id": "k14-30",
+   "es": "Ariel tiene que enviar el informe antes del viernes.",
+   "chunks": [
+    "Ariel muss den Bericht bis Freitag",
+    "schicken"
+   ],
+   "luecke": {
+    "i": 1,
+    "wort": "schicken",
+    "falsch": [
+     "zu schicken",
+     "geschickt",
+     "schickt"
+    ],
+    "hinweis": "Después de un modal (muss) el infinitivo va sin zu."
+   },
+   "gram": [
+    "k-zuinf",
+    "g-zuinf"
+   ],
+   "neu": true
+  },
+  {
+   "id": "k14-31",
+   "es": "En octubre, KIRA avisó de un variador caliente.",
+   "chunks": [
+    "Im Oktober",
+    "meldete KIRA einen heißen Umrichter"
+   ],
+   "luecke": {
+    "i": 1,
+    "wort": "meldete",
+    "falsch": [
+     "meldeten",
+     "meldetet",
+     "gemeldet"
+    ],
+    "hinweis": "Informe → Präteritum regular: meld + -ete (la raíz acaba en -d) → meldete."
+   },
+   "gram": [
+    "k-praeteritum"
+   ],
+   "neu": false
+  },
+  {
+   "id": "k14-32",
+   "es": "El viernes llegó por fin la pieza.",
+   "chunks": [
+    "Am Freitag",
+    "kam das Teil endlich"
+   ],
+   "luecke": {
+    "i": 1,
+    "wort": "kam",
+    "falsch": [
+     "kommte",
+     "kamen",
+     "gekommen"
+    ],
+    "hinweis": "kommen es irregular: Präteritum kam."
+   },
+   "gram": [
+    "k-praeteritum"
+   ],
+   "neu": false
+  },
+  {
+   "id": "k14-33",
+   "es": "El variador viejo se mete en la caja.",
+   "chunks": [
+    "Der alte Umrichter",
+    "wird in den Karton gelegt"
+   ],
+   "luecke": {
+    "i": 1,
+    "wort": "wird",
+    "falsch": [
+     "werden",
+     "wirst",
+     "worden"
+    ],
+    "hinweis": "Passiv Präsens: wird + Partizip II; der Umrichter (él) → wird."
+   },
+   "gram": [
+    "k-passiv"
+   ],
+   "neu": false
+  },
+  {
+   "id": "k14-34",
+   "es": "Neo es el compañero al que Jonas le cuenta todo.",
+   "chunks": [
+    "Neo ist der Kollege,",
+    "dem Jonas alles erzählt"
+   ],
+   "luecke": {
+    "i": 1,
+    "wort": "dem",
+    "falsch": [
+     "den",
+     "der",
+     "dessen"
+    ],
+    "hinweis": "erzählen: a quién → Dativ; der Kollege → pronombre relativo dem."
+   },
+   "gram": [
+    "k-relativ-dativ"
+   ],
+   "neu": false
+  }
+ ],
+ "wortschatz": [
+  {
+   "id": "k14-w01",
+   "art": "der",
+   "de": "Nebel",
+   "pl": "",
+   "es": "niebla",
+   "bsp": "Anfang November liegt jeden Morgen Nebel über der Stadt."
+  },
+  {
+   "id": "k14-w02",
+   "art": "der",
+   "de": "Umrichter",
+   "pl": "Umrichter",
+   "es": "variador (de frecuencia)",
+   "bsp": "Der Umrichter einer Pumpe wird zu heiß."
+  },
+  {
+   "id": "k14-w03",
+   "art": "der",
+   "de": "Lieferant",
+   "pl": "Lieferanten",
+   "es": "proveedor",
+   "bsp": "Ariel ruft sofort beim Lieferanten an."
+  },
+  {
+   "id": "k14-w04",
+   "art": "die",
+   "de": "Lieferzeit",
+   "pl": "Lieferzeiten",
+   "es": "plazo de entrega",
+   "bsp": "Ich ärgere mich über die lange Lieferzeit."
+  },
+  {
+   "id": "k14-w05",
+   "art": "",
+   "de": "warten auf + Akk",
+   "pl": "",
+   "es": "esperar (algo, a alguien)",
+   "bsp": "Wir warten seit drei Wochen auf den neuen Umrichter."
+  },
+  {
+   "id": "k14-w06",
+   "art": "",
+   "de": "sich kümmern um + Akk",
+   "pl": "",
+   "es": "ocuparse de",
+   "bsp": "Ich kümmere mich sofort darum."
+  },
+  {
+   "id": "k14-w07",
+   "art": "",
+   "de": "sich ärgern über + Akk",
+   "pl": "",
+   "es": "enfadarse por",
+   "bsp": "Ärgerst du dich über Herrn Wolf?"
+  },
+  {
+   "id": "k14-w08",
+   "art": "",
+   "de": "sich freuen auf / über + Akk",
+   "pl": "",
+   "es": "tener ganas de / alegrarse de",
+   "bsp": "Ich freue mich schon auf den Lauf im April."
+  },
+  {
+   "id": "k14-w09",
+   "art": "",
+   "de": "Angst haben vor + Dat",
+   "pl": "",
+   "es": "tener miedo de",
+   "bsp": "Ich habe ein bisschen Angst vor dem Wochenende."
+  },
+  {
+   "id": "k14-w10",
+   "art": "",
+   "de": "aufhören mit + Dat",
+   "pl": "",
+   "es": "dejar (de hacer algo)",
+   "bsp": "Ich habe beschlossen, mit dem Rauchen aufzuhören."
+  },
+  {
+   "id": "k14-w11",
+   "art": "",
+   "de": "beschließen (hat beschlossen)",
+   "pl": "",
+   "es": "decidir",
+   "bsp": "Ich habe beschlossen, mit dem Rauchen aufzuhören."
+  },
+  {
+   "id": "k14-w12",
+   "art": "der",
+   "de": "Stapel",
+   "pl": "Stapel",
+   "es": "pila, montón",
+   "bsp": "Auf Ariels Schreibtisch liegt ein hoher Stapel Papier."
+  },
+  {
+   "id": "k14-w13",
+   "art": "",
+   "de": "vor sich her schieben",
+   "pl": "",
+   "es": "ir dejando para más tarde",
+   "bsp": "Seit Montag schiebt Ariel die Arbeit vor sich her."
+  },
+  {
+   "id": "k14-w14",
+   "art": "der",
+   "de": "Wecker",
+   "pl": "Wecker",
+   "es": "despertador",
+   "bsp": "Kennst du den Trick mit dem Wecker?"
+  },
+  {
+   "id": "k14-w15",
+   "art": "der",
+   "de": "Lieferschein",
+   "pl": "Lieferscheine",
+   "es": "albarán",
+   "bsp": "Ana unterschreibt den Lieferschein."
+  }
+ ]
+}

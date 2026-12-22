@@ -1574,5 +1574,53 @@
    "genus": "f",
    "wortart": "best"
   }
+ ],
+ "k14-06": [
+  {
+   "wort": "Herrn",
+   "fall": "A",
+   "genus": "m",
+   "wortart": "nomen"
+  }
+ ],
+ "k14-17": [
+  {
+   "wort": "geprüften",
+   "fall": "N",
+   "genus": "pl",
+   "wortart": "adj"
+  }
+ ],
+ "k14-22": [
+  {
+   "wort": "den",
+   "fall": "A",
+   "genus": "m",
+   "wortart": "best"
+  }
+ ],
+ "k14-23": [
+  {
+   "wort": "des",
+   "fall": "G",
+   "genus": "n",
+   "wortart": "best"
+  }
+ ],
+ "k14-24": [
+  {
+   "wort": "dem",
+   "fall": "D",
+   "genus": "n",
+   "wortart": "best"
+  }
+ ],
+ "k14-34": [
+  {
+   "wort": "dem",
+   "fall": "D",
+   "genus": "m",
+   "wortart": "rel"
+  }
  ]
 }
