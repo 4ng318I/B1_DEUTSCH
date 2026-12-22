@@ -137,7 +137,7 @@ function kapitelStart(root, k) {
     neu.map(g => regel(g)),
     // Kapitel ohne neue Regeln (Wiederholung, Abschlussprüfung): die Regeln selbst zum Nachlesen zeigen
     !neu.length ? [h('p', { class: 'small muted' }, k.pruefung
-        ? 'Keine neue Grammatik. Die Abschlussprüfung fragt Regeln aus allen Kapiteln ab – hier kannst du sie nachlesen:'
+        ? `Keine neue Grammatik. Die Abschlussprüfung fragt Regeln aus den Kapiteln 1–${k.nr - 1} ab – hier kannst du sie nachlesen:`
         : 'Keine neue Grammatik: In diesem Kapitel wiederholst du diese Regeln.'), wdh.map(g => regel(g))]
       : wdh.length ? h('p', { class: 'small muted' }, 'Wiederholung: ', wdh.map(g => h('span', { class: 'tag' }, g.titel))) : null,
     h('h2', {}, '📝 Neue Wörter'),
@@ -252,9 +252,12 @@ function ergebnis(k, q) {
   const nextMeta = C.index.geschichte.kapitel.find(m => m.nr === k.nr + 1);
   const next = nextMeta && kapById(nextMeta.id);
   return h('div', { class: 'card result c-geschichte' },
-    h('div', { class: 'result-emo' }, ok ? (!nextMeta ? '🎓' : q >= 0.9 ? '🏆' : '✅') : '🔁'),
+    h('div', { class: 'result-emo' }, ok ? (!nextMeta || k.pruefung ? '🎓' : q >= 0.9 ? '🏆' : '✅') : '🔁'),
     h('h2', { style: 'margin-top:.3em' }, `${k.pruefung ? 'Abschlussprüfung' : 'Kapitel ' + k.nr}: ${prozent(q)} richtig`),
-    ok ? h('p', {}, next ? `Bestanden! Kapitel ${next.nr} „${next.titel}“ ist jetzt offen.`
+    ok ? h('p', {}, k.pruefung && nextMeta ? `Bestanden! Du hast die Prüfung über die Kapitel 1–${k.nr - 1} geschafft – herzlichen Glückwunsch! `
+                         + (next ? `Die Geschichte geht weiter: Kapitel ${next.nr} „${next.titel}“ ist jetzt offen.`
+                                 : `Die Geschichte geht bald weiter mit Kapitel ${nextMeta.nr} „${nextMeta.titel}“.`)
+                         : next ? `Bestanden! Kapitel ${next.nr} „${next.titel}“ ist jetzt offen.`
                          : nextMeta ? `Bestanden! Kapitel ${nextMeta.nr} „${nextMeta.titel}“ folgt bald.`
                          : `Bestanden! Du hast den ganzen Roman „${C.index.geschichte.titel}“ geschafft – herzlichen Glückwunsch!`)
        : h('p', {}, `Zum Bestehen brauchst du ${prozent(schwelle())}. Lies die Szenen noch einmal und starte einen neuen Durchgang.`),

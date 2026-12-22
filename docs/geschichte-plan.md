@@ -1,6 +1,7 @@
 # 📖 Ein Jahr bei Brenner Technik: plan de la novela
 
-Curso de gramática B1 en 12 capítulos. Cada capítulo tiene unas 700 palabras (8 000–9 000 en total)
+Curso de gramática B1 en 14 capítulos (12 del primer año y, desde el 13, el segundo año). Cada capítulo tiene unas
+700 palabras (de media 660–760 por capítulo; validate.py lo comprueba)
 en 3–4 escenas de 150–250 palabras. Después de cada escena hay 5–8 ejercicios y, al final, un repaso
 con lo nuevo y lo anterior (en torno a un 60 % nuevo y un 40 % repaso). Se aprueba con un 70 %.
 
@@ -66,7 +67,13 @@ N = nuevo · R = repaso. ✅ = escrito; el resto es el plan y puede cambiar alg�
 | wegen/trotz, N-Deklination, Konjunktiv II (R) | 10 ✅ | «Wegen des Gewitters …», «Trotz des Gewitters …», «Trotz der Hitze …»; «mit dem Kunden», «den Kollegen kennenlernen»; «Wir könnten …», «Wir müssten …», «Du solltest zuerst die Schaltschränke prüfen», «Am Sonntag könntest du …» |
 | Repaso mezclado de todo, sin gramática nueva (R) | 11 ✅ | Esc. 1: la tabla antes de la última jornada («ein Name, den niemand erwartet hatte», «Seitdem er nach der Tabelle tippt, …», «ohne die Sonderpunkte wäre er nur Vierter», «Am Ende wird Bayern wieder Meister werden»). Esc. 2: los últimos pronósticos («Damals hatte er nur zwei Mannschaften gekannt», «nicht nur die Ergebnisse, sondern auch die Berichte», «Wenn der BVB gewinnt, …»). Esc. 3: el partido en la Kneipe («Je länger das Spiel dauert, desto stiller wird Neo», «lauter als alle anderen»). Esc. 4: la entrega del premio («ein Kollege, dem wir alle vertrauen», «Alle gratulieren dem Sieger», «Nachdem Jonas die Punkte eingetragen hatte, kam Herr Brenner …»). 26 reglas de repaso |
 | Final de la historia (R) | 12 ✅ | Espejo de los capítulos 1 y 2: Ariel recibe en la estación a Ana Ferreira, la nueva electricista, que vivirá en su antigua habitación. Esc. 2: el verano en Präteritum con nachdem + Plusquamperfekt («Nachdem er die Prüfung bestanden hatte, suchte er …»); du/Sie entre Ariel y Ana. Esc. 3–4: primer día de Ana, la reunión («Nein, danke. Alles klar») y el correo a Lucía |
-| Examen final (Abschlussprüfung) | 12 ✅ | 26 ejercicios; cada una de las 22 reglas de la historia sale al menos una vez (lo comprueba validate.py). Incluye los tres usos de werden (k12-28 a k12-30: Vollverb, Futur, Passiv) y nachdem + Plusquamperfekt con la principal en Präteritum (k12-37, k12-38) |
+| Examen final (Abschlussprüfung) | 12 ✅ | 26 ejercicios; cada una de las 22 reglas de la historia sale al menos una vez (lo comprueba validate.py). Incluye los tres usos de werden (k12-28 a k12-30: Vollverb, Futur, Passiv) y nachdem + Plusquamperfekt con la principal en Präteritum (k12-37, k12-38). Al aprobarlo se abre el Kap. 13; el mensaje final «ganzen Roman» sale ahora al aprobar el último capítulo |
+| Präteritum: regulares (-te), irregulares, sein/haben/modales; Perfekt hablado frente a Präteritum escrito (N, k-praeteritum → g-praeteritum) | 13 ✅ | Octubre del segundo año. Esc. 2: el Störungsbericht de Ana de su primera Spätschicht sola («Am Freitag um zwanzig vor zehn blieb die Linie 2 plötzlich stehen», «Zuerst prüfte ich die Sicherungen», «Leider konnte ich kein Ersatzteil finden»); Ariel explica «Wenn wir sprechen, benutzen wir meistens das Perfekt». Esc. 4: mensaje de Ana a su hermano («Am Mittwoch räumten wir alles auf», «Ein Kollege half uns») |
+| Wechselpräpositionen: wo? Dativ / wohin? Akkusativ; stellen/stehen, legen/liegen, hängen, setzen/sitzen (N, k-wechsel → g-wechsel) | 13 ✅ | Conflicto: el almacén de repuestos es un caos y no aparece un Schütz. Esc. 1: «Kartons stehen auf dem Boden». Esc. 3: Ariel, Ana y Neo lo ordenan («Ana legt die Sicherungen in die graue Schublade», «Er stellt eine Leiter an das Regal», «die Kabel hängen ordentlich an der Wand»; guiño: la linterna de Neo en el estante de arriba). Esc. 4: «Setzen Sie sich an den Tisch» |
+| Repaso Kap. 13 (R) | 13 ✅ | Kasus, Perfekt, Adjektive, deshalb, Futur, Genitiv, Passiv, werden, wegen, Plusquamperfekt + nachdem, Relativsatz im Dativ, Konjunktiv II de modales, während (temporal), je … desto |
+| Verben mit Präposition + da-/wo-Komposita (N, k-rektion → g-rektion) | 14 ✅ | Noviembre. Conflicto: el variador de la línea 3 no llega. Esc. 1: «Worauf warten wir noch, Herr Martínez?», «Wir warten seit drei Wochen auf den neuen Umrichter», «Ich kümmere mich sofort darum». Esc. 2: Jonas deja de fumar («Ich freue mich schon auf den Lauf im April», «Ich habe ein bisschen Angst vor dem Wochenende»). Esc. 4: «Darauf haben wir drei Wochen gewartet», «Worüber haben Sie … gesprochen?» |
+| zu + Infinitiv, separables (aufzuhören) (N, k-zuinf → g-zuinf) | 14 ✅ | Esc. 2: «Ich habe beschlossen, mit dem Rauchen aufzuhören», «Es ist nicht leicht, nach zehn Jahren aufzuhören». Esc. 3: Ariel aplaza el informe mensual («Ich habe keine Lust, den Monatsbericht zu schreiben»; Frau Krüger: «vergessen Sie nicht, den Bericht bis Freitag zu schicken»); contraste sin zu tras modales (k14-30) |
+| Repaso Kap. 14 (R) | 14 ✅ | Präteritum y Wechselpräpositionen (Kap. 13), Komparativ, N-Deklination, obwohl, weder … noch, Partizip als Adjektiv, Konjunktiv II, dank + Gen, Verben mit Dativ, Passiv, Relativsatz im Dativ. Con el Kap. 13, las 22 reglas anteriores vuelven al menos una vez |
 
 ## Frases que conviene revisar
 
@@ -154,9 +161,26 @@ Cambio tras la revisión: en la traducción de «Wer etwas weiß, sollte es auch
 | «„Du ist gut. Ich bin Ana.“» (Kap. 12, esc. 2) | Cambiada a «Gern, wir können uns duzen. Ich bin Ana.» |
 | «Frag mich einfach.» / «Frag ruhig, wenn du etwas nicht weißt.» (Kap. 12) | Repiten a propósito las frases de Jonas (Kap. 2) y de Neo (Kap. 7). |
 
+### Capítulos 13 y 14 (pendientes de tu revisión)
+
+| Frase | Duda |
+|---|---|
+| «Am Telefon erzählt Ana im Perfekt: Ich bin zum Schaltschrank gegangen.» (k13-12) | Cita sin comillas: el generador no admite comillas al final de un hueco. |
+| «Ariel schaut unter den Tisch.» (k13-03) | Akkusativ porque la mirada va hacia debajo (wohin?); «unter dem Tisch» sería «está debajo». |
+| «Wegen des kaputten Schützes stand die Linie die ganze Nacht.» (k13-31) | «stehen» = estar parada (una máquina); der Schütz → des Schützes. |
+| «Es roch nach Kabel.» (Kap. 13, esc. 2) | Más técnico sería «nach verbranntem Kabel»; se deja corto a propósito. |
+| «Ana schreibt ihrem Bruder in Lissabon» (Kap. 13, esc. 4) | Dato nuevo: el hermano de Ana no salía antes. |
+| «Die Linie schafft nur noch achtzig Prozent.» (Kap. 14, esc. 1) | «schaffen» = dar, rendir (coloquial de fábrica). |
+| «Dann trinkst du eben Apfelschorle.» (Kap. 14, esc. 2) | «eben» = pues (resignación); Apfelschorle = zumo de manzana con gas. |
+| «Seit Montag schiebt Ariel die Arbeit vor sich her.» (Kap. 14, esc. 3) | Expresión fija (= ir aplazando); está en el vocabulario. |
+| «Erwischt.» (Kap. 14, esc. 3) | Coloquial: «¡Me has pillado!». |
+| «Vergessen Sie nicht, den Bericht bis Freitag zuzuschicken.» (k14-15) | El texto dice «zu schicken»; el ejercicio usa el separable «zuschicken» para practicar zu en medio. |
+| «Jonas spricht mit Neo über den Lauf.» (k14-27) | «… über den Lauf mit Neo» también vale: se acepta con la nota «Más natural». |
+| du/Sie | Ana–Ariel, Ana–Jonas, Ariel–Lena: du; Ariel–Frau Krüger, Herr Brenner, Herr Wolf (proveedor, nuevo): Sie. Hilos cerrados: Tippspiel solo como guiño (Jonas va al fútbol); Neo/KIRA solo como guiño («KIRA kann viel, aber aufräumen kann sie nicht»). |
+
 ## Revisión de continuidad (toda la novela)
 
-Revisados nombres, du/Sie, fechas y hechos que se repiten en los 12 capítulos. Correcciones:
+Revisados nombres, du/Sie, fechas y hechos que se repiten en los capítulos 1–12. Correcciones:
 
 | Dónde | Antes | Ahora | Motivo |
 |---|---|---|---|

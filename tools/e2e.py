@@ -552,7 +552,7 @@ with sync_playwright() as p:
     # Kapitel ohne neue Grammatik (Wiederholung) und Abschlussprüfung im letzten Kapitel
     meta = page.evaluate("import('/js/content.js').then(({ C }) => C.kapitel.map(k => ({ id: k.id, nr: k.nr, neu: k.neu.length, "
                          "wdh: k.wiederholung.length, pruefung: !!k.pruefung, szenen: k.szenen.length })))")
-    if len(meta) == 12:
+    if len(meta) >= 12:
         page.evaluate("""() => { const s = JSON.parse(localStorage.getItem('deutschb1:progress'));
             for (let n = 1; n <= 11; n++) s.geschichte['kap' + String(n).padStart(2, '0')] =
               { pos: null, antworten: {}, best: 1, bestanden: true, versuche: 1, last: '' };
@@ -575,11 +575,47 @@ with sync_playwright() as p:
         check(page.locator(".tag", has_text="Prüfung").count() >= 1, "Abschlussprüfung: Aufgaben tragen das Etikett „Prüfung“")
         answer_round(page)
         page.wait_for_selector(".card.result")
-        check(page.locator(".card.result", has_text="Abschlussprüfung: 100 % richtig").count() == 1
-              and page.locator(".card.result", has_text="ganzen Roman").count() == 1,
-              "Abschlussprüfung bestanden → Glückwunsch zum ganzen Roman")
+        if len(meta) == 12:
+            check(page.locator(".card.result", has_text="Abschlussprüfung: 100 % richtig").count() == 1
+                  and page.locator(".card.result", has_text="ganzen Roman").count() == 1,
+                  "Abschlussprüfung bestanden → Glückwunsch zum ganzen Roman")
+        else:
+            check(page.locator(".card.result", has_text="Abschlussprüfung: 100 % richtig").count() == 1
+                  and page.locator(".card.result", has_text="Kapitel 1–11 geschafft").count() == 1
+                  and page.locator(".card.result", has_text="Kapitel 13").count() >= 1
+                  and page.locator(".card.result", has_text="ganzen Roman").count() == 0,
+                  "Abschlussprüfung bestanden → Glückwunsch, Kapitel 13 ist offen (nicht „ganzer Roman“)")
         if SHOTS:
             page.screenshot(path=str(SHOTS / "geschichte-pruefung.png"), full_page=True)
+        if len(meta) > 12:
+            # nach der Prüfung: Kapitel 13 offen, Kapitel 14 noch gesperrt
+            page.goto(base + "#/geschichte")
+            page.wait_for_selector(".card")
+            check(page.locator("a.card", has_text="Kapitel 13 · Oktober").count() == 1
+                  and page.locator(".card.locked", has_text="Erst Kapitel 13 bestehen").count() == 1,
+                  "Kapitel 13 öffnet sich nach der Prüfung in Kapitel 12, Kapitel 14 bleibt gesperrt")
+            # Kapitel 13 hat eigene Regeln; letztes Kapitel durchspielen → Glückwunsch zum ganzen Roman
+            page.goto(base + "#/kapitel/kap13")
+            page.wait_for_selector("main h1")
+            check(meta[12]["neu"] == 2 and page.locator("h2", has_text="Grammatik in diesem Kapitel").count() == 1,
+                  "Kapitel 13: zwei neue Regeln (Präteritum, Wechselpräpositionen)")
+            last = meta[-1]
+            page.evaluate("""n => { const s = JSON.parse(localStorage.getItem('deutschb1:progress'));
+                for (let i = 1; i < n; i++) s.geschichte['kap' + String(i).padStart(2, '0')] =
+                  { pos: null, antworten: {}, best: 1, bestanden: true, versuche: 1, last: '' };
+                localStorage.setItem('deutschb1:progress', JSON.stringify(s)); }""", last["nr"])
+            page.goto(base + f"#/kapitel/{last['id']}")
+            page.reload()
+            page.wait_for_selector("main h1")
+            for nr in range(1, last["szenen"] + 1):
+                page.goto(base + f"#/kapitel/{last['id']}?s={nr}&ueben=1")
+                answer_round(page)
+            page.goto(base + f"#/kapitel/{last['id']}?s=a")
+            answer_round(page)
+            page.wait_for_selector(".card.result")
+            check(page.locator(".card.result", has_text=f"Kapitel {last['nr']}: 100 % richtig").count() == 1
+                  and page.locator(".card.result", has_text="ganzen Roman").count() == 1,
+                  f"Letztes Kapitel ({last['nr']}) bestanden → Glückwunsch zum ganzen Roman")
 
     # ---------- Kasus-Training ----------
     # Stand ohne Feld "kasus" (aus der Zeit davor) bleibt erhalten und bekommt einen leeren Kasus-Stand

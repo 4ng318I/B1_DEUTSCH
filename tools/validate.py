@@ -291,8 +291,10 @@ if story:
         story_lines.append(f"  Kap. {k['nr']} {k['titel']}: {len(k['szenen'])} Szenen, {kw} Wörter, {cnt['saetze']} Übungen "
                            f"(Satzbau {cnt['satzbau']}, Konnektor {cnt['konnektor']}, Lückentext {cnt['luecke']}), "
                            f"neu {share:.0%}, Wortschatz {len(k['wortschatz'])}")
-    if len(bereit) == len(metas) and not 8000 <= total_words <= 9000:
-        errors.append(f"Geschichte: {total_words} Wörter insgesamt (erwartet 8 000–9 000)")
+    # im Schnitt 660–760 Wörter pro Kapitel (bei 12 Kapiteln etwa 8 000–9 000)
+    lo, hi = 660 * len(metas), 760 * len(metas)
+    if len(bereit) == len(metas) and not lo <= total_words <= hi:
+        errors.append(f"Geschichte: {total_words} Wörter insgesamt (erwartet {lo}–{hi} bei {len(metas)} Kapiteln)")
     story_lines.insert(0, f"Geschichte: {len(bereit)} von {len(metas)} Kapiteln fertig, {total_words} Wörter")
 
 # ---------- Kasus-Training ----------

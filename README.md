@@ -33,7 +33,7 @@ cuenta. Rondas cortas de 5, 10 o 20 ejercicios: sin rachas, sin objetivos diario
 | 🧩 **Satzbau** | Ordenar las partes de una frase: verbo en posición 2, inversión, Satzklammer, TeKaMoLo y subordinadas con el verbo al final. Se aceptan todos los órdenes correctos (los menos habituales, con una nota) y, si fallas, te dice qué regla has roto. |
 | 🔗 **Konnektoren** | Una frase y cuatro conectores: weil, dass, ob, wenn, als, obwohl, damit, um … zu, deshalb, trotzdem, außerdem, denn, sondern… |
 | ✏️ **Lückentext** | La palabra que falta: preposiciones fijas, Wechselpräpositionen, pronombres relativos, terminaciones de adjetivo, Partizip II, Konjunktiv II, Passiv, zu + Infinitiv y comparativos. |
-| 📖 **Geschichte** | Curso de gramática B1 contado como una novela, «Ein Jahr bei Brenner Technik»: 12 capítulos de unas 700 palabras, divididos en escenas con traducción por párrafo, ejercicios después de cada escena y un repaso al final. Con un 70 % de aciertos se abre el capítulo siguiente. |
+| 📖 **Geschichte** | Curso de gramática B1 contado como una novela, «Ein Jahr bei Brenner Technik»: 14 capítulos de unas 700 palabras, divididos en escenas con traducción por párrafo, ejercicios después de cada escena y un repaso al final. Con un 70 % de aciertos se abre el capítulo siguiente. |
 | 🔍 **Kasus** | Entrenamiento aparte de Nominativ, Akkusativ y Dativ, por niveles. Ejercicio detective en 2 pasos: primero el caso y el motivo, después la forma. Tablas de colores, trucos y errores típicos de hispanohablantes. Con un 80 % en una ronda se abre el nivel siguiente. |
 | 📞 **Anrufe** | Llamadas simuladas. El interlocutor habla en voz alta y tú respondes. |
 | 📚 **Nachschlagen** | Vocabulario por bloque y Abteilung, Redemittel (frases hechas) por función y gramática explicada en español. |
@@ -262,7 +262,7 @@ Por ahora están listos el 1 y el 2. Plan y frases dudosas en [docs/kasus-plan.m
 | Redemittel | 100 frases hechas en 10 funciones: presentarse al teléfono, pedir, pedir aclaración, acordar citas, cancelar y aplazar, disculparse, proponer, confirmar, empezar y cerrar correos, despedirse |
 | Gramática | 20 reglas B1 explicadas en español, con ejemplos de oficina y errores típicos de hispanohablantes |
 | Llamadas | 8 guiones completos (47 turnos propios) |
-| Geschichte | Los 12 capítulos (unas 700 palabras cada uno, 4 escenas, unos 32 ejercicios, 10–15 palabras nuevas; el 11 es repaso mixto y el 12 termina con un examen final de todo el temario). Plan completo en [docs/geschichte-plan.md](docs/geschichte-plan.md) |
+| Geschichte | 14 capítulos (unas 700 palabras cada uno, 4 escenas, unos 34 ejercicios, 10–15 palabras nuevas; el 11 es repaso mixto y el 12 termina con un examen final de los capítulos 1–11). El segundo año empieza en el 13: Präteritum y Wechselpräpositionen (13), verbos con preposición y zu + Infinitiv (14). Plan completo en [docs/geschichte-plan.md](docs/geschichte-plan.md) |
 | Kasus | Niveles 1 y 2 de 7: 83 ejercicios (58 detective, 21 Lückentext, 4 Satzbau) y 5 reglas propias |
 
 Reglas de gramática: posición del verbo (1 o 2) · Satzklammer · TeKaMoLo · und/aber/oder/denn/sondern ·

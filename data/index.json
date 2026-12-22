@@ -22,7 +22,7 @@
   ],
   "geschichte": {
     "titel": "Ein Jahr bei Brenner Technik",
-    "es": "Ariel, electricista español, empieza a trabajar en una empresa alemana que introduce un sistema de IA en la producción. Un curso de gramática B1 contado como una novela en 12 capítulos.",
+    "es": "Ariel, electricista español, empieza a trabajar en una empresa alemana que introduce un sistema de IA en la producción. Un curso de gramática B1 contado como una novela en 14 capítulos.",
     "schwelle": 0.7,
     "kapitel": [
       { "id": "kap01", "nr": 1, "titel": "Ankunft", "es": "Llegada", "zeit": "September", "emoji": "🧳", "bereit": true },
@@ -36,7 +36,9 @@
       { "id": "kap09", "nr": 9, "titel": "Die Präsentation", "es": "La presentación", "zeit": "April", "emoji": "📊", "bereit": true },
       { "id": "kap10", "nr": 10, "titel": "Der Ausfall", "es": "El apagón", "zeit": "Mai", "emoji": "⚡", "bereit": true },
       { "id": "kap11", "nr": 11, "titel": "Das Finale im Tippspiel", "es": "La final de la porra", "zeit": "Mai", "emoji": "🏆", "bereit": true },
-      { "id": "kap12", "nr": 12, "titel": "Ein Jahr später", "es": "Un año después", "zeit": "September", "emoji": "🎓", "bereit": true }
+      { "id": "kap12", "nr": 12, "titel": "Ein Jahr später", "es": "Un año después", "zeit": "September", "emoji": "🎓", "bereit": true },
+      { "id": "kap13", "nr": 13, "titel": "Ordnung im Lager", "es": "Orden en el almacén", "zeit": "Oktober", "emoji": "📦", "bereit": true },
+      { "id": "kap14", "nr": 14, "titel": "Warten auf den Umrichter", "es": "Esperando el variador", "zeit": "November", "emoji": "⏳", "bereit": true }
     ]
   }
 }
