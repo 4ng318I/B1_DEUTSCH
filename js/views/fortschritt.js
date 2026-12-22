@@ -8,7 +8,7 @@
 //  7. Verlauf pro Übungstyp, weitere Schwachstellen, Anrufe (selbst eingeschätzt)
 import { h, pct, add, put } from '../dom.js';
 import { C, blockById, NEUE_TYPEN } from '../content.js';
-import { S, kapState } from '../store.js';
+import { S, kapState, removeExtra } from '../store.js';
 import { lineChart, hbars, stack, legend } from '../charts.js';
 import { L, T } from '../i18n.js';
 import { uebeListe, hinweisBox } from './session.js';
@@ -49,6 +49,7 @@ export function fortschrittView(root) {
   themen(root, E);
   deklination(root, E);
   fehler(root, E);
+  extras(root);
   kapitel(root, E);
   verlauf(root);
   weitere(root);
@@ -180,6 +181,25 @@ function fehler(root, E) {
         h('button', { class: 'btn small', onclick: () => { zeigen += 20; draw(); } }, 'Mehr zeigen')) : null);
   };
   add(root, box);
+  draw();
+}
+
+// ---------- 5b. Eigene Antworten (freie Eingabe, selbst als korrekt markiert) ----------
+function extras(root) {
+  const byKey = new Map(C.items.map(i => [i.key, i]));
+  const list = Object.entries(S.extras).flatMap(([k, l]) => l.map(e => ({ it: byKey.get(k), ...e }))).filter(e => e.it)
+    .sort((a, b) => (b.d || '').localeCompare(a.d || ''));
+  if (!list.length) return;
+  const box = h('ul', { class: 'plain meine extras' });
+  const draw = () => put(box, list.map(e => h('li', {},
+    h('div', {}, e.a),
+    h('div', { class: 'small' }, h('span', { class: 'richtig' }, 'Modell: ', e.it.s.modelo)),
+    h('div', { class: 'muted small' }, `${e.d} · ${T(e.it.typ)} · `,
+      h('button', { class: 'btn small', onclick: () => { removeExtra(e.it.key, e.a); list.splice(list.indexOf(e), 1); draw(); } },
+        'Doch nicht richtig – entfernen')))));
+  add(root, h('h2', {}, '✍️ Eigene Antworten'),
+    h('p', { class: 'muted small' }, 'Antworten, die nicht in der Liste standen und die du als korrekt markiert hast. '
+      + 'Sie zählen beim nächsten Mal als richtig. Bitte bei Gelegenheit prüfen lassen.'), box);
   draw();
 }
 

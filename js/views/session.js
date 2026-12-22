@@ -11,8 +11,10 @@ import * as luecke from '../exercises/luecke.js';
 import * as detektiv from '../exercises/detektiv.js';
 import * as natuerlich from '../exercises/natuerlich.js';
 import * as fehler from '../exercises/fehler.js';
+import * as umformen from '../exercises/umformen.js';
+import * as kurz from '../exercises/kurz.js';
 
-const EX = { satzbau, konnektor, luecke, detektiv, natuerlich, fehler };
+const EX = { satzbau, konnektor, luecke, detektiv, natuerlich, fehler, umformen, kurz };
 const AUFGABE = Object.fromEntries(Object.keys(EX).map(t => [t, 'aufgabe_' + t]));
 
 // regel: bei einem Satzbau-Fehler die verletzte Regel – dann wird nur sie gezeigt (offen)

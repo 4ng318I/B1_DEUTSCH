@@ -1,0 +1,760 @@
+[
+ {
+  "id": "kur-01",
+  "block": "abteilung",
+  "es": "La línea vuelve a funcionar.",
+  "gram": [
+   "g-nebensatz",
+   "k-konj2-modal"
+  ],
+  "modo": "ohne",
+  "auftrag": "Dilo sin verbo modal.",
+  "satz": "Ich möchte Ihnen sagen, dass die Linie wieder läuft.",
+  "modelo": "Die Linie läuft wieder.",
+  "aceptadas": [
+   "Die Linie läuft wieder.",
+   "Die Linie läuft jetzt wieder.",
+   "Die Linie funktioniert wieder."
+  ],
+  "hinweis": "Di solo el dato. «Ich möchte Ihnen sagen, dass …» no añade información."
+ },
+ {
+  "id": "kur-02",
+  "block": "abteilung",
+  "es": "Pásame el esquema eléctrico, por favor.",
+  "gram": [
+   "g-verb2"
+  ],
+  "modo": "ohne",
+  "auftrag": "Dilo sin verbo modal.",
+  "satz": "Kannst du mir bitte den Schaltplan geben?",
+  "modelo": "Gib mir bitte den Schaltplan.",
+  "aceptadas": [
+   "Gib mir bitte den Schaltplan.",
+   "Gibst du mir bitte den Schaltplan?",
+   "Bitte gib mir den Schaltplan.",
+   "Gib mir mal den Schaltplan."
+  ],
+  "hinweis": "Una petición entre compañeros: imperativo con bitte, o presente en pregunta (Gibst du …?)."
+ },
+ {
+  "id": "kur-03",
+  "block": "abteilung",
+  "es": "Hoy revisamos la máquina.",
+  "gram": [
+   "g-verb2",
+   "g-passiv"
+  ],
+  "modo": "ohne",
+  "auftrag": "Dilo sin verbo modal.",
+  "satz": "Wir müssen die Maschine heute prüfen.",
+  "modelo": "Wir prüfen die Maschine heute.",
+  "aceptadas": [
+   "Wir prüfen die Maschine heute.",
+   "Wir prüfen heute die Maschine.",
+   "Heute prüfen wir die Maschine.",
+   "Die Maschine wird heute geprüft.",
+   "Heute wird die Maschine geprüft."
+  ],
+  "hinweis": "El presente ya dice que lo vais a hacer. También vale la pasiva (wird … geprüft)."
+ },
+ {
+  "id": "kur-04",
+  "block": "termin",
+  "es": "Venga mañana a las ocho, por favor.",
+  "gram": [
+   "g-verb2"
+  ],
+  "modo": "ohne",
+  "auftrag": "Dilo sin verbo modal.",
+  "satz": "Sie sollen bitte morgen um acht kommen.",
+  "modelo": "Kommen Sie bitte morgen um acht.",
+  "aceptadas": [
+   "Kommen Sie bitte morgen um acht.",
+   "Bitte kommen Sie morgen um acht.",
+   "Kommen Sie bitte morgen um acht Uhr.",
+   "Kommen Sie morgen bitte um acht."
+  ],
+  "hinweis": "Imperativo con Sie: el verbo va primero (Kommen Sie …)."
+ },
+ {
+  "id": "kur-05",
+  "block": "dienstleister",
+  "es": "Mañana llamo yo al proveedor.",
+  "gram": [
+   "g-klammer",
+   "k-n-dekl"
+  ],
+  "modo": "ohne",
+  "auftrag": "Dilo sin verbo modal.",
+  "satz": "Ich will morgen den Lieferanten anrufen.",
+  "modelo": "Ich rufe morgen den Lieferanten an.",
+  "aceptadas": [
+   "Ich rufe morgen den Lieferanten an.",
+   "Morgen rufe ich den Lieferanten an.",
+   "Ich rufe den Lieferanten morgen an."
+  ],
+  "hinweis": "Presente + morgen. Ojo: anrufen es separable → rufe … an."
+ },
+ {
+  "id": "kur-06",
+  "block": "email",
+  "es": "Envíeme la factura, por favor.",
+  "gram": [
+   "g-verb2",
+   "k-konj2-modal"
+  ],
+  "modo": "ohne",
+  "auftrag": "Dilo sin verbo modal.",
+  "satz": "Könnten Sie mir vielleicht die Rechnung schicken?",
+  "modelo": "Schicken Sie mir bitte die Rechnung.",
+  "aceptadas": [
+   "Schicken Sie mir bitte die Rechnung.",
+   "Bitte schicken Sie mir die Rechnung.",
+   "Schicken Sie mir bitte die Rechnung zu."
+  ],
+  "hinweis": "En un correo, el imperativo con bitte es cortés y claro."
+ },
+ {
+  "id": "kur-07",
+  "block": "abteilung",
+  "es": "Aquí está prohibido fumar.",
+  "gram": [
+   "g-verb2"
+  ],
+  "modo": "ohne",
+  "auftrag": "Dilo sin verbo modal.",
+  "satz": "Man darf hier nicht rauchen.",
+  "modelo": "Rauchen ist hier verboten.",
+  "aceptadas": [
+   "Rauchen ist hier verboten.",
+   "Hier ist Rauchen verboten.",
+   "Rauchen verboten.",
+   "Hier ist das Rauchen verboten."
+  ],
+  "hinweis": "Las prohibiciones se dicen con «verboten»; el infinitivo (Rauchen) hace de sujeto."
+ },
+ {
+  "id": "kur-08",
+  "block": "abteilung",
+  "es": "Desconecta la corriente antes de abrir el cuadro.",
+  "gram": [
+   "k-bevor-nachdem",
+   "g-nebensatz"
+  ],
+  "modo": "ohne",
+  "auftrag": "Dilo sin verbo modal.",
+  "satz": "Du musst den Strom abschalten, bevor du den Schrank öffnen kannst.",
+  "modelo": "Schalte den Strom ab, bevor du den Schrank öffnest.",
+  "aceptadas": [
+   "Schalte den Strom ab, bevor du den Schrank öffnest.",
+   "Bevor du den Schrank öffnest, schalte den Strom ab.",
+   "Schalten Sie den Strom ab, bevor Sie den Schrank öffnen.",
+   "Bevor Sie den Schrank öffnen, schalten Sie den Strom ab."
+  ],
+  "hinweis": "Una instrucción de seguridad: imperativo. En la subordinada basta el presente (öffnest)."
+ },
+ {
+  "id": "kur-09",
+  "block": "dienstleister",
+  "es": "¿Y cuándo viene el técnico?",
+  "gram": [
+   "g-verb2",
+   "g-ob"
+  ],
+  "modo": "ohne",
+  "auftrag": "Dilo sin verbo modal.",
+  "satz": "Ich möchte gern wissen, wann der Techniker kommen kann.",
+  "modelo": "Wann kommt der Techniker?",
+  "aceptadas": [
+   "Wann kommt der Techniker?",
+   "Wann kommt der Techniker denn?",
+   "Sagen Sie mir bitte, wann der Techniker kommt."
+  ],
+  "hinweis": "Pregunta directa: interrogativo + verbo + sujeto."
+ },
+ {
+  "id": "kur-10",
+  "block": "abteilung",
+  "es": "Hagamos una pausa.",
+  "gram": [
+   "k-konj2-modal"
+  ],
+  "modo": "ohne",
+  "auftrag": "Dilo sin verbo modal.",
+  "satz": "Wir sollten vielleicht eine Pause machen.",
+  "modelo": "Machen wir eine Pause.",
+  "aceptadas": [
+   "Machen wir eine Pause.",
+   "Lass uns eine Pause machen.",
+   "Lasst uns eine Pause machen.",
+   "Wir machen jetzt eine Pause."
+  ],
+  "hinweis": "Propuesta: «Machen wir …» o «Lass uns …»."
+ },
+ {
+  "id": "kur-11",
+  "block": "anfrage",
+  "es": "¿Necesita ayuda?",
+  "gram": [
+   "g-verb2"
+  ],
+  "modo": "ohne",
+  "auftrag": "Dilo sin verbo modal.",
+  "satz": "Kann ich Ihnen helfen?",
+  "modelo": "Brauchen Sie Hilfe?",
+  "aceptadas": [
+   "Brauchen Sie Hilfe?",
+   "Brauchen Sie vielleicht Hilfe?",
+   "Brauchen Sie meine Hilfe?"
+  ],
+  "hinweis": "«brauchen» + sustantivo evita el modal."
+ },
+ {
+  "id": "kur-12",
+  "block": "dienstleister",
+  "es": "Por desgracia, la pieza no llega.",
+  "gram": [
+   "g-nebensatz"
+  ],
+  "modo": "ohne",
+  "auftrag": "Dilo sin verbo modal.",
+  "satz": "Ich muss leider sagen, dass das Teil nicht kommen kann.",
+  "modelo": "Das Teil kommt leider nicht.",
+  "aceptadas": [
+   "Das Teil kommt leider nicht.",
+   "Leider kommt das Teil nicht.",
+   "Das Teil kommt leider nicht rechtzeitig."
+  ],
+  "hinweis": "Malas noticias, en una frase corta: «Das Teil kommt leider nicht»."
+ },
+ {
+  "id": "kur-13",
+  "block": "abteilung",
+  "es": "Resolvemos el problema rápido.",
+  "gram": [
+   "g-klammer"
+  ],
+  "modo": "ohne",
+  "auftrag": "Dilo sin verbo modal.",
+  "satz": "Wir wollen das Problem schnell lösen können.",
+  "modelo": "Wir lösen das Problem schnell.",
+  "aceptadas": [
+   "Wir lösen das Problem schnell.",
+   "Wir lösen das Problem so schnell wie möglich.",
+   "Das Problem wird schnell gelöst."
+  ],
+  "hinweis": "Dos modales (wollen + können) sobran: el presente basta."
+ },
+ {
+  "id": "kur-14",
+  "block": "abteilung",
+  "es": "Manda el informe antes del viernes.",
+  "gram": [
+   "g-verb2"
+  ],
+  "modo": "ohne",
+  "auftrag": "Dilo sin verbo modal.",
+  "satz": "Du kannst den Bericht bis Freitag schicken.",
+  "modelo": "Schick den Bericht bis Freitag.",
+  "aceptadas": [
+   "Schick den Bericht bis Freitag.",
+   "Schicke den Bericht bis Freitag.",
+   "Bitte schick den Bericht bis Freitag.",
+   "Schick bitte den Bericht bis Freitag."
+  ],
+  "hinweis": "Imperativo con du: schick (o schicke)."
+ },
+ {
+  "id": "kur-15",
+  "block": "anfrage",
+  "es": "El cliente pregunta si trabajamos el sábado.",
+  "gram": [
+   "g-ob"
+  ],
+  "modo": "ohne",
+  "auftrag": "Dilo sin verbo modal.",
+  "satz": "Der Kunde will wissen, ob wir am Samstag arbeiten müssen.",
+  "modelo": "Der Kunde fragt, ob wir am Samstag arbeiten.",
+  "aceptadas": [
+   "Der Kunde fragt, ob wir am Samstag arbeiten.",
+   "Der Kunde fragt, ob wir samstags arbeiten.",
+   "Der Kunde fragt: Arbeiten wir am Samstag?"
+  ],
+  "hinweis": "«wissen wollen» = fragen. En la pregunta indirecta basta el presente."
+ },
+ {
+  "id": "kur-16",
+  "block": "abteilung",
+  "es": "Me voy ya, recojo a mi hija.",
+  "gram": [
+   "g-nebensatz",
+   "g-klammer"
+  ],
+  "modo": "ohne",
+  "auftrag": "Dilo sin verbo modal.",
+  "satz": "Ich muss jetzt gehen, weil ich meine Tochter abholen muss.",
+  "modelo": "Ich gehe jetzt, ich hole meine Tochter ab.",
+  "aceptadas": [
+   "Ich gehe jetzt, ich hole meine Tochter ab.",
+   "Ich gehe jetzt, weil ich meine Tochter abhole.",
+   "Ich gehe jetzt. Ich hole meine Tochter ab.",
+   "Ich hole jetzt meine Tochter ab."
+  ],
+  "hinweis": "Dos «muss» en la misma frase sobran. El presente explica el motivo."
+ },
+ {
+  "id": "kur-17",
+  "block": "abteilung",
+  "es": "Apaga la luz, por favor.",
+  "gram": [
+   "g-klammer"
+  ],
+  "modo": "ohne",
+  "auftrag": "Dilo sin verbo modal.",
+  "satz": "Kannst du bitte das Licht ausmachen?",
+  "modelo": "Mach bitte das Licht aus.",
+  "aceptadas": [
+   "Mach bitte das Licht aus.",
+   "Bitte mach das Licht aus.",
+   "Machst du bitte das Licht aus?",
+   "Mach mal das Licht aus."
+  ],
+  "hinweis": "ausmachen es separable: mach … aus."
+ },
+ {
+  "id": "kur-18",
+  "block": "abteilung",
+  "es": "Empezamos a las seis.",
+  "gram": [
+   "g-klammer"
+  ],
+  "modo": "ohne",
+  "auftrag": "Dilo sin verbo modal.",
+  "satz": "Wir müssen um sechs Uhr anfangen.",
+  "modelo": "Wir fangen um sechs Uhr an.",
+  "aceptadas": [
+   "Wir fangen um sechs Uhr an.",
+   "Um sechs Uhr fangen wir an.",
+   "Wir beginnen um sechs Uhr.",
+   "Wir fangen um sechs an."
+  ],
+  "hinweis": "anfangen es separable: fangen … an."
+ },
+ {
+  "id": "kur-19",
+  "block": "abteilung",
+  "es": "Entre en la sala solo con casco.",
+  "gram": [
+   "g-verb2"
+  ],
+  "modo": "ohne",
+  "auftrag": "Dilo sin verbo modal.",
+  "satz": "Sie dürfen den Raum nur mit Helm betreten.",
+  "modelo": "Betreten Sie den Raum nur mit Helm.",
+  "aceptadas": [
+   "Betreten Sie den Raum nur mit Helm.",
+   "Bitte betreten Sie den Raum nur mit Helm.",
+   "Den Raum nur mit Helm betreten."
+  ],
+  "hinweis": "Una norma se dice con imperativo o con infinitivo (como en los carteles)."
+ },
+ {
+  "id": "kur-20",
+  "block": "termin",
+  "es": "¿Tiene tiempo mañana?",
+  "gram": [
+   "g-konj2",
+   "g-ob"
+  ],
+  "modo": "ohne",
+  "auftrag": "Dilo sin verbo modal.",
+  "satz": "Ich wollte fragen, ob Sie morgen Zeit haben könnten.",
+  "modelo": "Haben Sie morgen Zeit?",
+  "aceptadas": [
+   "Haben Sie morgen Zeit?",
+   "Hätten Sie morgen Zeit?",
+   "Haben Sie vielleicht morgen Zeit?"
+  ],
+  "hinweis": "Pregunta directa. «Hätten Sie …?» es Konjunktiv II de haben, no un modal: también vale."
+ },
+ {
+  "id": "kur-21",
+  "block": "dienstleister",
+  "es": "El técnico vino ayer. Cambió el motor caliente.",
+  "gram": [
+   "g-relativ",
+   "g-perfekt"
+  ],
+  "modo": "teilen",
+  "auftrag": "Parte la frase en dos frases cortas.",
+  "satz": "Der Techniker, der gestern gekommen ist, hat den Motor, der sehr heiß war, ausgetauscht.",
+  "modelo": "Der Techniker ist gestern gekommen. Er hat den heißen Motor ausgetauscht.",
+  "aceptadas": [
+   "Der Techniker ist gestern gekommen. Er hat den heißen Motor ausgetauscht.",
+   "Gestern ist der Techniker gekommen. Er hat den heißen Motor ausgetauscht.",
+   "Der Techniker kam gestern. Er hat den heißen Motor ausgetauscht.",
+   "Der Motor war sehr heiß. Der Techniker hat ihn gestern ausgetauscht."
+  ],
+  "hinweis": "Dos relativas en una frase es mucho. Una idea por frase; la segunda empieza con «Er»."
+ },
+ {
+  "id": "kur-22",
+  "block": "dienstleister",
+  "es": "El proveedor no envió la pieza. Por eso tuvimos que parar la línea.",
+  "gram": [
+   "g-nebensatz",
+   "k-deshalb-da"
+  ],
+  "modo": "teilen",
+  "auftrag": "Parte la frase en dos frases cortas.",
+  "satz": "Weil der Lieferant das Teil nicht geschickt hat, mussten wir die Linie stoppen.",
+  "modelo": "Der Lieferant hat das Teil nicht geschickt. Deshalb mussten wir die Linie stoppen.",
+  "aceptadas": [
+   "Der Lieferant hat das Teil nicht geschickt. Deshalb mussten wir die Linie stoppen.",
+   "Der Lieferant hat das Teil nicht geschickt. Deswegen mussten wir die Linie stoppen.",
+   "Der Lieferant hat das Teil nicht geschickt. Darum mussten wir die Linie stoppen.",
+   "Der Lieferant hat das Teil nicht geschickt. Wir mussten die Linie stoppen."
+  ],
+  "hinweis": "weil → dos frases unidas con deshalb (posición 1, verbo detrás)."
+ },
+ {
+  "id": "kur-23",
+  "block": "anfrage",
+  "es": "He llamado a la compañera. Se encarga de los pedidos.",
+  "gram": [
+   "g-relativ"
+  ],
+  "modo": "teilen",
+  "auftrag": "Parte la frase en dos frases cortas.",
+  "satz": "Ich habe die Kollegin angerufen, die für die Bestellungen zuständig ist.",
+  "modelo": "Ich habe die Kollegin angerufen. Sie ist für die Bestellungen zuständig.",
+  "aceptadas": [
+   "Ich habe die Kollegin angerufen. Sie ist für die Bestellungen zuständig.",
+   "Ich habe die Kollegin angerufen. Sie ist zuständig für die Bestellungen.",
+   "Die Kollegin ist für die Bestellungen zuständig. Ich habe sie angerufen."
+  ],
+  "hinweis": "El pronombre relativo (die) se convierte en un pronombre personal (sie) al principio de la segunda frase."
+ },
+ {
+  "id": "kur-24",
+  "block": "abteilung",
+  "es": "La máquina es nueva. Aun así se para a menudo.",
+  "gram": [
+   "g-obwohl"
+  ],
+  "modo": "teilen",
+  "auftrag": "Parte la frase en dos frases cortas.",
+  "satz": "Obwohl die Maschine neu ist, bleibt sie oft stehen.",
+  "modelo": "Die Maschine ist neu. Trotzdem bleibt sie oft stehen.",
+  "aceptadas": [
+   "Die Maschine ist neu. Trotzdem bleibt sie oft stehen.",
+   "Die Maschine ist neu. Aber sie bleibt oft stehen.",
+   "Die Maschine ist neu. Sie bleibt aber oft stehen.",
+   "Die Maschine ist neu. Sie bleibt trotzdem oft stehen."
+  ],
+  "hinweis": "obwohl → dos frases con trotzdem o aber."
+ },
+ {
+  "id": "kur-25",
+  "block": "abteilung",
+  "es": "Encontramos el fallo. Luego cambiamos el contactor y arrancamos la línea.",
+  "gram": [
+   "k-bevor-nachdem",
+   "g-perfekt"
+  ],
+  "modo": "teilen",
+  "auftrag": "Parte la frase en dos frases cortas.",
+  "satz": "Nachdem wir den Fehler gefunden hatten, haben wir den Schütz getauscht und die Linie wieder gestartet.",
+  "modelo": "Wir haben den Fehler gefunden. Dann haben wir den Schütz getauscht und die Linie wieder gestartet.",
+  "aceptadas": [
+   "Wir haben den Fehler gefunden. Dann haben wir den Schütz getauscht und die Linie wieder gestartet.",
+   "Wir haben den Fehler gefunden. Danach haben wir den Schütz getauscht und die Linie wieder gestartet.",
+   "Zuerst haben wir den Fehler gefunden. Dann haben wir den Schütz getauscht und die Linie wieder gestartet.",
+   "Wir fanden den Fehler. Dann tauschten wir den Schütz und starteten die Linie wieder."
+  ],
+  "hinweis": "nachdem → primero una frase, después «Dann …» o «Danach …». Así no hace falta el Plusquamperfekt."
+ },
+ {
+  "id": "kur-26",
+  "block": "email",
+  "es": "Me ha enviado una factura. Tengo una pregunta sobre ella.",
+  "gram": [
+   "g-relativ",
+   "g-nebensatz"
+  ],
+  "modo": "teilen",
+  "auftrag": "Parte la frase en dos frases cortas.",
+  "satz": "Ich schreibe Ihnen, weil ich eine Frage zu der Rechnung habe, die Sie mir geschickt haben.",
+  "modelo": "Sie haben mir eine Rechnung geschickt. Ich habe eine Frage dazu.",
+  "aceptadas": [
+   "Sie haben mir eine Rechnung geschickt. Ich habe eine Frage dazu.",
+   "Sie haben mir eine Rechnung geschickt. Dazu habe ich eine Frage.",
+   "Ich habe eine Frage zu Ihrer Rechnung. Sie haben sie mir geschickt."
+  ],
+  "hinweis": "En un correo, primero el contexto y después la pregunta. «dazu» = sobre eso."
+ },
+ {
+  "id": "kur-27",
+  "block": "abteilung",
+  "es": "El cliente viene mañana. Por eso hoy tenemos que ordenar la nave.",
+  "gram": [
+   "k-deshalb-da"
+  ],
+  "modo": "teilen",
+  "auftrag": "Parte la frase en dos frases cortas.",
+  "satz": "Da der Kunde morgen kommt, müssen wir heute die Halle aufräumen.",
+  "modelo": "Der Kunde kommt morgen. Deshalb müssen wir heute die Halle aufräumen.",
+  "aceptadas": [
+   "Der Kunde kommt morgen. Deshalb müssen wir heute die Halle aufräumen.",
+   "Der Kunde kommt morgen. Deshalb müssen wir die Halle heute aufräumen.",
+   "Morgen kommt der Kunde. Deshalb räumen wir heute die Halle auf.",
+   "Der Kunde kommt morgen. Wir müssen heute die Halle aufräumen."
+  ],
+  "hinweis": "da → deshalb en la segunda frase."
+ },
+ {
+  "id": "kur-28",
+  "block": "abteilung",
+  "es": "Trabajo todos los días con un compañero. Es de Polonia.",
+  "gram": [
+   "k-relativ-dativ",
+   "k-n-dekl"
+  ],
+  "modo": "teilen",
+  "auftrag": "Parte la frase en dos frases cortas.",
+  "satz": "Der Kollege, mit dem ich jeden Tag arbeite, kommt aus Polen.",
+  "modelo": "Ich arbeite jeden Tag mit einem Kollegen. Er kommt aus Polen.",
+  "aceptadas": [
+   "Ich arbeite jeden Tag mit einem Kollegen. Er kommt aus Polen.",
+   "Ich arbeite jeden Tag mit dem Kollegen. Er kommt aus Polen.",
+   "Der Kollege kommt aus Polen. Ich arbeite jeden Tag mit ihm.",
+   "Mein Kollege kommt aus Polen. Ich arbeite jeden Tag mit ihm."
+  ],
+  "hinweis": "mit dem (relativo) → mit ihm (pronombre). Ojo: Kollege es N-Deklination → mit einem Kollegen."
+ },
+ {
+  "id": "kur-29",
+  "block": "abteilung",
+  "es": "La temperatura es demasiado alta. Entonces el motor se apaga solo.",
+  "gram": [
+   "g-wennals"
+  ],
+  "modo": "teilen",
+  "auftrag": "Parte la frase en dos frases cortas.",
+  "satz": "Wenn die Temperatur zu hoch ist, schaltet sich der Motor automatisch ab.",
+  "modelo": "Die Temperatur ist zu hoch. Dann schaltet sich der Motor automatisch ab.",
+  "aceptadas": [
+   "Die Temperatur ist zu hoch. Dann schaltet sich der Motor automatisch ab.",
+   "Ist die Temperatur zu hoch? Dann schaltet sich der Motor automatisch ab.",
+   "Die Temperatur ist zu hoch. Dann schaltet der Motor automatisch ab."
+  ],
+  "hinweis": "wenn → condición en una frase y «Dann …» en la siguiente."
+ },
+ {
+  "id": "kur-30",
+  "block": "abteilung",
+  "es": "Hoy llego más tarde. Tengo que ir al médico.",
+  "gram": [
+   "g-nebensatz"
+  ],
+  "modo": "teilen",
+  "auftrag": "Parte la frase en dos frases cortas.",
+  "satz": "Ich komme heute später, weil ich zum Arzt muss.",
+  "modelo": "Ich komme heute später. Ich muss zum Arzt.",
+  "aceptadas": [
+   "Ich komme heute später. Ich muss zum Arzt.",
+   "Ich muss zum Arzt. Deshalb komme ich heute später.",
+   "Ich komme heute später. Ich muss nämlich zum Arzt.",
+   "Ich muss zum Arzt. Ich komme heute später."
+  ],
+  "hinweis": "Dos frases cortas: primero la noticia, después el motivo (o al revés con deshalb)."
+ },
+ {
+  "id": "kur-31",
+  "block": "dienstleister",
+  "es": "Pedimos la entrega hace tres semanas. Todavía no ha llegado.",
+  "gram": [
+   "g-relativ"
+  ],
+  "modo": "teilen",
+  "auftrag": "Parte la frase en dos frases cortas.",
+  "satz": "Die Lieferung, die wir vor drei Wochen bestellt haben, ist immer noch nicht da.",
+  "modelo": "Wir haben die Lieferung vor drei Wochen bestellt. Sie ist immer noch nicht da.",
+  "aceptadas": [
+   "Wir haben die Lieferung vor drei Wochen bestellt. Sie ist immer noch nicht da.",
+   "Vor drei Wochen haben wir die Lieferung bestellt. Sie ist immer noch nicht da.",
+   "Wir haben vor drei Wochen bestellt. Die Lieferung ist immer noch nicht da."
+  ],
+  "hinweis": "La relativa se convierte en la primera frase; la segunda empieza con «Sie»."
+ },
+ {
+  "id": "kur-32",
+  "block": "abteilung",
+  "es": "La señora Krüger necesita el informe. Escríbelo antes de irte a casa.",
+  "gram": [
+   "g-relativ",
+   "k-bevor-nachdem"
+  ],
+  "modo": "teilen",
+  "auftrag": "Parte la frase en dos frases cortas.",
+  "satz": "Bevor du nach Hause gehst, schreib bitte den Bericht, den Frau Krüger braucht.",
+  "modelo": "Frau Krüger braucht den Bericht. Schreib ihn bitte, bevor du nach Hause gehst.",
+  "aceptadas": [
+   "Frau Krüger braucht den Bericht. Schreib ihn bitte, bevor du nach Hause gehst.",
+   "Frau Krüger braucht den Bericht. Bitte schreib ihn, bevor du nach Hause gehst.",
+   "Frau Krüger braucht den Bericht. Schreib ihn bitte vor dem Feierabend."
+  ],
+  "hinweis": "Primero el motivo, después la petición. den (relativo) → ihn."
+ },
+ {
+  "id": "kur-33",
+  "block": "termin",
+  "es": "La reunión se ha aplazado. No lo sabía.",
+  "gram": [
+   "g-passiv",
+   "g-nebensatz"
+  ],
+  "modo": "teilen",
+  "auftrag": "Parte la frase en dos frases cortas.",
+  "satz": "Ich habe nicht gewusst, dass die Besprechung verschoben wurde.",
+  "modelo": "Die Besprechung wurde verschoben. Das habe ich nicht gewusst.",
+  "aceptadas": [
+   "Die Besprechung wurde verschoben. Das habe ich nicht gewusst.",
+   "Die Besprechung wurde verschoben. Das wusste ich nicht.",
+   "Die Besprechung ist verschoben worden. Das wusste ich nicht.",
+   "Die Besprechung ist verschoben. Das wusste ich nicht."
+  ],
+  "hinweis": "La información nueva primero; «Das …» resume la frase anterior."
+ },
+ {
+  "id": "kur-34",
+  "block": "abteilung",
+  "es": "Jonas revisa los cables. Mientras tanto, Ana habla con el proveedor.",
+  "gram": [
+   "k-temporal"
+  ],
+  "modo": "teilen",
+  "auftrag": "Parte la frase en dos frases cortas.",
+  "satz": "Während Jonas die Kabel prüft, telefoniert Ana mit dem Lieferanten.",
+  "modelo": "Jonas prüft die Kabel. Gleichzeitig telefoniert Ana mit dem Lieferanten.",
+  "aceptadas": [
+   "Jonas prüft die Kabel. Gleichzeitig telefoniert Ana mit dem Lieferanten.",
+   "Jonas prüft die Kabel. In der Zeit telefoniert Ana mit dem Lieferanten.",
+   "Jonas prüft die Kabel. Ana telefoniert mit dem Lieferanten."
+  ],
+  "hinweis": "während → «Gleichzeitig …» (al mismo tiempo) en la segunda frase."
+ },
+ {
+  "id": "kur-35",
+  "block": "abteilung",
+  "es": "Soy nuevo en la empresa. Por eso aún no conozco a todos los compañeros.",
+  "gram": [
+   "k-deshalb-da"
+  ],
+  "modo": "teilen",
+  "auftrag": "Parte la frase en dos frases cortas.",
+  "satz": "Da ich neu in der Firma bin, kenne ich noch nicht alle Kollegen.",
+  "modelo": "Ich bin neu in der Firma. Deshalb kenne ich noch nicht alle Kollegen.",
+  "aceptadas": [
+   "Ich bin neu in der Firma. Deshalb kenne ich noch nicht alle Kollegen.",
+   "Ich bin neu in der Firma. Darum kenne ich noch nicht alle Kollegen.",
+   "Ich bin neu in der Firma. Ich kenne noch nicht alle Kollegen."
+  ],
+  "hinweis": "da → deshalb (o simplemente dos frases seguidas)."
+ },
+ {
+  "id": "kur-36",
+  "block": "abteilung",
+  "es": "Trabajo para una empresa. Fabrica piezas para coches.",
+  "gram": [
+   "g-relativ"
+  ],
+  "modo": "teilen",
+  "auftrag": "Parte la frase en dos frases cortas.",
+  "satz": "Die Firma, für die ich arbeite, produziert Teile für Autos.",
+  "modelo": "Ich arbeite für eine Firma. Sie produziert Teile für Autos.",
+  "aceptadas": [
+   "Ich arbeite für eine Firma. Sie produziert Teile für Autos.",
+   "Ich arbeite für eine Firma. Sie stellt Teile für Autos her.",
+   "Ich arbeite für eine Firma. Die Firma produziert Teile für Autos."
+  ],
+  "hinweis": "für die (relativo) → primera frase con «für eine Firma»; la segunda empieza con «Sie»."
+ },
+ {
+  "id": "kur-37",
+  "block": "abteilung",
+  "es": "Mi coche no arrancó. Por eso llegué tarde.",
+  "gram": [
+   "g-nebensatz",
+   "g-perfekt"
+  ],
+  "modo": "teilen",
+  "auftrag": "Parte la frase en dos frases cortas.",
+  "satz": "Ich bin zu spät gekommen, weil mein Auto nicht angesprungen ist.",
+  "modelo": "Mein Auto ist nicht angesprungen. Deshalb bin ich zu spät gekommen.",
+  "aceptadas": [
+   "Mein Auto ist nicht angesprungen. Deshalb bin ich zu spät gekommen.",
+   "Mein Auto ist nicht angesprungen. Darum bin ich zu spät gekommen.",
+   "Mein Auto ist nicht angesprungen. Deswegen bin ich zu spät gekommen.",
+   "Ich bin zu spät gekommen. Mein Auto ist nicht angesprungen."
+  ],
+  "hinweis": "Causa primero y consecuencia con deshalb, o al revés sin conector."
+ },
+ {
+  "id": "kur-38",
+  "block": "termin",
+  "es": "El mantenimiento estaba previsto para mayo. Lo hacemos ya en abril.",
+  "gram": [
+   "g-relativ",
+   "g-zuinf"
+  ],
+  "modo": "teilen",
+  "auftrag": "Parte la frase en dos frases cortas.",
+  "satz": "Wir haben beschlossen, dass wir die Wartung, die eigentlich im Mai geplant war, schon im April machen.",
+  "modelo": "Die Wartung war im Mai geplant. Wir machen sie schon im April.",
+  "aceptadas": [
+   "Die Wartung war im Mai geplant. Wir machen sie schon im April.",
+   "Die Wartung war eigentlich im Mai geplant. Wir machen sie schon im April.",
+   "Wir machen die Wartung schon im April. Eigentlich war sie im Mai geplant."
+  ],
+  "hinweis": "Tres niveles (dass + relativa) es demasiado. Dos frases: el plan y el cambio."
+ },
+ {
+  "id": "kur-39",
+  "block": "abteilung",
+  "es": "Revisamos cada pieza dos veces. Así los clientes están contentos.",
+  "gram": [
+   "g-damit"
+  ],
+  "modo": "teilen",
+  "auftrag": "Parte la frase en dos frases cortas.",
+  "satz": "Damit die Kunden zufrieden sind, prüfen wir jedes Teil zweimal.",
+  "modelo": "Wir prüfen jedes Teil zweimal. So sind die Kunden zufrieden.",
+  "aceptadas": [
+   "Wir prüfen jedes Teil zweimal. So sind die Kunden zufrieden.",
+   "Wir prüfen jedes Teil zweimal. Dann sind die Kunden zufrieden.",
+   "Wir prüfen jedes Teil zweimal. So bleiben die Kunden zufrieden."
+  ],
+  "hinweis": "damit → «So …» (así) en la segunda frase."
+ },
+ {
+  "id": "kur-40",
+  "block": "abteilung",
+  "es": "Entré en la nave. La línea ya funcionaba otra vez.",
+  "gram": [
+   "g-wennals",
+   "g-praeteritum"
+  ],
+  "modo": "teilen",
+  "auftrag": "Parte la frase en dos frases cortas.",
+  "satz": "Als ich in die Halle kam, lief die Linie schon wieder.",
+  "modelo": "Ich kam in die Halle. Die Linie lief schon wieder.",
+  "aceptadas": [
+   "Ich kam in die Halle. Die Linie lief schon wieder.",
+   "Ich kam in die Halle. Da lief die Linie schon wieder.",
+   "Ich bin in die Halle gekommen. Die Linie lief schon wieder."
+  ],
+  "hinweis": "als → dos frases en Präteritum; «Da …» une las dos."
+ }
+]

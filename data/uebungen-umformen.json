@@ -1,0 +1,718 @@
+[
+ {
+  "id": "umf-01",
+  "block": "abteilung",
+  "es": "El lunes no pude encontrar el fallo.",
+  "gram": [
+   "g-praeteritum",
+   "k-praeteritum"
+  ],
+  "auftrag": "Pasa a Präteritum.",
+  "satz": "Am Montag kann ich den Fehler nicht finden.",
+  "modelo": "Am Montag konnte ich den Fehler nicht finden.",
+  "aceptadas": [
+   "Am Montag konnte ich den Fehler nicht finden.",
+   "Ich konnte am Montag den Fehler nicht finden.",
+   "Ich konnte den Fehler am Montag nicht finden."
+  ],
+  "hinweis": "können → konnte (sin Umlaut). El resto de la frase no cambia."
+ },
+ {
+  "id": "umf-02",
+  "block": "dienstleister",
+  "es": "El técnico vino a las ocho y revisó la instalación.",
+  "gram": [
+   "g-praeteritum",
+   "k-praeteritum"
+  ],
+  "auftrag": "Pasa a Präteritum.",
+  "satz": "Der Techniker kommt um acht Uhr und prüft die Anlage.",
+  "modelo": "Der Techniker kam um acht Uhr und prüfte die Anlage.",
+  "aceptadas": [
+   "Der Techniker kam um acht Uhr und prüfte die Anlage.",
+   "Um acht Uhr kam der Techniker und prüfte die Anlage.",
+   "Der Techniker kam um 8 Uhr und prüfte die Anlage.",
+   "Der Techniker kam um acht und prüfte die Anlage."
+  ],
+  "hinweis": "kommen es irregular (kam); prüfen es regular (prüfte)."
+ },
+ {
+  "id": "umf-03",
+  "block": "abteilung",
+  "es": "No teníamos tiempo; por eso tuvimos que aplazar la reunión.",
+  "gram": [
+   "g-praeteritum",
+   "k-deshalb-da"
+  ],
+  "auftrag": "Pasa a Präteritum.",
+  "satz": "Wir haben keine Zeit, deshalb müssen wir die Besprechung verschieben.",
+  "modelo": "Wir hatten keine Zeit, deshalb mussten wir die Besprechung verschieben.",
+  "aceptadas": [
+   "Wir hatten keine Zeit, deshalb mussten wir die Besprechung verschieben.",
+   "Wir hatten keine Zeit. Deshalb mussten wir die Besprechung verschieben.",
+   "Wir hatten keine Zeit, deswegen mussten wir die Besprechung verschieben.",
+   "Wir hatten keine Zeit und mussten deshalb die Besprechung verschieben."
+  ],
+  "hinweis": "haben → hatten, müssen → mussten. Detrás de deshalb sigue el verbo."
+ },
+ {
+  "id": "umf-04",
+  "block": "abteilung",
+  "es": "La línea se paró de repente.",
+  "gram": [
+   "g-praeteritum",
+   "k-praeteritum"
+  ],
+  "auftrag": "Pasa a Präteritum.",
+  "satz": "Die Linie bleibt plötzlich stehen.",
+  "modelo": "Die Linie blieb plötzlich stehen.",
+  "aceptadas": [
+   "Die Linie blieb plötzlich stehen.",
+   "Plötzlich blieb die Linie stehen.",
+   "Die Linie blieb auf einmal stehen."
+  ],
+  "hinweis": "bleiben es irregular: blieb. «stehen» se queda al final."
+ },
+ {
+  "id": "umf-05",
+  "block": "abteilung",
+  "es": "Fui al almacén y traje un contactor nuevo.",
+  "gram": [
+   "g-praeteritum"
+  ],
+  "auftrag": "Pasa a Präteritum.",
+  "satz": "Ich gehe ins Lager und hole einen neuen Schütz.",
+  "modelo": "Ich ging ins Lager und holte einen neuen Schütz.",
+  "aceptadas": [
+   "Ich ging ins Lager und holte einen neuen Schütz.",
+   "Ich ging in das Lager und holte einen neuen Schütz.",
+   "Ich ging zum Lager und holte einen neuen Schütz."
+  ],
+  "hinweis": "gehen → ging (irregular), holen → holte (regular)."
+ },
+ {
+  "id": "umf-06",
+  "block": "telefon",
+  "es": "La señora Krüger llamó y preguntó por el informe.",
+  "gram": [
+   "g-praeteritum",
+   "g-rektion"
+  ],
+  "auftrag": "Pasa a Präteritum.",
+  "satz": "Frau Krüger ruft an und fragt nach dem Bericht.",
+  "modelo": "Frau Krüger rief an und fragte nach dem Bericht.",
+  "aceptadas": [
+   "Frau Krüger rief an und fragte nach dem Bericht.",
+   "Frau Krüger rief an. Sie fragte nach dem Bericht.",
+   "Frau Krüger rief an und erkundigte sich nach dem Bericht."
+  ],
+  "hinweis": "anrufen → rief … an (el prefijo va al final), fragen → fragte."
+ },
+ {
+  "id": "umf-07",
+  "block": "abteilung",
+  "es": "Ayer fui al trabajo en bicicleta.",
+  "gram": [
+   "g-perfekt",
+   "k-perfekt"
+  ],
+  "auftrag": "Pasa a Perfekt (como al hablar).",
+  "satz": "Ich fuhr gestern mit dem Fahrrad zur Arbeit.",
+  "modelo": "Ich bin gestern mit dem Fahrrad zur Arbeit gefahren.",
+  "aceptadas": [
+   "Ich bin gestern mit dem Fahrrad zur Arbeit gefahren.",
+   "Gestern bin ich mit dem Fahrrad zur Arbeit gefahren.",
+   "Ich bin gestern mit dem Rad zur Arbeit gefahren.",
+   "Gestern bin ich mit dem Rad zur Arbeit gefahren."
+  ],
+  "hinweis": "fahren es un verbo de movimiento: sein + gefahren al final."
+ },
+ {
+  "id": "umf-08",
+  "block": "abteilung",
+  "es": "Encontramos el fallo después de dos horas.",
+  "gram": [
+   "g-perfekt"
+  ],
+  "auftrag": "Pasa a Perfekt (como al hablar).",
+  "satz": "Wir fanden den Fehler nach zwei Stunden.",
+  "modelo": "Wir haben den Fehler nach zwei Stunden gefunden.",
+  "aceptadas": [
+   "Wir haben den Fehler nach zwei Stunden gefunden.",
+   "Nach zwei Stunden haben wir den Fehler gefunden.",
+   "Wir haben nach zwei Stunden den Fehler gefunden."
+  ],
+  "hinweis": "finden → haben + gefunden (Partizip irregular)."
+ },
+ {
+  "id": "umf-09",
+  "block": "dienstleister",
+  "es": "Ayer el proveedor envió la factura.",
+  "gram": [
+   "g-perfekt"
+  ],
+  "auftrag": "Pasa a Perfekt (como al hablar).",
+  "satz": "Der Lieferant schickte gestern die Rechnung.",
+  "modelo": "Der Lieferant hat gestern die Rechnung geschickt.",
+  "aceptadas": [
+   "Der Lieferant hat gestern die Rechnung geschickt.",
+   "Gestern hat der Lieferant die Rechnung geschickt.",
+   "Der Lieferant hat die Rechnung gestern geschickt."
+  ],
+  "hinweis": "schicken → hat … geschickt."
+ },
+ {
+  "id": "umf-10",
+  "block": "abteilung",
+  "es": "Jonas se quedó en casa el sábado.",
+  "gram": [
+   "g-perfekt",
+   "k-perfekt"
+  ],
+  "auftrag": "Pasa a Perfekt (como al hablar).",
+  "satz": "Jonas blieb am Samstag zu Hause.",
+  "modelo": "Jonas ist am Samstag zu Hause geblieben.",
+  "aceptadas": [
+   "Jonas ist am Samstag zu Hause geblieben.",
+   "Am Samstag ist Jonas zu Hause geblieben.",
+   "Jonas ist am Samstag daheim geblieben."
+  ],
+  "hinweis": "bleiben forma el Perfekt con sein: ist … geblieben."
+ },
+ {
+  "id": "umf-11",
+  "block": "abteilung",
+  "es": "La bomba se repara.",
+  "gram": [
+   "g-passiv",
+   "k-passiv"
+  ],
+  "auftrag": "Pasa a Passiv. (Präsens)",
+  "satz": "Der Elektriker repariert die Pumpe.",
+  "modelo": "Die Pumpe wird repariert.",
+  "aceptadas": [
+   "Die Pumpe wird repariert.",
+   "Die Pumpe wird vom Elektriker repariert.",
+   "Die Pumpe wird von dem Elektriker repariert."
+  ],
+  "hinweis": "El objeto (die Pumpe) pasa a sujeto: wird + Partizip II al final."
+ },
+ {
+  "id": "umf-12",
+  "block": "dienstleister",
+  "es": "Cada conector se revisa dos veces.",
+  "gram": [
+   "g-passiv",
+   "k-passiv"
+  ],
+  "auftrag": "Pasa a Passiv. (Präsens)",
+  "satz": "Man prüft jeden Stecker zweimal.",
+  "modelo": "Jeder Stecker wird zweimal geprüft.",
+  "aceptadas": [
+   "Jeder Stecker wird zweimal geprüft.",
+   "Jeder Stecker wird zwei Mal geprüft.",
+   "Zweimal wird jeder Stecker geprüft."
+  ],
+  "hinweis": "Con «man» la pasiva no lleva von …: jeder Stecker (Nominativ) wird geprüft."
+ },
+ {
+  "id": "umf-13",
+  "block": "abteilung",
+  "es": "Las máquinas se apagan a las diez.",
+  "gram": [
+   "g-passiv"
+  ],
+  "auftrag": "Pasa a Passiv. (Präsens)",
+  "satz": "Wir schalten die Maschinen um zehn Uhr aus.",
+  "modelo": "Die Maschinen werden um zehn Uhr ausgeschaltet.",
+  "aceptadas": [
+   "Die Maschinen werden um zehn Uhr ausgeschaltet.",
+   "Um zehn Uhr werden die Maschinen ausgeschaltet.",
+   "Die Maschinen werden um 10 Uhr ausgeschaltet."
+  ],
+  "hinweis": "Plural → werden. ausschalten → ausgeschaltet (ge entre prefijo y verbo)."
+ },
+ {
+  "id": "umf-14",
+  "block": "abteilung",
+  "es": "Todos los compañeros están invitados a la fiesta.",
+  "gram": [
+   "g-passiv",
+   "k-passiv"
+  ],
+  "auftrag": "Pasa a Passiv. (Präsens)",
+  "satz": "Der Chef lädt alle Kollegen zur Feier ein.",
+  "modelo": "Alle Kollegen werden zur Feier eingeladen.",
+  "aceptadas": [
+   "Alle Kollegen werden zur Feier eingeladen.",
+   "Alle Kollegen werden vom Chef zur Feier eingeladen.",
+   "Alle Kollegen werden von dem Chef zur Feier eingeladen."
+  ],
+  "hinweis": "einladen → eingeladen. Quién invita va con von + Dativ (vom Chef)."
+ },
+ {
+  "id": "umf-15",
+  "block": "abteilung",
+  "es": "La producción se paró enseguida.",
+  "gram": [
+   "g-passiv",
+   "g-praeteritum"
+  ],
+  "auftrag": "Pasa a Passiv. (Präteritum)",
+  "satz": "Man stoppte die Produktion sofort.",
+  "modelo": "Die Produktion wurde sofort gestoppt.",
+  "aceptadas": [
+   "Die Produktion wurde sofort gestoppt.",
+   "Sofort wurde die Produktion gestoppt.",
+   "Die Produktion wurde gleich gestoppt."
+  ],
+  "hinweis": "Pasiva en pasado: wurde + Partizip II."
+ },
+ {
+  "id": "umf-16",
+  "block": "dienstleister",
+  "es": "La pieza de repuesto se entrega mañana.",
+  "gram": [
+   "g-passiv"
+  ],
+  "auftrag": "Pasa a Passiv. (Präsens)",
+  "satz": "Man liefert das Ersatzteil morgen.",
+  "modelo": "Das Ersatzteil wird morgen geliefert.",
+  "aceptadas": [
+   "Das Ersatzteil wird morgen geliefert.",
+   "Morgen wird das Ersatzteil geliefert.",
+   "Das Ersatzteil wird morgen angeliefert."
+  ],
+  "hinweis": "das Ersatzteil pasa a sujeto: wird … geliefert."
+ },
+ {
+  "id": "umf-17",
+  "block": "telefon",
+  "es": "Llego más tarde porque mi tren va con retraso.",
+  "gram": [
+   "g-nebensatz",
+   "g-konn1"
+  ],
+  "auftrag": "Une las dos frases con weil.",
+  "satz": "Ich komme später. Mein Zug hat Verspätung.",
+  "modelo": "Ich komme später, weil mein Zug Verspätung hat.",
+  "aceptadas": [
+   "Ich komme später, weil mein Zug Verspätung hat.",
+   "Weil mein Zug Verspätung hat, komme ich später.",
+   "Ich komme später, weil der Zug Verspätung hat."
+  ],
+  "hinweis": "weil manda el verbo al final: … weil mein Zug Verspätung hat."
+ },
+ {
+  "id": "umf-18",
+  "block": "abteilung",
+  "es": "La línea funciona aunque el sensor está estropeado.",
+  "gram": [
+   "g-obwohl",
+   "k-obwohl"
+  ],
+  "auftrag": "Une las dos frases con obwohl.",
+  "satz": "Die Linie läuft. Der Sensor ist kaputt.",
+  "modelo": "Die Linie läuft, obwohl der Sensor kaputt ist.",
+  "aceptadas": [
+   "Die Linie läuft, obwohl der Sensor kaputt ist.",
+   "Obwohl der Sensor kaputt ist, läuft die Linie.",
+   "Die Linie läuft weiter, obwohl der Sensor kaputt ist."
+  ],
+  "hinweis": "obwohl + verbo al final. Si empiezas con obwohl, la principal empieza por el verbo (läuft)."
+ },
+ {
+  "id": "umf-19",
+  "block": "abteilung",
+  "es": "El contactor está roto; por eso la máquina está parada.",
+  "gram": [
+   "k-deshalb-da",
+   "g-konn1"
+  ],
+  "auftrag": "Une las dos frases con deshalb.",
+  "satz": "Der Schütz ist kaputt. Die Maschine steht.",
+  "modelo": "Der Schütz ist kaputt, deshalb steht die Maschine.",
+  "aceptadas": [
+   "Der Schütz ist kaputt, deshalb steht die Maschine.",
+   "Der Schütz ist kaputt. Deshalb steht die Maschine.",
+   "Der Schütz ist kaputt, deswegen steht die Maschine.",
+   "Der Schütz ist kaputt, und deshalb steht die Maschine."
+  ],
+  "hinweis": "deshalb ocupa la posición 1: el verbo va justo detrás (steht)."
+ },
+ {
+  "id": "umf-20",
+  "block": "abteilung",
+  "es": "Llueve; aun así trabajamos fuera.",
+  "gram": [
+   "g-obwohl",
+   "g-konn1"
+  ],
+  "auftrag": "Une las dos frases con trotzdem.",
+  "satz": "Es regnet. Wir arbeiten draußen.",
+  "modelo": "Es regnet, trotzdem arbeiten wir draußen.",
+  "aceptadas": [
+   "Es regnet, trotzdem arbeiten wir draußen.",
+   "Es regnet. Trotzdem arbeiten wir draußen.",
+   "Es regnet, aber wir arbeiten trotzdem draußen."
+  ],
+  "hinweis": "trotzdem es como deshalb: posición 1 y el verbo detrás."
+ },
+ {
+  "id": "umf-21",
+  "block": "dienstleister",
+  "es": "Creo que el técnico hoy no viene.",
+  "gram": [
+   "g-nebensatz"
+  ],
+  "auftrag": "Une las dos frases con dass.",
+  "satz": "Der Techniker kommt heute nicht. Das glaube ich.",
+  "modelo": "Ich glaube, dass der Techniker heute nicht kommt.",
+  "aceptadas": [
+   "Ich glaube, dass der Techniker heute nicht kommt.",
+   "Ich denke, dass der Techniker heute nicht kommt.",
+   "Dass der Techniker heute nicht kommt, glaube ich."
+  ],
+  "hinweis": "dass + verbo al final; «nicht» va delante del verbo."
+ },
+ {
+  "id": "umf-22",
+  "block": "termin",
+  "es": "Si tienes tiempo, llámame, por favor.",
+  "gram": [
+   "g-wennals",
+   "g-nebensatz"
+  ],
+  "auftrag": "Une las dos frases con wenn.",
+  "satz": "Du hast Zeit. Ruf mich bitte an.",
+  "modelo": "Wenn du Zeit hast, ruf mich bitte an.",
+  "aceptadas": [
+   "Wenn du Zeit hast, ruf mich bitte an.",
+   "Ruf mich bitte an, wenn du Zeit hast.",
+   "Wenn du Zeit hast, ruf mich an.",
+   "Ruf mich an, wenn du Zeit hast."
+  ],
+  "hinweis": "wenn + verbo al final. Después de la subordinada viene el imperativo (ruf)."
+ },
+ {
+  "id": "umf-23",
+  "block": "abteilung",
+  "es": "Cuando entré en la nave, la línea ya estaba parada.",
+  "gram": [
+   "g-wennals"
+  ],
+  "auftrag": "Une las dos frases con als.",
+  "satz": "Ich kam in die Halle. Die Linie stand schon.",
+  "modelo": "Als ich in die Halle kam, stand die Linie schon.",
+  "aceptadas": [
+   "Als ich in die Halle kam, stand die Linie schon.",
+   "Die Linie stand schon, als ich in die Halle kam.",
+   "Als ich in die Halle kam, stand die Linie bereits."
+  ],
+  "hinweis": "Una vez en el pasado → als + verbo al final."
+ },
+ {
+  "id": "umf-24",
+  "block": "abteilung",
+  "es": "Después de revisar la instalación, volvimos a conectar la corriente.",
+  "gram": [
+   "k-bevor-nachdem",
+   "k-plusquam"
+  ],
+  "auftrag": "Une las dos frases con nachdem.",
+  "satz": "Wir hatten die Anlage geprüft. Danach schalteten wir den Strom wieder ein.",
+  "modelo": "Nachdem wir die Anlage geprüft hatten, schalteten wir den Strom wieder ein.",
+  "aceptadas": [
+   "Nachdem wir die Anlage geprüft hatten, schalteten wir den Strom wieder ein.",
+   "Wir schalteten den Strom wieder ein, nachdem wir die Anlage geprüft hatten.",
+   "Nachdem wir die Anlage geprüft hatten, schalteten wir wieder den Strom ein."
+  ],
+  "hinweis": "nachdem + Plusquamperfekt (geprüft hatten); la principal en Präteritum. «danach» desaparece."
+ },
+ {
+  "id": "umf-25",
+  "block": "abteilung",
+  "es": "Desconecta la corriente antes de abrir el armario.",
+  "gram": [
+   "k-bevor-nachdem",
+   "g-nebensatz"
+  ],
+  "auftrag": "Une las dos frases con bevor.",
+  "satz": "Schalte den Strom ab. Danach öffnest du den Schaltschrank.",
+  "modelo": "Schalte den Strom ab, bevor du den Schaltschrank öffnest.",
+  "aceptadas": [
+   "Schalte den Strom ab, bevor du den Schaltschrank öffnest.",
+   "Bevor du den Schaltschrank öffnest, schalte den Strom ab.",
+   "Schalten Sie den Strom ab, bevor Sie den Schaltschrank öffnen.",
+   "Bevor Sie den Schaltschrank öffnen, schalten Sie den Strom ab."
+  ],
+  "hinweis": "bevor + verbo al final (öffnest)."
+ },
+ {
+  "id": "umf-26",
+  "block": "anfrage",
+  "es": "¿Podría ayudarme?",
+  "gram": [
+   "g-konj2",
+   "k-konj2-modal"
+  ],
+  "auftrag": "Hazlo más cortés con Konjunktiv II.",
+  "satz": "Können Sie mir helfen?",
+  "modelo": "Könnten Sie mir helfen?",
+  "aceptadas": [
+   "Könnten Sie mir helfen?",
+   "Könnten Sie mir bitte helfen?",
+   "Würden Sie mir helfen?",
+   "Würden Sie mir bitte helfen?"
+  ],
+  "hinweis": "können → könnten (con Umlaut) o würden + infinitivo."
+ },
+ {
+  "id": "umf-27",
+  "block": "abteilung",
+  "es": "Si tuviera tiempo, iría con vosotros.",
+  "gram": [
+   "g-konj2"
+  ],
+  "auftrag": "Pon en Konjunktiv II (situación irreal).",
+  "satz": "Wenn ich Zeit habe, komme ich mit.",
+  "modelo": "Wenn ich Zeit hätte, würde ich mitkommen.",
+  "aceptadas": [
+   "Wenn ich Zeit hätte, würde ich mitkommen.",
+   "Wenn ich Zeit hätte, käme ich mit.",
+   "Hätte ich Zeit, würde ich mitkommen.",
+   "Ich würde mitkommen, wenn ich Zeit hätte."
+  ],
+  "hinweis": "haben → hätte; en la principal würde + infinitivo (mitkommen, junto)."
+ },
+ {
+  "id": "umf-28",
+  "block": "abteilung",
+  "es": "Deberías hacer una pausa.",
+  "gram": [
+   "k-konj2-modal",
+   "g-klammer"
+  ],
+  "auftrag": "Conviértelo en un consejo con sollte.",
+  "satz": "Du machst eine Pause.",
+  "modelo": "Du solltest eine Pause machen.",
+  "aceptadas": [
+   "Du solltest eine Pause machen.",
+   "Du solltest mal eine Pause machen.",
+   "Du solltest jetzt eine Pause machen."
+  ],
+  "hinweis": "Consejo → Konjunktiv II de sollen: du solltest + infinitivo al final."
+ },
+ {
+  "id": "umf-29",
+  "block": "abteilung",
+  "es": "Si la pieza estuviera aquí, podríamos arrancar la línea.",
+  "gram": [
+   "g-konj2",
+   "k-konj2-modal"
+  ],
+  "auftrag": "Pon en Konjunktiv II (situación irreal).",
+  "satz": "Wenn das Teil da ist, können wir die Linie starten.",
+  "modelo": "Wenn das Teil da wäre, könnten wir die Linie starten.",
+  "aceptadas": [
+   "Wenn das Teil da wäre, könnten wir die Linie starten.",
+   "Wäre das Teil da, könnten wir die Linie starten.",
+   "Wir könnten die Linie starten, wenn das Teil da wäre."
+  ],
+  "hinweis": "sein → wäre, können → könnten."
+ },
+ {
+  "id": "umf-30",
+  "block": "termin",
+  "es": "Querría una cita.",
+  "gram": [
+   "g-konj2"
+  ],
+  "auftrag": "Hazlo más cortés.",
+  "satz": "Ich will einen Termin.",
+  "modelo": "Ich hätte gern einen Termin.",
+  "aceptadas": [
+   "Ich hätte gern einen Termin.",
+   "Ich hätte gerne einen Termin.",
+   "Ich möchte einen Termin.",
+   "Ich möchte gern einen Termin."
+  ],
+  "hinweis": "«Ich will» suena exigente. Cortés: «Ich hätte gern …» o «Ich möchte …»."
+ },
+ {
+  "id": "umf-31",
+  "block": "abteilung",
+  "es": "Este es el compañero con el que trabajo.",
+  "gram": [
+   "g-relativ",
+   "k-relativ-dativ"
+  ],
+  "auftrag": "Une con un pronombre relativo.",
+  "satz": "Das ist der Kollege. Ich arbeite mit ihm.",
+  "modelo": "Das ist der Kollege, mit dem ich arbeite.",
+  "aceptadas": [
+   "Das ist der Kollege, mit dem ich arbeite.",
+   "Das ist der Kollege, mit dem ich zusammenarbeite.",
+   "Das ist der Kollege, mit welchem ich arbeite."
+  ],
+  "hinweis": "mit + Dativ → mit dem. La preposición va delante del pronombre relativo."
+ },
+ {
+  "id": "umf-32",
+  "block": "abteilung",
+  "es": "El motor que montamos ayer es nuevo.",
+  "gram": [
+   "g-relativ"
+  ],
+  "auftrag": "Une con un pronombre relativo.",
+  "satz": "Der Motor ist neu. Wir haben ihn gestern eingebaut.",
+  "modelo": "Der Motor, den wir gestern eingebaut haben, ist neu.",
+  "aceptadas": [
+   "Der Motor, den wir gestern eingebaut haben, ist neu.",
+   "Der Motor, welchen wir gestern eingebaut haben, ist neu.",
+   "Der Motor, den wir gestern eingebaut haben, ist ganz neu."
+  ],
+  "hinweis": "ihn (Akkusativ) → den. El verbo de la relativa va al final (eingebaut haben)."
+ },
+ {
+  "id": "umf-33",
+  "block": "abteilung",
+  "es": "La compañera que me ayuda a menudo se llama Ana.",
+  "gram": [
+   "g-relativ"
+  ],
+  "auftrag": "Une con un pronombre relativo.",
+  "satz": "Die Kollegin hilft mir oft. Sie heißt Ana.",
+  "modelo": "Die Kollegin, die mir oft hilft, heißt Ana.",
+  "aceptadas": [
+   "Die Kollegin, die mir oft hilft, heißt Ana.",
+   "Ana ist die Kollegin, die mir oft hilft.",
+   "Die Kollegin, welche mir oft hilft, heißt Ana."
+  ],
+  "hinweis": "sie (Nominativ, femenino) → die. La relativa va justo detrás de «die Kollegin»."
+ },
+ {
+  "id": "umf-34",
+  "block": "email",
+  "es": "Esta es la empresa a la que he escrito un correo.",
+  "gram": [
+   "g-relativ",
+   "k-relativ-dativ"
+  ],
+  "auftrag": "Une con un pronombre relativo.",
+  "satz": "Das ist die Firma. Ich habe ihr eine E-Mail geschrieben.",
+  "modelo": "Das ist die Firma, der ich eine E-Mail geschrieben habe.",
+  "aceptadas": [
+   "Das ist die Firma, der ich eine E-Mail geschrieben habe.",
+   "Das ist die Firma, an die ich eine E-Mail geschrieben habe.",
+   "Das ist die Firma, der ich eine Mail geschrieben habe."
+  ],
+  "hinweis": "ihr (Dativ, femenino) → der. También vale «an die» (schreiben an + Akkusativ)."
+ },
+ {
+  "id": "umf-35",
+  "block": "dienstleister",
+  "es": "¿Sabes si el técnico viene hoy?",
+  "gram": [
+   "g-ob"
+  ],
+  "auftrag": "Haz una pregunta indirecta que empiece por «Weißt du, …».",
+  "satz": "Kommt der Techniker heute?",
+  "modelo": "Weißt du, ob der Techniker heute kommt?",
+  "aceptadas": [
+   "Weißt du, ob der Techniker heute kommt?",
+   "Weißt du, ob heute der Techniker kommt?",
+   "Wissen Sie, ob der Techniker heute kommt?"
+  ],
+  "hinweis": "Pregunta de sí o no → ob + verbo al final."
+ },
+ {
+  "id": "umf-36",
+  "block": "termin",
+  "es": "¿Puede decirme cuándo empieza la reunión?",
+  "gram": [
+   "g-ob",
+   "g-nebensatz"
+  ],
+  "auftrag": "Haz una pregunta indirecta que empiece por «Können Sie mir sagen, …».",
+  "satz": "Wann beginnt die Besprechung?",
+  "modelo": "Können Sie mir sagen, wann die Besprechung beginnt?",
+  "aceptadas": [
+   "Können Sie mir sagen, wann die Besprechung beginnt?",
+   "Können Sie mir sagen, wann die Besprechung anfängt?",
+   "Könnten Sie mir sagen, wann die Besprechung beginnt?",
+   "Kannst du mir sagen, wann die Besprechung beginnt?"
+  ],
+  "hinweis": "El interrogativo (wann) se queda; el verbo va al final."
+ },
+ {
+  "id": "umf-37",
+  "block": "abteilung",
+  "es": "No sé dónde está el esquema eléctrico.",
+  "gram": [
+   "g-ob"
+  ],
+  "auftrag": "Haz una frase que empiece por «Ich weiß nicht, …».",
+  "satz": "Wo liegt der Schaltplan?",
+  "modelo": "Ich weiß nicht, wo der Schaltplan liegt.",
+  "aceptadas": [
+   "Ich weiß nicht, wo der Schaltplan liegt.",
+   "Ich weiß nicht, wo der Schaltplan ist.",
+   "Wo der Schaltplan liegt, weiß ich nicht."
+  ],
+  "hinweis": "wo + sujeto + verbo al final."
+ },
+ {
+  "id": "umf-38",
+  "block": "telefon",
+  "es": "Llamo para concertar una cita.",
+  "gram": [
+   "g-damit",
+   "g-zuinf"
+  ],
+  "auftrag": "Une las dos frases con um … zu.",
+  "satz": "Ich rufe an. Ich will einen Termin vereinbaren.",
+  "modelo": "Ich rufe an, um einen Termin zu vereinbaren.",
+  "aceptadas": [
+   "Ich rufe an, um einen Termin zu vereinbaren.",
+   "Um einen Termin zu vereinbaren, rufe ich an.",
+   "Ich rufe an, um einen Termin auszumachen."
+  ],
+  "hinweis": "Mismo sujeto → um … zu + infinitivo; desaparece el modal (will)."
+ },
+ {
+  "id": "umf-39",
+  "block": "abteilung",
+  "es": "Te lo explico otra vez para que lo entiendas.",
+  "gram": [
+   "g-damit"
+  ],
+  "auftrag": "Une las dos frases con damit.",
+  "satz": "Ich erkläre es dir noch einmal. Du verstehst es.",
+  "modelo": "Ich erkläre es dir noch einmal, damit du es verstehst.",
+  "aceptadas": [
+   "Ich erkläre es dir noch einmal, damit du es verstehst.",
+   "Damit du es verstehst, erkläre ich es dir noch einmal.",
+   "Ich erkläre es Ihnen noch einmal, damit Sie es verstehen."
+  ],
+  "hinweis": "Sujeto distinto (ich / du) → damit + verbo al final."
+ },
+ {
+  "id": "umf-40",
+  "block": "abteilung",
+  "es": "No olvides cerrar la puerta con llave.",
+  "gram": [
+   "g-zuinf",
+   "k-zuinf"
+  ],
+  "auftrag": "Une las dos frases con zu + Infinitiv.",
+  "satz": "Vergiss es nicht. Du schließt die Tür ab.",
+  "modelo": "Vergiss nicht, die Tür abzuschließen.",
+  "aceptadas": [
+   "Vergiss nicht, die Tür abzuschließen.",
+   "Vergessen Sie nicht, die Tür abzuschließen.",
+   "Vergiss nicht, die Tür zuzuschließen."
+  ],
+  "hinweis": "vergessen + zu + infinitivo; en los separables, zu va en medio: abzuschließen."
+ }
+]

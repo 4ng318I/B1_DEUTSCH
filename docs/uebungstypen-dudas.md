@@ -27,6 +27,17 @@ Para cambiar un ítem, edita la fuente, regenera y ejecuta `python tools/validat
 - **feh-37** «Wegen der Stau»: la solución es «des Staus» (Genitiv). En la calle se oye «wegen dem Stau», pero no está
   entre las opciones.
 
+## C. Umformen y D. Kurz & klar (escritura libre)
+
+- Cada ítem tiene entre 3 y 5 respuestas guardadas. Lo que escribas fuera de ellas y marques como correcto queda en
+  Fortschritt → «Eigene Antworten». **Revisa esa lista de vez en cuando**: son buenas candidatas para añadirlas a
+  `aceptadas` en `tools/uebungen/umformen.py` / `kurz.py`.
+- umf-32: se quitó la variante «Der Motor ist neu, den wir gestern eingebaut haben» (frase relativa desplazada:
+  coloquial, dudosa).
+- En «partir en dos frases», la traducción española ya muestra dos frases y es una pista fuerte. Si te parece
+  demasiado, baja el nivel de español en Einstellungen (1 o 0) para ocultarla.
+- Las formas de cortesía con «Sie» (umf-25, umf-39 y kur-08) se aceptan además de las de «du».
+
 ## Repetidos antiguos (no tocados)
 
 En los JSON existentes, que no se tocan, hay dos traducciones repetidas. `validate.py` lo avisa como advertencia,

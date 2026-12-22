@@ -138,7 +138,7 @@ ITEMS = [
      "mit + Dativ → mit dem. La preposición va delante del pronombre relativo.", ["g-relativ", "k-relativ-dativ"]),
     (B, "El motor que montamos ayer es nuevo.", "Une con un pronombre relativo.", "Der Motor ist neu. Wir haben ihn gestern eingebaut.",
      ["Der Motor, den wir gestern eingebaut haben, ist neu.", "Der Motor, welchen wir gestern eingebaut haben, ist neu.",
-      "Der Motor ist neu, den wir gestern eingebaut haben."],
+      "Der Motor, den wir gestern eingebaut haben, ist ganz neu."],
      "ihn (Akkusativ) → den. El verbo de la relativa va al final (eingebaut haben).", ["g-relativ"]),
     (B, "La compañera que me ayuda a menudo se llama Ana.", "Une con un pronombre relativo.", "Die Kollegin hilft mir oft. Sie heißt Ana.",
      ["Die Kollegin, die mir oft hilft, heißt Ana.", "Ana ist die Kollegin, die mir oft hilft.",

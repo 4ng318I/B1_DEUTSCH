@@ -150,8 +150,9 @@ async () => {
 
 # Die neuen Übungstypen (natuerlich, fehler, …): jede Aufgabe richtig und falsch durchspielen.
 IN_PAGE_NEU = r"""
-async () => {
+async (pyNorm) => {
   const { C, NEUE_TYPEN } = await import('/js/content.js');
+  const store = await import('/js/store.js');
   const out = { typen: NEUE_TYPEN, n: {}, err: [] };
   const mods = {};
   for (const t of NEUE_TYPEN) mods[t] = await import('/js/exercises/' + t + '.js');
@@ -202,6 +203,55 @@ async () => {
         if (a && !b && !v.includes('Schritt 2')) err(it, 'Rückmeldung nennt Schritt 2 nicht');
         if (!box.textContent.includes(s.korrekt) || !box.textContent.includes(s.warum)) err(it, 'Lösung/Erklärung fehlt');
       }
+    } else if (it.typ === 'umformen' || it.typ === 'kurz') {
+      const sch = await import('/js/exercises/schreiben.js');
+      const tippe = (text) => {
+        const box = document.createElement('div');
+        const r = { res: null, info: null, box };
+        mods[it.typ].render(box, it, (ok, a, info) => { r.res = ok; r.info = info; r.calls = (r.calls || 0) + 1; });
+        box.querySelector('textarea').value = text;
+        box.querySelector('.btn.primary').click();
+        return r;
+      };
+      for (const a of s.aceptadas) {
+        if (sch.norm(a) !== pyNorm[a]) err(it, `norm JS „${sch.norm(a)}“ ≠ Python „${pyNorm[a]}“`);
+        const r = tippe(a);
+        if (r.res !== true || r.box.querySelector('.auch')) err(it, 'gespeicherte Lösung abgelehnt: ' + a);
+      }
+      if (!s.aceptadas.includes(s.modelo)) err(it, 'Modell nicht in aceptadas');
+      // Varianten: klein, ohne Punkt, ss statt ß, ae/oe/ue, doppelte Leerzeichen
+      const v = s.modelo.toLowerCase().replace(/[.!?]$/, '').replace(/ß/g, 'ss').replace(/ä/g, 'ae').replace(/ö/g, 'oe')
+        .replace(/ü/g, 'ue').replace(/ /g, '  ');
+      if (tippe(v).res !== true) err(it, 'Variante abgelehnt: ' + v);
+      // unbekannte Antwort: Modell, Hinweis und zwei Knöpfe; „Me he equivocado“ → Fehler
+      const falsch = 'Xyz abc. Qrs tuv.';
+      let r = tippe(falsch);
+      const t = r.box.textContent;
+      if (r.res !== null || !t.includes('No coincide con mis respuestas guardadas') || !t.includes(s.modelo) || !t.includes(s.hinweis))
+        err(it, 'unbekannte Antwort: Rückmeldung');
+      const kn = [...r.box.querySelectorAll('.auch button')];
+      if (kn.length !== 2 || !kn[0].textContent.includes('Mi respuesta también es correcta')) err(it, 'Knöpfe fehlen');
+      kn[1].click();
+      if (r.res !== false || r.calls !== 1 || r.box.querySelector('.auch')) err(it, '„Me he equivocado“ zählt nicht als Fehler');
+      // Hinweis statt Wertung
+      if (s.modo) {
+        r = tippe(s.satz);
+        const w = r.box.querySelector('.note.warn');
+        if (r.res !== null || !w || w.hidden || !w.textContent.includes(s.modo === 'ohne' ? 'verbo modal' : 'dos frases')) err(it, 'kein Hinweis bei ' + s.modo);
+        r.box.querySelector('textarea').value = s.modelo;
+        r.box.querySelector('.btn.primary').click();
+        if (r.res !== true) err(it, 'nach dem Hinweis nicht richtig');
+      }
+      if (out.extraTest === undefined) {
+        // „Mi respuesta también es correcta“: zählt als richtig, wird gespeichert und beim nächsten Mal erkannt
+        r = tippe(falsch);
+        r.box.querySelector('.auch button').click();
+        const gespeichert = (store.S.extras[it.key] || []).some(e => e.a === falsch);
+        const r2 = tippe(falsch);
+        out.extraTest = r.res === true && r.info && r.info.extra && gespeichert && r2.res === true && !r2.box.querySelector('.auch');
+        store.removeExtra(it.key, falsch);
+        out.extraTest = out.extraTest && !store.S.extras[it.key];
+      }
     }
   }
   return out;
@@ -217,6 +267,14 @@ def answer_any(page, wrong=False):
         page.locator(".ex .btn.primary").click()
     elif page.locator(".ex .opts.nat").count():
         page.locator(".opts.nat button" + (":not([data-nat])" if wrong else "[data-nat]")).click()
+    elif page.locator(".ex textarea").count():
+        modell = page.evaluate("""async () => { const { C } = await import('/js/content.js');
+            const cue = document.querySelector('main .cue').textContent;
+            return C.items.find(i => i.s.es === cue).s.modelo; }""")
+        page.locator(".ex textarea").fill("Xyz abc. Qrs tuv." if wrong else modell)
+        page.locator(".ex .btn.primary", has_text="Prüfen").click()
+        if wrong:
+            page.locator(".auch button", has_text="Me he equivocado").click()
     elif page.locator(".ex button.wort").count():
         page.locator("button.wort" + (":not([data-fehler])" if wrong else "[data-fehler]")).first.click()
         page.locator(".ex .opts button").first.click()
@@ -424,10 +482,46 @@ with sync_playwright() as p:
     check(r["detektiv"] > 0 and not r["detektivErr"],
           f"Kasus-Detektiv: {r['detektiv']} Durchläufe (beide Schritte richtig/falsch); Probleme: {r['detektivErr'][:8]}")
 
-    rn = page.evaluate(IN_PAGE_NEU)
+    sys.path.insert(0, str(ROOT / "tools"))
+    from uebnorm import norm as pynorm
+    akz = {}
+    for t_ in ("umformen", "kurz"):
+        f = ROOT / "data" / f"uebungen-{t_}.json"
+        if f.exists():
+            for s_ in json.loads(f.read_text(encoding="utf-8")):
+                akz.update({a: pynorm(a) for a in s_["aceptadas"]})
+    rn = page.evaluate(IN_PAGE_NEU, akz)
     soll = {"natuerlich": 40, "fehler": 40, "umformen": 40, "kurz": 40, "cloze": 12, "diktat": 40}
     check(all(rn["n"].get(t) == soll[t] for t in rn["typen"]) and not rn["err"],
           f"Neue Übungstypen {rn['n']}: jede Aufgabe richtig und falsch bewertet, mit Erklärung; Probleme: {rn['err'][:8]}")
+    if "umformen" in rn["typen"]:
+        check(rn.get("extraTest") is True, "Freie Eingabe: „Mi respuesta también es correcta“ zählt richtig, wird in extras gespeichert "
+              "und beim nächsten Mal erkannt; Entfernen löscht sie")
+        # dasselbe über die Oberfläche, mit Liste in „Fortschritt“
+        page.goto(base + "#/ueben?typ=umformen")
+        page.wait_for_selector(".ex textarea")
+        page.locator(".ex textarea").fill("Das ist meine eigene Lösung.")
+        page.locator(".ex .btn.primary", has_text="Prüfen").click()
+        page.locator(".auch button", has_text="Mi respuesta también es correcta").click()
+        check(page.locator(".verdict.ok").count() == 1 and page.locator("button.next").is_visible(),
+              "Umformen: eigene Antwort als korrekt markiert → richtig, weiter")
+        page.goto(base + "#/fortschritt")
+        page.wait_for_selector("h2")
+        check(page.locator("ul.extras li", has_text="Das ist meine eigene Lösung.").count() == 1,
+              "Fortschritt: eigene Antworten getrennt aufgelistet")
+        page.locator("ul.extras button").first.click()
+        n_ex = page.evaluate("import('/js/store.js').then(m => Object.keys(m.S.extras).length)")
+        check(n_ex == 0 and page.locator("ul.extras li").count() == 0, "Fortschritt: eigene Antwort lässt sich wieder entfernen")
+        # Kurz & klar über die Oberfläche: Modalverb → Hinweis, keine Wertung
+        for _ in range(30):
+            page.goto(base + "#/ueben?typ=kurz")
+            page.wait_for_selector(".ex textarea")
+            if page.locator(".auftrag", has_text="sin verbo modal").count():
+                break
+        page.locator(".ex textarea").fill(page.locator(".satz.ausgang").inner_text())
+        page.locator(".ex .btn.primary", has_text="Prüfen").click()
+        check(page.locator(".note.warn", has_text="verbo modal").is_visible() and not page.locator("button.next").is_visible(),
+              "Kurz & klar: mit Modalverb kommt ein Hinweis statt einer Wertung")
     for t in rn["typen"]:
         page.goto(base + "#/")
         page.wait_for_selector(".ex-grid, .card")
@@ -867,9 +961,18 @@ with sync_playwright() as p:
     check(sw, "Tablet hochkant: kein horizontales Scrollen")
     if SHOTS:
         page.screenshot(path=str(SHOTS / "tablet-start.png"), full_page=True)
-    for w, hgt, name in ((360, 760, "Handy"), (1280, 800, "Tablet quer")):
+    for w, hgt, name in ((360, 760, "Handy"), (1280, 800, "Tablet quer"), (800, 1280, "Tablet hochkant")):
         page.set_viewport_size({"width": w, "height": hgt})
         bad = []
+        for t_ in rn["typen"]:
+            page.goto(base + f"#/ueben?typ={t_}")
+            page.wait_for_selector(".ex")
+            for wrong in (True, False):
+                if page.evaluate("document.documentElement.scrollWidth > window.innerWidth"):
+                    bad.append(t_)
+                answer_any(page, wrong=wrong)
+                page.locator("button.next").click()
+                page.wait_for_selector(".ex")
         for route in ["#/", "#/ueben?typ=satzbau", "#/ueben?typ=konnektor", "#/anrufe", "#/anruf/a-01", "#/nachschlagen/wortschatz",
                       "#/nachschlagen/grammatik", "#/fortschritt", "#/einstellungen", "#/geschichte", "#/kapitel/kap01",
                       "#/kapitel/kap01?s=2", "#/kapitel/kap01?s=1&ueben=1", "#/kasus", "#/kasus/s1", "#/kasus/grundlagen",
@@ -878,7 +981,20 @@ with sync_playwright() as p:
             page.wait_for_selector("main h1, main h2")
             if not page.evaluate("document.documentElement.scrollWidth <= window.innerWidth"):
                 bad.append(route)
-        check(not bad, f"{name} ({w}px): kein horizontales Scrollen {bad}")
+        check(not bad, f"{name} ({w}px): kein horizontales Scrollen, auch in den neuen Übungstypen {bad}")
+    # Tastatur auf dem Tablet: Das Eingabefeld bleibt sichtbar, wenn die Bildschirmtastatur den Bereich verkleinert
+    if "umformen" in rn["typen"]:
+        for (w, hgt, kb), t_ in (((1280, 800, 380), "umformen"), ((800, 1280, 700), "kurz"), ((1280, 800, 380), "kurz")):
+            page.set_viewport_size({"width": w, "height": hgt})
+            page.goto(base + f"#/ueben?typ={t_}")
+            page.wait_for_selector(".ex textarea")
+            page.evaluate("window.scrollTo(0, 0)")
+            page.locator(".ex textarea").focus()
+            page.set_viewport_size({"width": w, "height": kb})
+            page.wait_for_timeout(900)
+            pos = page.evaluate("""() => { const r = document.querySelector('.ex textarea').getBoundingClientRect();
+                return [Math.round(r.top), Math.round(r.bottom), innerHeight]; }""")
+            check(pos[0] >= 0 and pos[1] <= pos[2], f"Tastatur ({w}×{hgt}, sichtbar {kb}px): Eingabefeld bei {t_} bleibt sichtbar {pos}")
     page.set_viewport_size({"width": 1280, "height": 860})
 
     # Stand aus einer neueren App-Version: Hinweis zeigen, nichts überschreiben

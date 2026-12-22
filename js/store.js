@@ -4,6 +4,7 @@
 //  - items  : objektiv gemessene Aufgaben (Satzbau, Konnektor, Lückentext) → richtig/falsch
 //  - anrufe : Selbsteinschätzung pro Gesprächszug (2 = saß, 1 = fast, 0 = noch nicht)
 //  - geschichte: Stand der Kapitel (Lesestelle, Antworten des laufenden Durchgangs, bestanden)
+//  - extras : eigene freie Antworten (Umformen, Kurz & klar), die man selbst als korrekt markiert hat
 //  - log    : Verlauf aller gemessenen Antworten (Üben, Geschichte, Kasus) für „Fortschritt“
 // Sie werden nie zu einer gemeinsamen Quote verrechnet.
 //
@@ -56,6 +57,8 @@ const fresh = () => ({
   geschichte: {},
   // Kasus-Training: stufen."s1" → { best, bestanden, runden, last }. Ältere Stände bekommen es in complete().
   kasus: { stufen: {} },
+  // "umf-03:umformen" → [{ a: "eigene Antwort", d: "2026-12-22" }]. Ältere Stände bekommen es in complete().
+  extras: {},
   // [{ k: "k01-07:luecke", ok: 1|0, t: Zeitstempel, a: eigene Antwort (nur bei Fehlern), m: 1 = rekonstruiert }]
   log: []
 });
@@ -68,6 +71,7 @@ function complete(s) {
     settings: { ...f.settings, ...(s.settings || {}) },
     items: s.items || {}, anrufe: s.anrufe || {}, tage: s.tage || {}, geschichte: s.geschichte || {},
     kasus: { ...f.kasus, ...(s.kasus || {}), stufen: (s.kasus && s.kasus.stufen) || {} },
+    extras: s.extras && typeof s.extras === 'object' ? s.extras : {},
     log: Array.isArray(s.log) ? s.log : []
   };
 }
@@ -168,6 +172,20 @@ export function record(key, typ, ok, antwort, regel) {
   save();
 }
 
+// Eigene Antwort, die man bei freier Eingabe als korrekt markiert hat (zählt danach als bekannte Lösung)
+export function recordExtra(key, antwort) {
+  const a = String(antwort).slice(0, 300);
+  const l = S.extras[key] || (S.extras[key] = []);
+  if (!l.some(e => e.a === a)) l.push({ a, d: today() });
+  save();
+}
+
+export function removeExtra(key, antwort) {
+  const l = (S.extras[key] || []).filter(e => e.a !== antwort);
+  if (l.length) S.extras[key] = l; else delete S.extras[key];
+  save();
+}
+
 export function recordAnruf(id, turn, wert) {
   const k = id + ':' + turn;
   const a = S.anrufe[k] || (S.anrufe[k] = { n: 0, last: 0, d: '' });
@@ -206,6 +224,10 @@ export function importJSON(text, mode) {
     const mine = S.kasus.stufen[k];
     S.kasus.stufen[k] = !mine ? v : { best: Math.max(v.best || 0, mine.best || 0), bestanden: !!(v.bestanden || mine.bestanden),
       runden: Math.max(v.runden || 0, mine.runden || 0), last: (v.last || '') > (mine.last || '') ? v.last : mine.last };
+  }
+  for (const [k, l] of Object.entries(r.extras)) {
+    const mine = S.extras[k] || (S.extras[k] = []);
+    for (const e of l) if (!mine.some(m => m.a === e.a)) mine.push(e);
   }
   // Verlauf: beide zusammen, doppelte Einträge (gleiche Aufgabe, gleicher Zeitpunkt) nur einmal
   const seen = new Set(S.log.map(e => e.k + '|' + e.t));
