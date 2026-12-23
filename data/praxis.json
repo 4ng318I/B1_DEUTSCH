@@ -1,0 +1,18 @@
+{
+  "kap01": ["nat-14", "nat-25", "nat-33", "nat-34", "nat-35", "nat-37", "feh-02", "feh-03", "feh-10", "feh-30", "feh-38", "feh-40", "umf-07", "umf-08", "umf-09", "umf-10", "clo-08", "dik-05", "dik-28"],
+  "kap02": ["nat-23", "feh-16", "feh-21", "feh-22", "feh-41", "umf-19", "umf-41", "kur-27", "kur-35", "clo-05", "dik-33", "dik-41"],
+  "kap03": ["nat-18", "nat-41", "feh-17", "feh-42", "feh-43", "umf-18", "umf-20", "umf-42", "kur-24", "kur-41", "dik-10", "dik-42"],
+  "kap04": ["nat-13", "nat-15", "feh-23", "feh-44", "feh-45", "umf-43", "umf-44", "kur-42", "clo-13", "dik-21", "dik-40", "dik-43"],
+  "kap05": ["nat-12", "feh-24", "feh-25", "feh-37", "umf-11", "umf-12", "umf-13", "umf-14", "umf-16", "kur-03", "clo-06", "dik-08", "dik-17", "dik-26"],
+  "kap06": ["feh-36", "feh-46", "feh-47", "umf-24", "umf-45", "umf-46", "kur-25", "kur-43", "clo-14", "dik-25", "dik-44", "dik-45"],
+  "kap07": ["nat-28", "nat-29", "nat-36", "feh-08", "feh-09", "feh-19", "feh-27", "umf-31", "umf-32", "umf-33", "umf-34", "kur-05", "kur-21", "kur-28", "clo-09", "clo-11", "dik-12", "dik-18", "dik-22", "dik-27"],
+  "kap08": ["nat-02", "nat-16", "nat-17", "nat-19", "nat-21", "feh-26", "umf-26", "umf-27", "umf-28", "umf-29", "umf-30", "kur-06", "kur-10", "kur-34", "clo-04", "dik-11", "dik-24"],
+  "kap09": ["feh-48", "feh-49", "feh-50", "feh-51", "umf-47", "umf-48", "kur-44", "kur-45", "clo-15", "dik-23", "dik-46", "dik-47"],
+  "kap10": ["feh-52", "feh-53", "feh-54", "feh-55", "umf-49", "umf-50", "umf-51", "kur-46", "clo-12", "dik-19", "dik-48", "dik-49"],
+  "kap11": ["nat-02", "nat-13", "nat-14", "feh-01", "feh-08", "feh-09", "umf-07", "umf-18", "umf-19", "kur-05", "kur-10", "clo-05", "clo-09", "dik-08", "dik-12"],
+  "kap12": ["nat-12", "nat-15", "nat-18", "nat-23", "feh-02", "feh-10", "feh-16", "feh-41", "umf-20", "umf-24", "umf-28", "kur-02", "kur-21", "kur-28", "clo-04", "clo-12", "clo-13", "dik-02", "dik-18", "dik-19"],
+  "kap13": ["nat-05", "nat-06", "nat-07", "nat-30", "nat-31", "feh-11", "feh-12", "feh-39", "umf-01", "umf-02", "umf-03", "umf-04", "umf-05", "kur-40", "clo-01", "clo-03", "dik-13", "dik-14", "dik-16", "dik-37"],
+  "kap14": ["nat-20", "nat-22", "nat-32", "feh-04", "feh-05", "feh-07", "feh-33", "feh-34", "feh-35", "umf-06", "umf-38", "umf-40", "kur-38", "clo-02", "clo-10", "dik-04", "dik-15", "dik-34", "dik-36"],
+  "kap15": ["nat-42", "nat-43", "feh-56", "feh-57", "feh-58", "feh-59", "feh-60", "umf-52", "umf-53", "umf-54", "umf-55", "kur-47", "kur-48", "kur-49", "clo-16", "dik-50", "dik-51", "dik-52", "dik-53"],
+  "kap16": ["nat-12", "nat-44", "feh-61", "feh-62", "feh-63", "feh-64", "feh-65", "feh-66", "umf-56", "umf-57", "umf-58", "umf-59", "umf-60", "kur-50", "kur-51", "clo-17", "dik-54", "dik-55", "dik-56", "dik-57"]
+}

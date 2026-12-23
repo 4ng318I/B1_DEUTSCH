@@ -32,7 +32,8 @@ const ASSETS = [
   'data/geschichte-kap07.json', 'data/geschichte-kap08.json',
   'data/geschichte-kap09.json', 'data/geschichte-kap10.json', 'data/geschichte-kap11.json', 'data/geschichte-kap12.json',
   'data/geschichte-kap13.json', 'data/geschichte-kap14.json', 'data/geschichte-kap15.json', 'data/geschichte-kap16.json',
-  'data/uebungen-natuerlich.json', 'data/uebungen-fehler.json', 'data/uebungen-umformen.json', 'data/uebungen-kurz.json', 'data/uebungen-cloze.json', 'data/uebungen-diktat.json'
+  'data/uebungen-natuerlich.json', 'data/uebungen-fehler.json', 'data/uebungen-umformen.json', 'data/uebungen-kurz.json', 'data/uebungen-cloze.json', 'data/uebungen-diktat.json',
+  'data/praxis.json'
 ];
 
 // Kein skipWaiting bei der Installation: Eine neue Version wartet, bis die App

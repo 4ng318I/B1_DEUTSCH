@@ -447,6 +447,18 @@ for cue, ids in alle_es.items():
         warnings.append(f"gleiche Übersetzung in mehreren Quellen: {', '.join(ids)} („{cue}“)")
 kas_lines.append("Weitere Übungstypen: " + (", ".join(f"{t} {n}" for t, n in ue_zahl.items()) or "keine"))
 
+# ---------- Práctica extra der Geschichte (data/praxis.json, erzeugt von tools/gen_praxis.py) ----------
+import gen_praxis as gpx  # noqa: E402
+
+if not (DATA / "praxis.json").exists():
+    errors.append("data/praxis.json fehlt (python tools/gen_praxis.py)")
+else:
+    praxis = load("praxis")
+    errors.extend(gpx.pruefen(praxis))
+    if not ue_fehler and praxis != gpx.auswahl():
+        errors.append("data/praxis.json passt nicht zu den Übungen – python tools/gen_praxis.py ausführen")
+    kas_lines.append("Práctica extra: " + ", ".join(f"{int(k[3:])}: {len(v)}" for k, v in praxis.items()))
+
 ui = load("ui")
 for path in (ROOT / "js").rglob("*.js"):
     for key in re.findall(r"\b[TGL]\('([a-z_]+)'\)", path.read_text(encoding="utf-8")):
