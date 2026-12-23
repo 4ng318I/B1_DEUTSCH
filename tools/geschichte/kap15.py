@@ -287,7 +287,7 @@ KAPITEL = dict(
         ),
     ],
     abschluss=[
-        L("Ariel zieht [sich] sofort die Arbeitsjacke an.", falsch=["ihn", "ihm", "er"],
+        L("Ariel zieht [sich] sofort die Arbeitsjacke an.", falsch=["ihn", "dich", "er"],
           hinweis="Con er/sie/es el reflexivo es siempre sich, también en Dativ.",
           es="Ariel se pone enseguida la chaqueta de trabajo.", gram=RF, neu=True),
         L("Ich wasche [mir] vor dem Essen die Hände.", falsch=["mich", "mein", "sich"],

@@ -66,7 +66,7 @@ ITEMS = [
       "Con sein se usa el Präteritum también al hablar: es war."],
      ["g-perfekt", "k-perfekt"]),
     (B, "Ana en el equipo", "Ana im Team",
-     "Das ist Ana, die Kollegin, [die|der|den] seit Oktober bei uns arbeitet. Der Schrank, [den|der|dem] sie gestern verdrahtet hat, "
+     "Das ist Ana, die Kollegin, [die|der|den] seit September bei uns arbeitet. Der Schrank, [den|der|dem] sie gestern verdrahtet hat, "
      "läuft schon. Die Kollegen, mit [denen|die|der] sie arbeitet, sind zufrieden. Und Neo, [dem|den|der] die alte Taschenlampe "
      "gehört, hilft ihr gern. Wir haben Glück mit ihr.",
      ["Sujeto de la relativa, femenino → die.", "Objeto (Akkusativ) de verdrahten, masculino → den.",

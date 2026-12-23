@@ -214,6 +214,7 @@ Revisados nombres, du/Sie, fechas y hechos que se repiten en los capítulos 1–
 | Kap. 10, esc. 1 | «Ende Mai» | «Mitte Mai» | La última jornada de la liga (Kap. 11) tiene que ser después de la tormenta. |
 | Kap. 10, esc. 1 | «Industriegebiet» | «Gewerbegebiet» | En el Kap. 1 la empresa está en el Gewerbegebiet (también en su vocabulario). |
 | Kap. 11, esc. 1 | «als Fünfzehnter angefangen» | «ganz unten angefangen» | En el Kap. 4 Ariel empieza el último y pasa a 15.º tras su primera jornada. |
+| Kap. 16, esc. 3 | «Ariel und Neo gehen sofort hinunter. …» y después «sagt Ariel und schaltet die Sicherung aus» | «Ariel schaltet sofort die Sicherung für den Keller aus. Dann gehen er und Neo vorsichtig hinunter.»; en el párrafo 2 solo «sagt Ariel» | Seguridad eléctrica: primero se corta la corriente y después se baja al agua junto al cuadro. Los ejercicios k16-13 y k16-14 no cambian. |
 | Kap. 11–12 | barbacoa en julio | barbacoa en junio | En julio Jonas está en Noruega (Kap. 8). El párrafo del verano del Kap. 12 va ahora en orden: barbacoa (junio), examen y piso (julio), Valencia (agosto). |
 | Kap. 11 y 12 | dos traducciones repetidas con k04-23 y k09-15 | traducciones distintas | El español de cada ejercicio es ahora único en toda la historia (validate.py lo comprueba). |
 

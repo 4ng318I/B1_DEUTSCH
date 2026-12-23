@@ -546,7 +546,7 @@
   "modelo": "Die Temperatur ist zu hoch. Dann schaltet sich der Motor automatisch ab.",
   "aceptadas": [
    "Die Temperatur ist zu hoch. Dann schaltet sich der Motor automatisch ab.",
-   "Ist die Temperatur zu hoch? Dann schaltet sich der Motor automatisch ab.",
+   "Die Temperatur ist zu hoch. Der Motor schaltet sich dann automatisch ab.",
    "Die Temperatur ist zu hoch. Dann schaltet der Motor automatisch ab."
   ],
   "hinweis": "wenn → condición en una frase y «Dann …» en la siguiente."
@@ -622,8 +622,7 @@
   "aceptadas": [
    "Die Besprechung wurde verschoben. Das habe ich nicht gewusst.",
    "Die Besprechung wurde verschoben. Das wusste ich nicht.",
-   "Die Besprechung ist verschoben worden. Das wusste ich nicht.",
-   "Die Besprechung ist verschoben. Das wusste ich nicht."
+   "Die Besprechung ist verschoben worden. Das wusste ich nicht."
   ],
   "hinweis": "La información nueva primero; «Das …» resume la frase anterior."
  },

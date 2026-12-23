@@ -184,16 +184,14 @@ KAPITEL = dict(
             titel="Wasser im Keller",
             absaetze=[
                 P("In der zweiten Woche wird es plötzlich warm. Der Schnee schmilzt, und am Montagmorgen meldet KIRA eine hohe "
-                  "Luftfeuchtigkeit im Keller. Ariel und Neo gehen sofort hinunter. Auf dem Boden steht fünf Zentimeter hoch "
-                  "Wasser, direkt neben dem alten Verteiler.",
+                  "Luftfeuchtigkeit im Keller. Ariel schaltet sofort die Sicherung für den Keller aus. Dann gehen er und Neo "
+                  "vorsichtig hinunter. Auf dem Boden steht fünf Zentimeter hoch Wasser, direkt neben dem alten Verteiler.",
                   "En la segunda semana, de repente hace calor. La nieve se derrite y el lunes por la mañana KIRA avisa de una "
-                  "humedad alta en el sótano. Ariel y Neo bajan enseguida. En el suelo hay cinco centímetros de agua, justo al "
-                  "lado del cuadro de distribución viejo."),
-                P("„Der Strom im Keller darf nicht eingeschaltet werden, bevor alles trocken ist“, sagt Ariel und schaltet die "
-                  "Sicherung aus. Neo nickt. „Falls das Wasser weiter steigt, rufen wir die Feuerwehr.“ Dann holt er eine "
+                  "humedad alta en el sótano. Ariel desconecta enseguida el fusible del sótano. Luego bajan él y Neo con "
+                  "cuidado. En el suelo hay cinco centímetros de agua, justo al lado del cuadro de distribución viejo."),
+                P("„Der Strom im Keller darf nicht eingeschaltet werden, bevor alles trocken ist“, sagt Ariel. Neo nickt. „Falls das Wasser weiter steigt, rufen wir die Feuerwehr.“ Dann holt er eine "
                   "Taschenlampe aus der Jacke. Natürlich die alte.",
-                  "—No se puede conectar la corriente del sótano antes de que todo esté seco —dice Ariel, y desconecta el "
-                  "fusible. Neo asiente. —Si el agua sigue subiendo, llamamos a los bomberos. Luego saca una linterna de la "
+                  "—No se puede conectar la corriente del sótano antes de que todo esté seco —dice Ariel. Neo asiente. —Si el agua sigue subiendo, llamamos a los bomberos. Luego saca una linterna de la "
                   "chaqueta. La vieja, claro."),
                 P("Neo kennt den Keller seit zwanzig Jahren. Er weiß, wo der alte Abfluss ist, und findet ihn unter einem Brett. "
                   "Der Abfluss ist verstopft. Mit einem Draht macht Neo ihn frei, und langsam läuft das Wasser ab. „Das steht in "

@@ -442,7 +442,7 @@
    "k-relativ-dativ"
   ],
   "titel": "Ana im Team",
-  "text": "Das ist Ana, die Kollegin, {0} seit Oktober bei uns arbeitet. Der Schrank, {1} sie gestern verdrahtet hat, läuft schon. Die Kollegen, mit {2} sie arbeitet, sind zufrieden. Und Neo, {3} die alte Taschenlampe gehört, hilft ihr gern. Wir haben Glück mit ihr.",
+  "text": "Das ist Ana, die Kollegin, {0} seit September bei uns arbeitet. Der Schrank, {1} sie gestern verdrahtet hat, läuft schon. Die Kollegen, mit {2} sie arbeitet, sind zufrieden. Und Neo, {3} die alte Taschenlampe gehört, hilft ihr gern. Wir haben Glück mit ihr.",
   "luecken": [
    {
     "wort": "die",
@@ -477,7 +477,7 @@
     "hinweis": "gehören + Dativ, masculino → dem."
    }
   ],
-  "voll": "Das ist Ana, die Kollegin, die seit Oktober bei uns arbeitet. Der Schrank, den sie gestern verdrahtet hat, läuft schon. Die Kollegen, mit denen sie arbeitet, sind zufrieden. Und Neo, dem die alte Taschenlampe gehört, hilft ihr gern. Wir haben Glück mit ihr."
+  "voll": "Das ist Ana, die Kollegin, die seit September bei uns arbeitet. Der Schrank, den sie gestern verdrahtet hat, läuft schon. Die Kollegen, mit denen sie arbeitet, sind zufrieden. Und Neo, dem die alte Taschenlampe gehört, hilft ihr gern. Wir haben Glück mit ihr."
  },
  {
   "id": "clo-10",
