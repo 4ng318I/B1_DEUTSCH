@@ -1622,5 +1622,101 @@
    "genus": "m",
    "wortart": "rel"
   }
+ ],
+ "k15-01": [
+  {
+   "wort": "mich",
+   "fall": "A",
+   "genus": null,
+   "wortart": "pron"
+  }
+ ],
+ "k15-02": [
+  {
+   "wort": "dich",
+   "fall": "A",
+   "genus": null,
+   "wortart": "pron"
+  }
+ ],
+ "k15-08": [
+  {
+   "wort": "mich",
+   "fall": "A",
+   "genus": null,
+   "wortart": "pron"
+  }
+ ],
+ "k15-11": [
+  {
+   "wort": "den",
+   "fall": "D",
+   "genus": "pl",
+   "wortart": "best"
+  }
+ ],
+ "k15-12": [
+  {
+   "wort": "schweren",
+   "fall": "A",
+   "genus": "m",
+   "wortart": "adj"
+  }
+ ],
+ "k15-14": [
+  {
+   "wort": "dich",
+   "fall": "A",
+   "genus": null,
+   "wortart": "pron"
+  }
+ ],
+ "k15-16": [
+  {
+   "wort": "mir",
+   "fall": "D",
+   "genus": null,
+   "wortart": "pron"
+  }
+ ],
+ "k15-20": [
+  {
+   "wort": "uns",
+   "fall": "A",
+   "genus": null,
+   "wortart": "pron"
+  }
+ ],
+ "k15-23": [
+  {
+   "wort": "Ihnen",
+   "fall": "D",
+   "genus": null,
+   "wortart": "pron"
+  }
+ ],
+ "k15-26": [
+  {
+   "wort": "mir",
+   "fall": "D",
+   "genus": null,
+   "wortart": "pron"
+  }
+ ],
+ "k15-33": [
+  {
+   "wort": "der",
+   "fall": "G",
+   "genus": "f",
+   "wortart": "best"
+  }
+ ],
+ "k15-34": [
+  {
+   "wort": "dem",
+   "fall": "D",
+   "genus": "m",
+   "wortart": "rel"
+  }
  ]
 }

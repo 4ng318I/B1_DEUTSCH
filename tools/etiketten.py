@@ -73,6 +73,9 @@ ETIKETTEN = {
     "k13-29": "D m best", "k13-31": "G m best", "k13-32": "G f best",
     "k14-06": "A m nomen", "k14-17": "N pl adj", "k14-22": "A m best", "k14-23": "G n best", "k14-24": "D n best",
     "k14-34": "D m rel",
+    "k15-01": "A - pron", "k15-02": "A - pron", "k15-08": "A - pron", "k15-11": "D pl best", "k15-12": "A m adj",
+    "k15-14": "A - pron", "k15-16": "D - pron", "k15-20": "A - pron", "k15-23": "D - pron", "k15-26": "D - pron",
+    "k15-33": "G f best", "k15-34": "D m rel",
 }
 
 # Lückentexte zu Deklinationsregeln, bei denen keine deklinierte Form gewählt wird

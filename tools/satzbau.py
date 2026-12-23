@@ -95,6 +95,7 @@ ROLLEN = {
     "k12-02": "MVME", "k12-25": "MVAME", "k12-34": "MVAE", "k12-47": "SMXDVM",
     "k13-10": "MVAM", "k13-16": "MVAM", "k13-27": "MVMM",
     "k14-04": "MVMA", "k14-09": "CMZ", "k14-14": "MVMMZ", "k14-21": "CMAZ", "k14-27": "MVMM",
+    "k15-04": "MVMMM", "k15-10": "VMMAME", "k15-22": "VMME", "k15-28": "MVMMAE",
     "kas1-39": "MVM", "kas1-40": "MVMAE", "kas2-42": "MVMMA", "kas2-43": "MVMM",
 }
 
