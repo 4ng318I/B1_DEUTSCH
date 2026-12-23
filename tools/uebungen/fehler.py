@@ -169,7 +169,7 @@ ITEMS = [
      "El comparativo delante del sustantivo lleva la terminación normal: einen (Akk. masculino) → größeren.",
      ["k-komparativ", "g-komparativ"]),
     (B, "El técnico ya se había ido, por eso llamé a Neo.", "Der Techniker hatte schon gegangen, deshalb rief ich Neo an.",
-     "hatte", "war", ["hat", "ist", "wurde"],
+     "hatte", "war", ["hat", "wart", "wurde"],
      "gehen hace el Perfekt con sein, así que el Plusquamperfekt también: war … gegangen.",
      ["k-plusquam"]),
     (B, "Después de haber comido, volvimos a la nave.", "Nachdem wir gegessen haben, gingen wir zurück in die Halle.", "haben",

@@ -239,7 +239,7 @@ MEHR = [
      "Imperativo de lassen (lass mich …) + infinitivo al final.", ["k-lassen"])),
     ("ohne", (B, "El informe se escribe antes del viernes.", "Der Bericht muss bis Freitag geschrieben werden.",
      ["Der Bericht wird bis Freitag geschrieben.", "Bis Freitag wird der Bericht geschrieben.",
-      "Wir schreiben den Bericht bis Freitag.", "Ich schreibe den Bericht bis Freitag."],
+      "Wir schreiben den Bericht bis Freitag."],
      "Sin modal: pasiva simple (wird … geschrieben) o activa con sujeto (Wir schreiben …).", ["k-passiv-modal", "g-passiv"])),
     ("teilen", (T, "Si llama el proveedor, dile que estoy en la nave.",
      "Falls der Lieferant anruft, sag ihm, dass ich in der Halle bin.",

@@ -104,8 +104,8 @@ ITEMS = [
      ["k-genitiv", "k-komparativ", "g-komparativ"]),
     (B, "Un viaje de trabajo a Stuttgart", "Die Dienstreise",
      "Am Montag fuhren wir zu einem Kunden nach Stuttgart. Bevor wir [losfuhren|losgefahren|losfahren], tankte ich das Auto. "
-     "Nachdem wir [angekommen|ankommen|ankamen] waren, gingen wir direkt in die Halle. Der Kunde [hatte|war|hat] schon alles "
-     "vorbereitet. Nachdem ich die Anlage erklärt [hatte|habe|war], gingen alle zusammen essen. Erst um zehn Uhr [waren|hatten|sind] "
+     "Nachdem wir [angekommen|ankommen|ankamen] waren, gingen wir direkt in die Halle. Der Kunde [hatte|war|wurde] schon alles "
+     "vorbereitet. Nachdem ich die Anlage erklärt [hatte|habe|war], gingen alle zusammen essen. Erst um zehn Uhr [waren|hatten|seid] "
      "wir wieder zu Hause.",
      ["bevor: el mismo tiempo en las dos partes (Präteritum): losfuhren.",
       "ankommen hace el Perfekt con sein: waren … angekommen (Plusquamperfekt).",
