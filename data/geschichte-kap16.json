@@ -1,0 +1,1199 @@
+{
+ "id": "kap16",
+ "nr": 16,
+ "titel": "Der Prüfer kommt",
+ "es": "Llega el inspector",
+ "zeit": "Januar",
+ "emoji": "🔦",
+ "neu": [
+  "k-passiv-modal",
+  "k-falls"
+ ],
+ "wiederholung": [
+  "k-reflexiv",
+  "k-perfekt",
+  "k-wechsel",
+  "k-je-desto",
+  "k-obwohl",
+  "k-doppelkonj",
+  "k-wegen-trotz",
+  "k-kasus",
+  "k-werden",
+  "k-komparativ",
+  "k-passiv",
+  "k-n-dekl",
+  "k-konj2-modal",
+  "k-waehrend-dank",
+  "k-partizip-adj",
+  "k-praeteritum",
+  "k-rektion",
+  "k-zuinf",
+  "k-lassen"
+ ],
+ "regeln": [
+  {
+   "id": "k-passiv-modal",
+   "titel": "Passiv mit Modalverb: muss geprüft werden",
+   "muster": "Aktiv:   Wir müssen alle Schaltschränke prüfen.\nPassiv:  Alle Schaltschränke müssen geprüft werden.\n         MODAL (conjugado) …………… PARTICIPIO II + werden (al final)\nPräteritum:   Das Problem konnte schnell gelöst werden.\nSubordinada:  …, dass alle Schaltschränke geprüft werden müssen.   (el modal, al final del todo)\nmüssen = hay que · können = se puede · dürfen nicht = no se puede, está prohibido",
+   "erklaerung_es": "Cuando lo importante es lo que hay que hacer y no quién lo hace, el alemán usa la pasiva con un verbo modal: «Bis dahin müssen alle Schaltschränke geprüft werden» (hasta entonces hay que revisar todos los armarios). El modal se conjuga y va en la posición 2; al final van el participio II y werden en infinitivo, en ese orden: geprüft werden, repariert werden. En español suele traducirse con «hay que …», «se puede …» o «no se puede …»: «Die Fluchtwege dürfen nicht blockiert werden» = no se pueden bloquear las vías de evacuación. En pasado se pone el modal en Präteritum: «Das Problem konnte schnell gelöst werden». En una subordinada, el modal conjugado va al final del todo: «…, dass alle Schaltschränke geprüft werden müssen». Ojo: es werden (infinitivo), no worden; worden solo aparece en el Perfekt de la pasiva.",
+   "beispiele": [
+    "Bis dahin müssen alle Schaltschränke geprüft werden",
+    "Die Fluchtwege dürfen nicht blockiert werden",
+    "Die Protokolle können auch digital unterschrieben werden",
+    "Jetzt kann der Strom wieder eingeschaltet werden",
+    "Das Problem konnte schnell gelöst werden"
+   ],
+   "fehler": [
+    {
+     "falsch": "Alle Schaltschränke müssen geprüft worden.",
+     "richtig": "Alle Schaltschränke müssen geprüft werden.",
+     "warum": "Con modal, la pasiva termina en participio + werden (infinitivo), no worden."
+    },
+    {
+     "falsch": "Alle Schaltschränke müssen werden geprüft.",
+     "richtig": "Alle Schaltschränke müssen geprüft werden.",
+     "warum": "Orden al final: primero el participio, después werden."
+    },
+    {
+     "falsch": "Sie schreibt, dass alle Schaltschränke müssen geprüft werden.",
+     "richtig": "Sie schreibt, dass alle Schaltschränke geprüft werden müssen.",
+     "warum": "En la subordinada, el verbo conjugado (müssen) va al final del todo."
+    }
+   ],
+   "kap": "kap16"
+  },
+  {
+   "id": "k-falls",
+   "titel": "falls: por si, en caso de que",
+   "muster": "Falls du Hilfe brauchst, | sag Bescheid.            (falls … verbo al final)\nRuf mich an,             | falls der Prüfer früher kommt.\nFalls ein Teil fehlt,    | bestellen wir es heute noch.   (después: verbo + sujeto)\nfalls = wenn como condición, con el matiz «por si acaso, en caso de que»\nob = si en preguntas indirectas: Ich weiß nicht, ob der Prüfer Fragen hat.",
+   "erklaerung_es": "falls introduce una condición, como wenn, pero solo una condición: algo que puede pasar o no. Por eso suena a «por si» o «en caso de que»: «Falls du Hilfe brauchst, sag Bescheid». wenn sirve también para el tiempo (cuando, cada vez que); falls nunca. Es una subordinada: el verbo conjugado va al final («Falls das Wasser weiter steigt, …»). Si la frase empieza con falls, la principal empieza con el verbo: «Falls ein Teil fehlt, bestellen wir es heute noch». No lo confundas con ob: el «si» de las preguntas indirectas («No sé si viene») es siempre ob, nunca falls ni wenn.",
+   "beispiele": [
+    "Falls du Hilfe brauchst, sag Bescheid",
+    "Und falls wir etwas nicht schaffen?",
+    "Falls ein Teil fehlt, bestellen wir es heute noch",
+    "Falls das Wasser weiter steigt, rufen wir die Feuerwehr",
+    "Falls Sie noch Fragen haben, rufen Sie Herrn Martínez an"
+   ],
+   "fehler": [
+    {
+     "falsch": "Falls du brauchst Hilfe, sag Bescheid.",
+     "richtig": "Falls du Hilfe brauchst, sag Bescheid.",
+     "warum": "falls es subordinada: el verbo conjugado va al final."
+    },
+    {
+     "falsch": "Falls ein Teil fehlt, wir bestellen es heute noch.",
+     "richtig": "Falls ein Teil fehlt, bestellen wir es heute noch.",
+     "warum": "Después de la subordinada, la principal empieza con el verbo."
+    },
+    {
+     "falsch": "Ich weiß nicht, falls der Prüfer Fragen hat.",
+     "richtig": "Ich weiß nicht, ob der Prüfer Fragen hat.",
+     "warum": "En una pregunta indirecta, «si» es ob."
+    }
+   ],
+   "kap": "kap16"
+  }
+ ],
+ "szenen": [
+  {
+   "titel": "Zurück im Schnee",
+   "absaetze": [
+    {
+     "de": "Anfang Januar ist Ariel zurück aus Valencia. Er hat zwei Kilo zugenommen. „Meine Mutter hat jeden Tag für zehn Personen gekocht“, erzählt er in der Werkstatt. Draußen liegt dicker Schnee, und das Thermometer zeigt minus acht Grad. Auch Ana ist wieder da. „Ich habe mich in Lissabon gut erholt“, sagt sie. „Aber jetzt friere ich.“",
+     "es": "A principios de enero, Ariel ha vuelto de Valencia. Ha engordado dos kilos. —Mi madre ha cocinado cada día para diez personas —cuenta en el taller. Fuera hay mucha nieve, y el termómetro marca ocho grados bajo cero. Ana también ha vuelto. —En Lisboa he descansado bien —dice—. Pero ahora me congelo."
+    },
+    {
+     "de": "Jonas kommt mit einem breiten Lächeln herein. „Sieben Wochen ohne Zigarette!“ Neo klopft ihm auf die Schulter und gibt ihm einen Apfel. „Für den Halbmarathon.“ Jonas hat sich sogar schon für den Lauf im April angemeldet.",
+     "es": "Jonas entra con una gran sonrisa. —¡Siete semanas sin un cigarrillo! Neo le da una palmada en el hombro y le da una manzana. —Para la media maratón. Jonas incluso se ha inscrito ya en la carrera de abril."
+    },
+    {
+     "de": "Um neun Uhr kommt eine E-Mail von Frau Krüger: „Ende Januar kommt ein Prüfer von der Versicherung. Er prüft die elektrischen Anlagen der ganzen Firma. Bis dahin müssen alle Schaltschränke geprüft werden. Die Protokolle müssen bis Ende Januar unterschrieben werden.“",
+     "es": "A las nueve llega un correo de la señora Krüger: «A finales de enero viene un inspector de la aseguradora. Revisará las instalaciones eléctricas de toda la empresa. Hasta entonces hay que revisar todos los armarios eléctricos. Los protocolos tienen que estar firmados antes de finales de enero»."
+    },
+    {
+     "de": "Ariel liest die E-Mail zweimal. Drei Wochen für alle Schaltschränke, das ist knapp. Neo sieht sein Gesicht. „Falls du Hilfe brauchst, sag Bescheid.“ Ana ist nervös. „Und falls wir etwas nicht schaffen?“ – „Dann arbeiten wir eben länger“, sagt Ariel. „Aber wir schaffen das.“",
+     "es": "Ariel lee el correo dos veces. Tres semanas para todos los armarios: va muy justo. Neo le ve la cara. —Si necesitas ayuda, avisa. Ana está nerviosa. —¿Y si no conseguimos hacerlo todo? —Pues entonces trabajamos más horas —dice Ariel—. Pero lo vamos a conseguir."
+    }
+   ],
+   "saetze": [
+    {
+     "id": "k16-01",
+     "es": "Hasta entonces hay que revisar todos los armarios eléctricos.",
+     "chunks": [
+      "Bis dahin müssen alle Schaltschränke geprüft",
+      "werden"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "werden",
+      "falsch": [
+       "worden",
+       "wird",
+       "geworden"
+      ],
+      "hinweis": "Pasiva con modal: modal conjugado … participio II + werden (infinitivo) al final."
+     },
+     "gram": [
+      "k-passiv-modal",
+      "g-passiv"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k16-02",
+     "es": "Los protocolos tienen que estar firmados antes de finales de enero.",
+     "chunks": [
+      "die Protokolle",
+      "müssen",
+      "bis Ende Januar",
+      "unterschrieben werden"
+     ],
+     "loesungen": [
+      "0123",
+      "2103"
+     ],
+     "gram": [
+      "k-passiv-modal",
+      "g-passiv"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k16-03",
+     "es": "Si necesitas ayuda, avísame.",
+     "chunks": [
+      "Falls",
+      "du Hilfe brauchst, sag Bescheid"
+     ],
+     "konnektor": {
+      "i": 0,
+      "falsch": [
+       "Ob",
+       "Als",
+       "Wann"
+      ],
+      "warum": "Condición (por si) con el verbo al final → falls. ob es para preguntas indirectas, als para el pasado y wann para preguntar."
+     },
+     "gram": [
+      "k-falls",
+      "g-wennals"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k16-04",
+     "es": "¿Y si no conseguimos hacerlo todo?",
+     "chunks": [
+      "Und falls wir etwas nicht",
+      "schaffen"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "schaffen",
+      "falsch": [
+       "schafft",
+       "geschafft",
+       "schaffe"
+      ],
+      "hinweis": "falls lleva el verbo conjugado al final; wir → schaffen."
+     },
+     "ende": "?",
+     "gram": [
+      "k-falls",
+      "g-wennals"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k16-05",
+     "es": "En Lisboa he descansado bien.",
+     "chunks": [
+      "Ich habe",
+      "mich in Lissabon gut erholt"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "mich",
+      "falsch": [
+       "mir",
+       "sich",
+       "ich"
+      ],
+      "hinweis": "sich erholen: no hay otro objeto → Akkusativ; con ich → mich."
+     },
+     "gram": [
+      "k-reflexiv"
+     ],
+     "neu": false
+    },
+    {
+     "id": "k16-06",
+     "es": "Mi madre ha cocinado cada día para diez personas.",
+     "chunks": [
+      "Meine Mutter",
+      "hat jeden Tag für zehn Personen gekocht"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "hat",
+      "falsch": [
+       "ist",
+       "habe",
+       "wird"
+      ],
+      "hinweis": "kochen forma el Perfekt con haben; meine Mutter → hat."
+     },
+     "gram": [
+      "k-perfekt"
+     ],
+     "neu": false
+    }
+   ]
+  },
+  {
+   "titel": "Ein Plan für drei Wochen",
+   "absaetze": [
+    {
+     "de": "Am Nachmittag setzen sich Ariel und Ana mit einem großen Plan an den Tisch. „Was muss alles gemacht werden?“, fragt Ana. Ariel schreibt eine Liste. Zuerst kommen die Schaltschränke der Linien 1 bis 3, dann die Halle 2, die Werkstatt und der Keller.",
+     "es": "Por la tarde, Ariel y Ana se sientan a la mesa con un plan grande. —¿Qué hay que hacer? —pregunta Ana. Ariel escribe una lista. Primero van los armarios eléctricos de las líneas 1 a 3; luego la nave 2, el taller y el sótano."
+    },
+    {
+     "de": "An der Presse gibt es ein Problem: Der Notausschalter klemmt. „Der muss sofort repariert werden“, sagt Ariel. „Falls ein Teil fehlt, bestellen wir es heute noch. Ich will nicht wieder drei Wochen warten.“ Ana lacht. Sie denkt an den Umrichter im November.",
+     "es": "En la prensa hay un problema: la seta de emergencia se atasca. —Hay que repararla enseguida —dice Ariel—. Si falta una pieza, la pedimos hoy mismo. No quiero volver a esperar tres semanas. Ana se ríe. Piensa en el variador de noviembre."
+    },
+    {
+     "de": "Dann gehen die beiden ins Lager. Vor der Tür stehen schon wieder drei Kartons. „Die Fluchtwege dürfen nicht blockiert werden“, sagt Ana streng. Neo hebt die Hände. „Die sind nicht von mir!“ Zusammen stellen sie die Kartons ins Regal.",
+     "es": "Después, los dos van al almacén. Delante de la puerta vuelve a haber tres cajas. —Las vías de evacuación no se pueden bloquear —dice Ana muy seria. Neo levanta las manos. —¡No son mías! Entre todos meten las cajas en la estantería."
+    },
+    {
+     "de": "Später hat Ole eine gute Idee: „Die Protokolle können auch digital unterschrieben werden. Dann muss niemand Papier suchen.“ Lena ist einverstanden. Auch die Daten von KIRA lassen sich direkt an den Prüfer schicken. Ariel ist erleichtert. Je besser der Plan ist, desto ruhiger schläft er.",
+     "es": "Más tarde, Ole tiene una buena idea: —Los protocolos también se pueden firmar en digital. Así nadie tiene que buscar papeles. Lena está de acuerdo. También los datos de KIRA se pueden enviar directamente al inspector. Ariel se siente aliviado. Cuanto mejor es el plan, más tranquilo duerme."
+    }
+   ],
+   "saetze": [
+    {
+     "id": "k16-07",
+     "es": "Las vías de evacuación no se pueden bloquear.",
+     "chunks": [
+      "Die Fluchtwege",
+      "dürfen nicht blockiert werden"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "dürfen",
+      "falsch": [
+       "darf",
+       "dürft",
+       "darfst"
+      ],
+      "hinweis": "Prohibición en pasiva: dürfen + nicht … participio + werden; die Fluchtwege (ellos) → dürfen."
+     },
+     "gram": [
+      "k-passiv-modal",
+      "g-passiv"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k16-08",
+     "es": "Los protocolos también se pueden firmar en digital.",
+     "chunks": [
+      "Die Protokolle können auch digital",
+      "unterschrieben werden"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "unterschrieben",
+      "falsch": [
+       "unterschreiben",
+       "unterschrieb",
+       "unterschreibt"
+      ],
+      "hinweis": "Pasiva: participio II + werden → unterschrieben werden."
+     },
+     "gram": [
+      "k-passiv-modal",
+      "g-passiv"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k16-09",
+     "es": "Si falta una pieza, la pedimos hoy mismo.",
+     "chunks": [
+      "falls ein Teil fehlt,",
+      "bestellen",
+      "wir",
+      "es",
+      "heute noch"
+     ],
+     "loesungen": [
+      "01234"
+     ],
+     "gram": [
+      "k-falls",
+      "g-wennals"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k16-10",
+     "es": "Hay que reparar la seta de emergencia enseguida.",
+     "chunks": [
+      "Der Notausschalter",
+      "muss sofort repariert werden"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "muss",
+      "falsch": [
+       "müssen",
+       "musst",
+       "müsst"
+      ],
+      "hinweis": "El modal se conjuga con el sujeto (der Notausschalter → muss); al final, participio + werden."
+     },
+     "gram": [
+      "k-passiv-modal",
+      "g-passiv"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k16-11",
+     "es": "Entre todos meten las cajas en la estantería.",
+     "chunks": [
+      "Zusammen stellen sie die Kartons",
+      "ins Regal"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "ins",
+      "falsch": [
+       "im",
+       "in dem",
+       "in der"
+      ],
+      "hinweis": "stellen → ¿adónde? → Akkusativ: in das → ins Regal."
+     },
+     "gram": [
+      "k-wechsel"
+     ],
+     "neu": false
+    },
+    {
+     "id": "k16-12",
+     "es": "Cuanto mejor es el plan, más tranquilo duerme.",
+     "chunks": [
+      "Je besser der Plan ist,",
+      "desto",
+      "ruhiger schläft er"
+     ],
+     "konnektor": {
+      "i": 1,
+      "falsch": [
+       "als",
+       "dann",
+       "so"
+      ],
+      "warum": "je + comparativo (verbo al final), desto + comparativo + verbo."
+     },
+     "gram": [
+      "k-je-desto"
+     ],
+     "neu": false
+    }
+   ]
+  },
+  {
+   "titel": "Wasser im Keller",
+   "absaetze": [
+    {
+     "de": "In der zweiten Woche wird es plötzlich warm. Der Schnee schmilzt, und am Montagmorgen meldet KIRA eine hohe Luftfeuchtigkeit im Keller. Ariel und Neo gehen sofort hinunter. Auf dem Boden steht fünf Zentimeter hoch Wasser, direkt neben dem alten Verteiler.",
+     "es": "En la segunda semana, de repente hace calor. La nieve se derrite y el lunes por la mañana KIRA avisa de una humedad alta en el sótano. Ariel y Neo bajan enseguida. En el suelo hay cinco centímetros de agua, justo al lado del cuadro de distribución viejo."
+    },
+    {
+     "de": "„Der Strom im Keller darf nicht eingeschaltet werden, bevor alles trocken ist“, sagt Ariel und schaltet die Sicherung aus. Neo nickt. „Falls das Wasser weiter steigt, rufen wir die Feuerwehr.“ Dann holt er eine Taschenlampe aus der Jacke. Natürlich die alte.",
+     "es": "—No se puede conectar la corriente del sótano antes de que todo esté seco —dice Ariel, y desconecta el fusible. Neo asiente. —Si el agua sigue subiendo, llamamos a los bomberos. Luego saca una linterna de la chaqueta. La vieja, claro."
+    },
+    {
+     "de": "Neo kennt den Keller seit zwanzig Jahren. Er weiß, wo der alte Abfluss ist, und findet ihn unter einem Brett. Der Abfluss ist verstopft. Mit einem Draht macht Neo ihn frei, und langsam läuft das Wasser ab. „Das steht in keinem Plan“, sagt er stolz. „Und KIRA weiß es auch nicht.“",
+     "es": "Neo conoce el sótano desde hace veinte años. Sabe dónde está el desagüe viejo y lo encuentra debajo de una tabla. El desagüe está atascado. Con un alambre, Neo lo desatasca y el agua se va poco a poco. —Esto no está en ningún plano —dice orgulloso—. Y KIRA tampoco lo sabe."
+    },
+    {
+     "de": "Am Nachmittag ist der Boden trocken. Ana misst die Isolation des Verteilers, und alle Werte sind gut. „Jetzt kann der Strom wieder eingeschaltet werden“, sagt sie. Am Abend schreibt Ariel in seinen Bericht: „Das Problem konnte schnell gelöst werden.“ Obwohl der Tag chaotisch war, sind alle zufrieden. Nicht nur die Technik ist wichtig, sondern auch die Erfahrung.",
+     "es": "Por la tarde, el suelo está seco. Ana mide el aislamiento del cuadro, y todos los valores están bien. —Ahora se puede volver a conectar la corriente —dice. Por la noche, Ariel escribe en su informe: «El problema se pudo resolver rápido». Aunque el día ha sido caótico, todos están contentos. No solo es importante la técnica, sino también la experiencia."
+    }
+   ],
+   "saetze": [
+    {
+     "id": "k16-13",
+     "es": "No se puede conectar la corriente del sótano.",
+     "chunks": [
+      "Der Strom im Keller darf nicht",
+      "eingeschaltet werden"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "eingeschaltet",
+      "falsch": [
+       "einschalten",
+       "eingeschalten",
+       "geeinschaltet"
+      ],
+      "hinweis": "Participio II de einschalten: el ge- va después del prefijo → eingeschaltet."
+     },
+     "gram": [
+      "k-passiv-modal",
+      "g-passiv"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k16-14",
+     "es": "Si el agua sigue subiendo, llamamos a los bomberos.",
+     "chunks": [
+      "Falls das Wasser weiter",
+      "steigt, rufen wir die Feuerwehr"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "steigt",
+      "falsch": [
+       "steigen",
+       "gestiegen",
+       "stieg"
+      ],
+      "hinweis": "falls lleva el verbo conjugado al final de su frase; das Wasser → steigt."
+     },
+     "gram": [
+      "k-falls",
+      "g-wennals"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k16-15",
+     "es": "Ahora se puede volver a conectar la corriente.",
+     "chunks": [
+      "jetzt",
+      "kann",
+      "der Strom",
+      "wieder",
+      "eingeschaltet werden"
+     ],
+     "loesungen": [
+      "01234",
+      "21034"
+     ],
+     "gram": [
+      "k-passiv-modal",
+      "g-passiv"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k16-16",
+     "es": "El problema se pudo resolver rápido.",
+     "chunks": [
+      "Das Problem",
+      "konnte schnell gelöst werden"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "konnte",
+      "falsch": [
+       "kannte",
+       "konnten",
+       "konntet"
+      ],
+      "hinweis": "Pasiva con modal en Präteritum: konnte + participio + werden; das Problem → konnte."
+     },
+     "gram": [
+      "k-passiv-modal",
+      "g-passiv"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k16-17",
+     "es": "Aunque el día ha sido caótico, todos están contentos.",
+     "chunks": [
+      "Obwohl",
+      "der Tag chaotisch war, sind alle zufrieden"
+     ],
+     "konnektor": {
+      "i": 0,
+      "falsch": [
+       "Trotz",
+       "Deshalb",
+       "Weil"
+      ],
+      "warum": "Contraste (aunque) con el verbo al final → obwohl. trotz es preposición; deshalb no lleva el verbo al final."
+     },
+     "gram": [
+      "k-obwohl"
+     ],
+     "neu": false
+    },
+    {
+     "id": "k16-18",
+     "es": "No solo es importante la técnica, sino también la experiencia.",
+     "chunks": [
+      "Nicht nur die Technik ist wichtig,",
+      "sondern",
+      "auch die Erfahrung"
+     ],
+     "konnektor": {
+      "i": 1,
+      "falsch": [
+       "aber",
+       "oder",
+       "denn"
+      ],
+      "warum": "nicht nur … sondern auch = no solo …, sino también."
+     },
+     "gram": [
+      "k-doppelkonj"
+     ],
+     "neu": false
+    }
+   ]
+  },
+  {
+   "titel": "Der Prüfer",
+   "absaetze": [
+    {
+     "de": "Am letzten Freitag im Januar kommt Herr Dr. Lang von der Versicherung. Er ist ein ruhiger Mann mit grauem Bart und einem dicken Ordner. Er spricht wenig und schreibt viel. Frau Krüger ist nervös. „Was passiert, falls er einen Fehler findet?“ Aber Ariel hat keine Angst: Alle Schaltschränke sind geprüft.",
+     "es": "El último viernes de enero llega el doctor Lang, de la aseguradora. Es un hombre tranquilo, con barba gris y una carpeta gruesa. Habla poco y escribe mucho. La señora Krüger está nerviosa. —¿Qué pasa si encuentra un fallo? Pero Ariel no tiene miedo: todos los armarios están revisados."
+    },
+    {
+     "de": "Drei Stunden lang gehen sie durch die Firma. Herr Dr. Lang öffnet jeden Schaltschrank und prüft die Beschriftung. Im Keller fragt er nach dem Wasser, und Ariel zeigt ihm den Bericht. Nur an einem Schrank fehlt ein Schild. „Das muss noch ergänzt werden.“ Ana macht es in fünf Minuten.",
+     "es": "Durante tres horas recorren la empresa. El doctor Lang abre cada armario eléctrico y revisa la rotulación. En el sótano pregunta por el agua, y Ariel le enseña el informe. Solo en un armario falta una etiqueta. —Eso hay que completarlo todavía. Ana lo hace en cinco minutos."
+    },
+    {
+     "de": "Am Ende sitzen alle im Büro. „Die Anlagen sind in einem sehr guten Zustand“, sagt Herr Dr. Lang. „Wegen der guten Dokumentation bin ich heute früher fertig.“ Frau Krüger lächelt erleichtert. „Falls Sie noch Fragen haben, rufen Sie Herrn Martínez an. Er kennt jede Schraube.“",
+     "es": "Al final, todos están sentados en la oficina. —Las instalaciones están en muy buen estado —dice el doctor Lang—. Por la buena documentación, hoy termino antes. La señora Krüger sonríe aliviada. —Si tiene más preguntas, llame al señor Martínez. Conoce cada tornillo."
+    },
+    {
+     "de": "Am Abend steht Ariel auf seinem Balkon. Unten im Park liegt noch ein bisschen Schnee. Er denkt an seinen ersten Tag: Damals hat er fast nichts verstanden und immer nur „Alles klar“ gesagt. Heute hat er einem Prüfer die ganze Anlage erklärt. Aus einem Jahr bei Brenner Technik sind schon fast zwei geworden. Und es werden noch mehr.",
+     "es": "Por la noche, Ariel está en su balcón. Abajo, en el parque, todavía queda un poco de nieve. Piensa en su primer día: entonces no entendió casi nada y solo decía «Alles klar». Hoy le ha explicado a un inspector toda la instalación. Su año en Brenner Technik ya se ha convertido casi en dos. Y serán más."
+    }
+   ],
+   "saetze": [
+    {
+     "id": "k16-19",
+     "es": "Eso hay que completarlo todavía.",
+     "chunks": [
+      "Das muss noch",
+      "ergänzt werden"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "ergänzt",
+      "falsch": [
+       "ergänzen",
+       "geergänzt",
+       "ergänzte"
+      ],
+      "hinweis": "Pasiva con modal: muss + participio II + werden. ergänzen no lleva ge- (como los verbos con er-, be-, ver-)."
+     },
+     "gram": [
+      "k-passiv-modal",
+      "g-passiv"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k16-20",
+     "es": "¿Qué pasa si encuentra un fallo?",
+     "chunks": [
+      "Was passiert,",
+      "falls",
+      "er einen Fehler findet"
+     ],
+     "konnektor": {
+      "i": 1,
+      "falsch": [
+       "ob",
+       "als",
+       "dass"
+      ],
+      "warum": "Una condición posible → falls, con el verbo al final."
+     },
+     "ende": "?",
+     "gram": [
+      "k-falls",
+      "g-wennals"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k16-21",
+     "es": "Si tiene más preguntas, llame al señor Martínez.",
+     "chunks": [
+      "Falls Sie noch Fragen",
+      "haben, rufen Sie Herrn Martínez an"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "haben",
+      "falsch": [
+       "hat",
+       "habt",
+       "gehabt"
+      ],
+      "hinweis": "falls lleva el verbo conjugado al final; Sie → haben."
+     },
+     "gram": [
+      "k-falls",
+      "g-wennals"
+     ],
+     "neu": true
+    },
+    {
+     "id": "k16-22",
+     "es": "Por la buena documentación, hoy termino antes.",
+     "chunks": [
+      "Wegen der guten Dokumentation bin ich heute früher fertig"
+     ],
+     "luecke": {
+      "i": 0,
+      "wort": "Wegen",
+      "falsch": [
+       "Trotz",
+       "Obwohl",
+       "Weil"
+      ],
+      "hinweis": "Causa con un sustantivo en Genitiv → wegen. weil necesita una frase con verbo; trotz significa lo contrario."
+     },
+     "gram": [
+      "k-wegen-trotz"
+     ],
+     "neu": false
+    },
+    {
+     "id": "k16-23",
+     "es": "Ariel le enseña el informe.",
+     "chunks": [
+      "Ariel zeigt",
+      "ihm den Bericht"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "ihm",
+      "falsch": [
+       "ihn",
+       "er",
+       "sein"
+      ],
+      "hinweis": "zeigen: a quién → Dativ; er → ihm."
+     },
+     "gram": [
+      "k-kasus"
+     ],
+     "neu": false
+    },
+    {
+     "id": "k16-24",
+     "es": "Un año ya se ha convertido casi en dos.",
+     "chunks": [
+      "Aus einem Jahr sind schon fast zwei",
+      "geworden"
+     ],
+     "luecke": {
+      "i": 1,
+      "wort": "geworden",
+      "falsch": [
+       "worden",
+       "gewesen",
+       "werden"
+      ],
+      "hinweis": "werden como verbo principal (convertirse) → Perfekt con sein: sind … geworden. «worden» solo se usa en la pasiva."
+     },
+     "gram": [
+      "k-werden"
+     ],
+     "neu": false
+    }
+   ]
+  }
+ ],
+ "abschluss": [
+  {
+   "id": "k16-25",
+   "es": "La señora Krüger escribe que hay que revisar todos los armarios eléctricos.",
+   "chunks": [
+    "Frau Krüger schreibt,",
+    "dass",
+    "alle Schaltschränke",
+    "geprüft werden",
+    "müssen"
+   ],
+   "loesungen": [
+    "01234"
+   ],
+   "gram": [
+    "k-passiv-modal",
+    "g-passiv"
+   ],
+   "neu": true
+  },
+  {
+   "id": "k16-26",
+   "es": "El informe también se puede enviar en digital.",
+   "chunks": [
+    "Der Bericht",
+    "kann auch digital geschickt werden"
+   ],
+   "luecke": {
+    "i": 1,
+    "wort": "kann",
+    "falsch": [
+     "können",
+     "kannst",
+     "könnt"
+    ],
+    "hinweis": "El modal se conjuga con el sujeto: der Bericht → kann."
+   },
+   "gram": [
+    "k-passiv-modal",
+    "g-passiv"
+   ],
+   "neu": true
+  },
+  {
+   "id": "k16-27",
+   "es": "Aquí no se puede fumar.",
+   "chunks": [
+    "Hier",
+    "darf nicht geraucht werden"
+   ],
+   "luecke": {
+    "i": 1,
+    "wort": "darf",
+    "falsch": [
+     "dürfen",
+     "darfst",
+     "dürft"
+    ],
+    "hinweis": "Prohibición en pasiva sin sujeto: darf + nicht … geraucht werden."
+   },
+   "gram": [
+    "k-passiv-modal",
+    "g-passiv"
+   ],
+   "neu": true
+  },
+  {
+   "id": "k16-28",
+   "es": "Llévate un paraguas por si llueve.",
+   "chunks": [
+    "Nimm einen Schirm mit,",
+    "falls",
+    "es regnet"
+   ],
+   "konnektor": {
+    "i": 1,
+    "falsch": [
+     "ob",
+     "als",
+     "dass"
+    ],
+    "warum": "Por si (condición posible) → falls, con el verbo al final."
+   },
+   "gram": [
+    "k-falls",
+    "g-wennals"
+   ],
+   "neu": true
+  },
+  {
+   "id": "k16-29",
+   "es": "Si el inspector viene antes, llámame, por favor.",
+   "chunks": [
+    "Falls der Prüfer früher",
+    "kommt, ruf mich bitte an"
+   ],
+   "luecke": {
+    "i": 1,
+    "wort": "kommt",
+    "falsch": [
+     "kommen",
+     "gekommen",
+     "kam"
+    ],
+    "hinweis": "falls lleva el verbo conjugado al final; der Prüfer → kommt."
+   },
+   "gram": [
+    "k-falls",
+    "g-wennals"
+   ],
+   "neu": true
+  },
+  {
+   "id": "k16-30",
+   "es": "No sé si el inspector tiene preguntas.",
+   "chunks": [
+    "Ich weiß nicht,",
+    "ob",
+    "der Prüfer Fragen hat"
+   ],
+   "konnektor": {
+    "i": 1,
+    "falsch": [
+     "falls",
+     "wenn",
+     "weil"
+    ],
+    "warum": "Pregunta indirecta de sí o no → ob. falls y wenn introducen una condición, no una pregunta."
+   },
+   "gram": [
+    "k-falls",
+    "g-ob"
+   ],
+   "neu": true
+  },
+  {
+   "id": "k16-31",
+   "es": "Esta vez tenemos un plan mejor que en noviembre.",
+   "chunks": [
+    "Diesmal haben wir einen",
+    "besseren Plan als im November"
+   ],
+   "luecke": {
+    "i": 1,
+    "wort": "besseren",
+    "falsch": [
+     "bessere",
+     "besser",
+     "guten"
+    ],
+    "hinweis": "Comparativo delante de un sustantivo: se declina; einen + masculino → besseren."
+   },
+   "gram": [
+    "k-komparativ"
+   ],
+   "neu": false
+  },
+  {
+   "id": "k16-32",
+   "es": "Cada armario eléctrico lo abre el inspector.",
+   "chunks": [
+    "Jeder Schaltschrank",
+    "wird vom Prüfer geöffnet"
+   ],
+   "luecke": {
+    "i": 1,
+    "wort": "wird",
+    "falsch": [
+     "werden",
+     "wirst",
+     "hat"
+    ],
+    "hinweis": "Passiv Präsens: wird + participio II; jeder Schaltschrank → wird."
+   },
+   "gram": [
+    "k-passiv"
+   ],
+   "neu": false
+  },
+  {
+   "id": "k16-33",
+   "es": "La señora Krüger le da las gracias al señor Martínez por el buen trabajo.",
+   "chunks": [
+    "Frau Krüger dankt",
+    "Herrn Martínez für die gute Arbeit"
+   ],
+   "luecke": {
+    "i": 1,
+    "wort": "Herrn",
+    "falsch": [
+     "Herr",
+     "Herren",
+     "Herrns"
+    ],
+    "hinweis": "Herr es de la N-Deklination: en Dativ (danken) → Herrn."
+   },
+   "gram": [
+    "k-n-dekl"
+   ],
+   "neu": false
+  },
+  {
+   "id": "k16-34",
+   "es": "Deberías abrigarte, estamos a ocho bajo cero.",
+   "chunks": [
+    "Du",
+    "solltest dich warm anziehen, es ist minus acht Grad"
+   ],
+   "luecke": {
+    "i": 1,
+    "wort": "solltest",
+    "falsch": [
+     "solltet",
+     "sollten",
+     "sollte"
+    ],
+    "hinweis": "Consejo → Konjunktiv II de sollen; con du: solltest."
+   },
+   "gram": [
+    "k-konj2-modal"
+   ],
+   "neu": false
+  },
+  {
+   "id": "k16-35",
+   "es": "Gracias a la experiencia de Neo, el sótano se secó enseguida.",
+   "chunks": [
+    "Dank Neos Erfahrung war der Keller schnell trocken"
+   ],
+   "luecke": {
+    "i": 0,
+    "wort": "Dank",
+    "falsch": [
+     "Trotz",
+     "Obwohl",
+     "Während"
+    ],
+    "hinweis": "dank + Genitiv = gracias a (algo positivo)."
+   },
+   "gram": [
+    "k-waehrend-dank"
+   ],
+   "neu": false
+  },
+  {
+   "id": "k16-36",
+   "es": "Neo desatasca el desagüe atascado.",
+   "chunks": [
+    "Neo macht den",
+    "verstopften Abfluss frei"
+   ],
+   "luecke": {
+    "i": 1,
+    "wort": "verstopften",
+    "falsch": [
+     "verstopfte",
+     "verstopft",
+     "verstopftes"
+    ],
+    "hinweis": "Participio como adjetivo: den + masculino → -en (den verstopften Abfluss)."
+   },
+   "gram": [
+    "k-partizip-adj"
+   ],
+   "neu": false
+  },
+  {
+   "id": "k16-37",
+   "es": "En el informe pone: Neo encontró el desagüe viejo debajo de una tabla.",
+   "chunks": [
+    "Im Bericht steht: Neo",
+    "fand den alten Abfluss unter einem Brett"
+   ],
+   "luecke": {
+    "i": 1,
+    "wort": "fand",
+    "falsch": [
+     "findete",
+     "fund",
+     "gefunden"
+    ],
+    "hinweis": "finden es irregular: Präteritum fand."
+   },
+   "gram": [
+    "k-praeteritum"
+   ],
+   "neu": false
+  },
+  {
+   "id": "k16-38",
+   "es": "El doctor Lang pregunta por el agua del sótano.",
+   "chunks": [
+    "Herr Dr. Lang fragt",
+    "nach dem Wasser im Keller"
+   ],
+   "luecke": {
+    "i": 1,
+    "wort": "nach",
+    "falsch": [
+     "über",
+     "für",
+     "um"
+    ],
+    "hinweis": "preguntar por algo = fragen nach + Dativ."
+   },
+   "gram": [
+    "k-rektion"
+   ],
+   "neu": false
+  },
+  {
+   "id": "k16-39",
+   "es": "No olvides desconectar el fusible.",
+   "chunks": [
+    "Vergiss nicht, die Sicherung",
+    "auszuschalten"
+   ],
+   "luecke": {
+    "i": 1,
+    "wort": "auszuschalten",
+    "falsch": [
+     "zu ausschalten",
+     "ausschalten",
+     "ausgeschaltet"
+    ],
+    "hinweis": "ausschalten es separable: zu va en medio → auszuschalten."
+   },
+   "gram": [
+    "k-zuinf"
+   ],
+   "neu": false
+  },
+  {
+   "id": "k16-40",
+   "es": "Los datos de KIRA se pueden enviar directamente al inspector.",
+   "chunks": [
+    "Die Daten von KIRA",
+    "lassen sich direkt an den Prüfer schicken"
+   ],
+   "luecke": {
+    "i": 1,
+    "wort": "lassen",
+    "falsch": [
+     "lässt",
+     "lasst",
+     "werden"
+    ],
+    "hinweis": "sich lassen + infinitivo = se pueden …; die Daten (ellos) → lassen."
+   },
+   "gram": [
+    "k-lassen"
+   ],
+   "neu": false
+  }
+ ],
+ "wortschatz": [
+  {
+   "id": "k16-w01",
+   "art": "der",
+   "de": "Prüfer",
+   "pl": "Prüfer",
+   "es": "inspector",
+   "bsp": "Ende Januar kommt ein Prüfer von der Versicherung."
+  },
+  {
+   "id": "k16-w02",
+   "art": "die",
+   "de": "Versicherung",
+   "pl": "Versicherungen",
+   "es": "aseguradora, seguro",
+   "bsp": "Ende Januar kommt ein Prüfer von der Versicherung."
+  },
+  {
+   "id": "k16-w03",
+   "art": "",
+   "de": "zunehmen (hat zugenommen)",
+   "pl": "",
+   "es": "engordar",
+   "bsp": "Er hat zwei Kilo zugenommen."
+  },
+  {
+   "id": "k16-w04",
+   "art": "",
+   "de": "Bescheid sagen",
+   "pl": "",
+   "es": "avisar",
+   "bsp": "Falls du Hilfe brauchst, sag Bescheid."
+  },
+  {
+   "id": "k16-w05",
+   "art": "",
+   "de": "knapp",
+   "pl": "",
+   "es": "justo (de tiempo)",
+   "bsp": "Drei Wochen für alle Schaltschränke, das ist knapp."
+  },
+  {
+   "id": "k16-w06",
+   "art": "der",
+   "de": "Notausschalter",
+   "pl": "Notausschalter",
+   "es": "seta de emergencia",
+   "bsp": "Der Notausschalter klemmt."
+  },
+  {
+   "id": "k16-w07",
+   "art": "",
+   "de": "klemmen",
+   "pl": "",
+   "es": "atascarse",
+   "bsp": "Der Notausschalter klemmt."
+  },
+  {
+   "id": "k16-w08",
+   "art": "",
+   "de": "blockieren",
+   "pl": "",
+   "es": "bloquear",
+   "bsp": "Die Fluchtwege dürfen nicht blockiert werden."
+  },
+  {
+   "id": "k16-w09",
+   "art": "",
+   "de": "schmelzen (schmilzt)",
+   "pl": "",
+   "es": "derretirse",
+   "bsp": "Der Schnee schmilzt."
+  },
+  {
+   "id": "k16-w10",
+   "art": "die",
+   "de": "Luftfeuchtigkeit",
+   "pl": "",
+   "es": "humedad (del aire)",
+   "bsp": "KIRA meldet eine hohe Luftfeuchtigkeit im Keller."
+  },
+  {
+   "id": "k16-w11",
+   "art": "der",
+   "de": "Verteiler",
+   "pl": "Verteiler",
+   "es": "cuadro de distribución",
+   "bsp": "Auf dem Boden steht Wasser, direkt neben dem alten Verteiler."
+  },
+  {
+   "id": "k16-w12",
+   "art": "der",
+   "de": "Abfluss",
+   "pl": "Abflüsse",
+   "es": "desagüe",
+   "bsp": "Er weiß, wo der alte Abfluss ist."
+  },
+  {
+   "id": "k16-w13",
+   "art": "",
+   "de": "verstopft",
+   "pl": "",
+   "es": "atascado",
+   "bsp": "Der Abfluss ist verstopft."
+  },
+  {
+   "id": "k16-w14",
+   "art": "die",
+   "de": "Feuerwehr",
+   "pl": "",
+   "es": "bomberos",
+   "bsp": "Falls das Wasser weiter steigt, rufen wir die Feuerwehr."
+  },
+  {
+   "id": "k16-w15",
+   "art": "der",
+   "de": "Zustand",
+   "pl": "Zustände",
+   "es": "estado",
+   "bsp": "Die Anlagen sind in einem sehr guten Zustand."
+  }
+ ]
+}

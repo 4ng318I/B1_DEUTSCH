@@ -76,12 +76,14 @@ ETIKETTEN = {
     "k15-01": "A - pron", "k15-02": "A - pron", "k15-08": "A - pron", "k15-11": "D pl best", "k15-12": "A m adj",
     "k15-14": "A - pron", "k15-16": "D - pron", "k15-20": "A - pron", "k15-23": "D - pron", "k15-26": "D - pron",
     "k15-33": "G f best", "k15-34": "D m rel",
+    "k16-05": "A - pron", "k16-11": "A n best", "k16-23": "D m pron", "k16-31": "A m adj", "k16-33": "D m nomen",
+    "k16-36": "A m adj",
 }
 
 # Lückentexte zu Deklinationsregeln, bei denen keine deklinierte Form gewählt wird
 OHNE = set("""anf-03 k02-20 k03-30 k04-03 k04-13 k04-26 k05-03 k05-19 k05-22 k07-11 k07-17 k07-24 k07-31
 k09-03 k09-07 k09-21 k10-05 k10-29 k12-46
-k13-04 k13-15 k13-20 k14-05""".split())
+k13-04 k13-15 k13-20 k14-05 k16-22 k16-35""".split())
 
 # Regeln, deren Lückentexte etikettiert sein müssen (für den Validator)
 DEKL_REGELN = {"g-adjektiv", "g-wechsel", "g-relativ", "k-kasus", "k-adjektiv", "k-genitiv", "k-n-dekl",

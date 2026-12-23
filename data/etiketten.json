@@ -1718,5 +1718,53 @@
    "genus": "m",
    "wortart": "rel"
   }
+ ],
+ "k16-05": [
+  {
+   "wort": "mich",
+   "fall": "A",
+   "genus": null,
+   "wortart": "pron"
+  }
+ ],
+ "k16-11": [
+  {
+   "wort": "ins",
+   "fall": "A",
+   "genus": "n",
+   "wortart": "best"
+  }
+ ],
+ "k16-23": [
+  {
+   "wort": "ihm",
+   "fall": "D",
+   "genus": "m",
+   "wortart": "pron"
+  }
+ ],
+ "k16-31": [
+  {
+   "wort": "besseren",
+   "fall": "A",
+   "genus": "m",
+   "wortart": "adj"
+  }
+ ],
+ "k16-33": [
+  {
+   "wort": "Herrn",
+   "fall": "D",
+   "genus": "m",
+   "wortart": "nomen"
+  }
+ ],
+ "k16-36": [
+  {
+   "wort": "verstopften",
+   "fall": "A",
+   "genus": "m",
+   "wortart": "adj"
+  }
  ]
 }
