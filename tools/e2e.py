@@ -580,7 +580,8 @@ with sync_playwright() as p:
             for s_ in json.loads(f.read_text(encoding="utf-8")):
                 akz.update({a: pynorm(a) for a in s_["aceptadas"]})
     rn = page.evaluate(IN_PAGE_NEU, akz)
-    soll = {"natuerlich": 40, "fehler": 40, "umformen": 40, "kurz": 40, "cloze": 12, "diktat": 40}
+    soll = {t_: len(json.loads((ROOT / "data" / f"uebungen-{t_}.json").read_text(encoding="utf-8")))
+            for t_ in ("natuerlich", "fehler", "umformen", "kurz", "cloze", "diktat")}
     check(all(rn["n"].get(t) == soll[t] for t in rn["typen"]) and not rn["err"],
           f"Neue Übungstypen {rn['n']}: jede Aufgabe richtig und falsch bewertet, mit Erklärung; Probleme: {rn['err'][:8]}")
     if "umformen" in rn["typen"]:

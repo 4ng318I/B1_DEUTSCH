@@ -714,5 +714,366 @@
    "Vergiss nicht, die Tür zuzuschließen."
   ],
   "hinweis": "vergessen + zu + infinitivo; en los separables, zu va en medio: abzuschließen."
+ },
+ {
+  "id": "umf-41",
+  "block": "abteilung",
+  "es": "Como hoy no entiendo al jefe, le pregunto a Jonas.",
+  "gram": [
+   "k-deshalb-da",
+   "g-konn1"
+  ],
+  "auftrag": "Une las dos frases con da.",
+  "satz": "Ich verstehe den Chef heute nicht. Ich frage Jonas.",
+  "modelo": "Da ich den Chef heute nicht verstehe, frage ich Jonas.",
+  "aceptadas": [
+   "Da ich den Chef heute nicht verstehe, frage ich Jonas.",
+   "Da ich heute den Chef nicht verstehe, frage ich Jonas.",
+   "Ich frage Jonas, da ich den Chef heute nicht verstehe.",
+   "Ich frage Jonas, da ich heute den Chef nicht verstehe."
+  ],
+  "hinweis": "da + verbo al final; si la frase con da va primero, la principal empieza por el verbo (frage ich)."
+ },
+ {
+  "id": "umf-42",
+  "block": "abteilung",
+  "es": "Aunque llueve, Jonas va en bici al trabajo.",
+  "gram": [
+   "k-obwohl",
+   "g-obwohl"
+  ],
+  "auftrag": "Une las dos frases con obwohl.",
+  "satz": "Es regnet. Jonas fährt trotzdem mit dem Fahrrad zur Arbeit.",
+  "modelo": "Obwohl es regnet, fährt Jonas mit dem Fahrrad zur Arbeit.",
+  "aceptadas": [
+   "Obwohl es regnet, fährt Jonas mit dem Fahrrad zur Arbeit.",
+   "Jonas fährt mit dem Fahrrad zur Arbeit, obwohl es regnet.",
+   "Obwohl es regnet, fährt Jonas mit dem Rad zur Arbeit.",
+   "Jonas fährt mit dem Rad zur Arbeit, obwohl es regnet."
+  ],
+  "hinweis": "obwohl + verbo al final; trotzdem desaparece, porque obwohl ya expresa el contraste."
+ },
+ {
+  "id": "umf-43",
+  "block": "abteilung",
+  "es": "La oficina del jefe está en el primer piso.",
+  "gram": [
+   "k-genitiv"
+  ],
+  "auftrag": "Usa el Genitiv en lugar de von + Dativ.",
+  "satz": "Das Büro vom Chef ist im ersten Stock.",
+  "modelo": "Das Büro des Chefs ist im ersten Stock.",
+  "aceptadas": [
+   "Das Büro des Chefs ist im ersten Stock.",
+   "Das Büro des Chefes ist im ersten Stock.",
+   "Im ersten Stock ist das Büro des Chefs.",
+   "Im ersten Stock ist das Büro des Chefes."
+  ],
+  "hinweis": "vom Chef → des Chefs: masculino en Genitiv con des y -s (o -es)."
+ },
+ {
+  "id": "umf-44",
+  "block": "abteilung",
+  "es": "La máquina nueva es más rápida que la vieja.",
+  "gram": [
+   "k-komparativ",
+   "g-komparativ"
+  ],
+  "auftrag": "Compara las dos cosas con als.",
+  "satz": "Die neue Maschine ist schnell. Die alte Maschine ist nicht so schnell.",
+  "modelo": "Die neue Maschine ist schneller als die alte.",
+  "aceptadas": [
+   "Die neue Maschine ist schneller als die alte.",
+   "Die neue Maschine ist schneller als die alte Maschine.",
+   "Die alte Maschine ist langsamer als die neue.",
+   "Die alte Maschine ist langsamer als die neue Maschine."
+  ],
+  "hinweis": "Comparativo con -er + als; detrás de sein el comparativo no lleva terminación."
+ },
+ {
+  "id": "umf-45",
+  "block": "abteilung",
+  "es": "Ana había encontrado el fallo por la mañana.",
+  "gram": [
+   "k-plusquam"
+  ],
+  "auftrag": "Pasa a Plusquamperfekt.",
+  "satz": "Ana hat den Fehler am Morgen gefunden.",
+  "modelo": "Ana hatte den Fehler am Morgen gefunden.",
+  "aceptadas": [
+   "Ana hatte den Fehler am Morgen gefunden.",
+   "Am Morgen hatte Ana den Fehler gefunden.",
+   "Ana hatte am Morgen den Fehler gefunden."
+  ],
+  "hinweis": "Plusquamperfekt = haben/sein en Präteritum + participio: hat → hatte."
+ },
+ {
+  "id": "umf-46",
+  "block": "abteilung",
+  "es": "Después de revisar la instalación, me voy a casa.",
+  "gram": [
+   "k-bevor-nachdem"
+  ],
+  "auftrag": "Une las dos frases con nachdem.",
+  "satz": "Ich prüfe die Anlage. Danach fahre ich nach Hause.",
+  "modelo": "Nachdem ich die Anlage geprüft habe, fahre ich nach Hause.",
+  "aceptadas": [
+   "Nachdem ich die Anlage geprüft habe, fahre ich nach Hause.",
+   "Ich fahre nach Hause, nachdem ich die Anlage geprüft habe.",
+   "Nachdem ich die Anlage geprüft habe, fahre ich heim."
+  ],
+  "hinweis": "La principal está en presente → nachdem va con Perfekt (geprüft habe), con el verbo al final."
+ },
+ {
+  "id": "umf-47",
+  "block": "abteilung",
+  "es": "El robot nuevo no solo es rápido, sino también muy preciso.",
+  "gram": [
+   "k-doppelkonj"
+  ],
+  "auftrag": "Une con nicht nur … sondern auch.",
+  "satz": "Der neue Roboter ist schnell. Er ist auch sehr genau.",
+  "modelo": "Der neue Roboter ist nicht nur schnell, sondern auch sehr genau.",
+  "aceptadas": [
+   "Der neue Roboter ist nicht nur schnell, sondern auch sehr genau.",
+   "Der neue Roboter ist nicht nur schnell, sondern er ist auch sehr genau.",
+   "Der Roboter ist nicht nur schnell, sondern auch sehr genau."
+  ],
+  "hinweis": "nicht nur va delante de la primera cosa y sondern auch delante de la segunda; el verbo sigue en posición 2."
+ },
+ {
+  "id": "umf-48",
+  "block": "abteilung",
+  "es": "Hoy no tienen tiempo ni Neo ni Jonas.",
+  "gram": [
+   "k-doppelkonj"
+  ],
+  "auftrag": "Une con weder … noch.",
+  "satz": "Neo hat heute keine Zeit. Jonas hat heute auch keine Zeit.",
+  "modelo": "Weder Neo noch Jonas hat heute Zeit.",
+  "aceptadas": [
+   "Weder Neo noch Jonas hat heute Zeit.",
+   "Weder Neo noch Jonas haben heute Zeit.",
+   "Heute hat weder Neo noch Jonas Zeit.",
+   "Heute haben weder Neo noch Jonas Zeit."
+  ],
+  "hinweis": "weder … noch niega las dos cosas: desaparece keine. El verbo puede ir en singular o en plural."
+ },
+ {
+  "id": "umf-49",
+  "block": "dienstleister",
+  "es": "El camión que espera lleva una hora delante de la puerta.",
+  "gram": [
+   "k-partizip-adj",
+   "g-adjektiv"
+  ],
+  "auftrag": "Usa un participio delante del sustantivo.",
+  "satz": "Der Lkw wartet. Er steht schon seit einer Stunde vor dem Tor.",
+  "modelo": "Der wartende Lkw steht schon seit einer Stunde vor dem Tor.",
+  "aceptadas": [
+   "Der wartende Lkw steht schon seit einer Stunde vor dem Tor.",
+   "Der wartende Lkw steht seit einer Stunde vor dem Tor.",
+   "Seit einer Stunde steht der wartende Lkw vor dem Tor."
+  ],
+  "hinweis": "Algo que está pasando → Partizip I (warten + d) con la terminación normal: der wartende Lkw."
+ },
+ {
+  "id": "umf-50",
+  "block": "abteilung",
+  "es": "Hoy montamos el sensor calibrado.",
+  "gram": [
+   "k-partizip-adj",
+   "g-adjektiv"
+  ],
+  "auftrag": "Usa un participio delante del sustantivo.",
+  "satz": "Der Sensor ist kalibriert. Wir bauen ihn heute ein.",
+  "modelo": "Wir bauen den kalibrierten Sensor heute ein.",
+  "aceptadas": [
+   "Wir bauen den kalibrierten Sensor heute ein.",
+   "Den kalibrierten Sensor bauen wir heute ein.",
+   "Heute bauen wir den kalibrierten Sensor ein."
+  ],
+  "hinweis": "Algo ya hecho → Partizip II (kalibriert) con terminación: den kalibrierten Sensor (Akk. masculino)."
+ },
+ {
+  "id": "umf-51",
+  "block": "abteilung",
+  "es": "Cuanto más practicamos, mejor sale nuestra presentación.",
+  "gram": [
+   "k-je-desto"
+  ],
+  "auftrag": "Une con je … desto.",
+  "satz": "Wir üben viel. Unsere Präsentation wird gut.",
+  "modelo": "Je mehr wir üben, desto besser wird unsere Präsentation.",
+  "aceptadas": [
+   "Je mehr wir üben, desto besser wird unsere Präsentation.",
+   "Je mehr wir üben, umso besser wird unsere Präsentation.",
+   "Je öfter wir üben, desto besser wird unsere Präsentation.",
+   "Je öfter wir üben, umso besser wird unsere Präsentation."
+  ],
+  "hinweis": "je + comparativo … verbo al final, desto + comparativo + verbo. viel → mehr, gut → besser."
+ },
+ {
+  "id": "umf-52",
+  "block": "abteilung",
+  "es": "Ana se ha recuperado bien en Lisboa.",
+  "gram": [
+   "k-reflexiv",
+   "g-perfekt"
+  ],
+  "auftrag": "Pasa a Perfekt (como al hablar).",
+  "satz": "Ana erholt sich in Lissabon gut.",
+  "modelo": "Ana hat sich in Lissabon gut erholt.",
+  "aceptadas": [
+   "Ana hat sich in Lissabon gut erholt.",
+   "In Lissabon hat sich Ana gut erholt.",
+   "In Lissabon hat Ana sich gut erholt.",
+   "Ana hat sich gut in Lissabon erholt."
+  ],
+  "hinweis": "Los verbos reflexivos hacen el Perfekt con haben; sich va detrás del verbo conjugado."
+ },
+ {
+  "id": "umf-53",
+  "block": "abteilung",
+  "es": "Antes del turno nos cambiamos rápido de ropa.",
+  "gram": [
+   "k-reflexiv"
+  ],
+  "auftrag": "Cambia el sujeto a «wir».",
+  "satz": "Ich ziehe mich vor der Schicht schnell um.",
+  "modelo": "Wir ziehen uns vor der Schicht schnell um.",
+  "aceptadas": [
+   "Wir ziehen uns vor der Schicht schnell um.",
+   "Vor der Schicht ziehen wir uns schnell um.",
+   "Wir ziehen uns schnell vor der Schicht um."
+  ],
+  "hinweis": "Con wir el reflexivo es uns (no sich)."
+ },
+ {
+  "id": "umf-54",
+  "block": "abteilung",
+  "es": "Llevo mi bici a arreglar.",
+  "gram": [
+   "k-lassen"
+  ],
+  "auftrag": "Di que lo hace otra persona (con lassen).",
+  "satz": "Ich repariere mein Fahrrad.",
+  "modelo": "Ich lasse mein Fahrrad reparieren.",
+  "aceptadas": [
+   "Ich lasse mein Fahrrad reparieren.",
+   "Ich lasse mein Rad reparieren.",
+   "Mein Fahrrad lasse ich reparieren."
+  ],
+  "hinweis": "lassen conjugado en posición 2 y el infinitivo al final, sin zu."
+ },
+ {
+  "id": "umf-55",
+  "block": "abteilung",
+  "es": "El fallo se encuentra fácilmente.",
+  "gram": [
+   "k-lassen"
+  ],
+  "auftrag": "Usa sich lassen en lugar de «man kann».",
+  "satz": "Man kann den Fehler leicht finden.",
+  "modelo": "Der Fehler lässt sich leicht finden.",
+  "aceptadas": [
+   "Der Fehler lässt sich leicht finden.",
+   "Der Fehler lässt sich einfach finden.",
+   "Der Fehler lässt sich leicht entdecken."
+  ],
+  "hinweis": "«Man kann … finden» = «… lässt sich finden»: lo que se encuentra pasa a ser el sujeto."
+ },
+ {
+  "id": "umf-56",
+  "block": "abteilung",
+  "es": "Hay que cambiar el motor hoy.",
+  "gram": [
+   "k-passiv-modal",
+   "g-passiv"
+  ],
+  "auftrag": "Pasa a Passiv.",
+  "satz": "Wir müssen den Motor heute tauschen.",
+  "modelo": "Der Motor muss heute getauscht werden.",
+  "aceptadas": [
+   "Der Motor muss heute getauscht werden.",
+   "Heute muss der Motor getauscht werden.",
+   "Der Motor muss heute ausgetauscht werden."
+  ],
+  "hinweis": "El objeto pasa a sujeto (der Motor); el modal se conjuga con él y al final van participio + werden."
+ },
+ {
+  "id": "umf-57",
+  "block": "abteilung",
+  "es": "No se puede abrir el armario eléctrico durante el trabajo.",
+  "gram": [
+   "k-passiv-modal",
+   "g-passiv"
+  ],
+  "auftrag": "Pasa a Passiv.",
+  "satz": "Man darf den Schaltschrank während der Arbeit nicht öffnen.",
+  "modelo": "Der Schaltschrank darf während der Arbeit nicht geöffnet werden.",
+  "aceptadas": [
+   "Der Schaltschrank darf während der Arbeit nicht geöffnet werden.",
+   "Während der Arbeit darf der Schaltschrank nicht geöffnet werden.",
+   "Der Schaltschrank darf während der Arbeit nicht aufgemacht werden."
+  ],
+  "hinweis": "dürfen nicht = está prohibido; en pasiva: darf nicht geöffnet werden."
+ },
+ {
+  "id": "umf-58",
+  "block": "abteilung",
+  "es": "No se pudo encontrar el fallo enseguida.",
+  "gram": [
+   "k-passiv-modal",
+   "g-passiv",
+   "g-praeteritum"
+  ],
+  "auftrag": "Pasa a Präteritum.",
+  "satz": "Der Fehler kann nicht sofort gefunden werden.",
+  "modelo": "Der Fehler konnte nicht sofort gefunden werden.",
+  "aceptadas": [
+   "Der Fehler konnte nicht sofort gefunden werden.",
+   "Der Fehler konnte nicht gleich gefunden werden.",
+   "Der Fehler konnte nicht sofort entdeckt werden."
+  ],
+  "hinweis": "En pasado solo cambia el modal: kann → konnte. Participio + werden se quedan igual."
+ },
+ {
+  "id": "umf-59",
+  "block": "abteilung",
+  "es": "Si mañana llueve, voy en autobús.",
+  "gram": [
+   "k-falls",
+   "g-wennals"
+  ],
+  "auftrag": "Une las dos frases con falls.",
+  "satz": "Vielleicht regnet es morgen. Dann fahre ich mit dem Bus.",
+  "modelo": "Falls es morgen regnet, fahre ich mit dem Bus.",
+  "aceptadas": [
+   "Falls es morgen regnet, fahre ich mit dem Bus.",
+   "Ich fahre mit dem Bus, falls es morgen regnet.",
+   "Falls es morgen regnet, nehme ich den Bus.",
+   "Ich nehme den Bus, falls es morgen regnet."
+  ],
+  "hinweis": "falls + verbo al final; si va primero, la principal empieza por el verbo. «Vielleicht» y «Dann» desaparecen."
+ },
+ {
+  "id": "umf-60",
+  "block": "email",
+  "es": "Si tienes más preguntas, escríbeme un correo.",
+  "gram": [
+   "k-falls",
+   "g-wennals"
+  ],
+  "auftrag": "Une las dos frases con falls.",
+  "satz": "Vielleicht hast du noch Fragen. Schreib mir eine E-Mail.",
+  "modelo": "Falls du noch Fragen hast, schreib mir eine E-Mail.",
+  "aceptadas": [
+   "Falls du noch Fragen hast, schreib mir eine E-Mail.",
+   "Schreib mir eine E-Mail, falls du noch Fragen hast.",
+   "Falls du noch Fragen hast, schreib mir eine Mail.",
+   "Schreib mir eine Mail, falls du noch Fragen hast."
+  ],
+  "hinweis": "falls … hast (verbo al final); después de la frase con falls viene el imperativo."
  }
 ]

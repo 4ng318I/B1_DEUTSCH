@@ -1,7 +1,7 @@
 """Erzeugt die neuen Übungstypen aus tools/uebungen/*.py → data/uebungen-<typ>.json.
 
 Typen: natuerlich (A), fehler (B), umformen (C), kurz (D), cloze (E), diktat (F).
-IDs ergeben sich aus der Reihenfolge (nat-01 …). bauen() prüft alles und wird auch von tools/validate.py benutzt.
+IDs ergeben sich aus der Reihenfolge (nat-01 …); neue Aufgaben nur hinten anhängen (bei kurz in MEHR). bauen() prüft alles und wird auch von tools/validate.py benutzt.
 
 Aufruf (aus dem Projektordner):  python tools/gen_uebungen.py [typ …]   (ohne Angabe: alle Typen)
 """
@@ -18,7 +18,7 @@ sys.path.insert(0, str(ROOT / "tools" / "uebungen"))
 from uebnorm import MODAL, norm, saetze  # noqa: E402
 
 TYPEN = {"natuerlich": "nat", "fehler": "feh", "umformen": "umf", "kurz": "kur", "cloze": "clo", "diktat": "dik"}
-SOLL = {"natuerlich": 40, "fehler": 40, "umformen": 40, "kurz": 40, "cloze": 12, "diktat": 40}
+SOLL = {"natuerlich": 44, "fehler": 66, "umformen": 60, "kurz": 51, "cloze": 17, "diktat": 57}
 AUFTRAG_OHNE = "Dilo sin verbo modal."
 AUFTRAG_TEILEN = "Parte la frase en dos frases cortas."
 
@@ -134,7 +134,7 @@ def bauen():
     out["kurz"] = []
     k = mods["kurz"]
     for i, (modo, (block, es, satz, akz, hinweis, gram)) in enumerate(
-            [("ohne", x) for x in k.OHNE] + [("teilen", x) for x in k.TEILEN], 1):
+            [("ohne", x) for x in k.OHNE] + [("teilen", x) for x in k.TEILEN] + list(getattr(k, "MEHR", [])), 1):
         it = basis("kurz", i, block, es, gram)
         antworten(it["id"], akz, ohne=modo == "ohne", teilen=modo == "teilen")
         ende_ok(it["id"], satz)

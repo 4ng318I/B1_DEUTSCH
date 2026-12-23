@@ -622,5 +622,280 @@
    "als das alte"
   ],
   "ende": "."
+ },
+ {
+  "id": "dik-41",
+  "block": "abteilung",
+  "es": "La nave es muy ruidosa; por eso llevo protección para los oídos.",
+  "gram": [
+   "k-deshalb-da",
+   "g-konn1"
+  ],
+  "chunks": [
+   "die Halle",
+   "ist",
+   "sehr laut,",
+   "deshalb",
+   "trage ich",
+   "einen Gehörschutz"
+  ],
+  "ende": "."
+ },
+ {
+  "id": "dik-42",
+  "block": "abteilung",
+  "es": "Dentro de diez años, KIRA controlará toda la nave.",
+  "gram": [
+   "k-futur"
+  ],
+  "chunks": [
+   "in zehn Jahren",
+   "wird",
+   "KIRA",
+   "die ganze Halle",
+   "steuern"
+  ],
+  "ende": "."
+ },
+ {
+  "id": "dik-43",
+  "block": "abteilung",
+  "es": "El color del cable es importante.",
+  "gram": [
+   "k-genitiv"
+  ],
+  "chunks": [
+   "die Farbe",
+   "des Kabels",
+   "ist",
+   "wichtig"
+  ],
+  "ende": "."
+ },
+ {
+  "id": "dik-44",
+  "block": "abteilung",
+  "es": "Ya habíamos cambiado el fusible.",
+  "gram": [
+   "k-plusquam"
+  ],
+  "chunks": [
+   "wir",
+   "hatten",
+   "die Sicherung",
+   "schon",
+   "gewechselt"
+  ],
+  "ende": "."
+ },
+ {
+  "id": "dik-45",
+  "block": "abteilung",
+  "es": "Antes de irte a casa, recoge tu puesto de trabajo, por favor.",
+  "gram": [
+   "k-bevor-nachdem"
+  ],
+  "chunks": [
+   "bevor du",
+   "nach Hause gehst,",
+   "räum bitte",
+   "deinen Arbeitsplatz",
+   "auf"
+  ],
+  "ende": "."
+ },
+ {
+  "id": "dik-46",
+  "block": "abteilung",
+  "es": "No solo necesitamos cables nuevos, sino también un plan.",
+  "gram": [
+   "k-doppelkonj"
+  ],
+  "chunks": [
+   "wir brauchen",
+   "nicht nur",
+   "neue Kabel,",
+   "sondern auch",
+   "einen Plan"
+  ],
+  "ende": "."
+ },
+ {
+  "id": "dik-47",
+  "block": "abteilung",
+  "es": "Durante el turno de noche la nave está casi vacía.",
+  "gram": [
+   "k-waehrend-dank"
+  ],
+  "chunks": [
+   "während",
+   "der Nachtschicht",
+   "ist",
+   "die Halle",
+   "fast leer"
+  ],
+  "ende": "."
+ },
+ {
+  "id": "dik-48",
+  "block": "abteilung",
+  "es": "Cuanto más probamos, menos fallos encontramos.",
+  "gram": [
+   "k-je-desto"
+  ],
+  "chunks": [
+   "je mehr",
+   "wir testen,",
+   "desto weniger Fehler",
+   "finden",
+   "wir"
+  ],
+  "ende": "."
+ },
+ {
+  "id": "dik-49",
+  "block": "abteilung",
+  "es": "Las máquinas en marcha hacen mucho ruido por la noche.",
+  "gram": [
+   "k-partizip-adj",
+   "g-adjektiv"
+  ],
+  "chunks": [
+   "die laufenden Maschinen",
+   "machen",
+   "in der Nacht",
+   "viel Lärm"
+  ],
+  "ende": "."
+ },
+ {
+  "id": "dik-50",
+  "block": "abteilung",
+  "es": "Hoy me ocupo yo del pedido.",
+  "gram": [
+   "k-reflexiv"
+  ],
+  "chunks": [
+   "ich",
+   "kümmere mich",
+   "heute",
+   "um die Bestellung"
+  ],
+  "ende": "."
+ },
+ {
+  "id": "dik-51",
+  "block": "abteilung",
+  "es": "Poneos los chalecos reflectantes, por favor.",
+  "gram": [
+   "k-reflexiv"
+  ],
+  "chunks": [
+   "zieht euch",
+   "bitte",
+   "die Warnwesten",
+   "an"
+  ],
+  "ende": "."
+ },
+ {
+  "id": "dik-52",
+  "block": "dienstleister",
+  "es": "Una vez al año encargamos la revisión de la instalación a una empresa especializada.",
+  "gram": [
+   "k-lassen"
+  ],
+  "chunks": [
+   "wir lassen",
+   "die Anlage",
+   "einmal im Jahr",
+   "von einer Fachfirma",
+   "prüfen"
+  ],
+  "ende": "."
+ },
+ {
+  "id": "dik-53",
+  "block": "abteilung",
+  "es": "Vamos a tomar un café después del turno.",
+  "gram": [
+   "k-lassen"
+  ],
+  "chunks": [
+   "lass uns",
+   "nach der Schicht",
+   "noch",
+   "einen Kaffee",
+   "trinken"
+  ],
+  "ende": "."
+ },
+ {
+  "id": "dik-54",
+  "block": "abteilung",
+  "es": "Las vías de evacuación siempre deben mantenerse libres.",
+  "gram": [
+   "k-passiv-modal",
+   "g-passiv"
+  ],
+  "chunks": [
+   "die Fluchtwege",
+   "müssen",
+   "immer",
+   "frei",
+   "gehalten werden"
+  ],
+  "ende": "."
+ },
+ {
+  "id": "dik-55",
+  "block": "dienstleister",
+  "es": "El repuesto no se puede entregar hasta mañana.",
+  "gram": [
+   "k-passiv-modal",
+   "g-passiv"
+  ],
+  "chunks": [
+   "das Ersatzteil",
+   "kann",
+   "erst morgen",
+   "geliefert werden"
+  ],
+  "ende": "."
+ },
+ {
+  "id": "dik-56",
+  "block": "abteilung",
+  "es": "Si se va la luz, el generador arranca automáticamente.",
+  "gram": [
+   "k-falls",
+   "g-wennals"
+  ],
+  "chunks": [
+   "falls",
+   "der Strom",
+   "ausfällt,",
+   "startet",
+   "der Generator",
+   "automatisch"
+  ],
+  "ende": "."
+ },
+ {
+  "id": "dik-57",
+  "block": "abteilung",
+  "es": "Llévate una chaqueta por si hace frío.",
+  "gram": [
+   "k-falls",
+   "g-wennals"
+  ],
+  "chunks": [
+   "nimm",
+   "eine Jacke mit,",
+   "falls",
+   "es",
+   "kalt wird"
+  ],
+  "ende": "."
  }
 ]

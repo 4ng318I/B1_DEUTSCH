@@ -737,5 +737,486 @@
   ],
   "warum": "Con dos pronombres, primero el Akkusativ (es) y después el Dativ (dir).",
   "korrekt": "Ich erkläre es dir später, okay?"
+ },
+ {
+  "id": "feh-41",
+  "block": "abteilung",
+  "es": "Tenemos una máquina nueva en la nave.",
+  "gram": [
+   "k-adjektiv",
+   "g-adjektiv"
+  ],
+  "satz": "Wir haben eine neu Maschine in der Halle.",
+  "stelle": "neu",
+  "richtig": "neue",
+  "falsch": [
+   "neuen",
+   "neuer",
+   "neues"
+  ],
+  "warum": "Delante del sustantivo el adjetivo lleva terminación. eine + femenino en Akkusativ → -e: eine neue Maschine.",
+  "korrekt": "Wir haben eine neue Maschine in der Halle."
+ },
+ {
+  "id": "feh-42",
+  "block": "abteilung",
+  "es": "El año que viene construiremos una nave nueva.",
+  "gram": [
+   "k-futur"
+  ],
+  "satz": "Nächstes Jahr wir werden eine neue Halle bauen.",
+  "stelle": "wir werden",
+  "richtig": "werden wir",
+  "falsch": [
+   "wir wird",
+   "werden uns",
+   "wird wir"
+  ],
+  "warum": "Futur I: werden va en posición 2. Si la frase empieza por «Nächstes Jahr», el sujeto va detrás: werden wir … bauen.",
+  "korrekt": "Nächstes Jahr werden wir eine neue Halle bauen."
+ },
+ {
+  "id": "feh-43",
+  "block": "abteilung",
+  "es": "Aunque la máquina es nueva, da problemas a menudo.",
+  "gram": [
+   "k-obwohl",
+   "g-obwohl"
+  ],
+  "satz": "Obwohl die Maschine ist neu, macht sie oft Probleme.",
+  "stelle": "ist neu",
+  "richtig": "neu ist",
+  "falsch": [
+   "neu sind",
+   "sein neu",
+   "neue ist"
+  ],
+  "warum": "obwohl manda el verbo conjugado al final de su frase: obwohl die Maschine neu ist.",
+  "korrekt": "Obwohl die Maschine neu ist, macht sie oft Probleme."
+ },
+ {
+  "id": "feh-44",
+  "block": "abteilung",
+  "es": "Es el coche del electricista nuevo.",
+  "gram": [
+   "k-genitiv"
+  ],
+  "satz": "Das ist das Auto des neuen Elektriker.",
+  "stelle": "Elektriker",
+  "richtig": "Elektrikers",
+  "falsch": [
+   "Elektrikern",
+   "Elektrikeres",
+   "Elektrikerin"
+  ],
+  "warum": "Genitiv masculino: des + adjetivo en -en + sustantivo con -s: des neuen Elektrikers.",
+  "korrekt": "Das ist das Auto des neuen Elektrikers."
+ },
+ {
+  "id": "feh-45",
+  "block": "abteilung",
+  "es": "Necesitamos una pantalla más grande.",
+  "gram": [
+   "k-komparativ",
+   "g-komparativ"
+  ],
+  "satz": "Wir brauchen einen größer Bildschirm.",
+  "stelle": "größer",
+  "richtig": "größeren",
+  "falsch": [
+   "größerer",
+   "größeres",
+   "größere"
+  ],
+  "warum": "El comparativo delante del sustantivo lleva la terminación normal: einen (Akk. masculino) → größeren.",
+  "korrekt": "Wir brauchen einen größeren Bildschirm."
+ },
+ {
+  "id": "feh-46",
+  "block": "abteilung",
+  "es": "El técnico ya se había ido, por eso llamé a Neo.",
+  "gram": [
+   "k-plusquam"
+  ],
+  "satz": "Der Techniker hatte schon gegangen, deshalb rief ich Neo an.",
+  "stelle": "hatte",
+  "richtig": "war",
+  "falsch": [
+   "hat",
+   "ist",
+   "wurde"
+  ],
+  "warum": "gehen hace el Perfekt con sein, así que el Plusquamperfekt también: war … gegangen.",
+  "korrekt": "Der Techniker war schon gegangen, deshalb rief ich Neo an."
+ },
+ {
+  "id": "feh-47",
+  "block": "abteilung",
+  "es": "Después de haber comido, volvimos a la nave.",
+  "gram": [
+   "k-bevor-nachdem",
+   "k-plusquam"
+  ],
+  "satz": "Nachdem wir gegessen haben, gingen wir zurück in die Halle.",
+  "stelle": "haben",
+  "richtig": "hatten",
+  "falsch": [
+   "hätten",
+   "hat",
+   "sind"
+  ],
+  "warum": "La principal está en Präteritum (gingen) → nachdem va con Plusquamperfekt: nachdem wir gegessen hatten.",
+  "korrekt": "Nachdem wir gegessen hatten, gingen wir zurück in die Halle."
+ },
+ {
+  "id": "feh-48",
+  "block": "abteilung",
+  "es": "No tengo ni tiempo ni ganas.",
+  "gram": [
+   "k-doppelkonj"
+  ],
+  "satz": "Ich habe weder keine Zeit noch Lust.",
+  "stelle": "keine Zeit",
+  "richtig": "Zeit",
+  "falsch": [
+   "keinen Zeit",
+   "nicht Zeit",
+   "kein Zeit"
+  ],
+  "warum": "weder ya es negativo: no se añade kein ni nicht. weder Zeit noch Lust.",
+  "korrekt": "Ich habe weder Zeit noch Lust."
+ },
+ {
+  "id": "feh-49",
+  "block": "abteilung",
+  "es": "El sistema nuevo no solo es más rápido, sino también más silencioso.",
+  "gram": [
+   "k-doppelkonj"
+  ],
+  "satz": "Das neue System ist nicht nur schneller, aber auch leiser.",
+  "stelle": "aber",
+  "richtig": "sondern",
+  "falsch": [
+   "und",
+   "oder",
+   "denn"
+  ],
+  "warum": "nicht nur … sondern auch: la segunda parte siempre con sondern, nunca con aber.",
+  "korrekt": "Das neue System ist nicht nur schneller, sondern auch leiser."
+ },
+ {
+  "id": "feh-50",
+  "block": "abteilung",
+  "es": "Durante la pausa, Ana habla por teléfono con su madre.",
+  "gram": [
+   "k-waehrend-dank"
+  ],
+  "satz": "Während des Pause telefoniert Ana mit ihrer Mutter.",
+  "stelle": "des",
+  "richtig": "der",
+  "falsch": [
+   "die",
+   "dem",
+   "den"
+  ],
+  "warum": "während + Genitiv; die Pause es femenino → während der Pause.",
+  "korrekt": "Während der Pause telefoniert Ana mit ihrer Mutter."
+ },
+ {
+  "id": "feh-51",
+  "block": "abteilung",
+  "es": "Gracias a la ayuda de Ole, el fallo se encontró rápido.",
+  "gram": [
+   "k-waehrend-dank"
+  ],
+  "satz": "Dank des Hilfe von Ole war der Fehler schnell gefunden.",
+  "stelle": "des",
+  "richtig": "der",
+  "falsch": [
+   "die",
+   "dem",
+   "den"
+  ],
+  "warum": "dank + Genitiv; die Hilfe es femenino → dank der Hilfe.",
+  "korrekt": "Dank der Hilfe von Ole war der Fehler schnell gefunden."
+ },
+ {
+  "id": "feh-52",
+  "block": "abteilung",
+  "es": "Cuanto más esperamos, más caro sale.",
+  "gram": [
+   "k-je-desto"
+  ],
+  "satz": "Je länger wir warten, desto teurer es wird.",
+  "stelle": "es wird",
+  "richtig": "wird es",
+  "falsch": [
+   "es werden",
+   "wird sie",
+   "werden es"
+  ],
+  "warum": "desto + comparativo ocupa la posición 1: el verbo va justo detrás y el sujeto después (desto teurer wird es).",
+  "korrekt": "Je länger wir warten, desto teurer wird es."
+ },
+ {
+  "id": "feh-53",
+  "block": "abteilung",
+  "es": "Cuanto más a menudo revisamos la instalación, menos averías hay.",
+  "gram": [
+   "k-je-desto"
+  ],
+  "satz": "Je öfter prüfen wir die Anlage, desto weniger Störungen gibt es.",
+  "stelle": "prüfen wir die Anlage",
+  "richtig": "wir die Anlage prüfen",
+  "falsch": [
+   "die Anlage prüfen wir",
+   "wir prüfen die Anlage",
+   "prüfen die Anlage wir"
+  ],
+  "warum": "La parte con je es una subordinada: el verbo conjugado va al final (je öfter wir die Anlage prüfen).",
+  "korrekt": "Je öfter wir die Anlage prüfen, desto weniger Störungen gibt es."
+ },
+ {
+  "id": "feh-54",
+  "block": "abteilung",
+  "es": "¿Ves la lámpara que parpadea allí?",
+  "gram": [
+   "k-partizip-adj",
+   "g-adjektiv"
+  ],
+  "satz": "Siehst du die blinkenden Lampe dort?",
+  "stelle": "blinkenden",
+  "richtig": "blinkende",
+  "falsch": [
+   "blinkender",
+   "blinkendes",
+   "geblinkte"
+  ],
+  "warum": "Partizip I como adjetivo, con la terminación normal: die (Akk. femenino singular) → blinkende.",
+  "korrekt": "Siehst du die blinkende Lampe dort?"
+ },
+ {
+  "id": "feh-55",
+  "block": "abteilung",
+  "es": "Lleva el motor reparado al almacén, por favor.",
+  "gram": [
+   "k-partizip-adj",
+   "g-adjektiv"
+  ],
+  "satz": "Bring bitte das reparierte Motor ins Lager.",
+  "stelle": "das reparierte",
+  "richtig": "den reparierten",
+  "falsch": [
+   "der reparierte",
+   "den reparierte",
+   "dem reparierten"
+  ],
+  "warum": "der Motor es masculino y aquí es Akkusativ: den reparierten Motor (Partizip II con terminación -en).",
+  "korrekt": "Bring bitte den reparierten Motor ins Lager."
+ },
+ {
+  "id": "feh-56",
+  "block": "abteilung",
+  "es": "Me resfrié el fin de semana.",
+  "gram": [
+   "k-reflexiv"
+  ],
+  "satz": "Ich habe mir am Wochenende erkältet.",
+  "stelle": "mir",
+  "richtig": "mich",
+  "falsch": [
+   "mein",
+   "sich",
+   "ich"
+  ],
+  "warum": "sich erkälten no tiene otro objeto → reflexivo en Akkusativ: Ich habe mich erkältet.",
+  "korrekt": "Ich habe mich am Wochenende erkältet."
+ },
+ {
+  "id": "feh-57",
+  "block": "abteilung",
+  "es": "Primero me lavo las manos.",
+  "gram": [
+   "k-reflexiv"
+  ],
+  "satz": "Zuerst wasche ich mich die Hände.",
+  "stelle": "mich",
+  "richtig": "mir",
+  "falsch": [
+   "mein",
+   "sich",
+   "dich"
+  ],
+  "warum": "Ya hay un Akkusativ (die Hände) → el reflexivo va en Dativ: Ich wasche mir die Hände.",
+  "korrekt": "Zuerst wasche ich mir die Hände."
+ },
+ {
+  "id": "feh-58",
+  "block": "abteilung",
+  "es": "Hoy Ana se encuentra mucho mejor.",
+  "gram": [
+   "k-reflexiv"
+  ],
+  "satz": "Ana fühlt ihr heute viel besser.",
+  "stelle": "ihr",
+  "richtig": "sich",
+  "falsch": [
+   "sie",
+   "ihnen",
+   "mir"
+  ],
+  "warum": "Con er/sie/es el reflexivo es siempre sich: Ana fühlt sich besser.",
+  "korrekt": "Ana fühlt sich heute viel besser."
+ },
+ {
+  "id": "feh-59",
+  "block": "abteilung",
+  "es": "Ayer hicimos reparar la calefacción.",
+  "gram": [
+   "k-lassen"
+  ],
+  "satz": "Wir haben die Heizung gestern reparieren gelassen.",
+  "stelle": "gelassen",
+  "richtig": "lassen",
+  "falsch": [
+   "gelasst",
+   "lässt",
+   "ließen"
+  ],
+  "warum": "lassen + infinitivo en Perfekt: dos infinitivos al final (reparieren lassen), no «gelassen».",
+  "korrekt": "Wir haben die Heizung gestern reparieren lassen."
+ },
+ {
+  "id": "feh-60",
+  "block": "abteilung",
+  "es": "¡Nunca me dejas terminar de hablar!",
+  "gram": [
+   "k-lassen"
+  ],
+  "satz": "Du lasst mich nie ausreden!",
+  "stelle": "lasst",
+  "richtig": "lässt",
+  "falsch": [
+   "lasse",
+   "lässen",
+   "lassen"
+  ],
+  "warum": "lassen cambia la vocal con du y er/sie: du lässt, er lässt. «lasst» es la forma de ihr.",
+  "korrekt": "Du lässt mich nie ausreden!"
+ },
+ {
+  "id": "feh-61",
+  "block": "abteilung",
+  "es": "Hay que reparar la máquina hoy.",
+  "gram": [
+   "k-passiv-modal",
+   "g-passiv"
+  ],
+  "satz": "Die Maschine muss heute repariert worden.",
+  "stelle": "worden",
+  "richtig": "werden",
+  "falsch": [
+   "wird",
+   "wurde",
+   "geworden"
+  ],
+  "warum": "Passiv con modal: participio + werden (infinitivo). worden solo aparece en el Perfekt de la pasiva.",
+  "korrekt": "Die Maschine muss heute repariert werden."
+ },
+ {
+  "id": "feh-62",
+  "block": "abteilung",
+  "es": "No se puede bloquear la salida de emergencia.",
+  "gram": [
+   "k-passiv-modal",
+   "g-passiv"
+  ],
+  "satz": "Der Notausgang darf nicht blockieren werden.",
+  "stelle": "blockieren",
+  "richtig": "blockiert",
+  "falsch": [
+   "blockierte",
+   "geblockiert",
+   "zu blockieren"
+  ],
+  "warum": "Passiv con modal: participio II + werden. blockieren no lleva ge- (verbo en -ieren): blockiert.",
+  "korrekt": "Der Notausgang darf nicht blockiert werden."
+ },
+ {
+  "id": "feh-63",
+  "block": "abteilung",
+  "es": "Hay que revisar los cables.",
+  "gram": [
+   "k-passiv-modal",
+   "g-passiv"
+  ],
+  "satz": "Die Kabel müssen werden geprüft.",
+  "stelle": "werden geprüft",
+  "richtig": "geprüft werden",
+  "falsch": [
+   "geprüft worden",
+   "werden prüfen",
+   "prüfen werden"
+  ],
+  "warum": "Al final va primero el participio y después werden: müssen … geprüft werden.",
+  "korrekt": "Die Kabel müssen geprüft werden."
+ },
+ {
+  "id": "feh-64",
+  "block": "abteilung",
+  "es": "No sé si el inspector viene hoy.",
+  "gram": [
+   "k-falls",
+   "g-wennals",
+   "g-ob"
+  ],
+  "satz": "Ich weiß nicht, falls der Prüfer heute kommt.",
+  "stelle": "falls",
+  "richtig": "ob",
+  "falsch": [
+   "wenn",
+   "als",
+   "weil"
+  ],
+  "warum": "El «si» de una pregunta indirecta es siempre ob. falls solo introduce una condición.",
+  "korrekt": "Ich weiß nicht, ob der Prüfer heute kommt."
+ },
+ {
+  "id": "feh-65",
+  "block": "dienstleister",
+  "es": "Si llega el camión, abro yo la puerta.",
+  "gram": [
+   "k-falls",
+   "g-wennals"
+  ],
+  "satz": "Falls der Lkw kommt, ich öffne das Tor.",
+  "stelle": "ich öffne",
+  "richtig": "öffne ich",
+  "falsch": [
+   "ich öffnen",
+   "öffnen ich",
+   "ich öffnet"
+  ],
+  "warum": "La frase con falls ocupa la posición 1: la principal empieza por el verbo (öffne ich).",
+  "korrekt": "Falls der Lkw kommt, öffne ich das Tor."
+ },
+ {
+  "id": "feh-66",
+  "block": "abteilung",
+  "es": "Cuando llego a casa, siempre me hago primero un té.",
+  "gram": [
+   "k-falls",
+   "g-wennals"
+  ],
+  "satz": "Falls ich nach Hause komme, koche ich immer zuerst einen Tee.",
+  "stelle": "Falls",
+  "richtig": "Wenn",
+  "falsch": [
+   "Ob",
+   "Als",
+   "Dass"
+  ],
+  "warum": "Algo que pasa cada vez (cuando, siempre que) → wenn. falls es solo condición: algo que puede pasar o no.",
+  "korrekt": "Wenn ich nach Hause komme, koche ich immer zuerst einen Tee."
  }
 ]

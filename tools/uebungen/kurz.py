@@ -1,7 +1,8 @@
 """D · Kurz und klar: (1) ohne Modalverb sagen, (2) einen langen Satz in zwei kurze teilen.
 Felder: block, es (Übersetzung des Modells), satz, aceptadas (die erste ist das Modell), hinweis, gram.
 OHNE: Antworten dürfen kein Modalverb enthalten (wird in der App und von validate.py geprüft).
-TEILEN: Antworten bestehen aus zwei Sätzen."""
+TEILEN: Antworten bestehen aus zwei Sätzen.
+MEHR: weitere Aufgaben beider Arten als (modo, Aufgabe), hinten angehängt (kur-41 …), damit die IDs bleiben."""
 
 T, A, M, E, B, D = "telefon", "anfrage", "termin", "email", "abteilung", "dienstleister"
 
@@ -192,4 +193,58 @@ TEILEN = [
      ["Ich kam in die Halle. Die Linie lief schon wieder.", "Ich kam in die Halle. Da lief die Linie schon wieder.",
       "Ich bin in die Halle gekommen. Die Linie lief schon wieder."],
      "als → dos frases en Präteritum; «Da …» une las dos.", ["g-wennals", "g-praeteritum"]),
+]
+
+
+# Weitere Aufgaben (Praxis der Geschichte), hinten angehängt, damit die bisherigen IDs bleiben: kur-41 …
+MEHR = [
+    ("teilen", (B, "Aunque estoy cansado, hoy todavía hago el mantenimiento.",
+     "Obwohl ich müde bin, mache ich heute noch die Wartung.",
+     ["Ich bin müde. Trotzdem mache ich heute noch die Wartung.", "Ich bin müde. Aber ich mache heute noch die Wartung.",
+      "Ich bin müde. Ich mache trotzdem heute noch die Wartung.", "Ich bin müde. Ich mache heute trotzdem noch die Wartung."],
+     "obwohl → dos frases; la segunda con trotzdem (+ verbo) o con aber.", ["k-obwohl", "g-obwohl"])),
+    ("ohne", (B, "Me quedo con el portátil más rápido.", "Ich möchte gern das schnellere Notebook haben.",
+     ["Ich nehme das schnellere Notebook.", "Das schnellere Notebook, bitte.", "Ich nehme lieber das schnellere Notebook."],
+     "«Ich möchte … haben» → «Ich nehme …». El comparativo delante del sustantivo lleva terminación: das schnellere Notebook.",
+     ["k-komparativ", "g-komparativ"])),
+    ("teilen", (B, "Ana encontró el fallo y después llamó a Ariel.",
+     "Nachdem Ana den Fehler gefunden hatte, rief sie Ariel an.",
+     ["Ana fand den Fehler. Dann rief sie Ariel an.", "Ana hatte den Fehler gefunden. Dann rief sie Ariel an.",
+      "Ana fand den Fehler. Danach rief sie Ariel an.", "Ana hatte den Fehler gefunden. Danach rief sie Ariel an."],
+     "nachdem → dos frases en orden; la segunda empieza con «Dann» o «Danach».", ["k-bevor-nachdem", "k-plusquam"])),
+    ("ohne", (B, "Durante la reunión no se habla por teléfono.", "Während der Besprechung darf man nicht telefonieren.",
+     ["Während der Besprechung telefoniert man nicht.", "In der Besprechung telefoniert man nicht.",
+      "Während der Besprechung bitte nicht telefonieren."],
+     "Sin modal, la norma se dice en presente con «man» o con infinitivo (como en los carteles).", ["k-waehrend-dank"])),
+    ("teilen", (B, "Gracias a la ayuda de Lena, la presentación ha salido bien.",
+     "Dank der Hilfe von Lena ist die Präsentation gut gelaufen.",
+     ["Lena hat geholfen. Deshalb ist die Präsentation gut gelaufen.",
+      "Lena hat mir geholfen. Deshalb ist die Präsentation gut gelaufen.",
+      "Lena hat geholfen. Darum ist die Präsentation gut gelaufen.",
+      "Lena hat mir geholfen. So ist die Präsentation gut gelaufen."],
+     "dank + Genitiv → primero la ayuda, después el resultado con «Deshalb» o «Darum».", ["k-waehrend-dank"])),
+    ("teilen", (B, "Cuanto más tarde se hace, más cansados están todos.", "Je später es wird, desto müder werden alle.",
+     ["Es wird immer später. Alle werden immer müder.", "Es wird immer später. Deshalb werden alle immer müder.",
+      "Es wird immer später. Und alle werden immer müder."],
+     "je … desto → dos frases con «immer» + comparativo.", ["k-je-desto"])),
+    ("ohne", (B, "Descansa y toma mucho té.", "Du sollst dich ausruhen und viel Tee trinken.",
+     ["Ruh dich aus und trink viel Tee.", "Trink viel Tee und ruh dich aus.", "Ruhe dich aus und trinke viel Tee."],
+     "Un consejo directo: imperativo. El reflexivo va detrás del verbo: Ruh dich aus.", ["k-reflexiv"])),
+    ("teilen", (B, "Me he resfriado, así que hoy me quedo en casa.", "Weil ich mich erkältet habe, bleibe ich heute zu Hause.",
+     ["Ich habe mich erkältet. Deshalb bleibe ich heute zu Hause.", "Ich habe mich erkältet. Ich bleibe heute zu Hause.",
+      "Ich habe mich erkältet. Darum bleibe ich heute zu Hause.", "Ich habe mich erkältet. Heute bleibe ich zu Hause."],
+     "Primero la causa, después la consecuencia; mich sigue detrás del verbo conjugado.", ["k-reflexiv"])),
+    ("ohne", (B, "Déjame llamar un momento, por favor.", "Kannst du mich bitte kurz telefonieren lassen?",
+     ["Lass mich bitte kurz telefonieren.", "Bitte lass mich kurz telefonieren.", "Lass mich kurz telefonieren, bitte."],
+     "Imperativo de lassen (lass mich …) + infinitivo al final.", ["k-lassen"])),
+    ("ohne", (B, "El informe se escribe antes del viernes.", "Der Bericht muss bis Freitag geschrieben werden.",
+     ["Der Bericht wird bis Freitag geschrieben.", "Bis Freitag wird der Bericht geschrieben.",
+      "Wir schreiben den Bericht bis Freitag.", "Ich schreibe den Bericht bis Freitag."],
+     "Sin modal: pasiva simple (wird … geschrieben) o activa con sujeto (Wir schreiben …).", ["k-passiv-modal", "g-passiv"])),
+    ("teilen", (T, "Si llama el proveedor, dile que estoy en la nave.",
+     "Falls der Lieferant anruft, sag ihm, dass ich in der Halle bin.",
+     ["Vielleicht ruft der Lieferant an. Dann sag ihm, dass ich in der Halle bin.",
+      "Vielleicht ruft der Lieferant an. Sag ihm dann, dass ich in der Halle bin.",
+      "Vielleicht ruft der Lieferant an. Sag ihm bitte, dass ich in der Halle bin."],
+     "falls → «Vielleicht …» en la primera frase y «Dann …» en la segunda.", ["k-falls", "g-wennals"])),
 ]

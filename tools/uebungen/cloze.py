@@ -92,4 +92,50 @@ ITEMS = [
      ["Causa + Genitiv → wegen des Sturms.", "Contraste + Genitiv → trotz der Probleme.", "Comparativo + als: schneller.",
       "Comparativo: lauter (más ruidosa).", "je …, desto … = cuanto más …, más …"],
      ["k-wegen-trotz", "k-genitiv", "g-komparativ", "k-je-desto"]),
+    # --- Práctica extra de la Geschichte (clo-13 …) ---
+    (B, "La tabla de la porra", "Die Tabelle",
+     "Am Ende [der|des|dem] Saison hängt die Tabelle am Schwarzen Brett. Der Name [des|der|den] Siegers steht ganz oben: Neo. "
+     "Seine Tipps waren [besser|gut|am besten] als alle anderen. „Nächstes Jahr wähle ich die [bessere|besser|besseren] Strategie“, "
+     "sagt Jonas. Neo lacht: „Du brauchst nur [mehr|mehre|mehrere] Glück.“",
+     ["die Saison es femenino → Genitiv der Saison.", "der Sieger, masculino: Genitiv des Siegers (-s).",
+      "Comparación con als → comparativo: gut → besser.",
+      "Comparativo delante del sustantivo, con terminación: die bessere Strategie (Akk. femenino → -e).",
+      "mehr no se declina nunca."],
+     ["k-genitiv", "k-komparativ", "g-komparativ"]),
+    (B, "Un viaje de trabajo a Stuttgart", "Die Dienstreise",
+     "Am Montag fuhren wir zu einem Kunden nach Stuttgart. Bevor wir [losfuhren|losgefahren|losfahren], tankte ich das Auto. "
+     "Nachdem wir [angekommen|ankommen|ankamen] waren, gingen wir direkt in die Halle. Der Kunde [hatte|war|hat] schon alles "
+     "vorbereitet. Nachdem ich die Anlage erklärt [hatte|habe|war], gingen alle zusammen essen. Erst um zehn Uhr [waren|hatten|sind] "
+     "wir wieder zu Hause.",
+     ["bevor: el mismo tiempo en las dos partes (Präteritum): losfuhren.",
+      "ankommen hace el Perfekt con sein: waren … angekommen (Plusquamperfekt).",
+      "Pasó antes de que llegáramos → Plusquamperfekt con haben: hatte … vorbereitet.",
+      "nachdem con la principal en Präteritum → Plusquamperfekt: erklärt hatte.",
+      "Narración en pasado: sein → waren."],
+     ["k-plusquam", "k-bevor-nachdem"]),
+    (B, "KIRA en la nave 2", "KIRA in Halle 2",
+     "Seit Montag läuft KIRA in Halle 2. Die Software ist nicht nur schnell, [sondern|aber|oder] auch einfach. "
+     "[Dank|Trotz|Obwohl] des neuen Systems gibt es weniger Stillstände. Neo ist trotzdem skeptisch: Er mag [weder|nicht|kein] "
+     "den Bildschirm noch die vielen Meldungen. [Während|Wenn|Dass] der Frühschicht prüft er lieber alles selbst. "
+     "[Während|Dass|Trotz] er arbeitet, schaut Ole auf den Bildschirm.",
+     ["nicht nur … sondern auch.", "Causa positiva + Genitiv → dank des neuen Systems.",
+      "weder … noch: ni … ni (sin nicht ni kein).", "Delante de un sustantivo sin verbo → preposición während + Genitiv.",
+      "Con una frase con verbo (er arbeitet) → conjunción während, verbo al final."],
+     ["k-doppelkonj", "k-waehrend-dank"]),
+    (B, "De vuelta tras el resfriado", "Wieder gesund",
+     "Letzte Woche habe ich [mich|mir|ich] erkältet und war drei Tage zu Hause. Heute fühle ich [mich|mir|mein] schon viel besser. "
+     "In der Werkstatt ziehe ich [mir|mich|ich] sofort die warme Jacke an. Jonas fragt: „Hast du [dich|dir|du] gut erholt?“ "
+     "Ich sage: „Ja, danke. Und ich freue [mich|mir|meine] schon auf die Weihnachtsfeier.“",
+     ["sich erkälten, sin otro objeto → Akkusativ: mich.", "sich fühlen, sin otro objeto → mich.",
+      "Ya hay un Akkusativ (die Jacke) → Dativ: mir.", "du + sich erholen, sin otro objeto → dich.",
+      "sich freuen auf → mich."],
+     ["k-reflexiv"]),
+    (E, "Correo antes de la inspección", "Vor der Prüfung",
+     "Liebe Kolleginnen und Kollegen, nächste Woche kommt der Prüfer. Bis dahin [müssen|muss|müsst] alle Protokolle "
+     "unterschrieben werden. Die Fluchtwege dürfen nicht [blockiert|blockieren|blockierte] werden. Der Notausschalter an der "
+     "Presse muss sofort repariert [werden|worden|wird]. [Falls|Ob|Als] ihr Fragen habt, ruft mich bitte an. "
+     "Viele Grüße, Sabine Krüger",
+     ["El modal concuerda con el sujeto: alle Protokolle (plural) → müssen.", "Participio II + werden: blockiert werden.",
+      "Passiv con modal: repariert werden (infinitivo, no worden).", "Condición posible → falls, con el verbo al final."],
+     ["k-passiv-modal", "g-passiv", "k-falls", "g-wennals"]),
 ]

@@ -755,5 +755,213 @@
    "Ich bin in die Halle gekommen. Die Linie lief schon wieder."
   ],
   "hinweis": "als → dos frases en Präteritum; «Da …» une las dos."
+ },
+ {
+  "id": "kur-41",
+  "block": "abteilung",
+  "es": "Aunque estoy cansado, hoy todavía hago el mantenimiento.",
+  "gram": [
+   "k-obwohl",
+   "g-obwohl"
+  ],
+  "modo": "teilen",
+  "auftrag": "Parte la frase en dos frases cortas.",
+  "satz": "Obwohl ich müde bin, mache ich heute noch die Wartung.",
+  "modelo": "Ich bin müde. Trotzdem mache ich heute noch die Wartung.",
+  "aceptadas": [
+   "Ich bin müde. Trotzdem mache ich heute noch die Wartung.",
+   "Ich bin müde. Aber ich mache heute noch die Wartung.",
+   "Ich bin müde. Ich mache trotzdem heute noch die Wartung.",
+   "Ich bin müde. Ich mache heute trotzdem noch die Wartung."
+  ],
+  "hinweis": "obwohl → dos frases; la segunda con trotzdem (+ verbo) o con aber."
+ },
+ {
+  "id": "kur-42",
+  "block": "abteilung",
+  "es": "Me quedo con el portátil más rápido.",
+  "gram": [
+   "k-komparativ",
+   "g-komparativ"
+  ],
+  "modo": "ohne",
+  "auftrag": "Dilo sin verbo modal.",
+  "satz": "Ich möchte gern das schnellere Notebook haben.",
+  "modelo": "Ich nehme das schnellere Notebook.",
+  "aceptadas": [
+   "Ich nehme das schnellere Notebook.",
+   "Das schnellere Notebook, bitte.",
+   "Ich nehme lieber das schnellere Notebook."
+  ],
+  "hinweis": "«Ich möchte … haben» → «Ich nehme …». El comparativo delante del sustantivo lleva terminación: das schnellere Notebook."
+ },
+ {
+  "id": "kur-43",
+  "block": "abteilung",
+  "es": "Ana encontró el fallo y después llamó a Ariel.",
+  "gram": [
+   "k-bevor-nachdem",
+   "k-plusquam"
+  ],
+  "modo": "teilen",
+  "auftrag": "Parte la frase en dos frases cortas.",
+  "satz": "Nachdem Ana den Fehler gefunden hatte, rief sie Ariel an.",
+  "modelo": "Ana fand den Fehler. Dann rief sie Ariel an.",
+  "aceptadas": [
+   "Ana fand den Fehler. Dann rief sie Ariel an.",
+   "Ana hatte den Fehler gefunden. Dann rief sie Ariel an.",
+   "Ana fand den Fehler. Danach rief sie Ariel an.",
+   "Ana hatte den Fehler gefunden. Danach rief sie Ariel an."
+  ],
+  "hinweis": "nachdem → dos frases en orden; la segunda empieza con «Dann» o «Danach»."
+ },
+ {
+  "id": "kur-44",
+  "block": "abteilung",
+  "es": "Durante la reunión no se habla por teléfono.",
+  "gram": [
+   "k-waehrend-dank"
+  ],
+  "modo": "ohne",
+  "auftrag": "Dilo sin verbo modal.",
+  "satz": "Während der Besprechung darf man nicht telefonieren.",
+  "modelo": "Während der Besprechung telefoniert man nicht.",
+  "aceptadas": [
+   "Während der Besprechung telefoniert man nicht.",
+   "In der Besprechung telefoniert man nicht.",
+   "Während der Besprechung bitte nicht telefonieren."
+  ],
+  "hinweis": "Sin modal, la norma se dice en presente con «man» o con infinitivo (como en los carteles)."
+ },
+ {
+  "id": "kur-45",
+  "block": "abteilung",
+  "es": "Gracias a la ayuda de Lena, la presentación ha salido bien.",
+  "gram": [
+   "k-waehrend-dank"
+  ],
+  "modo": "teilen",
+  "auftrag": "Parte la frase en dos frases cortas.",
+  "satz": "Dank der Hilfe von Lena ist die Präsentation gut gelaufen.",
+  "modelo": "Lena hat geholfen. Deshalb ist die Präsentation gut gelaufen.",
+  "aceptadas": [
+   "Lena hat geholfen. Deshalb ist die Präsentation gut gelaufen.",
+   "Lena hat mir geholfen. Deshalb ist die Präsentation gut gelaufen.",
+   "Lena hat geholfen. Darum ist die Präsentation gut gelaufen.",
+   "Lena hat mir geholfen. So ist die Präsentation gut gelaufen."
+  ],
+  "hinweis": "dank + Genitiv → primero la ayuda, después el resultado con «Deshalb» o «Darum»."
+ },
+ {
+  "id": "kur-46",
+  "block": "abteilung",
+  "es": "Cuanto más tarde se hace, más cansados están todos.",
+  "gram": [
+   "k-je-desto"
+  ],
+  "modo": "teilen",
+  "auftrag": "Parte la frase en dos frases cortas.",
+  "satz": "Je später es wird, desto müder werden alle.",
+  "modelo": "Es wird immer später. Alle werden immer müder.",
+  "aceptadas": [
+   "Es wird immer später. Alle werden immer müder.",
+   "Es wird immer später. Deshalb werden alle immer müder.",
+   "Es wird immer später. Und alle werden immer müder."
+  ],
+  "hinweis": "je … desto → dos frases con «immer» + comparativo."
+ },
+ {
+  "id": "kur-47",
+  "block": "abteilung",
+  "es": "Descansa y toma mucho té.",
+  "gram": [
+   "k-reflexiv"
+  ],
+  "modo": "ohne",
+  "auftrag": "Dilo sin verbo modal.",
+  "satz": "Du sollst dich ausruhen und viel Tee trinken.",
+  "modelo": "Ruh dich aus und trink viel Tee.",
+  "aceptadas": [
+   "Ruh dich aus und trink viel Tee.",
+   "Trink viel Tee und ruh dich aus.",
+   "Ruhe dich aus und trinke viel Tee."
+  ],
+  "hinweis": "Un consejo directo: imperativo. El reflexivo va detrás del verbo: Ruh dich aus."
+ },
+ {
+  "id": "kur-48",
+  "block": "abteilung",
+  "es": "Me he resfriado, así que hoy me quedo en casa.",
+  "gram": [
+   "k-reflexiv"
+  ],
+  "modo": "teilen",
+  "auftrag": "Parte la frase en dos frases cortas.",
+  "satz": "Weil ich mich erkältet habe, bleibe ich heute zu Hause.",
+  "modelo": "Ich habe mich erkältet. Deshalb bleibe ich heute zu Hause.",
+  "aceptadas": [
+   "Ich habe mich erkältet. Deshalb bleibe ich heute zu Hause.",
+   "Ich habe mich erkältet. Ich bleibe heute zu Hause.",
+   "Ich habe mich erkältet. Darum bleibe ich heute zu Hause.",
+   "Ich habe mich erkältet. Heute bleibe ich zu Hause."
+  ],
+  "hinweis": "Primero la causa, después la consecuencia; mich sigue detrás del verbo conjugado."
+ },
+ {
+  "id": "kur-49",
+  "block": "abteilung",
+  "es": "Déjame llamar un momento, por favor.",
+  "gram": [
+   "k-lassen"
+  ],
+  "modo": "ohne",
+  "auftrag": "Dilo sin verbo modal.",
+  "satz": "Kannst du mich bitte kurz telefonieren lassen?",
+  "modelo": "Lass mich bitte kurz telefonieren.",
+  "aceptadas": [
+   "Lass mich bitte kurz telefonieren.",
+   "Bitte lass mich kurz telefonieren.",
+   "Lass mich kurz telefonieren, bitte."
+  ],
+  "hinweis": "Imperativo de lassen (lass mich …) + infinitivo al final."
+ },
+ {
+  "id": "kur-50",
+  "block": "abteilung",
+  "es": "El informe se escribe antes del viernes.",
+  "gram": [
+   "k-passiv-modal",
+   "g-passiv"
+  ],
+  "modo": "ohne",
+  "auftrag": "Dilo sin verbo modal.",
+  "satz": "Der Bericht muss bis Freitag geschrieben werden.",
+  "modelo": "Der Bericht wird bis Freitag geschrieben.",
+  "aceptadas": [
+   "Der Bericht wird bis Freitag geschrieben.",
+   "Bis Freitag wird der Bericht geschrieben.",
+   "Wir schreiben den Bericht bis Freitag.",
+   "Ich schreibe den Bericht bis Freitag."
+  ],
+  "hinweis": "Sin modal: pasiva simple (wird … geschrieben) o activa con sujeto (Wir schreiben …)."
+ },
+ {
+  "id": "kur-51",
+  "block": "telefon",
+  "es": "Si llama el proveedor, dile que estoy en la nave.",
+  "gram": [
+   "k-falls",
+   "g-wennals"
+  ],
+  "modo": "teilen",
+  "auftrag": "Parte la frase en dos frases cortas.",
+  "satz": "Falls der Lieferant anruft, sag ihm, dass ich in der Halle bin.",
+  "modelo": "Vielleicht ruft der Lieferant an. Dann sag ihm, dass ich in der Halle bin.",
+  "aceptadas": [
+   "Vielleicht ruft der Lieferant an. Dann sag ihm, dass ich in der Halle bin.",
+   "Vielleicht ruft der Lieferant an. Sag ihm dann, dass ich in der Halle bin.",
+   "Vielleicht ruft der Lieferant an. Sag ihm bitte, dass ich in der Halle bin."
+  ],
+  "hinweis": "falls → «Vielleicht …» en la primera frase y «Dann …» en la segunda."
  }
 ]

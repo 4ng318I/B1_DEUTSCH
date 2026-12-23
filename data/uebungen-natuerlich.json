@@ -448,5 +448,50 @@
   "natuerlich": "Schönes Wochenende!",
   "calco": "Ich wünsche dir, dass du ein schönes Wochenende hast.",
   "warum": "Las despedidas son fórmulas cortas: «Schönes Wochenende!». El «que + subjuntivo» español no se traduce con «dass»."
+ },
+ {
+  "id": "nat-41",
+  "block": "abteilung",
+  "es": "Mañana por la tarde llamo al proveedor.",
+  "gram": [
+   "k-futur"
+  ],
+  "natuerlich": "Morgen Nachmittag rufe ich den Lieferanten an.",
+  "calco": "Morgen Nachmittag werde ich den Lieferanten anrufen.",
+  "warum": "Para un plan con expresión de tiempo (morgen Nachmittag), el alemán hablado usa el presente. «Morgen werde ich … anrufen» es correcto, pero suena a promesa solemne; en español el futuro «llamaré» es normal."
+ },
+ {
+  "id": "nat-42",
+  "block": "abteilung",
+  "es": "El sábado voy a cortarme el pelo.",
+  "gram": [
+   "k-lassen"
+  ],
+  "natuerlich": "Am Samstag lasse ich mir die Haare schneiden.",
+  "calco": "Am Samstag schneide ich mir die Haare.",
+  "warum": "En español «me corto el pelo» vale aunque lo haga el peluquero. «Ich schneide mir die Haare» significa que te lo cortas tú mismo; si lo hace otra persona: «Ich lasse mir die Haare schneiden»."
+ },
+ {
+  "id": "nat-43",
+  "block": "abteilung",
+  "es": "Llevamos el coche a arreglar al taller.",
+  "gram": [
+   "k-lassen"
+  ],
+  "natuerlich": "Wir lassen das Auto in der Werkstatt reparieren.",
+  "calco": "Wir reparieren das Auto in der Werkstatt.",
+  "warum": "«Wir reparieren das Auto» quiere decir que lo arregláis vosotros. Si lo hace el taller, el alemán usa lassen: «Wir lassen das Auto reparieren»."
+ },
+ {
+  "id": "nat-44",
+  "block": "abteilung",
+  "es": "Me llevo la llave por si no hay nadie.",
+  "gram": [
+   "k-falls",
+   "g-wennals"
+  ],
+  "natuerlich": "Ich nehme den Schlüssel mit, falls niemand da ist.",
+  "calco": "Ich nehme den Schlüssel mit, für den Fall, dass niemand da ist.",
+  "warum": "«Por si …» o «en caso de que …» se dice con falls. «für den Fall, dass …» es correcto, pero largo y formal, como un contrato."
  }
 ]

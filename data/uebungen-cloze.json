@@ -644,5 +644,269 @@
    }
   ],
   "voll": "Wegen des Sturms gab es gestern einen Stromausfall. Die Linie stand fast drei Stunden still. Trotz der Probleme blieb Frau Krüger ruhig. Die neue Anlage ist viel schneller als die alte, aber auch lauter. Je früher wir die Ursache finden, desto besser."
+ },
+ {
+  "id": "clo-13",
+  "block": "abteilung",
+  "es": "La tabla de la porra",
+  "gram": [
+   "k-genitiv",
+   "k-komparativ",
+   "g-komparativ"
+  ],
+  "titel": "Die Tabelle",
+  "text": "Am Ende {0} Saison hängt die Tabelle am Schwarzen Brett. Der Name {1} Siegers steht ganz oben: Neo. Seine Tipps waren {2} als alle anderen. „Nächstes Jahr wähle ich die {3} Strategie“, sagt Jonas. Neo lacht: „Du brauchst nur {4} Glück.“",
+  "luecken": [
+   {
+    "wort": "der",
+    "falsch": [
+     "des",
+     "dem"
+    ],
+    "hinweis": "die Saison es femenino → Genitiv der Saison."
+   },
+   {
+    "wort": "des",
+    "falsch": [
+     "der",
+     "den"
+    ],
+    "hinweis": "der Sieger, masculino: Genitiv des Siegers (-s)."
+   },
+   {
+    "wort": "besser",
+    "falsch": [
+     "gut",
+     "am besten"
+    ],
+    "hinweis": "Comparación con als → comparativo: gut → besser."
+   },
+   {
+    "wort": "bessere",
+    "falsch": [
+     "besser",
+     "besseren"
+    ],
+    "hinweis": "Comparativo delante del sustantivo, con terminación: die bessere Strategie (Akk. femenino → -e)."
+   },
+   {
+    "wort": "mehr",
+    "falsch": [
+     "mehre",
+     "mehrere"
+    ],
+    "hinweis": "mehr no se declina nunca."
+   }
+  ],
+  "voll": "Am Ende der Saison hängt die Tabelle am Schwarzen Brett. Der Name des Siegers steht ganz oben: Neo. Seine Tipps waren besser als alle anderen. „Nächstes Jahr wähle ich die bessere Strategie“, sagt Jonas. Neo lacht: „Du brauchst nur mehr Glück.“"
+ },
+ {
+  "id": "clo-14",
+  "block": "abteilung",
+  "es": "Un viaje de trabajo a Stuttgart",
+  "gram": [
+   "k-plusquam",
+   "k-bevor-nachdem"
+  ],
+  "titel": "Die Dienstreise",
+  "text": "Am Montag fuhren wir zu einem Kunden nach Stuttgart. Bevor wir {0}, tankte ich das Auto. Nachdem wir {1} waren, gingen wir direkt in die Halle. Der Kunde {2} schon alles vorbereitet. Nachdem ich die Anlage erklärt {3}, gingen alle zusammen essen. Erst um zehn Uhr {4} wir wieder zu Hause.",
+  "luecken": [
+   {
+    "wort": "losfuhren",
+    "falsch": [
+     "losgefahren",
+     "losfahren"
+    ],
+    "hinweis": "bevor: el mismo tiempo en las dos partes (Präteritum): losfuhren."
+   },
+   {
+    "wort": "angekommen",
+    "falsch": [
+     "ankommen",
+     "ankamen"
+    ],
+    "hinweis": "ankommen hace el Perfekt con sein: waren … angekommen (Plusquamperfekt)."
+   },
+   {
+    "wort": "hatte",
+    "falsch": [
+     "war",
+     "hat"
+    ],
+    "hinweis": "Pasó antes de que llegáramos → Plusquamperfekt con haben: hatte … vorbereitet."
+   },
+   {
+    "wort": "hatte",
+    "falsch": [
+     "habe",
+     "war"
+    ],
+    "hinweis": "nachdem con la principal en Präteritum → Plusquamperfekt: erklärt hatte."
+   },
+   {
+    "wort": "waren",
+    "falsch": [
+     "hatten",
+     "sind"
+    ],
+    "hinweis": "Narración en pasado: sein → waren."
+   }
+  ],
+  "voll": "Am Montag fuhren wir zu einem Kunden nach Stuttgart. Bevor wir losfuhren, tankte ich das Auto. Nachdem wir angekommen waren, gingen wir direkt in die Halle. Der Kunde hatte schon alles vorbereitet. Nachdem ich die Anlage erklärt hatte, gingen alle zusammen essen. Erst um zehn Uhr waren wir wieder zu Hause."
+ },
+ {
+  "id": "clo-15",
+  "block": "abteilung",
+  "es": "KIRA en la nave 2",
+  "gram": [
+   "k-doppelkonj",
+   "k-waehrend-dank"
+  ],
+  "titel": "KIRA in Halle 2",
+  "text": "Seit Montag läuft KIRA in Halle 2. Die Software ist nicht nur schnell, {0} auch einfach. {1} des neuen Systems gibt es weniger Stillstände. Neo ist trotzdem skeptisch: Er mag {2} den Bildschirm noch die vielen Meldungen. {3} der Frühschicht prüft er lieber alles selbst. {4} er arbeitet, schaut Ole auf den Bildschirm.",
+  "luecken": [
+   {
+    "wort": "sondern",
+    "falsch": [
+     "aber",
+     "oder"
+    ],
+    "hinweis": "nicht nur … sondern auch."
+   },
+   {
+    "wort": "Dank",
+    "falsch": [
+     "Trotz",
+     "Obwohl"
+    ],
+    "hinweis": "Causa positiva + Genitiv → dank des neuen Systems."
+   },
+   {
+    "wort": "weder",
+    "falsch": [
+     "nicht",
+     "kein"
+    ],
+    "hinweis": "weder … noch: ni … ni (sin nicht ni kein)."
+   },
+   {
+    "wort": "Während",
+    "falsch": [
+     "Wenn",
+     "Dass"
+    ],
+    "hinweis": "Delante de un sustantivo sin verbo → preposición während + Genitiv."
+   },
+   {
+    "wort": "Während",
+    "falsch": [
+     "Dass",
+     "Trotz"
+    ],
+    "hinweis": "Con una frase con verbo (er arbeitet) → conjunción während, verbo al final."
+   }
+  ],
+  "voll": "Seit Montag läuft KIRA in Halle 2. Die Software ist nicht nur schnell, sondern auch einfach. Dank des neuen Systems gibt es weniger Stillstände. Neo ist trotzdem skeptisch: Er mag weder den Bildschirm noch die vielen Meldungen. Während der Frühschicht prüft er lieber alles selbst. Während er arbeitet, schaut Ole auf den Bildschirm."
+ },
+ {
+  "id": "clo-16",
+  "block": "abteilung",
+  "es": "De vuelta tras el resfriado",
+  "gram": [
+   "k-reflexiv"
+  ],
+  "titel": "Wieder gesund",
+  "text": "Letzte Woche habe ich {0} erkältet und war drei Tage zu Hause. Heute fühle ich {1} schon viel besser. In der Werkstatt ziehe ich {2} sofort die warme Jacke an. Jonas fragt: „Hast du {3} gut erholt?“ Ich sage: „Ja, danke. Und ich freue {4} schon auf die Weihnachtsfeier.“",
+  "luecken": [
+   {
+    "wort": "mich",
+    "falsch": [
+     "mir",
+     "ich"
+    ],
+    "hinweis": "sich erkälten, sin otro objeto → Akkusativ: mich."
+   },
+   {
+    "wort": "mich",
+    "falsch": [
+     "mir",
+     "mein"
+    ],
+    "hinweis": "sich fühlen, sin otro objeto → mich."
+   },
+   {
+    "wort": "mir",
+    "falsch": [
+     "mich",
+     "ich"
+    ],
+    "hinweis": "Ya hay un Akkusativ (die Jacke) → Dativ: mir."
+   },
+   {
+    "wort": "dich",
+    "falsch": [
+     "dir",
+     "du"
+    ],
+    "hinweis": "du + sich erholen, sin otro objeto → dich."
+   },
+   {
+    "wort": "mich",
+    "falsch": [
+     "mir",
+     "meine"
+    ],
+    "hinweis": "sich freuen auf → mich."
+   }
+  ],
+  "voll": "Letzte Woche habe ich mich erkältet und war drei Tage zu Hause. Heute fühle ich mich schon viel besser. In der Werkstatt ziehe ich mir sofort die warme Jacke an. Jonas fragt: „Hast du dich gut erholt?“ Ich sage: „Ja, danke. Und ich freue mich schon auf die Weihnachtsfeier.“"
+ },
+ {
+  "id": "clo-17",
+  "block": "email",
+  "es": "Correo antes de la inspección",
+  "gram": [
+   "k-passiv-modal",
+   "g-passiv",
+   "k-falls",
+   "g-wennals"
+  ],
+  "titel": "Vor der Prüfung",
+  "text": "Liebe Kolleginnen und Kollegen, nächste Woche kommt der Prüfer. Bis dahin {0} alle Protokolle unterschrieben werden. Die Fluchtwege dürfen nicht {1} werden. Der Notausschalter an der Presse muss sofort repariert {2}. {3} ihr Fragen habt, ruft mich bitte an. Viele Grüße, Sabine Krüger",
+  "luecken": [
+   {
+    "wort": "müssen",
+    "falsch": [
+     "muss",
+     "müsst"
+    ],
+    "hinweis": "El modal concuerda con el sujeto: alle Protokolle (plural) → müssen."
+   },
+   {
+    "wort": "blockiert",
+    "falsch": [
+     "blockieren",
+     "blockierte"
+    ],
+    "hinweis": "Participio II + werden: blockiert werden."
+   },
+   {
+    "wort": "werden",
+    "falsch": [
+     "worden",
+     "wird"
+    ],
+    "hinweis": "Passiv con modal: repariert werden (infinitivo, no worden)."
+   },
+   {
+    "wort": "Falls",
+    "falsch": [
+     "Ob",
+     "Als"
+    ],
+    "hinweis": "Condición posible → falls, con el verbo al final."
+   }
+  ],
+  "voll": "Liebe Kolleginnen und Kollegen, nächste Woche kommt der Prüfer. Bis dahin müssen alle Protokolle unterschrieben werden. Die Fluchtwege dürfen nicht blockiert werden. Der Notausschalter an der Presse muss sofort repariert werden. Falls ihr Fragen habt, ruft mich bitte an. Viele Grüße, Sabine Krüger"
  }
 ]
