@@ -46,11 +46,12 @@ const blockTag = it => {
 export const quelleTag = it => it.s.block === 'geschichte' ? h('span', { class: 'tag c-geschichte' }, `📖 Kap. ${+it.s.kap.slice(3)}`)
   : it.s.block === 'kasus' ? h('span', { class: 'tag c-kasus' }, `🔍 Stufe ${it.s.stufe}`) : blockTag(it);
 
-// Eine Runde aus einer beliebigen Liste (Fehler wiederholen, fällige Aufgaben, ein Thema aus „Fortschritt“).
-// alle = true: genau diese Aufgaben (höchstens 20); sonst wählt der Leitner-Plan eine Runde daraus aus.
+// Eine Runde aus einer beliebigen Liste (Fehler wiederholen, fällige Aufgaben, ein Thema aus „Fortschritt“,
+// Práctica extra eines Kapitels). alle = true: genau diese Aufgaben (höchstens 20); sonst wählt der Leitner-Plan
+// eine Runde daraus aus. zurueck: wohin „Abbrechen“ und der Knopf nach der Runde führen (Standard: Fortschritt).
 let liste = null;
-export function uebeListe(items, titel, alle = false) {
-  liste = { items, titel, alle };
+export function uebeListe(items, titel, alle = false, zurueck = null) {
+  liste = { items, titel, alle, zurueck };
   location.hash = '#/ueben?liste=' + Date.now();
 }
 
@@ -59,15 +60,18 @@ function listeRunde(root) {
     add(root, h('p', {}, 'Diese Auswahl ist nicht mehr da.'), h('a', { class: 'btn', href: '#/fortschritt' }, 'Zum Fortschritt'));
     return;
   }
-  const { titel, alle } = liste;
+  const { titel, alle, zurueck } = liste;
   const items = liste.items.filter(verfuegbar);
   if (!items.length) {
     add(root, h('p', { class: 'note' }, KEINE_STIMME), h('a', { class: 'btn', href: '#/fortschritt' }, 'Zum Fortschritt'));
     return;
   }
   const runde = alle ? shuffle(items).slice(0, 20) : pick({}, S.settings.runde, items);
-  runRound(root, runde, { tag: quelleTag, exit: '#/fortschritt',
-    end: results => roundEnd(root, results, () => { put(root); listeRunde(root); }, titel) });
+  runRound(root, runde, { tag: quelleTag, exit: zurueck || '#/fortschritt',
+    end: results => {
+      roundEnd(root, results, () => { put(root); listeRunde(root); }, titel);
+      if (zurueck) root.querySelector('.row a[href="#/"]').replaceWith(h('a', { class: 'btn', href: zurueck }, 'Zum Kapitel'));
+    } });
 }
 
 // Hinweis nach einer Runde: das Schwächste von heute und ein Knopf, um genau das zu üben

@@ -79,7 +79,7 @@ ITEMS = [
     (B, "Vamos a tomar un café después del turno.", "lass uns | nach der Schicht | noch | einen Kaffee | trinken.",
      ["k-lassen"]),
     (B, "Las vías de evacuación siempre deben mantenerse libres.",
-     "die Fluchtwege | müssen | immer | frei | gehalten werden.", ["k-passiv-modal", "g-passiv"]),
+     "die Fluchtwege | müssen | immer | freigehalten werden.", ["k-passiv-modal", "g-passiv"]),
     (D, "El repuesto no se puede entregar hasta mañana.", "das Ersatzteil | kann | erst morgen | geliefert werden.",
      ["k-passiv-modal", "g-passiv"]),
     (B, "Si se va la luz, el generador arranca automáticamente.",

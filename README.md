@@ -254,6 +254,11 @@ sistema de IA en la producción. Cada capítulo trae gramática nueva y repasa l
 3. Tras la última escena viene el **Abschluss**: un repaso de lo nuevo y de capítulos anteriores.
 4. Si aciertas **al menos el 70 %** del capítulo, se abre el siguiente. Los capítulos ya superados se
    pueden repetir cuando quieras (**Kapitel noch einmal**).
+5. Opcional: **💪 Práctica extra**, debajo del repaso final, en cualquier capítulo abierto. Son 12–20
+   ejercicios de los tipos nuevos (Natürlich?, Fehlersuche, Umformen, Kurz & klar, textos con huecos,
+   Diktat) sobre las reglas de ese capítulo. Funciona como una ronda de 🎯 Üben: cuenta en Fortschritt,
+   pero no para el 70 % ni cambia el estado del capítulo. Sin voz alemana no salen los dictados.
+   Nunca aparece una regla de un capítulo posterior.
 
 La app **recuerda dónde lo dejaste**: escena y ejercicios ya contestados. «Weiterlesen» en la portada
 y en 📖 Geschichte te lleva directamente allí. Los fallos entran en el sistema Leitner de siempre: en
@@ -294,7 +299,8 @@ Por ahora están listos el 1 y el 2. Plan y frases dudosas en [docs/kasus-plan.m
 | Llamadas | 8 guiones completos (47 turnos propios) |
 | Geschichte | 16 capítulos (unas 700 palabras cada uno, 4 escenas, unos 34 ejercicios, 10–15 palabras nuevas; el 11 es repaso mixto y el 12 termina con un examen final de los capítulos 1–11). El segundo año empieza en el 13: Präteritum y Wechselpräpositionen (13), verbos con preposición y zu + Infinitiv (14), verbos reflexivos y lassen (15), Passiv con modal y falls, con un repaso largo y el final de la novela (16). Plan completo en [docs/geschichte-plan.md](docs/geschichte-plan.md) |
 | Kasus | Niveles 1 y 2 de 7: 83 ejercicios (58 detective, 21 Lückentext, 4 Satzbau) y 5 reglas propias |
-| Tipos nuevos | 40 Natürlich?, 40 Fehlersuche, 40 Umformen, 40 Kurz & klar (20 sin modal, 20 partir), 12 textos con huecos (59 huecos), 40 dictados. Dudas de contenido en [docs/uebungstypen-dudas.md](docs/uebungstypen-dudas.md) |
+| Tipos nuevos | 44 Natürlich?, 66 Fehlersuche, 60 Umformen, 51 Kurz & klar (25 sin modal, 26 partir), 17 textos con huecos (83 huecos), 57 dictados. Dudas de contenido en [docs/uebungstypen-dudas.md](docs/uebungstypen-dudas.md) |
+| Práctica extra | 16 capítulos con 12–20 ejercicios cada uno (255 en total), en [data/praxis.json](data/praxis.json), generado por `tools/gen_praxis.py` |
 
 Reglas de gramática: posición del verbo (1 o 2) · Satzklammer · TeKaMoLo · und/aber/oder/denn/sondern ·
 deshalb/trotzdem/außerdem/dann · weil/dass · ob y preguntas indirectas · wenn/als · obwohl/trotzdem ·
@@ -332,6 +338,7 @@ python tools/etiketten.py             # genera data/etiketten.json (caso, géner
 python tools/make_icons.py            # genera los PNG de icons/ desde icons/icon.svg
 python tools/satzbau.py               # genera data/satzbau.json (papeles de las piezas y órdenes extra)
 python tools/gen_uebungen.py          # genera data/uebungen-<tipo>.json desde tools/uebungen/<tipo>.py
+python tools/gen_praxis.py            # genera data/praxis.json (Práctica extra de cada capítulo)
 ```
 
 Los seis tipos nuevos se escriben en `tools/uebungen/` (uno por archivo) y se publican los que

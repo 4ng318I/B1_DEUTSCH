@@ -8,13 +8,14 @@
 // Regeln (Feld "kasus") in C.grammatik.
 // Weitere Übungstypen (data/uebungen-<typ>.json, erzeugt von tools/gen_uebungen.py) gehören zu „Üben“:
 // Sie landen in C.items, mit Themenblock und Regeln wie die übrigen Aufgaben.
+// data/praxis.json ordnet jedem Kapitel einige davon als „Práctica extra“ zu (k.praxis); sie zählen nicht zum Kapitel.
 import { cap } from './dom.js';
 
 // Natürlich oder Lehnübersetzung · Fehler finden · Umformen · Kurz & klar · Texte mit Lücken · Diktat
 export const NEUE_TYPEN = ['natuerlich', 'fehler', 'umformen', 'kurz', 'cloze', 'diktat'];
 
 export const C = { index: null, bloecke: [], saetze: [], items: [], wortschatz: [], redemittel: [], anrufe: [], grammatik: [], ui: {},
-  kapitel: [], gItems: [], kasus: null, kItems: [] };
+  kapitel: [], gItems: [], kasus: null, kItems: [], praxis: {} };
 
 const j = name => fetch('data/' + name + '.json').then(r => {
   if (!r.ok) throw new Error('data/' + name + '.json: ' + r.status);
@@ -25,9 +26,9 @@ export const satzText = (s, order) =>
   cap((order ? [...order].map(d => s.chunks[+d]) : s.chunks).join(' ')) + (s.ende || '.');
 
 export async function loadContent() {
-  const [index, ui, wortschatz, redemittel, anrufe, grammatik, etiketten, satzbau] =
-    await Promise.all(['index', 'ui', 'wortschatz', 'redemittel', 'anrufe', 'grammatik', 'etiketten', 'satzbau'].map(j));
-  Object.assign(C, { index, ui, wortschatz, redemittel, anrufe, grammatik, bloecke: index.bloecke });
+  const [index, ui, wortschatz, redemittel, anrufe, grammatik, etiketten, satzbau, praxis] =
+    await Promise.all(['index', 'ui', 'wortschatz', 'redemittel', 'anrufe', 'grammatik', 'etiketten', 'satzbau', 'praxis'].map(j));
+  Object.assign(C, { index, ui, wortschatz, redemittel, anrufe, grammatik, praxis, bloecke: index.bloecke });
   const perBlock = await Promise.all(C.bloecke.map(b => j('saetze-' + b.id)));
   C.saetze = []; C.items = [];
   perBlock.forEach((list, i) => {
@@ -46,6 +47,9 @@ export async function loadContent() {
     }
   });
   await loadGeschichte();
+  // Práctica extra je Kapitel (data/praxis.json, tools/gen_praxis.py): Aufgaben der neuen Typen aus C.items
+  const nachId = new Map(C.items.filter(it => NEUE_TYPEN.includes(it.typ)).map(it => [it.s.id, it]));
+  for (const k of C.kapitel) k.praxis = (C.praxis[k.id] || []).map(id => nachId.get(id)).filter(Boolean);
   await loadKasus();
   // Deklinations-Etiketten (Fall × Genus × Wortart) für Üben und Geschichte; Kasus bringt sie selbst mit
   for (const it of [...C.items, ...C.gItems]) if (etiketten[it.s.id]) it.s.tags = etiketten[it.s.id];

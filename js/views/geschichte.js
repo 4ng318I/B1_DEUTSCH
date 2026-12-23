@@ -4,12 +4,14 @@
 //   #/kapitel/kap01?s=2       Szene 2 lesen (Absätze mit Anhören und spanischer Übersetzung)
 //   #/kapitel/kap01?s=2&ueben=1   Übungen zu Szene 2
 //   #/kapitel/kap01?s=a       Abschluss (Wiederholung: Neues + Früheres), danach Wertung
+// Unter dem Abschluss: „💪 Práctica extra“ mit Aufgaben der neuen Übungstypen zu den Regeln des Kapitels
+// (data/praxis.json). Sie läuft wie eine Runde aus „Üben“: zählt nicht für die 70 % und ändert das Kapitel nicht.
 import { h, add, put, pct, shuffle } from '../dom.js';
 import { C, gramById } from '../content.js';
 import { S, kapState, setKapPos, recordKapAntwort, finishKapitel, resetKapitel } from '../store.js';
 import { speakAll, speakBtn as speakBtnRoh, hasTTS, stopSpeaking, ergebnisseInWorten } from '../speech.js';
-import { pick, isDue } from '../scheduler.js';
-import { runRound, roundEnd, fehlerListe, hinweisBox } from './session.js';
+import { pick, isDue, verfuegbar } from '../scheduler.js';
+import { runRound, roundEnd, fehlerListe, hinweisBox, uebeListe } from './session.js';
 import { L, T, cue } from '../i18n.js';
 import {
   kapById, schwelle, teilItems, teilStand, teilFertig, durchgangFertig, quote, kapOffen,
@@ -133,6 +135,7 @@ function kapitelStart(root, k) {
     h('div', { class: 'steps' },
       k.szenen.map(sz => teilZeile(sz.nr, `Szene ${sz.nr} · ${sz.titel}`, szeneOffen(k, sz.nr), href(k, { s: sz.nr }))),
       teilZeile('a', abschlussName(k), abschlussOffen(k), href(k, { s: 'a' }))),
+    praxisKnopf(k),
     h('h2', {}, neu.length ? '🧠 Grammatik in diesem Kapitel' : '🧠 Grammatik: alles Gelernte wiederholen'),
     neu.map(g => regel(g)),
     // Kapitel ohne neue Regeln (Wiederholung, Abschlussprüfung): die Regeln selbst zum Nachlesen zeigen
@@ -146,6 +149,16 @@ function kapitelStart(root, k) {
         h('div', {}, h('span', { class: 'w' }, (w.art ? w.art + ' ' : '') + w.de),
           w.pl && w.pl !== '-' ? h('span', { class: 'muted' }, w.pl.startsWith('(') ? ' ' + w.pl : ', Pl. ' + w.pl) : null, ' – ', w.es),
         h('div', { class: 'bsp' }, w.bsp))))));
+}
+
+// Práctica extra: ohne deutsche Stimme ohne Diktat (die Zahl passt sich an)
+function praxisKnopf(k) {
+  const items = (k.praxis || []).filter(verfuegbar);
+  if (!items.length) return null;
+  return h('div', { class: 'row praxis', style: 'margin:10px 0 4px' },
+    h('button', { class: 'btn', onclick: () => uebeListe(items, `💪 Práctica extra · Kapitel ${k.nr}`, true, '#/kapitel/' + k.id) },
+      `💪 Práctica extra (${items.length} ejercicios)`),
+    h('span', { class: 'muted small' }, 'Opcional: no cuenta para el capítulo.'));
 }
 
 function regel(g) {

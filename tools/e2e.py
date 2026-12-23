@@ -323,7 +323,8 @@ def answer_any(page, wrong=False):
             const key = document.querySelector('.ex').dataset.key;
             return C.items.find(i => i.key === key).s.chunks; }""")
         for c in (chunks[1:] + chunks[:1] if wrong else chunks):
-            page.locator(".bank button", has_text=c).first.click()
+            # exakter Text: ein Teil kann in einem anderen stecken („ich“ in „kümmere mich“)
+            page.locator(".bank button", has_text=re.compile(r"^\s*" + re.escape(c) + r"\s*$")).first.click()
         page.locator(".ex .btn.primary").click()
     elif page.locator(".ex .bank").count():
         bs = page.locator(".bank button")
@@ -930,6 +931,78 @@ with sync_playwright() as p:
             check(page.locator(".card.result", has_text=f"Kapitel {last['nr']}: 100 % richtig").count() == 1
                   and page.locator(".card.result", has_text="ganzen Roman").count() == 1,
                   f"Letztes Kapitel ({last['nr']}) bestanden → Glückwunsch zum ganzen Roman")
+
+    # ---------- Práctica extra (data/praxis.json) ----------
+    praxis = json.loads((ROOT / "data" / "praxis.json").read_text(encoding="utf-8"))
+    gespeichert = page.evaluate("localStorage.getItem('deutschb1:progress')")
+    page.evaluate("""() => { const s = JSON.parse(localStorage.getItem('deutschb1:progress'));
+        s.geschichte = { kap01: { pos: null, antworten: {}, best: 1, bestanden: true, versuche: 1, last: '' },
+                         kap02: { pos: null, antworten: { 'k02-01': true, 'k02-02': false }, best: 0.4, bestanden: false,
+                                  versuche: 1, last: '' } };
+        localStorage.setItem('deutschb1:progress', JSON.stringify(s)); }""")
+    page.goto(base + "#/kapitel/kap03")
+    page.reload()
+    page.wait_for_selector("main h1")
+    check(page.locator("button", has_text="Práctica extra").count() == 0 and page.locator("main .note", has_text="öffnet sich").count() == 1,
+          "Práctica extra: kein Knopf in einem gesperrten Kapitel (Kap. 3)")
+    page.goto(base + "#/kapitel/kap02")
+    page.wait_for_selector("main h1")
+    n2 = len(praxis["kap02"])
+    knopf = page.locator("button", has_text="Práctica extra")
+    check(knopf.count() == 1 and knopf.inner_text() == f"💪 Práctica extra ({n2} ejercicios)",
+          f"Práctica extra: Knopf im offenen Kapitel 2 mit {n2} Übungen")
+    vorher = page.evaluate("import('/js/store.js').then(m => JSON.stringify(m.S.geschichte.kap02))")
+    knopf.click()
+    keys = []
+    while True:
+        page.wait_for_selector(".ex, .result-emo")
+        if not page.locator(".ex").count():
+            break
+        keys.append(page.locator(".ex").get_attribute("data-key"))
+        answer_any(page)
+        page.locator("button.next").click()
+    soll_ids = set(praxis["kap02"])
+    check(len(keys) == n2 and {k_.split(":")[0] for k_ in keys} == soll_ids,
+          f"Práctica extra: die Runde bringt genau die {n2} Übungen von Kapitel 2 ({len(keys)})")
+    h1 = page.locator("main h1").inner_text()
+    check(re.fullmatch(rf"\d+ von {n2} richtig", h1) is not None, f"Práctica extra: Auswertung wie in „Üben“ ({h1})")
+    check(page.locator(".row a.btn[href='#/kapitel/kap02']", has_text="Zum Kapitel").count() == 1,
+          "Práctica extra: nach der Runde ein Knopf zurück zum Kapitel")
+    nachher = page.evaluate("""import('/js/store.js').then(m => ({ kap: JSON.stringify(m.S.geschichte.kap02),
+        items: Object.keys(m.S.items) }))""")
+    check(nachher["kap"] == vorher, "Práctica extra: Stand und % von Kapitel 2 unverändert (zählt nicht für die 70 %)")
+    check(all(k_ in nachher["items"] for k_ in keys), "Práctica extra: Ergebnisse landen in Fortschritt/Wiederholung wie eine Üben-Runde")
+    page.goto(base + "#/kapitel/kap02")
+    page.wait_for_selector("main h1")
+    check(page.locator(".card.result").count() == 0 and page.locator("a.btn.primary").count() >= 1,
+          "Práctica extra: Kapitel 2 weiterhin nicht abgeschlossen")
+    # ohne deutsche Stimme: ohne Diktat, die Zahl passt sich an
+    page.evaluate("sessionStorage.setItem('test-stimme', 'keine')")
+    page.reload()
+    page.wait_for_selector("main h1")
+    ohne_d = len([x for x in praxis["kap02"] if not x.startswith("dik-")])
+    check(page.locator("button", has_text="Práctica extra").inner_text() == f"💪 Práctica extra ({ohne_d} ejercicios)"
+          and ohne_d < n2, f"Práctica extra ohne deutsche Stimme: ohne Diktat ({ohne_d} statt {n2})")
+    page.evaluate("sessionStorage.removeItem('test-stimme')")
+    page.reload()
+    page.wait_for_selector("main h1")
+    # Tablet: Knopf sichtbar, ohne horizontales Scrollen
+    for w, hgt in ((1280, 800), (800, 1280)):
+        page.set_viewport_size({"width": w, "height": hgt})
+        page.goto(base + "#/kapitel/kap02")
+        page.wait_for_selector("main h1")
+        b = page.locator("button", has_text="Práctica extra")
+        b.scroll_into_view_if_needed()
+        box = b.bounding_box()
+        check(b.is_visible() and box and box["x"] >= 0 and box["x"] + box["width"] <= w
+              and page.evaluate("document.documentElement.scrollWidth <= window.innerWidth"),
+              f"Práctica extra: Knopf auf dem Tablet ({w}×{hgt}) sichtbar, ohne horizontales Scrollen")
+        if SHOTS:
+            page.screenshot(path=str(SHOTS / f"praxis-{w}x{hgt}.png"), full_page=False)
+    page.set_viewport_size({"width": 1280, "height": 860})
+    page.evaluate("s => localStorage.setItem('deutschb1:progress', s)", gespeichert)
+    page.reload()
+    page.wait_for_selector("main")
 
     # ---------- Kasus-Training ----------
     # Stand ohne Feld "kasus" (aus der Zeit davor) bleibt erhalten und bekommt einen leeren Kasus-Stand
