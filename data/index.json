@@ -22,7 +22,7 @@
   ],
   "geschichte": {
     "titel": "Ein Jahr bei Brenner Technik",
-    "es": "Ariel, electricista español, empieza a trabajar en una empresa alemana que introduce un sistema de IA en la producción. Un curso de gramática B1 contado como una novela en 14 capítulos.",
+    "es": "Ariel, electricista español, empieza a trabajar en una empresa alemana que introduce un sistema de IA en la producción. Un curso de gramática B1 contado como una novela en 16 capítulos.",
     "schwelle": 0.7,
     "kapitel": [
       { "id": "kap01", "nr": 1, "titel": "Ankunft", "es": "Llegada", "zeit": "September", "emoji": "🧳", "bereit": true },
@@ -38,7 +38,9 @@
       { "id": "kap11", "nr": 11, "titel": "Das Finale im Tippspiel", "es": "La final de la porra", "zeit": "Mai", "emoji": "🏆", "bereit": true },
       { "id": "kap12", "nr": 12, "titel": "Ein Jahr später", "es": "Un año después", "zeit": "September", "emoji": "🎓", "bereit": true },
       { "id": "kap13", "nr": 13, "titel": "Ordnung im Lager", "es": "Orden en el almacén", "zeit": "Oktober", "emoji": "📦", "bereit": true },
-      { "id": "kap14", "nr": 14, "titel": "Warten auf den Umrichter", "es": "Esperando el variador", "zeit": "November", "emoji": "⏳", "bereit": true }
+      { "id": "kap14", "nr": 14, "titel": "Warten auf den Umrichter", "es": "Esperando el variador", "zeit": "November", "emoji": "⏳", "bereit": true },
+      { "id": "kap15", "nr": 15, "titel": "Kurz vor Weihnachten", "es": "Justo antes de Navidad", "zeit": "Dezember", "emoji": "🎄", "bereit": true },
+      { "id": "kap16", "nr": 16, "titel": "Der Prüfer kommt", "es": "Llega el inspector", "zeit": "Januar", "emoji": "🔦", "bereit": true }
     ]
   }
 }

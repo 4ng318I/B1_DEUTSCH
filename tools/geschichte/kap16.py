@@ -254,11 +254,11 @@ KAPITEL = dict(
                   "preguntas, llame al señor Martínez. Conoce cada tornillo."),
                 P("Am Abend steht Ariel auf seinem Balkon. Unten im Park liegt noch ein bisschen Schnee. Er denkt an seinen "
                   "ersten Tag: Damals hat er fast nichts verstanden und immer nur „Alles klar“ gesagt. Heute hat er einem "
-                  "Prüfer die ganze Anlage erklärt. Aus einem Jahr bei Brenner Technik sind schon fast zwei geworden. Und es "
-                  "werden noch mehr.",
+                  "Prüfer die ganze Anlage erklärt. Aus dem einen Jahr bei Brenner Technik ist schon ein "
+                  "zweites geworden. Und es werden noch mehr.",
                   "Por la noche, Ariel está en su balcón. Abajo, en el parque, todavía queda un poco de nieve. Piensa en su "
                   "primer día: entonces no entendió casi nada y solo decía «Alles klar». Hoy le ha explicado a un inspector "
-                  "toda la instalación. Su año en Brenner Technik ya se ha convertido casi en dos. Y serán más."),
+                  "toda la instalación. De aquel año en Brenner Technik ya ha salido un segundo. Y vendrán más."),
             ],
             saetze=[
                 L("Das muss noch [ergänzt] werden.", falsch=["ergänzen", "geergänzt", "ergänzte"],
@@ -276,9 +276,9 @@ KAPITEL = dict(
                 L("Ariel zeigt [ihm] den Bericht.", falsch=["ihn", "er", "sein"],
                   hinweis="zeigen: a quién → Dativ; er → ihm.",
                   es="Ariel le enseña el informe.", gram=["k-kasus"], neu=False),
-                L("Aus einem Jahr sind schon fast zwei [geworden].", falsch=["worden", "gewesen", "werden"],
-                  hinweis="werden como verbo principal (convertirse) → Perfekt con sein: sind … geworden. «worden» solo se usa en la pasiva.",
-                  es="Un año ya se ha convertido casi en dos.", gram=["k-werden"], neu=False),
+                L("Aus dem einen Jahr ist schon ein zweites [geworden].", falsch=["worden", "gewesen", "werden"],
+                  hinweis="werden como verbo principal (convertirse) → Perfekt con sein: ist … geworden. «worden» solo se usa en la pasiva.",
+                  es="De aquel año ya ha salido un segundo.", gram=["k-werden"], neu=False),
             ],
         ),
     ],

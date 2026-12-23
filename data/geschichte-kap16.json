@@ -576,8 +576,8 @@
      "es": "Al final, todos están sentados en la oficina. —Las instalaciones están en muy buen estado —dice el doctor Lang—. Por la buena documentación, hoy termino antes. La señora Krüger sonríe aliviada. —Si tiene más preguntas, llame al señor Martínez. Conoce cada tornillo."
     },
     {
-     "de": "Am Abend steht Ariel auf seinem Balkon. Unten im Park liegt noch ein bisschen Schnee. Er denkt an seinen ersten Tag: Damals hat er fast nichts verstanden und immer nur „Alles klar“ gesagt. Heute hat er einem Prüfer die ganze Anlage erklärt. Aus einem Jahr bei Brenner Technik sind schon fast zwei geworden. Und es werden noch mehr.",
-     "es": "Por la noche, Ariel está en su balcón. Abajo, en el parque, todavía queda un poco de nieve. Piensa en su primer día: entonces no entendió casi nada y solo decía «Alles klar». Hoy le ha explicado a un inspector toda la instalación. Su año en Brenner Technik ya se ha convertido casi en dos. Y serán más."
+     "de": "Am Abend steht Ariel auf seinem Balkon. Unten im Park liegt noch ein bisschen Schnee. Er denkt an seinen ersten Tag: Damals hat er fast nichts verstanden und immer nur „Alles klar“ gesagt. Heute hat er einem Prüfer die ganze Anlage erklärt. Aus dem einen Jahr bei Brenner Technik ist schon ein zweites geworden. Und es werden noch mehr.",
+     "es": "Por la noche, Ariel está en su balcón. Abajo, en el parque, todavía queda un poco de nieve. Piensa en su primer día: entonces no entendió casi nada y solo decía «Alles klar». Hoy le ha explicado a un inspector toda la instalación. De aquel año en Brenner Technik ya ha salido un segundo. Y vendrán más."
     }
    ],
    "saetze": [
@@ -696,9 +696,9 @@
     },
     {
      "id": "k16-24",
-     "es": "Un año ya se ha convertido casi en dos.",
+     "es": "De aquel año ya ha salido un segundo.",
      "chunks": [
-      "Aus einem Jahr sind schon fast zwei",
+      "Aus dem einen Jahr ist schon ein zweites",
       "geworden"
      ],
      "luecke": {
@@ -709,7 +709,7 @@
        "gewesen",
        "werden"
       ],
-      "hinweis": "werden como verbo principal (convertirse) → Perfekt con sein: sind … geworden. «worden» solo se usa en la pasiva."
+      "hinweis": "werden como verbo principal (convertirse) → Perfekt con sein: ist … geworden. «worden» solo se usa en la pasiva."
      },
      "gram": [
       "k-werden"

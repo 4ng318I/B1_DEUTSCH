@@ -1,6 +1,6 @@
 # 📖 Ein Jahr bei Brenner Technik: plan de la novela
 
-Curso de gramática B1 en 14 capítulos (12 del primer año y, desde el 13, el segundo año). Cada capítulo tiene unas
+Curso de gramática B1 en 16 capítulos (12 del primer año y, desde el 13, el segundo año). Cada capítulo tiene unas
 700 palabras (de media 660–760 por capítulo; validate.py lo comprueba)
 en 3–4 escenas de 150–250 palabras. Después de cada escena hay 5–8 ejercicios y, al final, un repaso
 con lo nuevo y lo anterior (en torno a un 60 % nuevo y un 40 % repaso). Se aprueba con un 70 %.
@@ -74,6 +74,12 @@ N = nuevo · R = repaso. ✅ = escrito; el resto es el plan y puede cambiar alg�
 | Verben mit Präposition + da-/wo-Komposita (N, k-rektion → g-rektion) | 14 ✅ | Noviembre. Conflicto: el variador de la línea 3 no llega. Esc. 1: «Worauf warten wir noch, Herr Martínez?», «Wir warten seit drei Wochen auf den neuen Umrichter», «Ich kümmere mich sofort darum». Esc. 2: Jonas deja de fumar («Ich freue mich schon auf den Lauf im April», «Ich habe ein bisschen Angst vor dem Wochenende»). Esc. 4: «Darauf haben wir drei Wochen gewartet», «Worüber haben Sie … gesprochen?» |
 | zu + Infinitiv, separables (aufzuhören) (N, k-zuinf → g-zuinf) | 14 ✅ | Esc. 2: «Ich habe beschlossen, mit dem Rauchen aufzuhören», «Es ist nicht leicht, nach zehn Jahren aufzuhören». Esc. 3: Ariel aplaza el informe mensual («Ich habe keine Lust, den Monatsbericht zu schreiben»; Frau Krüger: «vergessen Sie nicht, den Bericht bis Freitag zu schicken»); contraste sin zu tras modales (k14-30) |
 | Repaso Kap. 14 (R) | 14 ✅ | Präteritum y Wechselpräpositionen (Kap. 13), Komparativ, N-Deklination, obwohl, weder … noch, Partizip als Adjektiv, Konjunktiv II, dank + Gen, Verben mit Dativ, Passiv, Relativsatz im Dativ. Con el Kap. 13, las 22 reglas anteriores vuelven al menos una vez |
+| Verbos reflexivos: Akkusativ (mich, dich) y Dativ si hay otro objeto (mir die Hände, dir die Jacke) (N, k-reflexiv) | 15 ✅ | Diciembre. Esc. 1: Ana se pone mala («Ich habe mich erkältet», «Ruh dich aus», «Ich melde mich morgen wieder»); Ariel «zieht sich sofort die Arbeitsjacke an», Neo «wärmt sich die Hände an seiner Kaffeetasse». Esc. 3: «Hast du dich gut erholt?», «Dann ziehe ich mir einfach einen warmen Pullover an». Esc. 4: «Meine Frau und ich haben uns vor fünfzehn Jahren … kennengelernt» (recíproco) |
+| lassen: etwas machen lassen, jemanden etwas machen lassen, sich lassen (= se puede), Perfekt con doble infinitivo (N, k-lassen) | 15 ✅ | Esc. 1: «Dieses Jahr lassen wir die Notbeleuchtung von einer Fachfirma prüfen»; Neo: «Heute lässt man alles machen». Esc. 2: el técnico Herr Yilmaz (Lichttechnik Süd): «Das lässt sich leicht reparieren». Esc. 3: «Heute Mittag lasse ich mir noch die Haare schneiden», «Neo lässt Ana zum ersten Mal allein den großen Schaltschrank anschließen». Esc. 4: «Jonas hat sich die Haare wirklich schneiden lassen», «lass dich von deiner Mutter verwöhnen» |
+| Repaso Kap. 15 (R) | 15 ✅ | Verben mit Präposition, zu + Infinitiv, Perfekt, Wechselpräpositionen, Adjektive, da, Verben mit Dativ, Präteritum, Futur, Komparativ, Plusquamperfekt + bevor/nachdem, Genitiv, Relativsatz im Dativ |
+| Passiv con modal: muss geprüft werden, kann repariert werden, darf nicht blockiert werden (N, k-passiv-modal → g-passiv) | 16 ✅ | Enero. Conflicto: llega un inspector de la aseguradora y en tres semanas hay que revisar todos los armarios. Esc. 1: «Bis dahin müssen alle Schaltschränke geprüft werden». Esc. 2: «Was muss alles gemacht werden?», «Der muss sofort repariert werden», «Die Fluchtwege dürfen nicht blockiert werden», «Die Protokolle können auch digital unterschrieben werden». Esc. 3: agua en el sótano («Der Strom … darf nicht eingeschaltet werden, bevor alles trocken ist»; Neo encuentra el desagüe viejo que no sale en ningún plano). Esc. 4: «Das muss noch ergänzt werden» |
+| falls (si, por si) frente a wenn y ob (N, k-falls → g-wennals) | 16 ✅ | Esc. 1: «Falls du Hilfe brauchst, sag Bescheid», «Und falls wir etwas nicht schaffen?». Esc. 2: «Falls ein Teil fehlt, bestellen wir es heute noch». Esc. 3: «Falls das Wasser weiter steigt, rufen wir die Feuerwehr». Esc. 4: «Was passiert, falls er einen Fehler findet?», «Falls Sie noch Fragen haben, rufen Sie Herrn Martínez an» |
+| Repaso largo y final de la novela (R) | 16 ✅ | Abschluss de 16 ejercicios: reflexivos y lassen (Kap. 15), Perfekt, Wechselpräpositionen, je … desto, obwohl, nicht nur … sondern auch, wegen, Kasus, werden, Komparativ, Passiv, N-Deklination, Konjunktiv II, dank, Partizip als Adjektiv, Präteritum, Verben mit Präposition, zu + Infinitiv. Con el Kap. 15, las 26 reglas de los Kap. 1–14 vuelven al menos una vez. Final: Ariel en el balcón recuerda su primer día («Alles klar») — «Aus dem einen Jahr bei Brenner Technik ist schon ein zweites geworden. Und es werden noch mehr.» |
 
 ## Frases que conviene revisar
 
@@ -177,6 +183,25 @@ Cambio tras la revisión: en la traducción de «Wer etwas weiß, sollte es auch
 | «Vergessen Sie nicht, den Bericht bis Freitag zuzuschicken.» (k14-15) | El texto dice «zu schicken»; el ejercicio usa el separable «zuschicken» para practicar zu en medio. |
 | «Jonas spricht mit Neo über den Lauf.» (k14-27) | «… über den Lauf mit Neo» también vale: se acepta con la nota «Más natural». |
 | du/Sie | Ana–Ariel, Ana–Jonas, Ariel–Lena: du; Ariel–Frau Krüger, Herr Brenner, Herr Wolf (proveedor, nuevo): Sie. Hilos cerrados: Tippspiel solo como guiño (Jonas va al fútbol); Neo/KIRA solo como guiño («KIRA kann viel, aber aufräumen kann sie nicht»). |
+
+### Capítulos 15 y 16 (pendientes de tu revisión)
+
+| Frase | Duda |
+|---|---|
+| «Neo … wärmt sich die Hände an seiner Kaffeetasse.» (Kap. 15, esc. 1) | Dativ reflexivo porque hay otro Akkusativ (die Hände); se practica en el Abschluss. |
+| «Heute lässt man alles machen.» (Kap. 15, esc. 1) | lassen sin complemento de persona: «hoy se encarga todo a otros». |
+| «Herr Yilmaz … Meine Eltern kommen aus Izmir.» (Kap. 15, esc. 2) | Personaje nuevo, solo en este capítulo. |
+| «Für wen machst du dich denn so schön?» (Kap. 15, esc. 3) | «sich schön machen» = arreglarse (coloquial). |
+| «Letztes Jahr bin ich im Anzug gekommen, und alle anderen hatten Jeans an.» (Kap. 15, esc. 3) | Dato nuevo: la fiesta de Navidad del primer año no aparece en el Kap. 5, así que no hay contradicción. |
+| «Jonas hat sich die Haare wirklich schneiden lassen.» (Kap. 15, esc. 4) | Perfekt con doble infinitivo (no «gelassen»): está en la regla k-lassen y en un ejercicio. |
+| «Neo, der heute mit seiner Frau da ist» / «vor fünfzehn Jahren auf einer Weihnachtsfeier kennengelernt. Hier in dieser Kantine.» (Kap. 15, esc. 4) | La mujer de Neo no salía antes; encaja con «Neo kennt den Keller seit zwanzig Jahren» (Kap. 16). |
+| «Sieben Wochen ohne Zigarette!» (Kap. 16, esc. 1) | Jonas lo deja a mediados de noviembre (Kap. 14) → principios de enero ≈ 7 semanas. |
+| «Auf dem Boden steht fünf Zentimeter hoch Wasser.» (Kap. 16, esc. 1) | Orden habitual al hablar de inundaciones; también valdría «steht das Wasser fünf Zentimeter hoch». |
+| «Das Problem konnte schnell gelöst werden.» (Kap. 16, esc. 3) | Passiv con modal en Präteritum: va un poco más allá de la regla (presente), pero es la forma típica de un informe. |
+| «Herr Dr. Lang» (Kap. 16, esc. 4) | Con título se dice «Herr Dr. Lang»; personaje nuevo (inspector de la aseguradora). |
+| «Aus dem einen Jahr bei Brenner Technik ist schon ein zweites geworden.» (Kap. 16, esc. 4) | Antes decía «fast zwei (Jahre)», pero Ariel llegó en septiembre del primer año: en enero del segundo lleva unos 16 meses. Cambiada también en el ejercicio k16-24. |
+| falls ↔ g-wennals | No hay regla g-* propia de falls; se enlaza con la de wenn/als por ser conjunción condicional y se contrasta con ob en los distractores. |
+| du/Sie | Ariel–Herr Yilmaz, Ariel–Herr Dr. Lang: Sie; Frau Krüger–Herr Dr. Lang: Sie. Ana, Jonas, Neo, Lena, Ole entre sí y con Ariel: du. |
 
 ## Revisión de continuidad (toda la novela)
 
