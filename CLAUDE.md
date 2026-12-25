@@ -1,0 +1,91 @@
+# Satzbau B1 · Deutsch im Betrieb
+
+PWA de repaso de alemán B1 para el trabajo (HTML, CSS y JS sin framework ni build; datos en `data/*.json`).
+Publicada con GitHub Pages desde `main`: https://4ng318I.github.io/B1_DEUTSCH/. Gemelo de Satzbau B2
+(repo `4ng318I/Deutsch_B2`): mismo código, otros datos, nombres y claves de almacenamiento.
+Resumen para el proyecto de Claude: [docs/contexto-proyecto.md](docs/contexto-proyecto.md).
+
+## Ahorro de tokens (obligatorio)
+- Respuestas cortas, en español. Resumen final de 10 líneas como máximo: qué cambió, pruebas, commit.
+- No leer enteros README.md ni ficheros grandes de data/: buscar con grep/rg y leer solo la sección que haga falta.
+- Leer solo los ficheros que toca la tarea. Nada de exploraciones amplias del repositorio.
+- No lanzar subagentes, análisis largos ni capturas de pantalla salvo que el usuario lo pida.
+- Pruebas escalonadas: primero las del módulo tocado; la batería completa solo al final de un cambio grande.
+- Si una tarea es ambigua o cara, preguntar UNA vez antes de empezar; si el usuario dijo «sin preguntar», decidir y documentar.
+- No inventar datos ni cifras: si algo no se puede medir, decirlo. Las cifras actuales las da `python tools/validate.py`.
+- Entre tareas distintas, el usuario hará /clear; no depender del historial de la conversación: el contexto está en este fichero.
+
+## Ramas y publicación
+- Una sola rama: `main` (remoto `origin`). Push a `main` = publicación en Pages (uno o dos minutos).
+- Hook de pre-commit en `.githooks/` (`git config core.hooksPath .githooks`, una vez por clon): bloquea
+  commits que cambian archivos servidos sin subir `VERSION`.
+- Commits: un commit por bloque de trabajo, mensaje en alemán, terminado en la línea `Co-Authored-By`.
+
+## Comandos (desde la raíz)
+```
+python -m http.server              # local → http://localhost:8000
+python tools/validate.py           # todo el banco de datos + control de VERSION (debe dar OK)
+python tools/check_version.py      # solo el control de VERSION respecto a origin/main
+python tools/test_check_version.py # prueba del control de VERSION y del hook
+python tools/e2e.py [carpeta]      # batería completa en Chromium (Playwright); con carpeta, guarda capturas
+python tools/screenshots.py        # capturas de docs/img/
+python tools/gen_geschichte.py [kapXX …]  # tools/geschichte/kapXX.py → data/geschichte-kapXX.json
+python tools/gen_uebungen.py [tipo …]     # tools/uebungen/<tipo>.py → data/uebungen-<tipo>.json
+python tools/gen_praxis.py         # data/praxis.json (Práctica extra por capítulo)
+python tools/gen_kasus.py          # tools/kasus/ → data/kasus.json
+python tools/satzbau.py            # data/satzbau.json (papeles de las piezas, órdenes extra)
+python tools/etiketten.py          # data/etiketten.json (caso × género × tipo de palabra)
+python tools/make_icons.py         # icons/*.png desde icons/icon.svg
+```
+
+## Estructura
+- `index.html`, `sw.js` (service worker, `VERSION`, `ASSETS`), `manifest.webmanifest`, `css/`, `icons/`.
+- `js/`: `content.js` (carga de datos, `NEUE_TYPEN`), `store.js` (progreso, `SCHEMA`, migraciones),
+  `scheduler.js` (Leitner, `verfuegbar`), `kapitel.js`, `satzfehler.js`, `views/` (pantallas), `exercises/` (un tipo por archivo).
+- `data/`: frases por bloque (`saetze-<bloque>.json`), `index.json` (bloques y capítulos, `bereit`, `schwelle`),
+  `geschichte-kap01…16.json`, `uebungen-<tipo>.json`, `praxis.json`, `kasus.json`, `satzbau.json`, `etiketten.json`…
+- `tools/`: generadores y pruebas; fuentes en `tools/geschichte/` (kap01–16), `tools/uebungen/` (6 tipos), `tools/kasus/`.
+- `docs/`: `geschichte-plan.md` (plan y dudas de la novela), `uebungstypen-dudas.md` (tipos nuevos y Práctica extra),
+  `kasus-plan.md`, `img/`.
+
+## Reglas vigentes
+**Publicar**
+- Cada push que cambie archivos servidos sube `const VERSION` en `sw.js` (hoy 28). Todo archivo de `js/`, `data/`,
+  `css/` e `icons/` debe estar en `ASSETS`; validate.py lo comprueba.
+- No se editan a mano los JSON generados: se cambia la fuente en `tools/` y se regenera.
+
+**IDs y contenido**
+- Los IDs salen del orden en la fuente (`k01-07`, `kas1-07`, `nat-41`…): nunca reordenar; solo añadir al final.
+  En `tools/uebungen/kurz.py` lo nuevo va en `MEHR` (si fuera a OHNE se renumerarían los TEILEN).
+- No tocar capítulos publicados (`tools/geschichte/kapXX.py`, sus JSON e IDs) salvo petición expresa.
+- La traducción `es` de cada ejercicio es única en todo el repo (gen_uebungen.py da error; los repetidos antiguos son aviso).
+- Las opciones falsas deben ser agramaticales en la frase completa (si una da otra frase correcta, se cambia).
+- Umformen y Kurz & klar: al menos 3 respuestas aceptadas, el modelo entre ellas, distintas tras `tools/uebnorm.py`
+  (la misma normalización que `js/exercises/schreiben.js`); «sin modal» sin modal; «partir» en dos frases.
+- Cloze: 40–70 palabras, 4–6 huecos, 3–4 opciones. Diktat: 4–7 piezas distintas.
+- Todo Satzbau necesita sus papeles en `ROLLEN` de `tools/satzbau.py`; un Lückentext de regla de declinación
+  necesita etiqueta en `tools/etiketten.py` o estar en `OHNE`.
+- Las dudas de contenido se anotan en `docs/geschichte-plan.md` o `docs/uebungstypen-dudas.md`.
+
+**Geschichte** (validate.py, solo capítulos con `bereit: true` en `index.json`)
+- 3–4 escenas de 150–250 palabras, 5–8 ejercicios por escena, Abschluss de 5–16 (examen del Kap. 12: 20–32);
+  media de 660–760 palabras por capítulo; 50–70 % de ejercicios nuevos; vocabulario 10–15; cada regla con
+  ≥ 3 ejemplos literales del texto y ≥ 2 errores típicos.
+- El capítulo siguiente se abre con un 70 % (`schwelle`). Kasus: nivel siguiente con un 80 % en una ronda.
+
+**Práctica extra** (`tools/gen_praxis.py`, comprobada por validate.py)
+- 12–20 ejercicios por capítulo, al menos 4 tipos; primero las reglas k-… propias, después su g-…, y repaso solo si faltan.
+- Ningún ejercicio usa una regla de un capítulo posterior (regla g-…: el capítulo más temprano entre el que la
+  nombra y el de su k-…). Kap. 11 (15) y 12 (20): solo reglas de los Kap. 1–10, sin repetir entre ellos.
+- No cuenta para el 70 % ni cambia el estado del capítulo; sin voz alemana se quitan los Diktat.
+
+**Almacenamiento** (origen compartido `4ng318i.github.io` con otras apps de Pages)
+- Claves de `localStorage` con prefijo `deutschb1:`; caché `deutschb1-vN`; el SW solo controla `/B1_DEUTSCH/`
+  y solo borra sus cachés.
+- Progreso con esquema `SCHEMA = 2` en `js/store.js`; un cambio de formato exige migración en `MIGRATIONS`
+  y un caso en `tools/e2e.py`.
+
+## Pruebas
+- Cambio pequeño: validate.py y la prueba del módulo tocado.
+- Cambio grande o antes de publicar: validate.py, check_version.py y e2e.py completo. Los fallos se arreglan
+  en su causa; no se desactivan pruebas.
