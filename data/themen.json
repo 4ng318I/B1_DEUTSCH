@@ -1,0 +1,650 @@
+{
+ "titel": "Themen",
+ "themen": [
+  {
+   "id": "staat",
+   "emoji": "🛂",
+   "titel": "Staatsbürgerschaft",
+   "es": "Nacionalidad y trámites",
+   "grammatik": {
+    "titel": "Passiv Präsens: werden + Partizip II",
+    "es": "Cuando importa qué se hace y no quién lo hace (trámites). El agente, si se nombra, va con «von + Dativ».",
+    "regel": "Subjekt + werden (wird / werden) + … + Partizip II am Ende. Mit Modalverb: muss … eingereicht werden.",
+    "beispiele": [
+     "Der Antrag wird geprüft.",
+     "Die Unterlagen werden per Post geschickt.",
+     "Der Antrag wird von der Sachbearbeiterin bearbeitet.",
+     "Alle Dokumente müssen beglaubigt werden."
+    ],
+    "fehler": [
+     "❌ Der Antrag wird geprüfen. → ✅ Der Antrag wird geprüft.",
+     "❌ Die Unterlagen wird geschickt. → ✅ Die Unterlagen werden geschickt."
+    ]
+   },
+   "items": [
+    {
+     "id": "staat-w01",
+     "typ": "wort",
+     "de": "die Staatsangehörigkeit",
+     "es": "la nacionalidad",
+     "bsp": "Herr Brandt hat die deutsche Staatsangehörigkeit.",
+     "bsp_es": "El Sr. Brandt tiene la nacionalidad alemana."
+    },
+    {
+     "id": "staat-w02",
+     "typ": "wort",
+     "de": "die Einbürgerung",
+     "es": "la naturalización",
+     "bsp": "Frau Lorenz wartet auf ihre Einbürgerung.",
+     "bsp_es": "La Sra. Lorenz espera su naturalización."
+    },
+    {
+     "id": "staat-w03",
+     "typ": "wort",
+     "de": "der Antrag",
+     "es": "la solicitud",
+     "bsp": "Der Antrag liegt bei der Behörde.",
+     "bsp_es": "La solicitud está en la administración."
+    },
+    {
+     "id": "staat-w04",
+     "typ": "wort",
+     "de": "die Behörde",
+     "es": "la autoridad / el organismo",
+     "bsp": "Die Behörde hat montags geschlossen.",
+     "bsp_es": "El organismo cierra los lunes."
+    },
+    {
+     "id": "staat-w05",
+     "typ": "wort",
+     "de": "der Nachweis",
+     "es": "el justificante / la prueba",
+     "bsp": "Bitte bringen Sie einen Nachweis mit.",
+     "bsp_es": "Traiga un justificante, por favor."
+    },
+    {
+     "id": "staat-w06",
+     "typ": "wort",
+     "de": "die Urkunde",
+     "es": "el certificado / el acta",
+     "bsp": "Die Urkunde ist nicht beglaubigt.",
+     "bsp_es": "El certificado no está legalizado."
+    },
+    {
+     "id": "staat-w07",
+     "typ": "wort",
+     "de": "beglaubigt",
+     "es": "compulsado / legalizado",
+     "bsp": "Wir brauchen eine beglaubigte Kopie.",
+     "bsp_es": "Necesitamos una copia compulsada."
+    },
+    {
+     "id": "staat-w08",
+     "typ": "wort",
+     "de": "die Frist",
+     "es": "el plazo",
+     "bsp": "Die Frist endet am Freitag.",
+     "bsp_es": "El plazo termina el viernes."
+    },
+    {
+     "id": "staat-w09",
+     "typ": "wort",
+     "de": "einreichen",
+     "es": "presentar (un documento)",
+     "bsp": "Ich reiche den Antrag online ein.",
+     "bsp_es": "Presento la solicitud en línea."
+    },
+    {
+     "id": "staat-w10",
+     "typ": "wort",
+     "de": "ausfüllen",
+     "es": "rellenar",
+     "bsp": "Sie müssen das Formular ausfüllen.",
+     "bsp_es": "Tiene que rellenar el formulario."
+    },
+    {
+     "id": "staat-w11",
+     "typ": "wort",
+     "de": "die Gebühr",
+     "es": "la tasa",
+     "bsp": "Die Gebühr wird am Schalter bezahlt.",
+     "bsp_es": "La tasa se paga en la ventanilla."
+    },
+    {
+     "id": "staat-w12",
+     "typ": "wort",
+     "de": "die doppelte Staatsbürgerschaft",
+     "es": "la doble nacionalidad",
+     "bsp": "Frau Keller fragt nach der doppelten Staatsbürgerschaft.",
+     "bsp_es": "La Sra. Keller pregunta por la doble nacionalidad."
+    },
+    {
+     "id": "staat-l01",
+     "typ": "luecke",
+     "satz": "Der Antrag ___ von der Behörde geprüft.",
+     "opt": [
+      "wird",
+      "werden",
+      "wirst"
+     ],
+     "ok": 0,
+     "es": "La solicitud es examinada por la administración."
+    },
+    {
+     "id": "staat-l02",
+     "typ": "luecke",
+     "satz": "Die Unterlagen ___ per Post geschickt.",
+     "opt": [
+      "werden",
+      "wird",
+      "wirst"
+     ],
+     "ok": 0,
+     "es": "Los documentos se envían por correo."
+    },
+    {
+     "id": "staat-l03",
+     "typ": "luecke",
+     "satz": "Alle Dokumente müssen beglaubigt ___.",
+     "opt": [
+      "werden",
+      "wird",
+      "worden"
+     ],
+     "ok": 0,
+     "es": "Todos los documentos tienen que estar compulsados."
+    },
+    {
+     "id": "staat-l04",
+     "typ": "luecke",
+     "satz": "Die Gebühr ___ am Schalter bezahlt.",
+     "opt": [
+      "wird",
+      "werden",
+      "wurdest"
+     ],
+     "ok": 0,
+     "es": "La tasa se paga en la ventanilla."
+    },
+    {
+     "id": "staat-l05",
+     "typ": "luecke",
+     "satz": "Der Antrag wird ___ Sachbearbeiterin bearbeitet.",
+     "opt": [
+      "von der",
+      "von die",
+      "von dem"
+     ],
+     "ok": 0,
+     "es": "La solicitud la tramita la funcionaria."
+    },
+    {
+     "id": "staat-l06",
+     "typ": "luecke",
+     "satz": "Der Antrag ___ gestern eingereicht.",
+     "opt": [
+      "wurde",
+      "wurden",
+      "wirst"
+     ],
+     "ok": 0,
+     "es": "La solicitud se presentó ayer."
+    },
+    {
+     "id": "staat-l07",
+     "typ": "luecke",
+     "satz": "Man muss den Antrag online ___.",
+     "opt": [
+      "ausfüllen",
+      "ausgefüllt",
+      "ausfüllt"
+     ],
+     "ok": 0,
+     "es": "Hay que rellenar la solicitud en línea."
+    },
+    {
+     "id": "staat-l08",
+     "typ": "luecke",
+     "satz": "Der Antrag muss bis Freitag eingereicht ___.",
+     "opt": [
+      "werden",
+      "wird",
+      "worden"
+     ],
+     "ok": 0,
+     "es": "La solicitud debe presentarse el viernes como muy tarde."
+    }
+   ]
+  },
+  {
+   "id": "politik",
+   "emoji": "🏛️",
+   "titel": "Politik in Deutschland",
+   "es": "Política alemana",
+   "grammatik": {
+    "titel": "Nebensätze: weil, dass, obwohl, wenn",
+    "es": "En la frase subordinada el verbo conjugado va al final. Si la subordinada va primero, el verbo de la principal va justo después (inversión).",
+    "regel": "Hauptsatz, weil/dass/obwohl/wenn + … + Verb. Nebensatz zuerst: Wenn …, gilt das Gesetz. «denn» und «deshalb» sind keine Nebensatz-Wörter.",
+    "beispiele": [
+     "Die Abgeordneten stimmen ab, weil das Gesetz eine Mehrheit braucht.",
+     "Frau Keller sagt, dass die Regierung zu wenig tut.",
+     "Obwohl die Opposition dagegen ist, wird das Gesetz beschlossen.",
+     "Wenn die Mehrheit zustimmt, gilt das Gesetz."
+    ],
+    "fehler": [
+     "❌ …, weil das Gesetz braucht eine Mehrheit. → ✅ …, weil das Gesetz eine Mehrheit braucht.",
+     "❌ Wenn die Mehrheit zustimmt, das Gesetz gilt. → ✅ Wenn die Mehrheit zustimmt, gilt das Gesetz."
+    ]
+   },
+   "items": [
+    {
+     "id": "politik-w01",
+     "typ": "wort",
+     "de": "die Wahl",
+     "es": "la elección",
+     "bsp": "Die Wahl findet am Sonntag statt.",
+     "bsp_es": "Las elecciones se celebran el domingo."
+    },
+    {
+     "id": "politik-w02",
+     "typ": "wort",
+     "de": "die Partei",
+     "es": "el partido",
+     "bsp": "Herr Weber ist in keiner Partei.",
+     "bsp_es": "El Sr. Weber no está en ningún partido."
+    },
+    {
+     "id": "politik-w03",
+     "typ": "wort",
+     "de": "die Regierung",
+     "es": "el gobierno",
+     "bsp": "Die Regierung plant ein neues Gesetz.",
+     "bsp_es": "El gobierno planea una nueva ley."
+    },
+    {
+     "id": "politik-w04",
+     "typ": "wort",
+     "de": "die Koalition",
+     "es": "la coalición",
+     "bsp": "Die Koalition besteht aus zwei Parteien.",
+     "bsp_es": "La coalición está formada por dos partidos."
+    },
+    {
+     "id": "politik-w05",
+     "typ": "wort",
+     "de": "der Bundestag",
+     "es": "el Parlamento federal",
+     "bsp": "Der Bundestag sitzt in Berlin.",
+     "bsp_es": "El Bundestag tiene su sede en Berlín."
+    },
+    {
+     "id": "politik-w06",
+     "typ": "wort",
+     "de": "der Abgeordnete",
+     "es": "el diputado",
+     "bsp": "Der Abgeordnete spricht im Bundestag.",
+     "bsp_es": "El diputado habla en el Bundestag."
+    },
+    {
+     "id": "politik-w07",
+     "typ": "wort",
+     "de": "das Gesetz",
+     "es": "la ley",
+     "bsp": "Das Gesetz gilt ab Januar.",
+     "bsp_es": "La ley rige desde enero."
+    },
+    {
+     "id": "politik-w08",
+     "typ": "wort",
+     "de": "die Mehrheit",
+     "es": "la mayoría",
+     "bsp": "Die Mehrheit hat zugestimmt.",
+     "bsp_es": "La mayoría ha votado a favor."
+    },
+    {
+     "id": "politik-w09",
+     "typ": "wort",
+     "de": "die Opposition",
+     "es": "la oposición",
+     "bsp": "Die Opposition kritisiert den Plan.",
+     "bsp_es": "La oposición critica el plan."
+    },
+    {
+     "id": "politik-w10",
+     "typ": "wort",
+     "de": "die Stimme",
+     "es": "el voto / la voz",
+     "bsp": "Jede Stimme zählt.",
+     "bsp_es": "Cada voto cuenta."
+    },
+    {
+     "id": "politik-w11",
+     "typ": "wort",
+     "de": "abstimmen",
+     "es": "votar (una propuesta)",
+     "bsp": "Heute stimmen wir über den Vorschlag ab.",
+     "bsp_es": "Hoy votamos la propuesta."
+    },
+    {
+     "id": "politik-w12",
+     "typ": "wort",
+     "de": "das Wahlrecht",
+     "es": "el derecho de voto",
+     "bsp": "Das Wahlrecht ist ein wichtiges Recht.",
+     "bsp_es": "El derecho de voto es un derecho importante."
+    },
+    {
+     "id": "politik-l01",
+     "typ": "luecke",
+     "satz": "Die Abgeordneten stimmen ab, ___ das Gesetz eine Mehrheit braucht.",
+     "opt": [
+      "weil",
+      "denn",
+      "deshalb"
+     ],
+     "ok": 0,
+     "es": "Los diputados votan porque la ley necesita mayoría."
+    },
+    {
+     "id": "politik-l02",
+     "typ": "luecke",
+     "satz": "Frau Keller sagt, ___ die Regierung zu wenig tut.",
+     "opt": [
+      "dass",
+      "das",
+      "denn"
+     ],
+     "ok": 0,
+     "es": "La Sra. Keller dice que el gobierno hace muy poco."
+    },
+    {
+     "id": "politik-l03",
+     "typ": "luecke",
+     "satz": "___ die Opposition dagegen ist, wird das Gesetz beschlossen.",
+     "opt": [
+      "Obwohl",
+      "Aber",
+      "Deshalb"
+     ],
+     "ok": 0,
+     "es": "Aunque la oposición está en contra, se aprueba la ley."
+    },
+    {
+     "id": "politik-l04",
+     "typ": "luecke",
+     "satz": "Wenn die Mehrheit zustimmt, ___.",
+     "opt": [
+      "gilt das Gesetz",
+      "das Gesetz gilt",
+      "gelten das Gesetz"
+     ],
+     "ok": 0,
+     "es": "Si la mayoría vota a favor, la ley entra en vigor."
+    },
+    {
+     "id": "politik-l05",
+     "typ": "luecke",
+     "satz": "Viele Menschen gehen wählen, ___ sie die Politik mitbestimmen.",
+     "opt": [
+      "damit",
+      "um",
+      "so"
+     ],
+     "ok": 0,
+     "es": "Mucha gente va a votar para influir en la política."
+    },
+    {
+     "id": "politik-l06",
+     "typ": "luecke",
+     "satz": "Jede Bürgerin hat ___ Wahlrecht.",
+     "opt": [
+      "das",
+      "die",
+      "den"
+     ],
+     "ok": 0,
+     "es": "Cada ciudadana tiene derecho de voto."
+    },
+    {
+     "id": "politik-l07",
+     "typ": "luecke",
+     "satz": "Der Bundestag ___ alle vier Jahre gewählt.",
+     "opt": [
+      "wird",
+      "werden",
+      "wirst"
+     ],
+     "ok": 0,
+     "es": "El Bundestag se elige cada cuatro años."
+    },
+    {
+     "id": "politik-l08",
+     "typ": "luecke",
+     "satz": "Die Koalition besteht ___ zwei Parteien.",
+     "opt": [
+      "aus",
+      "von",
+      "für"
+     ],
+     "ok": 0,
+     "es": "La coalición está formada por dos partidos."
+    }
+   ]
+  },
+  {
+   "id": "aktuell",
+   "emoji": "📰",
+   "titel": "Aktuelles & Nachrichten",
+   "es": "Noticias y actualidad",
+   "grammatik": {
+    "titel": "Relativsätze und Perfekt in Nachrichten",
+    "es": "El pronombre relativo concuerda en género y número con su antecedente; el caso lo decide su función en la subordinada. Las noticias usan Perfekt: haben/sein + Partizip II.",
+    "regel": "…, der/die/das/den/dem … + Verb am Ende. Mit Präposition: …, über die alle sprechen. Perfekt: hat beschlossen, ist gestiegen.",
+    "beispiele": [
+     "Die Zeitung berichtet über den Streik, der gestern begonnen hat.",
+     "Das ist die Umfrage, über die alle sprechen.",
+     "Die Stadt, in der Herr Brandt wohnt, ist teuer.",
+     "Die Preise sind gestiegen."
+    ],
+    "fehler": [
+     "❌ Der Mann, der ich gehört habe … → ✅ Der Mann, den ich gehört habe …",
+     "❌ Die Preise haben gestiegen. → ✅ Die Preise sind gestiegen."
+    ]
+   },
+   "items": [
+    {
+     "id": "aktuell-w01",
+     "typ": "wort",
+     "de": "die Nachrichten",
+     "es": "las noticias",
+     "bsp": "Ich schaue abends die Nachrichten.",
+     "bsp_es": "Por la noche veo las noticias."
+    },
+    {
+     "id": "aktuell-w02",
+     "typ": "wort",
+     "de": "die Inflation",
+     "es": "la inflación",
+     "bsp": "Die Inflation macht vielen Familien Sorgen.",
+     "bsp_es": "La inflación preocupa a muchas familias."
+    },
+    {
+     "id": "aktuell-w03",
+     "typ": "wort",
+     "de": "die Energiepreise",
+     "es": "los precios de la energía",
+     "bsp": "Die Energiepreise sind ein großes Thema.",
+     "bsp_es": "Los precios de la energía son un tema importante."
+    },
+    {
+     "id": "aktuell-w04",
+     "typ": "wort",
+     "de": "der Streik",
+     "es": "la huelga",
+     "bsp": "Der Streik der Firma Nordwerk dauert zwei Tage.",
+     "bsp_es": "La huelga de la empresa Nordwerk dura dos días."
+    },
+    {
+     "id": "aktuell-w05",
+     "typ": "wort",
+     "de": "die Miete",
+     "es": "el alquiler",
+     "bsp": "Die Miete steigt jedes Jahr.",
+     "bsp_es": "El alquiler sube cada año."
+    },
+    {
+     "id": "aktuell-w06",
+     "typ": "wort",
+     "de": "der Wohnungsmarkt",
+     "es": "el mercado de la vivienda",
+     "bsp": "Der Wohnungsmarkt ist in Großstädten angespannt.",
+     "bsp_es": "El mercado de la vivienda está tensionado en las grandes ciudades."
+    },
+    {
+     "id": "aktuell-w07",
+     "typ": "wort",
+     "de": "die Umfrage",
+     "es": "la encuesta",
+     "bsp": "Laut einer Umfrage sind viele unzufrieden.",
+     "bsp_es": "Según una encuesta, muchos están descontentos."
+    },
+    {
+     "id": "aktuell-w08",
+     "typ": "wort",
+     "de": "der Klimawandel",
+     "es": "el cambio climático",
+     "bsp": "Der Klimawandel betrifft uns alle.",
+     "bsp_es": "El cambio climático nos afecta a todos."
+    },
+    {
+     "id": "aktuell-w09",
+     "typ": "wort",
+     "de": "berichten",
+     "es": "informar / contar",
+     "bsp": "Das Radio berichtet über den Unfall.",
+     "bsp_es": "La radio informa del accidente."
+    },
+    {
+     "id": "aktuell-w10",
+     "typ": "wort",
+     "de": "steigen",
+     "es": "subir",
+     "bsp": "Die Preise steigen schon wieder.",
+     "bsp_es": "Los precios vuelven a subir."
+    },
+    {
+     "id": "aktuell-w11",
+     "typ": "wort",
+     "de": "sinken",
+     "es": "bajar",
+     "bsp": "Die Zahl der Arbeitslosen sinkt.",
+     "bsp_es": "El número de parados baja."
+    },
+    {
+     "id": "aktuell-w12",
+     "typ": "wort",
+     "de": "beschließen",
+     "es": "decidir / aprobar",
+     "bsp": "Der Stadtrat beschließt ein neues Konzept.",
+     "bsp_es": "El ayuntamiento aprueba un nuevo plan."
+    },
+    {
+     "id": "aktuell-l01",
+     "typ": "luecke",
+     "satz": "Die Zeitung berichtet über den Streik, ___ gestern begonnen hat.",
+     "opt": [
+      "der",
+      "den",
+      "dem"
+     ],
+     "ok": 0,
+     "es": "El periódico informa de la huelga que empezó ayer."
+    },
+    {
+     "id": "aktuell-l02",
+     "typ": "luecke",
+     "satz": "Das ist die Umfrage, ___ alle sprechen.",
+     "opt": [
+      "über die",
+      "die",
+      "über der"
+     ],
+     "ok": 0,
+     "es": "Esta es la encuesta de la que habla todo el mundo."
+    },
+    {
+     "id": "aktuell-l03",
+     "typ": "luecke",
+     "satz": "Die Preise ___ seit Monaten.",
+     "opt": [
+      "steigen",
+      "steigt",
+      "steige"
+     ],
+     "ok": 0,
+     "es": "Los precios suben desde hace meses."
+    },
+    {
+     "id": "aktuell-l04",
+     "typ": "luecke",
+     "satz": "Die Preise sind im letzten Jahr stark ___.",
+     "opt": [
+      "gestiegen",
+      "gesteigt",
+      "gestieg"
+     ],
+     "ok": 0,
+     "es": "El año pasado los precios subieron mucho."
+    },
+    {
+     "id": "aktuell-l05",
+     "typ": "luecke",
+     "satz": "Die Regierung hat neue Regeln ___.",
+     "opt": [
+      "beschlossen",
+      "beschlosst",
+      "beschließt"
+     ],
+     "ok": 0,
+     "es": "El gobierno ha aprobado nuevas normas."
+    },
+    {
+     "id": "aktuell-l06",
+     "typ": "luecke",
+     "satz": "Die Stadt, in ___ Herr Brandt wohnt, ist teuer.",
+     "opt": [
+      "der",
+      "die",
+      "den"
+     ],
+     "ok": 0,
+     "es": "La ciudad en la que vive el Sr. Brandt es cara."
+    },
+    {
+     "id": "aktuell-l07",
+     "typ": "luecke",
+     "satz": "Ich habe gelesen, ___ die Inflation gesunken ist.",
+     "opt": [
+      "dass",
+      "das",
+      "denn"
+     ],
+     "ok": 0,
+     "es": "He leído que la inflación ha bajado."
+    },
+    {
+     "id": "aktuell-l08",
+     "typ": "luecke",
+     "satz": "Der Mann, ___ ich gestern im Radio gehört habe, ist Ökonom.",
+     "opt": [
+      "den",
+      "der",
+      "dem"
+     ],
+     "ok": 0,
+     "es": "El hombre al que escuché ayer en la radio es economista."
+    }
+   ]
+  }
+ ]
+}

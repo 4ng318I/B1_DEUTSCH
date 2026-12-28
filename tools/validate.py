@@ -459,6 +459,15 @@ else:
         errors.append("data/praxis.json passt nicht zu den Übungen – python tools/gen_praxis.py ausführen")
     kas_lines.append("Práctica extra: " + ", ".join(f"{int(k[3:])}: {len(v)}" for k, v in praxis.items()))
 
+# ---------- Themen-Pakete (data/themen.json, erzeugt von tools/themen.py) ----------
+import themen as thm  # noqa: E402
+
+if not (DATA / "themen.json").exists() or load("themen") != thm.bauen():
+    errors.append("data/themen.json fehlt oder passt nicht zu tools/themen.py – python tools/themen.py ausführen")
+errors.extend(thm.pruefen(thm.bauen()))
+if len(load("einbuergerung")) != 460:
+    errors.append("data/einbuergerung.json: erwartet 460 Fragen")
+
 ui = load("ui")
 for path in (ROOT / "js").rglob("*.js"):
     for key in re.findall(r"\b[TGL]\('([a-z_]+)'\)", path.read_text(encoding="utf-8")):

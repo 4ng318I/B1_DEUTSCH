@@ -41,6 +41,8 @@ cuenta. Rondas cortas de 5, 10 o 20 ejercicios: sin rachas, sin objetivos diario
 | 🎧 **Diktat** | La tablet lee una frase y tú ordenas las piezas tal como la oíste. Botones «Wiederholen» y «Langsamer». |
 | 📖 **Geschichte** | Curso de gramática B1 contado como una novela, «Ein Jahr bei Brenner Technik»: 16 capítulos de unas 700 palabras, divididos en escenas con traducción por párrafo, ejercicios después de cada escena y un repaso al final. Con un 70 % de aciertos se abre el capítulo siguiente. |
 | 🔍 **Kasus** | Entrenamiento aparte de Nominativ, Akkusativ y Dativ, por niveles. Ejercicio detective en 2 pasos: primero el caso y el motivo, después la forma. Tablas de colores, trucos y errores típicos de hispanohablantes. Con un 80 % en una ronda se abre el nivel siguiente. |
+| 🌍 **Themen** | Temas fuera del trabajo: Staatsbürgerschaft, Politik in Deutschland y Aktuelles. Cada uno con vocabulario, una nota de gramática y ejercicios de hueco. La «Tägliche Runde» (también en la pantalla de inicio) propone 10 tareas al día, primero las que toca repasar, y cuenta los días seguidos. |
+| 🇩🇪 **Einbürgerungstest** | Catálogo del BAMF (300 preguntas generales y 10 por Bundesland, versión del 07.05.2025) con ayuda no oficial en español: Probetest de 33 preguntas y 60 minutos (se puede interrumpir y continuar), tus fallos, 10 rápidas, tu Bundesland y catálogo con buscador. |
 | 📞 **Anrufe** | Llamadas simuladas. El interlocutor habla en voz alta y tú respondes. |
 | 📚 **Nachschlagen** | Vocabulario por bloque y Abteilung, Redemittel (frases hechas) por función y gramática explicada en español. |
 | 📈 **Fortschritt** | Todo lo que practicas (Üben, Geschichte, Kasus): semáforo por regla, declinación caso × género, tus errores, repaso del día y cada capítulo. |
@@ -299,6 +301,8 @@ Por ahora están listos el 1 y el 2. Plan y frases dudosas en [docs/kasus-plan.m
 | Llamadas | 8 guiones completos (47 turnos propios) |
 | Geschichte | 16 capítulos (unas 700 palabras cada uno, 4 escenas, unos 34 ejercicios, 10–15 palabras nuevas; el 11 es repaso mixto y el 12 termina con un examen final de los capítulos 1–11). El segundo año empieza en el 13: Präteritum y Wechselpräpositionen (13), verbos con preposición y zu + Infinitiv (14), verbos reflexivos y lassen (15), Passiv con modal y falls, con un repaso largo y el final de la novela (16). Plan completo en [docs/geschichte-plan.md](docs/geschichte-plan.md) |
 | Kasus | Niveles 1 y 2 de 7: 83 ejercicios (58 detective, 21 Lückentext, 4 Satzbau) y 5 reglas propias |
+| Themen | 3 temas: 36 palabras con ejemplo, 3 notas de gramática y 24 huecos (`tools/themen.py`) |
+| Einbürgerungstest | 460 preguntas y 55 imágenes (`data/einbuergerung.json`, `data/ebt/`) |
 | Tipos nuevos | 44 Natürlich?, 66 Fehlersuche, 60 Umformen, 51 Kurz & klar (25 sin modal, 26 partir), 17 textos con huecos (83 huecos), 57 dictados. Dudas de contenido en [docs/uebungstypen-dudas.md](docs/uebungstypen-dudas.md) |
 | Práctica extra | 16 capítulos con 12–20 ejercicios cada uno (255 en total), en [data/praxis.json](data/praxis.json), generado por `tools/gen_praxis.py` |
 
@@ -338,6 +342,7 @@ python tools/etiketten.py             # genera data/etiketten.json (caso, géner
 python tools/make_icons.py            # genera los PNG de icons/ desde icons/icon.svg
 python tools/satzbau.py               # genera data/satzbau.json (papeles de las piezas y órdenes extra)
 python tools/gen_uebungen.py          # genera data/uebungen-<tipo>.json desde tools/uebungen/<tipo>.py
+python tools/themen.py                # genera data/themen.json (Themen)
 python tools/gen_praxis.py            # genera data/praxis.json (Práctica extra de cada capítulo)
 ```
 

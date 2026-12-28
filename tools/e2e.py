@@ -1220,6 +1220,46 @@ with sync_playwright() as p:
           "Update: Knopf aktiviert die neue Version und lädt neu")
     check(page.locator(".toast").count() == 0, "Update: nach dem Neuladen kein Hinweis mehr")
 
+    # Themen: tägliche Runde mit 10 Aufgaben; Einbürgerungstest: unterbrechen und fortsetzen; Export, Löschen, Import
+    page.goto(base + "#/themen?heute=1")
+    for _ in range(10):
+        page.wait_for_selector(".ex")
+        if page.locator("button", has_text="Zeigen").count():
+            page.locator("button", has_text="Zeigen").click()
+            page.locator("button", has_text="Gewusst").click()
+        else:
+            page.locator(".ebt-opts button").first.click()
+            page.locator("button", has_text="Weiter").click()
+    page.wait_for_selector(".card.result")
+    check(page.evaluate("Object.values(JSON.parse(localStorage['deutschb1:themen']).tage)[0]") == 10, "Themen: tägliche Runde zählt 10 Aufgaben")
+    page.goto(base + "#/einbuergerung?m=test")
+    for _ in range(3):
+        page.locator(".ebt-opts button").first.click()
+        page.locator("button", has_text="Weiter").click()
+    page.goto(base + "#/themen")
+    page.wait_for_selector("text=Tägliche Runde")
+    page.goto(base + "#/einbuergerung?m=weiter")
+    page.wait_for_selector(".ebt-opts button")
+    check("4/33" in page.locator(".sess-head").inner_text(), "Einbürgerungstest: Probetest lässt sich fortsetzen")
+    page.once("dialog", lambda d: d.accept())
+    page.locator("button", has_text="Abgeben").click()
+    page.wait_for_selector(".card.result")
+    check(page.locator(".ebt-item").count() == 33 and page.evaluate("!JSON.parse(localStorage['deutschb1:ebt']).lauf"),
+          "Einbürgerungstest: Auswertung mit 33 Fragen")
+    check(page.evaluate("""async () => {
+      const st = await import('./js/store.js'), lies = () => ['themen', 'ebt'].map(k => localStorage['deutschb1:' + k]);
+      const vorher = lies(), datei = st.exportJSON();
+      st.resetAll(); const leer = lies().every(x => x === undefined);
+      st.importJSON(datei, 'ersetzen');
+      return leer && JSON.stringify(lies().map(JSON.parse)) === JSON.stringify(vorher.map(JSON.parse));
+    }"""), "Themen und Einbürgerungstest: Export, Löschen und Import")
+    page.set_viewport_size({"width": 360, "height": 740})
+    for ziel in ("#/themen", "#/themen/staat", "#/themen/politik", "#/einbuergerung", "#/einbuergerung?m=test", "#/einbuergerung?m=katalog"):
+        page.goto(base + ziel)
+        page.wait_for_timeout(300)
+        b = page.evaluate("document.documentElement.scrollWidth")
+        check(b <= 360, f"{ziel}: kein horizontales Scrollen bei 360 px ({b})")
+
     keys = page.evaluate("Object.keys(localStorage)")
     fremd = {"progress", "ana:settings"}
     check(all(k.startswith("deutschb1:") for k in keys if k not in fremd | {"deutschb2:progress"}) and fremd <= set(keys),

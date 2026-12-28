@@ -11,6 +11,14 @@
   "de": "Nachschlagen",
   "es": "Consultar"
  },
+ "themen": {
+  "de": "Themen",
+  "es": "Temas"
+ },
+ "einbuergerung": {
+  "de": "Einbürgerungstest",
+  "es": "Test de nacionalidad"
+ },
  "fortschritt": {
   "de": "Fortschritt",
   "es": "Progreso"

@@ -1,4 +1,4 @@
-import { h, pct, rerender, add } from '../dom.js';
+import { h, pct, rerender, add, put } from '../dom.js';
 import { C, NEUE_TYPEN } from '../content.js';
 import { S, save } from '../store.js';
 import { pool } from '../scheduler.js';
@@ -7,6 +7,7 @@ import { aktuellesKapitel, naechster, href, schrittText } from '../kapitel.js';
 import { L, T, G } from '../i18n.js';
 import { aktuelleStufe, stufeStatus } from '../kasus.js';
 import { stufeState } from '../store.js';
+import { themenInfo } from './themen.js';
 
 export const TYP_EMOJI = { '': '🎲', satzbau: '🧩', konnektor: '🔗', luecke: '✏️', detektiv: '🔍',
   natuerlich: '🌿', fehler: '🐞', umformen: '🔄', kurz: '✂️', cloze: '📄', diktat: '🎧' };
@@ -63,6 +64,18 @@ export function startView(root) {
       h('div', { class: 'muted small' }, statLine(st)));
   };
 
+  // Tägliche Themen-Runde: füllt sich, sobald themen.json geladen ist
+  const tagesKarte = h('div');
+  themenInfo().then(i => {
+    const offen = i.heute < 10;
+    put(tagesKarte, h('div', { class: 'card c-geschichte' },
+      h('h3', {}, h('span', { class: 'emo' }, '📅'), 'Tägliche Themen-Runde'),
+      h('div', { class: 'muted small' }, `Heute ${i.heute}/10 · ${i.faellig} fällig · Serie ${i.serie} Tag(e)`),
+      h('div', { class: 'row', style: 'margin-top:10px' },
+        h('a', { class: offen ? 'btn primary' : 'btn', href: '#/themen?heute=1' }, offen ? '▶ Heute üben' : '✅ Noch eine Runde'),
+        h('a', { class: 'btn', href: '#/themen' }, 'Themen'))));
+  }).catch(() => {});
+
   add(root,
     h('h1', {}, '👋 ', L('start_titel')),
     runde,
@@ -70,6 +83,7 @@ export function startView(root) {
       typBtn('', 'gemischt'), typBtn('satzbau', 'satzbau'), typBtn('konnektor', 'konnektor'), typBtn('luecke', 'luecke'),
       NEUE_TYPEN.filter(t => t !== 'diktat' || hatDeutscheStimme()).map(t => typBtn(t, t))),
     hatDeutscheStimme() ? null : h('p', { class: 'note keine-stimme' }, '🎧 ', KEINE_STIMME),
+    tagesKarte,
     kasusKarte(),
     geschichteKarte(),
     h('h2', {}, '🗂️ ', L('bloecke')),

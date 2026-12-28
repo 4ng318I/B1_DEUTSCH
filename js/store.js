@@ -195,15 +195,41 @@ export function recordAnruf(id, turn, wert) {
   save();
 }
 
+// Eigene Bereiche mit eigenem Schlüssel (Themen, Einbürgerungstest): gehören zu Export, Import und Löschen dazu.
+const BEREICHE = ['themen', 'ebt'];
+const bereich = n => { try { return JSON.parse(ls.get(P + n)) || null; } catch { return null; } };
+const exportBereiche = () => Object.fromEntries(BEREICHE.map(n => [n, bereich(n)]).filter(([, v]) => v));
+
+function importBereiche(neu, ersetzen) {
+  if (ersetzen) BEREICHE.forEach(n => ls.del(P + n));
+  if (!neu || typeof neu !== 'object') return; // Datei aus einer Version ohne diese Bereiche
+  const t = neu.themen, e = neu.ebt;
+  if (t) {
+    const m = bereich('themen') || { b: {}, tage: {} };
+    for (const [k, v] of Object.entries(t.b || {})) if (!m.b[k] || v[1] > m.b[k][1]) m.b[k] = v;
+    for (const [d, n] of Object.entries(t.tage || {})) m.tage[d] = Math.max(m.tage[d] || 0, n);
+    ls.set(P + 'themen', JSON.stringify(m));
+  }
+  if (e) {
+    const m = bereich('ebt') || { land: e.land || 'NW', st: {}, ex: [] };
+    for (const [k, v] of Object.entries(e.st || {})) if (!m.st[k] || v[0] > m.st[k][0]) m.st[k] = v;
+    const da = new Set(m.ex.map(x => x.t));
+    m.ex = [...m.ex, ...(e.ex || []).filter(x => !da.has(x.t))].sort((a, b) => a.t - b.t).slice(-30);
+    ls.set(P + 'ebt', JSON.stringify(m));
+  }
+}
+
 export const exportJSON = () =>
-  JSON.stringify({ app: APP, schema: SCHEMA, exportiert: new Date().toISOString(), progress: S }, null, 1);
+  JSON.stringify({ app: APP, schema: SCHEMA, exportiert: new Date().toISOString(), progress: S, bereiche: exportBereiche() }, null, 1);
 
 // mode "ersetzen": Datei überschreibt alles. mode "zusammenfuehren": pro Eintrag gewinnt der neuere Stand.
 // Ein bewusster Import hebt die Sperre auf (der alte Stand liegt in der Sicherung).
 export function importJSON(text, mode) {
-  const r = migrate(unwrap(JSON.parse(text)));
+  const datei = JSON.parse(text);
+  const r = migrate(unwrap(datei));
   blocked = false;
   status = { state: 'ok', msg: '' };
+  importBereiche(datei.bereiche, mode === 'ersetzen');
   if (mode === 'ersetzen') { S = r; save(); return; }
   for (const [k, v] of Object.entries(r.items)) {
     const mine = S.items[k];
@@ -243,6 +269,7 @@ export function resetAll() {
   const settings = S.settings;
   S = fresh();
   S.settings = settings;
+  BEREICHE.forEach(n => ls.del(P + n));
   blocked = false;
   status = { state: 'ok', msg: '' };
   save();
