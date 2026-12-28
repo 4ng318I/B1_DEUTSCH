@@ -661,7 +661,53 @@ with sync_playwright() as p:
             answer_any(page)
             page.locator("button.next").click()
         check(mit_diktat == 0, "Ohne deutsche Stimme: gemischte Runde ohne Diktat")
+
+        # Gerät spricht Deutsch, meldet über getVoices() aber keine deutsche Stimme (Android mit
+        # SherpaTTS): „Stimme testen“ + „Ja“ setzt die Marke für dieses Gerät, das Diktat kommt wieder.
+        page.goto(base + "#/einstellungen")
+        page.wait_for_selector("main .field")
+        check(page.locator(".note.keine-stimme", has_text="Keine deutsche Stimme gefunden").count() == 1
+              and page.get_by_role("button", name="Zurücksetzen", exact=True).count() == 0,
+              "Ohne Marke: Einstellungen zeigen den Hinweis auf die fehlende deutsche Stimme")
+        page.get_by_role("button", name="Stimme testen", exact=True).click()
+        check(page.locator(".stimme-frage", has_text="Hast du den Satz auf Deutsch gehört?").count() == 1,
+              "Nach „Stimme testen“: Frage, ob der Satz auf Deutsch zu hören war")
+        page.get_by_role("button", name="Nein", exact=True).click()
+        check(page.locator(".stimme-frage").count() == 0
+              and page.locator(".note.keine-stimme").count() == 1,
+              "„Nein“: der Hinweis bleibt stehen")
+        page.get_by_role("button", name="Stimme testen", exact=True).click()
+        page.get_by_role("button", name="Ja", exact=True).click()
+        check(page.locator(".keine-stimme").count() == 0
+              and page.locator(".note.gut", has_text="Deutsche Stimme des Systems aktiv").count() == 1
+              and page.evaluate("() => localStorage.getItem('deutschb1:stimme-ok')") == "1",
+              "„Ja“ setzt die Marke: Einstellungen melden die aktive Stimme statt des Hinweises")
+        page.goto(base + "#/")
+        page.wait_for_selector(".card")
+        check(page.locator(".keine-stimme").count() == 0
+              and page.locator("a[href='#/ueben?typ=diktat']").count() == 1,
+              "Mit Marke: Startseite ohne Hinweis und mit Diktat-Knopf")
+        mit = page.evaluate("""async () => {
+            const sc = await import('/js/scheduler.js');
+            return sc.pick({}, 500).some(i => i.typ === 'diktat'); }""")
+        check(mit, "Mit Marke: das Diktat ist wieder in der Runde")
+        page.goto(base + "#/themen")
+        page.wait_for_selector("main .card")
+        check(page.locator(".keine-stimme").count() == 0, "Mit Marke: Themen-Übersicht ohne Hinweis")
+        page.reload()
+        page.wait_for_selector("main .card")
+        check(page.locator(".keine-stimme").count() == 0, "Die Marke bleibt nach dem Neuladen erhalten")
+        exp = page.evaluate("() => import('/js/store.js').then(m => m.exportJSON())")
+        check("stimme-ok" not in exp, "Die Marke der Stimme steht nicht im Export (sie hängt am Gerät)")
+        page.goto(base + "#/einstellungen")
+        page.wait_for_selector("main .field")
+        page.get_by_role("button", name="Zurücksetzen", exact=True).click()
+        check(page.locator(".note.keine-stimme", has_text="Keine deutsche Stimme gefunden").count() == 1
+              and page.evaluate("() => localStorage.getItem('deutschb1:stimme-ok')") is None,
+              "„Zurücksetzen“ nimmt die Marke zurück und der Hinweis steht wieder da")
+
         page.evaluate("sessionStorage.removeItem('test-stimme')")
+        page.goto(base + "#/")
         page.reload()
         page.wait_for_selector("main")
     st = page.evaluate("""() => import('/js/store.js').then(m => ({ tage: Object.values(m.S.tage).at(-1),

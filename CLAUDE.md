@@ -89,6 +89,8 @@ python tools/make_icons.py         # icons/*.png desde icons/icon.svg
   y solo borra sus cachés.
 - Themen y Einbürgerungstest guardan aparte (`deutschb1:themen`, `deutschb1:ebt`); `BEREICHE` en `js/store.js` los
   incluye en exportar, importar y borrar.
+- `deutschb1:stimme-ok` («1») marca que el usuario confirmó oír el alemán aunque `getVoices()` no dé ninguna voz
+  «de» (Android con SherpaTTS). Depende del dispositivo: va en `js/speech.js`, no en `S.settings` ni en el export.
 - Progreso con esquema `SCHEMA = 2` en `js/store.js`; un cambio de formato exige migración en `MIGRATIONS`
   y un caso en `tools/e2e.py`.
 

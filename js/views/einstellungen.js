@@ -1,7 +1,7 @@
 import { h, rerender, today, add } from '../dom.js';
 import { C } from '../content.js';
 import { S, save, exportJSON, importJSON, resetAll } from '../store.js';
-import { deVoices, speak, hasTTS } from '../speech.js';
+import { deVoices, speak, hasTTS, stimmeBestaetigt, stimmeBestaetigen, stimmeVergessen } from '../speech.js';
 import { L, T } from '../i18n.js';
 
 const set = (k, v) => { S.settings[k] = v; save(); rerender(); };
@@ -14,6 +14,20 @@ function seg(key, options) {
 export function einstellungenView(root) {
   const msg = h('p', { class: 'small', role: 'status' });
   const voices = deVoices();
+  // Gerät ohne gemeldete deutsche Stimme: Nach dem Testsatz lässt sich bestätigen, dass die
+  // Sprachausgabe trotzdem Deutsch spricht (Marke nur auf diesem Gerät, siehe speech.js).
+  const ohneStimme = hasTTS && !voices.length, bestaetigt = stimmeBestaetigt();
+  const frage = h('div');
+  const stimmeTesten = () => {
+    speak('Guten Tag, ich rufe wegen des Termins am Montag an.');
+    if (!ohneStimme || bestaetigt) return;
+    frage.replaceChildren(
+      h('p', { class: 'small stimme-frage' }, 'Hast du den Satz auf Deutsch gehört?',
+        h('span', { class: 'gl' }, '¿Has oído la frase en alemán?')),
+      h('div', { class: 'row' },
+        h('button', { class: 'btn primary', onclick: () => { stimmeBestaetigen(); rerender(); } }, 'Ja'),
+        h('button', { class: 'btn', onclick: () => frage.replaceChildren() }, 'Nein')));
+  };
   const file = h('input', { type: 'file', accept: 'application/json,.json', hidden: true });
   let mode = 'zusammenfuehren';
   file.addEventListener('change', async () => {
@@ -37,12 +51,14 @@ export function einstellungenView(root) {
       seg('theme', [['dark', 'Dunkel'], ['light', 'Hell']])),
     h('div', { class: 'field' }, h('div', { class: 'lbl' }, L('stimme')),
       !hasTTS ? h('div', { class: 'note' }, 'Dieses Gerät bietet keine Sprachausgabe.')
-      : !voices.length ? h('div', { class: 'note' }, 'Keine deutsche Stimme gefunden. In den Systemeinstellungen des Geräts lässt sich eine deutsche Sprachausgabe nachinstallieren. Falls die Liste nur noch nicht geladen ist: Seite neu öffnen.')
-      : h('select', { onchange: e => set('stimme', e.target.value) },
+      : !ohneStimme ? h('select', { onchange: e => set('stimme', e.target.value) },
           h('option', { value: '' }, 'Standard'),
-          voices.map(v => h('option', { value: v.name, selected: v.name === S.settings.stimme }, `${v.name} (${v.lang})${v.localService ? '' : ' – online'}`))),
+          voices.map(v => h('option', { value: v.name, selected: v.name === S.settings.stimme }, `${v.name} (${v.lang})${v.localService ? '' : ' – online'}`)))
+      : bestaetigt ? [h('div', { class: 'note gut' }, '✅ Deutsche Stimme des Systems aktiv'),
+          h('div', {}, h('button', { class: 'btn small', onclick: () => { stimmeVergessen(); rerender(); } }, 'Zurücksetzen'))]
+      : h('div', { class: 'note keine-stimme' }, 'Keine deutsche Stimme gefunden. In den Systemeinstellungen des Geräts lässt sich eine deutsche Sprachausgabe nachinstallieren. Falls die Liste nur noch nicht geladen ist: Seite neu öffnen.'),
       hasTTS ? [seg('tempo', [[0.8, 'Langsam'], [1, 'Normal'], [1.15, 'Schnell']]),
-        h('div', {}, h('button', { class: 'btn', onclick: () => speak('Guten Tag, ich rufe wegen des Termins am Montag an.') }, 'Stimme testen'))] : null),
+        h('div', {}, h('button', { class: 'btn', onclick: stimmeTesten }, 'Stimme testen')), frage] : null),
     h('div', { class: 'field' }, h('div', { class: 'lbl' }, L('daten')),
       h('div', { class: 'muted small' }, T('daten_hinweis')),
       h('div', { class: 'row' },

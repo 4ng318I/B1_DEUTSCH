@@ -74,6 +74,11 @@ suena nada o suena con acento español:
 3. En **Instalar datos de voz**, instala **Deutsch (Deutschland)**.
 4. En la app, en **⚙️ Einstellungen → Stimme**, elige la voz alemana y pulsa *Stimme testen*.
 
+Algunos motores (por ejemplo SherpaTTS en GrapheneOS) leen bien en alemán pero no aparecen en la lista:
+la app dice «Keine deutsche Stimme gefunden» y esconde el dictado. Pulsa *Stimme testen* y, si oyes la
+frase en alemán, responde **Ja**: la app se fía de esa respuesta en este dispositivo y vuelve a mostrar
+el dictado. *Zurücksetzen* deshace la marca.
+
 ### 💻 Ordenador (Chrome o Edge)
 
 1. Abre **https://4ng318I.github.io/B1_DEUTSCH/**.

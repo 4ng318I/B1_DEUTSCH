@@ -8,7 +8,7 @@ Resumen para el proyecto de Claude (28-12-2026). Las reglas de trabajo completas
 - Abrir: https://4ng318I.github.io/B1_DEUTSCH/ · Repo: `4ng318I/B1_DEUTSCH`.
 - HTML, CSS y JavaScript sin framework ni build. Datos en `data/*.json`, generados desde `tools/`.
 
-## Estado actual (VERSION 31 en `sw.js`)
+## Estado actual (VERSION 32 en `sw.js`)
 - Üben: 243 frases en 6 bloques (telefon, anfrage, termin, email, abteilung, dienstleister) → 235 Satzbau,
   77 conectores, 136 Lückentext.
 - Seis tipos nuevos: 44 Natürlich?, 66 Fehlersuche, 60 Umformen, 51 Kurz & klar, 17 textos con huecos, 57 Diktat.

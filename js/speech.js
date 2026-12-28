@@ -15,15 +15,25 @@ if (hasTTS) {
 
 export const deVoices = () => { if (hasTTS && !voices.length) loadVoices(); return voices; };
 
+// Einige Geräte (z. B. Android mit SherpaTTS) sprechen Deutsch, melden über getVoices() aber keine
+// deutsche Stimme. Hat man in den Einstellungen bestätigt, dass man den Testsatz gehört hat, steht
+// hier eine Marke. Sie hängt am Gerät und gehört darum weder in S.settings noch in den Export.
+const STIMME_OK = 'deutschb1:stimme-ok';
+export const stimmeBestaetigt = () => { try { return localStorage.getItem(STIMME_OK) === '1'; } catch { return false; } };
+export const stimmeBestaetigen = () => { try { localStorage.setItem(STIMME_OK, '1'); } catch { /* egal */ } };
+export const stimmeVergessen = () => { try { localStorage.removeItem(STIMME_OK); } catch { /* egal */ } };
+
 // Gibt es eine deutsche Stimme? (Ohne sie wird das Diktat ausgeblendet.)
-export const hatDeutscheStimme = () => hasTTS && deVoices().length > 0;
+export const hatDeutscheStimme = () => hasTTS && (deVoices().length > 0 || stimmeBestaetigt());
 export const KEINE_STIMME = 'Dieses Gerät bietet keine deutsche Sprachausgabe. Das Diktat ist ausgeblendet.';
 
-// Manche Browser laden die Stimmen erst nach dem Start: Kommt eine deutsche Stimme dazu, wird die Übersicht
-// (nur sie, keine laufende Runde) neu gezeichnet, damit das Diktat erscheint.
+// Manche Browser laden die Stimmen erst nach dem Start: Kommt eine deutsche Stimme dazu, werden die
+// Übersichten mit dem Hinweis neu gezeichnet (Start, Einstellungen, Themen), damit das Diktat und die
+// Hörknöpfe erscheinen. Nie während einer laufenden Runde.
+const UEBERSICHTEN = ['', '#', '#/', '#/einstellungen', '#/themen'];
 if (hasTTS && speechSynthesis.addEventListener) {
   speechSynthesis.addEventListener('voiceschanged', () => {
-    if (voices.length && document.querySelector('.keine-stimme') && ['', '#', '#/'].includes(location.hash)) {
+    if (voices.length && document.querySelector('.keine-stimme') && UEBERSICHTEN.includes(location.hash)) {
       window.dispatchEvent(new Event('hashchange'));
     }
   });

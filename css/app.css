@@ -362,6 +362,7 @@ ul.meine .deine { color: var(--crit); } ul.meine .richtig { color: var(--good); 
 .satz.ausgang { display: flex; gap: 8px; align-items: baseline; }
 .ex textarea { font-size: 1.1rem; line-height: 1.4; min-height: 96px; scroll-margin: 90px 0 140px; }
 .note.warn { border-color: var(--warn); }
+.note.gut { border-left-color: var(--good); }
 .verdict.neutral { font-weight: 700; }
 .verdict.neutral::before { content: "🤔 "; }
 .auch { margin-top: 6px; }
