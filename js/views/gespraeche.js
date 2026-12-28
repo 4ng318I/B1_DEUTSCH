@@ -136,7 +136,12 @@ function zugRunde(root, g, ph, ids, P, fertig) {
   const box = h('div');
   const stand = h('div', { class: 'muted small' });
   put(root, kopf(g), h('p', { class: 'muted small' }, PHASEN[ph - 1].emo + ' Phase ' + ph + ': ' + PHASEN[ph - 1].es), stand, box);
-  laufend = { uhr: null, merken: () => { const z = zustand(P, g.id); z.pos = rest.length ? { ph, rest } : null; setzen(P, g.id, z); } };
+  // Beim Verlassen nur die Stelle sichern, und zwar auf dem frischen Stand aus dem Speicher:
+  // ein zwischendurch anderswo geschriebener Fortschritt soll nicht überschrieben werden.
+  laufend = { uhr: null, merken: () => {
+    const akt = lesen();
+    setzen(akt, g.id, { ...zustand(akt, g.id), pos: rest.length ? { ph, rest } : null });
+  } };
 
   function weiter() {
     clearTimeout(laufend.uhr);

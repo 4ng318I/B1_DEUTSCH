@@ -72,7 +72,7 @@
       {
        "id": "staat-g1-t03",
        "wer": "p",
-       "de": "Das mache ich gern. Waren Sie bei uns schon einmal da?"
+       "de": "Das mache ich gern. Waren Sie schon einmal bei uns?"
       },
       {
        "id": "staat-g1-t04",
@@ -430,16 +430,16 @@
       {
        "id": "staat-g3-t12",
        "wer": "ich",
-       "es": "Pregunta qué pasa si falta un papel, y dale las gracias por su ayuda.",
-       "modell": "Was passiert, wenn ein Papier fehlt? Vielen Dank für Ihre Hilfe.",
+       "es": "Dale las gracias por su ayuda y pregunta qué pasa si falta un papel.",
+       "modell": "Vielen Dank für Ihre Hilfe. Und was passiert, wenn ein Papier fehlt?",
        "akzeptiert": [
-        "Was passiert, wenn ein Papier fehlt? Vielen Dank für Ihre Hilfe.",
-        "Und was passiert, wenn ein Papier fehlt? Vielen Dank für Ihre Hilfe.",
-        "Was passiert, wenn ein Dokument fehlt? Vielen Dank für Ihre Hilfe."
+        "Vielen Dank für Ihre Hilfe. Und was passiert, wenn ein Papier fehlt?",
+        "Vielen Dank für Ihre Hilfe. Und was passiert, wenn ein Dokument fehlt?",
+        "Vielen Dank für Ihre Hilfe. Was passiert eigentlich, wenn ein Papier fehlt?"
        ],
        "luecken": [
-        "passiert",
-        "Hilfe"
+        "Hilfe",
+        "passiert"
        ],
        "hinweis": "«Was passiert, wenn …?» es la forma normal de preguntar por consecuencias."
       },
@@ -521,11 +521,11 @@
        "id": "staat-g4-t04",
        "wer": "ich",
        "es": "Di que te ha fastidiado, porque creías que habías entregado todo.",
-       "modell": "Darüber habe ich mich geärgert, weil ich dachte, dass ich alles eingereicht hätte.",
+       "modell": "Darüber habe ich mich geärgert, weil ich dachte, ich hätte alles eingereicht.",
        "akzeptiert": [
-        "Darüber habe ich mich geärgert, weil ich dachte, dass ich alles eingereicht hätte.",
         "Darüber habe ich mich geärgert, weil ich dachte, ich hätte alles eingereicht.",
-        "Darüber habe ich mich geärgert, denn ich dachte, dass ich alles eingereicht hätte."
+        "Darüber habe ich mich geärgert, denn ich dachte, ich hätte alles eingereicht.",
+        "Darüber habe ich mich geärgert, weil ich dachte, dass ich alles eingereicht hätte."
        ],
        "luecken": [
         "geärgert",
@@ -789,7 +789,7 @@
       {
        "id": "staat-g5-t09",
        "wer": "p",
-       "de": "Von Ihnen fehlt nichts. Alle Unterlagen sind da und sind auch schon erfasst."
+       "de": "Von Ihnen fehlt nichts. Alle Unterlagen sind da und schon erfasst."
       },
       {
        "id": "staat-g5-t10",
@@ -911,6 +911,3646 @@
         "genommen"
        ],
        "hinweis": "Al teléfono se dice «Auf Wiederhören», no «Auf Wiedersehen»."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "politik",
+   "emoji": "🏛️",
+   "titel": "Politik und Meinungen",
+   "es": "Elecciones, leyes y opiniones",
+   "hinweis": "Hablar de elecciones, leyes y opiniones con vecinos y amigos, sin discutir.",
+   "gespraeche": [
+    {
+     "id": "politik-g1",
+     "nr": 1,
+     "titel": "Am Wahlsonntag",
+     "es": "Un vecino te pregunta si has ido a votar.",
+     "partner": "Herr Adamek, Nachbar",
+     "ausdruecke": [
+      {
+       "de": "Ich war schon wählen",
+       "es": "Ya he ido a votar"
+      },
+      {
+       "de": "gleich um die Ecke",
+       "es": "a la vuelta de la esquina"
+      },
+      {
+       "de": "Das ging schnell",
+       "es": "Ha ido rápido"
+      },
+      {
+       "de": "Ich finde das wichtig",
+       "es": "Me parece importante"
+      },
+      {
+       "de": "Jede Stimme zählt",
+       "es": "Cada voto cuenta"
+      },
+      {
+       "de": "Dann bis später",
+       "es": "Hasta luego, entonces"
+      }
+     ],
+     "turns": [
+      {
+       "id": "politik-g1-t01",
+       "wer": "p",
+       "de": "Guten Morgen! Waren Sie schon wählen?"
+      },
+      {
+       "id": "politik-g1-t02",
+       "wer": "ich",
+       "es": "Di que ya has ido a votar, esta mañana temprano.",
+       "modell": "Guten Morgen! Ich war schon wählen, heute früh.",
+       "akzeptiert": [
+        "Guten Morgen! Ich war schon wählen, heute früh.",
+        "Guten Morgen! Ich war schon wählen, ganz früh heute.",
+        "Guten Morgen! Ich war schon wählen, heute Morgen früh."
+       ],
+       "luecken": [
+        "wählen",
+        "früh"
+       ],
+       "hinweis": "«Ich war wählen» = he ido a votar; con «sein» + infinitivo."
+      },
+      {
+       "id": "politik-g1-t03",
+       "wer": "p",
+       "de": "Und wo ist Ihr Wahllokal? Ich finde meins jedes Mal nicht."
+      },
+      {
+       "id": "politik-g1-t04",
+       "wer": "ich",
+       "es": "Di que el tuyo está a la vuelta de la esquina, en la escuela, y que ha ido rápido.",
+       "modell": "Meins ist gleich um die Ecke, in der Schule. Das ging schnell.",
+       "akzeptiert": [
+        "Meins ist gleich um die Ecke, in der Schule. Das ging schnell.",
+        "Meins ist gleich um die Ecke, in der Schule. Das ging ziemlich schnell.",
+        "Meins ist gleich um die Ecke, nämlich in der Schule. Das ging schnell."
+       ],
+       "luecken": [
+        "Ecke",
+        "schnell"
+       ],
+       "hinweis": "«gleich um die Ecke» = muy cerca."
+      },
+      {
+       "id": "politik-g1-t05",
+       "wer": "p",
+       "de": "Dann gehe ich nachher auch. Viele machen sich ja gar nicht mehr die Mühe."
+      },
+      {
+       "id": "politik-g1-t06",
+       "wer": "ich",
+       "es": "Di que a ti te parece importante, porque cada voto cuenta.",
+       "modell": "Ich finde das wichtig, denn jede Stimme zählt.",
+       "akzeptiert": [
+        "Ich finde das wichtig, denn jede Stimme zählt.",
+        "Ich finde das wichtig, weil jede Stimme zählt.",
+        "Also ich finde das wichtig, denn jede Stimme zählt."
+       ],
+       "luecken": [
+        "wichtig",
+        "zählt"
+       ],
+       "hinweis": "Con «denn» el verbo va en segunda posición; con «weil», al final."
+      },
+      {
+       "id": "politik-g1-t07",
+       "wer": "p",
+       "de": "Da haben Sie recht. Ich weiß nur noch nicht, welche Partei es bei mir wird. Ich nehme gleich den Hund mit, dann ist der Spaziergang auch erledigt."
+      },
+      {
+       "id": "politik-g1-t08",
+       "wer": "ich",
+       "es": "Dile que te parece buena idea y despídete hasta luego.",
+       "modell": "Gute Idee! Dann bis später.",
+       "akzeptiert": [
+        "Gute Idee! Dann bis später.",
+        "Das ist eine gute Idee! Dann bis später.",
+        "Gute Idee! Also dann bis später."
+       ],
+       "luecken": [
+        "Idee",
+        "später"
+       ],
+       "hinweis": "«Bis später» entre vecinos; no hace falta nada más largo."
+      },
+      {
+       "id": "politik-g1-t09",
+       "wer": "p",
+       "de": "Bis später, und schönen Sonntag noch!"
+      }
+     ]
+    },
+    {
+     "id": "politik-g2",
+     "nr": 2,
+     "titel": "Der Abend nach der Wahl",
+     "es": "Comentas el resultado con una amiga.",
+     "partner": "Mira, Freundin",
+     "ausdruecke": [
+      {
+       "de": "Hast du die Nachrichten gesehen",
+       "es": "¿Has visto las noticias?"
+      },
+      {
+       "de": "Ich glaube, dass",
+       "es": "Creo que"
+      },
+      {
+       "de": "Das hätte ich nicht gedacht",
+       "es": "No me lo esperaba"
+      },
+      {
+       "de": "Mich wundert, dass",
+       "es": "Me extraña que"
+      },
+      {
+       "de": "Da bin ich gespannt",
+       "es": "Tengo curiosidad"
+      },
+      {
+       "de": "Wir reden morgen weiter",
+       "es": "Seguimos hablando mañana"
+      }
+     ],
+     "turns": [
+      {
+       "id": "politik-g2-t01",
+       "wer": "p",
+       "de": "Hey! Sitzt du auch vor dem Fernseher?"
+      },
+      {
+       "id": "politik-g2-t02",
+       "wer": "ich",
+       "es": "Pregunta si ha visto las noticias y di que llevas una hora mirando.",
+       "modell": "Hast du die Nachrichten gesehen? Ich schaue schon seit einer Stunde.",
+       "akzeptiert": [
+        "Hast du die Nachrichten gesehen? Ich schaue schon seit einer Stunde.",
+        "Hast du die Nachrichten gesehen? Ich schaue seit einer Stunde.",
+        "Hast du die Nachrichten gesehen? Ich sitze schon seit einer Stunde davor."
+       ],
+       "luecken": [
+        "Nachrichten",
+        "Stunde"
+       ],
+       "hinweis": "«seit einer Stunde» con Dativ y presente: la acción sigue."
+      },
+      {
+       "id": "politik-g2-t03",
+       "wer": "p",
+       "de": "Ja, die ganze Zeit. Die Mehrheit ist diesmal richtig knapp."
+      },
+      {
+       "id": "politik-g2-t04",
+       "wer": "ich",
+       "es": "Di que crees que habrá coalición, porque nadie tiene mayoría solo.",
+       "modell": "Ich glaube, dass es eine Koalition gibt, weil niemand allein die Mehrheit hat.",
+       "akzeptiert": [
+        "Ich glaube, dass es eine Koalition gibt, weil niemand allein die Mehrheit hat.",
+        "Ich glaube, dass es eine Koalition geben wird, weil niemand allein die Mehrheit hat.",
+        "Ich glaube, dass eine Koalition kommt, weil niemand allein die Mehrheit hat."
+       ],
+       "luecken": [
+        "glaube",
+        "Mehrheit"
+       ],
+       "hinweis": "Dos subordinadas seguidas: el verbo va al final en las dos."
+      },
+      {
+       "id": "politik-g2-t05",
+       "wer": "p",
+       "de": "Wahrscheinlich. Bei uns im Viertel haben ganz andere Parteien gewonnen als sonst."
+      },
+      {
+       "id": "politik-g2-t06",
+       "wer": "ich",
+       "es": "Di que no te lo esperabas, y menos en vuestro barrio.",
+       "modell": "Das hätte ich nicht gedacht, gerade bei uns im Viertel nicht.",
+       "akzeptiert": [
+        "Das hätte ich nicht gedacht, gerade bei uns im Viertel nicht.",
+        "Das hätte ich nicht gedacht, vor allem bei uns im Viertel nicht.",
+        "Das hätte ich wirklich nicht gedacht, gerade bei uns im Viertel nicht."
+       ],
+       "luecken": [
+        "hätte",
+        "Viertel"
+       ],
+       "hinweis": "«Das hätte ich nicht gedacht» es la reacción típica de sorpresa."
+      },
+      {
+       "id": "politik-g2-t07",
+       "wer": "p",
+       "de": "Meine Mutter sagt, früher war das klarer. Ich weiß nicht, ob das stimmt."
+      },
+      {
+       "id": "politik-g2-t08",
+       "wer": "ich",
+       "es": "Di que te extraña que tan poca gente haya ido a votar.",
+       "modell": "Mich wundert, dass so wenige wählen gegangen sind.",
+       "akzeptiert": [
+        "Mich wundert, dass so wenige wählen gegangen sind.",
+        "Mich wundert, dass so wenig Leute wählen gegangen sind.",
+        "Mich wundert, dass diesmal so wenige wählen gegangen sind."
+       ],
+       "luecken": [
+        "wundert",
+        "gegangen"
+       ],
+       "hinweis": "«Mich wundert, dass …» = me extraña que…; «wählen gehen» en Perfekt con «sein»."
+      },
+      {
+       "id": "politik-g2-t09",
+       "wer": "p",
+       "de": "Stimmt, das war wenig. Mal sehen, was die Regierung jetzt macht."
+      },
+      {
+       "id": "politik-g2-t10",
+       "wer": "ich",
+       "es": "Di que tienes curiosidad y que seguís hablando mañana.",
+       "modell": "Da bin ich gespannt. Wir reden morgen weiter, ja?",
+       "akzeptiert": [
+        "Da bin ich gespannt. Wir reden morgen weiter, ja?",
+        "Da bin ich auch gespannt. Wir reden morgen weiter, ja?",
+        "Da bin ich gespannt. Wir reden morgen weiter, okay?"
+       ],
+       "luecken": [
+        "gespannt",
+        "weiter"
+       ],
+       "hinweis": "«Da bin ich gespannt» = a ver qué pasa."
+      },
+      {
+       "id": "politik-g2-t11",
+       "wer": "p",
+       "de": "Machen wir. Schlaf gut!"
+      }
+     ]
+    },
+    {
+     "id": "politik-g3",
+     "nr": 3,
+     "titel": "Ein neues Gesetz",
+     "es": "En la pausa se habla de una ley nueva.",
+     "partner": "Kerstin, Kollegin",
+     "ausdruecke": [
+      {
+       "de": "Ich habe gelesen, dass",
+       "es": "He leído que"
+      },
+      {
+       "de": "Ehrlich gesagt",
+       "es": "La verdad es que"
+      },
+      {
+       "de": "Das sehe ich anders",
+       "es": "Yo lo veo de otra manera"
+      },
+      {
+       "de": "Da ist was dran",
+       "es": "Algo de razón tienes"
+      },
+      {
+       "de": "Es kommt darauf an, ob",
+       "es": "Depende de si"
+      },
+      {
+       "de": "Am Ende entscheidet die Mehrheit",
+       "es": "Al final decide la mayoría"
+      }
+     ],
+     "turns": [
+      {
+       "id": "politik-g3-t01",
+       "wer": "p",
+       "de": "Hast du schon von dem neuen Gesetz gehört, über das alle reden?"
+      },
+      {
+       "id": "politik-g3-t02",
+       "wer": "ich",
+       "es": "Di que has leído que se vota en el Bundestag la semana que viene.",
+       "modell": "Ich habe gelesen, dass nächste Woche im Bundestag darüber abgestimmt wird.",
+       "akzeptiert": [
+        "Ich habe gelesen, dass nächste Woche im Bundestag darüber abgestimmt wird.",
+        "Ich habe gelesen, dass nächste Woche im Bundestag darüber abgestimmt wird, ja.",
+        "Ich habe gelesen, dass im Bundestag nächste Woche darüber abgestimmt wird."
+       ],
+       "luecken": [
+        "gelesen",
+        "abgestimmt"
+       ],
+       "hinweis": "Pasiva impersonal: «es wird darüber abgestimmt» = se vota sobre ello."
+      },
+      {
+       "id": "politik-g3-t03",
+       "wer": "p",
+       "de": "Und? Was hältst du davon? Ich bin da ziemlich skeptisch."
+      },
+      {
+       "id": "politik-g3-t04",
+       "wer": "ich",
+       "es": "Di que, la verdad, todavía no te has formado una opinión.",
+       "modell": "Ehrlich gesagt habe ich mir noch keine Meinung gebildet.",
+       "akzeptiert": [
+        "Ehrlich gesagt habe ich mir noch keine Meinung gebildet.",
+        "Ehrlich gesagt habe ich dazu noch keine Meinung.",
+        "Ehrlich gesagt habe ich mir dazu noch keine Meinung gebildet."
+       ],
+       "luecken": [
+        "Ehrlich",
+        "Meinung"
+       ],
+       "hinweis": "Tras «Ehrlich gesagt» el verbo va en segunda posición."
+      },
+      {
+       "id": "politik-g3-t05",
+       "wer": "p",
+       "de": "Ich finde, so etwas bringt am Ende gar nichts. Das kostet nur Geld."
+      },
+      {
+       "id": "politik-g3-t06",
+       "wer": "ich",
+       "es": "Di que tú lo ves de otra manera, porque algo tiene que cambiar.",
+       "modell": "Das sehe ich anders, weil sich etwas ändern muss.",
+       "akzeptiert": [
+        "Das sehe ich anders, weil sich etwas ändern muss.",
+        "Das sehe ich anders, weil sich wirklich etwas ändern muss.",
+        "Also das sehe ich anders, weil sich etwas ändern muss."
+       ],
+       "luecken": [
+        "anders",
+        "ändern"
+       ],
+       "hinweis": "«Das sehe ich anders» es la forma educada de discrepar."
+      },
+      {
+       "id": "politik-g3-t07",
+       "wer": "p",
+       "de": "Kann sein. Aber wer soll das bezahlen? Das sagt wieder keiner."
+      },
+      {
+       "id": "politik-g3-t08",
+       "wer": "ich",
+       "es": "Dale algo de razón y di que depende de si la oposición colabora.",
+       "modell": "Da ist was dran. Es kommt darauf an, ob die Opposition mitmacht.",
+       "akzeptiert": [
+        "Da ist was dran. Es kommt darauf an, ob die Opposition mitmacht.",
+        "Da ist was dran. Es kommt darauf an, ob die Opposition mitzieht.",
+        "Da ist schon was dran. Es kommt darauf an, ob die Opposition mitmacht."
+       ],
+       "luecken": [
+        "dran",
+        "Opposition"
+       ],
+       "hinweis": "«Es kommt darauf an, ob …» = depende de si…"
+      },
+      {
+       "id": "politik-g3-t09",
+       "wer": "p",
+       "de": "Die machen doch sowieso nur Theater. Da glaube ich nicht dran."
+      },
+      {
+       "id": "politik-g3-t10",
+       "wer": "ich",
+       "es": "Di que al final decide la mayoría y que eso está bien así.",
+       "modell": "Am Ende entscheidet die Mehrheit, und das ist auch gut so.",
+       "akzeptiert": [
+        "Am Ende entscheidet die Mehrheit, und das ist auch gut so.",
+        "Am Ende entscheidet die Mehrheit, und so ist es auch gut.",
+        "Am Ende entscheidet sowieso die Mehrheit, und das ist auch gut so."
+       ],
+       "luecken": [
+        "entscheidet",
+        "gut"
+       ],
+       "hinweis": "«und das ist auch gut so» cierra el tema sin pelea."
+      },
+      {
+       "id": "politik-g3-t11",
+       "wer": "p",
+       "de": "Na gut. Pause ist eh gleich vorbei. Kaffee?"
+      },
+      {
+       "id": "politik-g3-t12",
+       "wer": "ich",
+       "es": "Di que sí, pero que esta vez invitas tú.",
+       "modell": "Gern, aber diesmal zahle ich.",
+       "akzeptiert": [
+        "Gern, aber diesmal zahle ich.",
+        "Gern, aber diesmal bezahle ich.",
+        "Ja gern, aber diesmal zahle ich."
+       ],
+       "luecken": [
+        "diesmal",
+        "zahle"
+       ],
+       "hinweis": "«diesmal zahle ich» – el verbo en segunda posición tras «diesmal»."
+      },
+      {
+       "id": "politik-g3-t13",
+       "wer": "p",
+       "de": "Abgemacht. Nächstes Mal bin ich dran."
+      }
+     ]
+    },
+    {
+     "id": "politik-g4",
+     "nr": 4,
+     "titel": "Gespräch am Gartenzaun",
+     "es": "Una vecina está enfadada con la política municipal.",
+     "partner": "Frau Niehaus, Nachbarin",
+     "ausdruecke": [
+      {
+       "de": "Ich kann verstehen, dass",
+       "es": "Entiendo que"
+      },
+      {
+       "de": "Das Problem ist eher",
+       "es": "El problema es más bien"
+      },
+      {
+       "de": "Es wurde ja beschlossen",
+       "es": "Ya se decidió"
+      },
+      {
+       "de": "die Leute, die hier wohnen",
+       "es": "la gente que vive aquí"
+      },
+      {
+       "de": "Ich würde mir wünschen, dass",
+       "es": "Me gustaría que"
+      },
+      {
+       "de": "Vielleicht sollten wir",
+       "es": "Quizá deberíamos"
+      },
+      {
+       "de": "Darüber habe ich noch nie nachgedacht",
+       "es": "En eso nunca había pensado"
+      }
+     ],
+     "turns": [
+      {
+       "id": "politik-g4-t01",
+       "wer": "p",
+       "de": "Haben Sie gesehen, was die mit der Straße vorhaben? Mich macht das wütend."
+      },
+      {
+       "id": "politik-g4-t02",
+       "wer": "ich",
+       "es": "Di que entiendes que le moleste, porque las obras duran mucho.",
+       "modell": "Ich kann verstehen, dass Sie das ärgert, weil die Arbeiten lange dauern.",
+       "akzeptiert": [
+        "Ich kann verstehen, dass Sie das ärgert, weil die Arbeiten lange dauern.",
+        "Ich kann verstehen, dass Sie das ärgert, denn die Arbeiten dauern lange.",
+        "Ich kann gut verstehen, dass Sie das ärgert, weil die Arbeiten lange dauern."
+       ],
+       "luecken": [
+        "verstehen",
+        "dauern"
+       ],
+       "hinweis": "«Ich kann verstehen, dass …» calma antes de dar tu opinión."
+      },
+      {
+       "id": "politik-g4-t03",
+       "wer": "p",
+       "de": "Lange? Ein Jahr! Und gefragt hat uns wieder keiner."
+      },
+      {
+       "id": "politik-g4-t04",
+       "wer": "ich",
+       "es": "Di que el problema es más bien que nadie explica bien los planes.",
+       "modell": "Das Problem ist eher, dass niemand die Pläne richtig erklärt.",
+       "akzeptiert": [
+        "Das Problem ist eher, dass niemand die Pläne richtig erklärt.",
+        "Das Problem ist eher, dass niemand die Pläne gut erklärt.",
+        "Das Problem ist eher, dass die Pläne niemand richtig erklärt."
+       ],
+       "luecken": [
+        "eher",
+        "erklärt"
+       ],
+       "hinweis": "«eher» suaviza: «más bien»."
+      },
+      {
+       "id": "politik-g4-t05",
+       "wer": "p",
+       "de": "Eben! Und abgestimmt wurde darüber auch schon, habe ich gehört."
+      },
+      {
+       "id": "politik-g4-t06",
+       "wer": "ich",
+       "es": "Di que sí, que ya se decidió en una sesión pública del ayuntamiento.",
+       "modell": "Ja, es wurde ja beschlossen, mit großer Mehrheit im Rathaus.",
+       "akzeptiert": [
+        "Ja, es wurde ja beschlossen, mit großer Mehrheit im Rathaus.",
+        "Ja, es wurde ja beschlossen, und zwar mit großer Mehrheit im Rathaus.",
+        "Ja, es wurde ja mit großer Mehrheit im Rathaus beschlossen."
+       ],
+       "luecken": [
+        "beschlossen",
+        "Mehrheit"
+       ],
+       "hinweis": "Pasado de la pasiva: wurde … beschlossen."
+      },
+      {
+       "id": "politik-g4-t07",
+       "wer": "p",
+       "de": "Da war ich natürlich nicht. Wer geht denn abends ins Rathaus?"
+      },
+      {
+       "id": "politik-g4-t08",
+       "wer": "ich",
+       "es": "Di que la gente que vive aquí casi nunca se entera de esas citas.",
+       "modell": "Die Leute, die hier wohnen, erfahren von solchen Terminen fast nie etwas.",
+       "akzeptiert": [
+        "Die Leute, die hier wohnen, erfahren von solchen Terminen fast nie etwas.",
+        "Die Leute, die hier wohnen, erfahren von solchen Terminen fast nie.",
+        "Die Leute, die hier wohnen, hören von solchen Terminen fast nie etwas."
+       ],
+       "luecken": [
+        "die",
+        "erfahren"
+       ],
+       "hinweis": "Relativo en nominativo: die Leute, die hier wohnen."
+      },
+      {
+       "id": "politik-g4-t09",
+       "wer": "p",
+       "de": "Sehen Sie! Und dann wundern sich die Parteien und die Abgeordneten, dass keiner mehr wählen geht."
+      },
+      {
+       "id": "politik-g4-t10",
+       "wer": "ich",
+       "es": "Di que te gustaría que se informara mejor, antes de que se decida.",
+       "modell": "Ich würde mir wünschen, dass besser informiert wird, bevor etwas entschieden wird.",
+       "akzeptiert": [
+        "Ich würde mir wünschen, dass besser informiert wird, bevor etwas entschieden wird.",
+        "Ich würde mir wünschen, dass man besser informiert, bevor etwas entschieden wird.",
+        "Ich würde mir wünschen, dass besser informiert wird, bevor man etwas entscheidet."
+       ],
+       "luecken": [
+        "wünschen",
+        "informiert"
+       ],
+       "hinweis": "Konjunktiv II + pasiva: lenguaje cuidado pero normal."
+      },
+      {
+       "id": "politik-g4-t11",
+       "wer": "p",
+       "de": "Schreiben Sie das mal denen! Auf mich hört da keiner."
+      },
+      {
+       "id": "politik-g4-t12",
+       "wer": "ich",
+       "es": "Propón que quizá deberíais escribir juntos al ayuntamiento.",
+       "modell": "Vielleicht sollten wir zusammen an die Stadt schreiben.",
+       "akzeptiert": [
+        "Vielleicht sollten wir zusammen an die Stadt schreiben.",
+        "Vielleicht sollten wir gemeinsam an die Stadt schreiben.",
+        "Vielleicht sollten wir zusammen einen Brief an die Stadt schreiben."
+       ],
+       "luecken": [
+        "sollten",
+        "schreiben"
+       ],
+       "hinweis": "«Vielleicht sollten wir …» propone sin obligar."
+      },
+      {
+       "id": "politik-g4-t13",
+       "wer": "p",
+       "de": "Zusammen? Hm. Das hätte vielleicht wirklich mehr Gewicht."
+      },
+      {
+       "id": "politik-g4-t14",
+       "wer": "ich",
+       "es": "Di que a lo mejor también deberíais hablar con otros vecinos.",
+       "modell": "Wir könnten auch mit anderen Nachbarn reden, die das genauso sehen.",
+       "akzeptiert": [
+        "Wir könnten auch mit anderen Nachbarn reden, die das genauso sehen.",
+        "Wir könnten auch mit anderen Nachbarn sprechen, die das genauso sehen.",
+        "Wir könnten auch andere Nachbarn fragen, die das genauso sehen."
+       ],
+       "luecken": [
+        "könnten",
+        "sehen"
+       ],
+       "hinweis": "Relativo tras «Nachbarn»: die das genauso sehen."
+      },
+      {
+       "id": "politik-g4-t15",
+       "wer": "p",
+       "de": "Gut, machen wir. Zusammen traut man sich eben mehr. Ich klingle morgen bei den anderen im Haus."
+      },
+      {
+       "id": "politik-g4-t16",
+       "wer": "ich",
+       "es": "Di que nunca habías pensado en eso y que te alegras.",
+       "modell": "Darüber habe ich noch nie nachgedacht. Das freut mich.",
+       "akzeptiert": [
+        "Darüber habe ich noch nie nachgedacht. Das freut mich.",
+        "Darüber habe ich noch nie nachgedacht. Umso mehr freut mich das.",
+        "Darüber hatte ich noch nie nachgedacht. Das freut mich."
+       ],
+       "luecken": [
+        "nachgedacht",
+        "freut"
+       ],
+       "hinweis": "«über etwas nachdenken» → «Darüber habe ich nachgedacht»."
+      }
+     ]
+    },
+    {
+     "id": "politik-g5",
+     "nr": 5,
+     "titel": "Was würdest du ändern?",
+     "es": "Un amigo te pregunta qué cambiarías tú.",
+     "partner": "Tobias, Freund",
+     "ausdruecke": [
+      {
+       "de": "Wenn ich etwas ändern könnte",
+       "es": "Si yo pudiera cambiar algo"
+      },
+      {
+       "de": "Das wäre mein erster Punkt",
+       "es": "Ese sería mi primer punto"
+      },
+      {
+       "de": "Ich halte nichts davon",
+       "es": "No lo veo / No creo en eso"
+      },
+      {
+       "de": "Stell dir vor, dass",
+       "es": "Imagínate que"
+      },
+      {
+       "de": "Das ist leichter gesagt als getan",
+       "es": "Es más fácil decirlo que hacerlo"
+      },
+      {
+       "de": "Da gebe ich dir recht",
+       "es": "En eso te doy la razón"
+      },
+      {
+       "de": "Ich bleibe trotzdem dabei",
+       "es": "Aun así lo mantengo"
+      },
+      {
+       "de": "Lass uns nächste Woche weiterreden",
+       "es": "Sigamos hablando la semana que viene"
+      }
+     ],
+     "turns": [
+      {
+       "id": "politik-g5-t01",
+       "wer": "p",
+       "de": "Sag mal, wenn du bestimmen könntest: Was würdest du als Erstes ändern?"
+      },
+      {
+       "id": "politik-g5-t02",
+       "wer": "ich",
+       "es": "Di que, si pudieras cambiar algo, empezarías por las escuelas.",
+       "modell": "Wenn ich etwas ändern könnte, würde ich bei den Schulen anfangen.",
+       "akzeptiert": [
+        "Wenn ich etwas ändern könnte, würde ich bei den Schulen anfangen.",
+        "Wenn ich etwas ändern könnte, würde ich mit den Schulen anfangen.",
+        "Wenn ich etwas ändern könnte, dann würde ich bei den Schulen anfangen."
+       ],
+       "luecken": [
+        "könnte",
+        "anfangen"
+       ],
+       "hinweis": "Condicional irreal: Wenn ich … könnte, würde ich …"
+      },
+      {
+       "id": "politik-g5-t03",
+       "wer": "p",
+       "de": "Schulen, okay. Warum ausgerechnet die?"
+      },
+      {
+       "id": "politik-g5-t04",
+       "wer": "ich",
+       "es": "Di que ese sería tu primer punto porque allí se decide todo lo demás.",
+       "modell": "Das wäre mein erster Punkt, weil sich dort alles andere entscheidet.",
+       "akzeptiert": [
+        "Das wäre mein erster Punkt, weil sich dort alles andere entscheidet.",
+        "Das wäre mein erster Punkt, weil dort alles andere entschieden wird.",
+        "Das wäre mein erster Punkt, denn dort entscheidet sich alles andere."
+       ],
+       "luecken": [
+        "wäre",
+        "entscheidet"
+       ],
+       "hinweis": "«sich entscheiden» = decidirse, resolverse."
+      },
+      {
+       "id": "politik-g5-t05",
+       "wer": "p",
+       "de": "Und wie willst du das bezahlen? Mit höheren Steuern?"
+      },
+      {
+       "id": "politik-g5-t06",
+       "wer": "ich",
+       "es": "Di que no crees en subir impuestos sin más.",
+       "modell": "Ich halte nichts davon, einfach die Steuern zu erhöhen.",
+       "akzeptiert": [
+        "Ich halte nichts davon, einfach die Steuern zu erhöhen.",
+        "Ich halte nichts davon, die Steuern einfach zu erhöhen.",
+        "Ich halte nicht viel davon, einfach die Steuern zu erhöhen."
+       ],
+       "luecken": [
+        "halte",
+        "erhöhen"
+       ],
+       "hinweis": "«Ich halte nichts davon, … zu + Infinitiv»."
+      },
+      {
+       "id": "politik-g5-t07",
+       "wer": "p",
+       "de": "Aber irgendwoher muss das Geld ja kommen."
+      },
+      {
+       "id": "politik-g5-t08",
+       "wer": "ich",
+       "es": "Dile que se imagine que se invierte primero donde hace más falta.",
+       "modell": "Stell dir vor, dass zuerst dort investiert wird, wo es am nötigsten ist.",
+       "akzeptiert": [
+        "Stell dir vor, dass zuerst dort investiert wird, wo es am nötigsten ist.",
+        "Stell dir vor, dass man zuerst dort investiert, wo es am nötigsten ist.",
+        "Stell dir vor, dass zuerst da investiert wird, wo es am nötigsten ist."
+       ],
+       "luecken": [
+        "vor",
+        "investiert"
+       ],
+       "hinweis": "«Stell dir vor, dass …» + pasiva; «wo es am nötigsten ist» = donde más falta hace."
+      },
+      {
+       "id": "politik-g5-t09",
+       "wer": "p",
+       "de": "Klingt vernünftig. Dafür bräuchte man aber ein neues Gesetz, und das macht keine Regierung, weil es keine Stimmen bringt."
+      },
+      {
+       "id": "politik-g5-t10",
+       "wer": "ich",
+       "es": "Di que eso es más fácil decirlo que hacerlo, pero que hay ejemplos.",
+       "modell": "Das ist leichter gesagt als getan, aber es gibt Beispiele, die funktionieren.",
+       "akzeptiert": [
+        "Das ist leichter gesagt als getan, aber es gibt Beispiele, die funktionieren.",
+        "Das ist leichter gesagt als getan, aber es gibt Beispiele, die gut funktionieren.",
+        "Das ist leichter gesagt als getan, trotzdem gibt es Beispiele, die funktionieren."
+       ],
+       "luecken": [
+        "gesagt",
+        "funktionieren"
+       ],
+       "hinweis": "Relativo: Beispiele, die funktionieren."
+      },
+      {
+       "id": "politik-g5-t11",
+       "wer": "p",
+       "de": "Welche denn? Mir fällt gerade keins ein."
+      },
+      {
+       "id": "politik-g5-t12",
+       "wer": "ich",
+       "es": "Di que en algunas ciudades se probó, y que allí mejoró mucho.",
+       "modell": "In einigen Städten wurde das versucht, und dort ist vieles besser geworden.",
+       "akzeptiert": [
+        "In einigen Städten wurde das versucht, und dort ist vieles besser geworden.",
+        "In einigen Städten wurde das probiert, und dort ist vieles besser geworden.",
+        "In manchen Städten wurde das versucht, und dort ist vieles besser geworden."
+       ],
+       "luecken": [
+        "wurde",
+        "geworden"
+       ],
+       "hinweis": "Pasiva en pasado + Perfekt de «werden»: ist … geworden."
+      },
+      {
+       "id": "politik-g5-t13",
+       "wer": "p",
+       "de": "Na ja, Städte sind etwas anderes als ein ganzes Land."
+      },
+      {
+       "id": "politik-g5-t14",
+       "wer": "ich",
+       "es": "Dale la razón en eso, pero di que se puede aprender de ello.",
+       "modell": "Da gebe ich dir recht, trotzdem kann man daraus lernen.",
+       "akzeptiert": [
+        "Da gebe ich dir recht, trotzdem kann man daraus lernen.",
+        "Da gebe ich dir recht, aber man kann trotzdem daraus lernen.",
+        "Da gebe ich dir völlig recht, trotzdem kann man daraus lernen."
+       ],
+       "luecken": [
+        "recht",
+        "lernen"
+       ],
+       "hinweis": "Tras «trotzdem» el verbo va en segunda posición."
+      },
+      {
+       "id": "politik-g5-t15",
+       "wer": "p",
+       "de": "Vielleicht. Ich bin da trotzdem pessimistisch, ehrlich gesagt."
+      },
+      {
+       "id": "politik-g5-t16",
+       "wer": "ich",
+       "es": "Di que tú lo mantienes, aunque vaya despacio.",
+       "modell": "Ich bleibe trotzdem dabei, auch wenn es langsam geht.",
+       "akzeptiert": [
+        "Ich bleibe trotzdem dabei, auch wenn es langsam geht.",
+        "Ich bleibe trotzdem dabei, selbst wenn es langsam geht.",
+        "Ich bleibe aber trotzdem dabei, auch wenn es langsam geht."
+       ],
+       "luecken": [
+        "bleibe",
+        "langsam"
+       ],
+       "hinweis": "«dabei bleiben» = mantener la postura."
+      },
+      {
+       "id": "politik-g5-t17",
+       "wer": "p",
+       "de": "Gut, dass wir so etwas noch diskutieren können, ohne uns zu streiten."
+      },
+      {
+       "id": "politik-g5-t18",
+       "wer": "ich",
+       "es": "Di que para ti eso es lo más importante en una democracia.",
+       "modell": "Für mich ist das in einer Demokratie das Wichtigste.",
+       "akzeptiert": [
+        "Für mich ist das in einer Demokratie das Wichtigste.",
+        "Für mich ist das in einer Demokratie das Allerwichtigste.",
+        "Das ist für mich in einer Demokratie das Wichtigste."
+       ],
+       "luecken": [
+        "mich",
+        "Wichtigste"
+       ],
+       "hinweis": "«das Wichtigste» como sustantivo, en mayúscula."
+      },
+      {
+       "id": "politik-g5-t19",
+       "wer": "p",
+       "de": "Finde ich auch. Noch ein Bier?"
+      },
+      {
+       "id": "politik-g5-t20",
+       "wer": "ich",
+       "es": "Propón seguir pensándolo la semana que viene.",
+       "modell": "Gern. Lass uns nächste Woche weiterreden.",
+       "akzeptiert": [
+        "Gern. Lass uns nächste Woche weiterreden.",
+        "Ja gern. Lass uns nächste Woche weiterreden.",
+        "Gern. Lass uns nächste Woche darüber weiterreden."
+       ],
+       "luecken": [
+        "Lass",
+        "weiterreden"
+       ],
+       "hinweis": "«Lass uns …» = vamos a…, propuesta entre amigos."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "aktuell",
+   "emoji": "📰",
+   "titel": "Nachrichten und Preise",
+   "es": "Noticias, precios y alquiler",
+   "hinweis": "Comentar noticias, precios, el alquiler, huelgas y el tiempo.",
+   "gespraeche": [
+    {
+     "id": "aktuell-g1",
+     "nr": 1,
+     "titel": "An der Kasse",
+     "es": "Charla rápida sobre los precios en el súper.",
+     "partner": "Frau Gerlach, Nachbarin",
+     "ausdruecke": [
+      {
+       "de": "Das wird ja immer teurer",
+       "es": "Cada vez está más caro"
+      },
+      {
+       "de": "Mir geht es genauso",
+       "es": "A mí me pasa lo mismo"
+      },
+      {
+       "de": "Ich achte jetzt mehr darauf",
+       "es": "Ahora me fijo más"
+      },
+      {
+       "de": "In den Nachrichten hieß es",
+       "es": "En las noticias decían"
+      },
+      {
+       "de": "Man merkt es jede Woche",
+       "es": "Se nota cada semana"
+      },
+      {
+       "de": "Einen schönen Tag noch",
+       "es": "Que tenga un buen día"
+      }
+     ],
+     "turns": [
+      {
+       "id": "aktuell-g1-t01",
+       "wer": "p",
+       "de": "Na, auch am Einkaufen? Ich erschrecke jedes Mal an der Kasse."
+      },
+      {
+       "id": "aktuell-g1-t02",
+       "wer": "ich",
+       "es": "Di que cada vez está más caro y que te pasa lo mismo.",
+       "modell": "Das wird ja immer teurer. Mir geht es genauso.",
+       "akzeptiert": [
+        "Das wird ja immer teurer. Mir geht es genauso.",
+        "Ja, das wird immer teurer. Mir geht es genauso.",
+        "Das wird ja wirklich immer teurer. Mir geht es genauso."
+       ],
+       "luecken": [
+        "teurer",
+        "genauso"
+       ],
+       "hinweis": "«Mir geht es genauso» = a mí me pasa igual (con Dativ)."
+      },
+      {
+       "id": "aktuell-g1-t03",
+       "wer": "p",
+       "de": "Und dabei kaufe ich schon weniger ein als früher."
+      },
+      {
+       "id": "aktuell-g1-t04",
+       "wer": "ich",
+       "es": "Di que ahora te fijas más en las ofertas.",
+       "modell": "Ich achte jetzt mehr darauf, was im Angebot ist.",
+       "akzeptiert": [
+        "Ich achte jetzt mehr darauf, was im Angebot ist.",
+        "Ich achte jetzt mehr darauf, was gerade im Angebot ist.",
+        "Ich achte jetzt stärker darauf, was im Angebot ist."
+       ],
+       "luecken": [
+        "achte",
+        "Angebot"
+       ],
+       "hinweis": "«auf etwas achten» → «darauf achten, was …»."
+      },
+      {
+       "id": "aktuell-g1-t05",
+       "wer": "p",
+       "de": "Die Energiepreise sind ja auch wieder hoch. Das macht alles teurer."
+      },
+      {
+       "id": "aktuell-g1-t06",
+       "wer": "ich",
+       "es": "Di que en las noticias decían que la inflación está bajando otra vez.",
+       "modell": "In den Nachrichten hieß es, die Inflation sinkt wieder.",
+       "akzeptiert": [
+        "In den Nachrichten hieß es, die Inflation sinkt wieder.",
+        "In den Nachrichten hieß es, dass die Inflation wieder sinkt.",
+        "In den Nachrichten hieß es, die Inflation sinke wieder."
+       ],
+       "luecken": [
+        "Nachrichten",
+        "Inflation"
+       ],
+       "hinweis": "Tras «hieß es» puedes seguir sin «dass», con el verbo en segunda posición."
+      },
+      {
+       "id": "aktuell-g1-t07",
+       "wer": "p",
+       "de": "Davon merke ich hier nichts, ehrlich gesagt."
+      },
+      {
+       "id": "aktuell-g1-t08",
+       "wer": "ich",
+       "es": "Di que se nota cada semana y despídete deseándole buen día.",
+       "modell": "Man merkt es jede Woche. Einen schönen Tag noch!",
+       "akzeptiert": [
+        "Man merkt es jede Woche. Einen schönen Tag noch!",
+        "Man merkt es wirklich jede Woche. Einen schönen Tag noch!",
+        "Man merkt es jede Woche aufs Neue. Einen schönen Tag noch!"
+       ],
+       "luecken": [
+        "merkt",
+        "schönen"
+       ],
+       "hinweis": "«Man merkt es» – «man» para algo general."
+      },
+      {
+       "id": "aktuell-g1-t09",
+       "wer": "p",
+       "de": "Danke, Ihnen auch! Und grüßen Sie zu Hause."
+      }
+     ]
+    },
+    {
+     "id": "aktuell-g2",
+     "nr": 2,
+     "titel": "Streik bei der Bahn",
+     "es": "Un compañero no sabe cómo llegará al trabajo.",
+     "partner": "Marek, Kollege",
+     "ausdruecke": [
+      {
+       "de": "Hast du schon gehört, dass",
+       "es": "¿Ya has oído que…?"
+      },
+      {
+       "de": "voll trifft",
+       "es": "pilla de lleno"
+      },
+      {
+       "de": "Ich habe Glück, weil",
+       "es": "Tengo suerte porque"
+      },
+      {
+       "de": "Wir könnten zusammen fahren",
+       "es": "Podríamos ir juntos"
+      },
+      {
+       "de": "Sag mir einfach Bescheid",
+       "es": "Tú dime algo / avísame"
+      },
+      {
+       "de": "Das macht keine Umstände",
+       "es": "No es molestia"
+      }
+     ],
+     "turns": [
+      {
+       "id": "aktuell-g2-t01",
+       "wer": "p",
+       "de": "Morgen! Hast du es schon mitbekommen? Ab Mittwoch wird gestreikt, heute früh kam es in den Nachrichten."
+      },
+      {
+       "id": "aktuell-g2-t02",
+       "wer": "ich",
+       "es": "Pregunta si ya ha oído cuánto va a durar la huelga.",
+       "modell": "Hast du schon gehört, dass der Streik zwei Tage dauern soll?",
+       "akzeptiert": [
+        "Hast du schon gehört, dass der Streik zwei Tage dauern soll?",
+        "Hast du schon gehört, dass der Streik wohl zwei Tage dauern soll?",
+        "Hast du schon gehört, dass der Streik angeblich zwei Tage dauern soll?"
+       ],
+       "luecken": [
+        "gehört",
+        "Streik"
+       ],
+       "hinweis": "«soll» aquí = dicen que; en la subordinada va al final."
+      },
+      {
+       "id": "aktuell-g2-t03",
+       "wer": "p",
+       "de": "Zwei Tage? Dann komme ich gar nicht zur Arbeit. Ich habe kein Auto."
+      },
+      {
+       "id": "aktuell-g2-t04",
+       "wer": "ich",
+       "es": "Di que tienes suerte porque tú vienes en bici.",
+       "modell": "Ich habe Glück, weil ich mit dem Rad komme.",
+       "akzeptiert": [
+        "Ich habe Glück, weil ich mit dem Rad komme.",
+        "Ich habe Glück, weil ich sowieso mit dem Rad komme.",
+        "Ich habe da Glück, weil ich mit dem Rad komme."
+       ],
+       "luecken": [
+        "Glück",
+        "Rad"
+       ],
+       "hinweis": "«mit dem Rad» con Dativ; «Glück haben» sin artículo."
+      },
+      {
+       "id": "aktuell-g2-t05",
+       "wer": "p",
+       "de": "Bei dem Wetter? Respekt. Ich bin bisher immer mit dem Zug gefahren."
+      },
+      {
+       "id": "aktuell-g2-t06",
+       "wer": "ich",
+       "es": "Di que entiendes que le afecte de lleno, porque vive lejos.",
+       "modell": "Ich verstehe, dass dich das voll trifft, weil du weit weg wohnst.",
+       "akzeptiert": [
+        "Ich verstehe, dass dich das voll trifft, weil du weit weg wohnst.",
+        "Ich verstehe, dass dich das voll trifft, denn du wohnst weit weg.",
+        "Ich verstehe gut, dass dich das voll trifft, weil du weit weg wohnst."
+       ],
+       "luecken": [
+        "trifft",
+        "wohnst"
+       ],
+       "hinweis": "«Das trifft mich voll» = me pilla de lleno (coloquial)."
+      },
+      {
+       "id": "aktuell-g2-t07",
+       "wer": "p",
+       "de": "Vielleicht nehme ich Urlaub. Im Radio wurde berichtet, dass es sogar länger dauern kann."
+      },
+      {
+       "id": "aktuell-g2-t08",
+       "wer": "ich",
+       "es": "Propón ir juntos: tú podrías recogerlo con el coche de tu pareja.",
+       "modell": "Wir könnten zusammen fahren, ich hole dich mit dem Auto ab.",
+       "akzeptiert": [
+        "Wir könnten zusammen fahren, ich hole dich mit dem Auto ab.",
+        "Wir könnten zusammen fahren, ich hole dich einfach mit dem Auto ab.",
+        "Wir könnten auch zusammen fahren, ich hole dich mit dem Auto ab."
+       ],
+       "luecken": [
+        "könnten",
+        "ab"
+       ],
+       "hinweis": "«abholen» separable: ich hole dich … ab."
+      },
+      {
+       "id": "aktuell-g2-t09",
+       "wer": "p",
+       "de": "Echt? Das wäre eine riesige Hilfe. Aber nur, wenn es dir keine Umstände macht."
+      },
+      {
+       "id": "aktuell-g2-t10",
+       "wer": "ich",
+       "es": "Di que no es molestia y que te diga a qué hora sale el martes.",
+       "modell": "Das macht keine Umstände. Sag mir einfach Bescheid, wann du am Dienstag losmusst.",
+       "akzeptiert": [
+        "Das macht keine Umstände. Sag mir einfach Bescheid, wann du am Dienstag losmusst.",
+        "Das macht gar keine Umstände. Sag mir einfach Bescheid, wann du am Dienstag losmusst.",
+        "Das macht keine Umstände. Sag mir einfach Bescheid, wann du los willst."
+       ],
+       "luecken": [
+        "Umstände",
+        "Bescheid"
+       ],
+       "hinweis": "«Bescheid sagen» siempre junto y sin artículo."
+      },
+      {
+       "id": "aktuell-g2-t11",
+       "wer": "p",
+       "de": "Mache ich. Das ist nett von dir, wirklich. Bei den Fahrpreisen, die ständig steigen, spare ich sogar Geld."
+      }
+     ]
+    },
+    {
+     "id": "aktuell-g3",
+     "nr": 3,
+     "titel": "Die Miete steigt",
+     "es": "Llega una carta del casero: sube el alquiler.",
+     "partner": "Herr Pazdera, Hausmeister",
+     "ausdruecke": [
+      {
+       "de": "Haben Sie auch den Brief bekommen",
+       "es": "¿Usted también ha recibido la carta?"
+      },
+      {
+       "de": "Ich wusste gar nicht, dass",
+       "es": "No sabía que"
+      },
+      {
+       "de": "Das kann ich mir kaum leisten",
+       "es": "Casi no me lo puedo permitir"
+      },
+      {
+       "de": "Wissen Sie, ob",
+       "es": "¿Sabe usted si…?"
+      },
+      {
+       "de": "Ich frage lieber nach",
+       "es": "Prefiero preguntar"
+      },
+      {
+       "de": "Danke für den Tipp",
+       "es": "Gracias por el consejo"
+      }
+     ],
+     "turns": [
+      {
+       "id": "aktuell-g3-t01",
+       "wer": "p",
+       "de": "Tag! Sie schauen aber ernst. Alles in Ordnung?"
+      },
+      {
+       "id": "aktuell-g3-t02",
+       "wer": "ich",
+       "es": "Pregunta si él también ha recibido la carta del alquiler.",
+       "modell": "Haben Sie auch den Brief bekommen, wegen der Miete?",
+       "akzeptiert": [
+        "Haben Sie auch den Brief bekommen, wegen der Miete?",
+        "Haben Sie auch den Brief bekommen, den mit der Miete?",
+        "Haben Sie auch den Brief wegen der Miete bekommen?"
+       ],
+       "luecken": [
+        "bekommen",
+        "Miete"
+       ],
+       "hinweis": "«wegen» + Genitiv: wegen der Miete."
+      },
+      {
+       "id": "aktuell-g3-t03",
+       "wer": "p",
+       "de": "Ach so, ja. Alle im Haus haben den bekommen. Ab Juli wird es teurer."
+      },
+      {
+       "id": "aktuell-g3-t04",
+       "wer": "ich",
+       "es": "Di que no sabías que se puede subir el alquiler tan rápido.",
+       "modell": "Ich wusste gar nicht, dass die Miete so schnell steigen kann.",
+       "akzeptiert": [
+        "Ich wusste gar nicht, dass die Miete so schnell steigen kann.",
+        "Ich wusste gar nicht, dass die Miete so schnell steigen darf.",
+        "Ich wusste wirklich nicht, dass die Miete so schnell steigen kann."
+       ],
+       "luecken": [
+        "wusste",
+        "steigen"
+       ],
+       "hinweis": "«wusste» (pasado de wissen) + «dass» con el verbo al final."
+      },
+      {
+       "id": "aktuell-g3-t05",
+       "wer": "p",
+       "de": "In dieser Gegend geht das leider ziemlich oft. Der Wohnungsmarkt ist eng, und bei der Inflation wundert mich gar nichts mehr."
+      },
+      {
+       "id": "aktuell-g3-t06",
+       "wer": "ich",
+       "es": "Di que casi no te lo puedes permitir, porque tu sueldo no sube.",
+       "modell": "Das kann ich mir kaum leisten, weil mein Lohn nicht steigt.",
+       "akzeptiert": [
+        "Das kann ich mir kaum leisten, weil mein Lohn nicht steigt.",
+        "Das kann ich mir kaum leisten, denn mein Lohn steigt nicht.",
+        "Das kann ich mir kaum noch leisten, weil mein Lohn nicht steigt."
+       ],
+       "luecken": [
+        "leisten",
+        "steigt"
+       ],
+       "hinweis": "«sich etwas leisten können» = poder permitirse algo."
+      },
+      {
+       "id": "aktuell-g3-t07",
+       "wer": "p",
+       "de": "Das höre ich hier von vielen. Die Nachbarn oben wollen sogar ausziehen."
+      },
+      {
+       "id": "aktuell-g3-t08",
+       "wer": "ich",
+       "es": "Pregunta si sabe a quién se puede preguntar en estos casos.",
+       "modell": "Wissen Sie, ob man da jemanden fragen kann?",
+       "akzeptiert": [
+        "Wissen Sie, ob man da jemanden fragen kann?",
+        "Wissen Sie, ob man dazu jemanden fragen kann?",
+        "Wissen Sie, ob man sich da an jemanden wenden kann?"
+       ],
+       "luecken": [
+        "Wissen",
+        "fragen"
+       ],
+       "hinweis": "Pregunta indirecta con «ob»: el verbo al final."
+      },
+      {
+       "id": "aktuell-g3-t09",
+       "wer": "p",
+       "de": "Es gibt eine Beratungsstelle in der Stadt. Die schauen sich so einen Brief an."
+      },
+      {
+       "id": "aktuell-g3-t10",
+       "wer": "ich",
+       "es": "Di que prefieres preguntar antes de firmar nada.",
+       "modell": "Ich frage lieber nach, bevor ich etwas unterschreibe.",
+       "akzeptiert": [
+        "Ich frage lieber nach, bevor ich etwas unterschreibe.",
+        "Ich frage lieber vorher nach, bevor ich etwas unterschreibe.",
+        "Ich frage lieber nach, bevor ich irgendetwas unterschreibe."
+       ],
+       "luecken": [
+        "nach",
+        "unterschreibe"
+       ],
+       "hinweis": "«bevor» con el verbo al final."
+      },
+      {
+       "id": "aktuell-g3-t11",
+       "wer": "p",
+       "de": "Sehr vernünftig. Die Adresse hängt unten im Flur am schwarzen Brett."
+      },
+      {
+       "id": "aktuell-g3-t12",
+       "wer": "ich",
+       "es": "Dale las gracias por el consejo y di que mirarás hoy mismo.",
+       "modell": "Danke für den Tipp, ich schaue heute noch nach.",
+       "akzeptiert": [
+        "Danke für den Tipp, ich schaue heute noch nach.",
+        "Danke für den Tipp, ich schaue gleich heute nach.",
+        "Vielen Dank für den Tipp, ich schaue heute noch nach."
+       ],
+       "luecken": [
+        "Tipp",
+        "nach"
+       ],
+       "hinweis": "«nachschauen» separable: ich schaue … nach."
+      },
+      {
+       "id": "aktuell-g3-t13",
+       "wer": "p",
+       "de": "Gern. Und wenn Sie Hilfe beim Lesen brauchen, klingeln Sie einfach."
+      }
+     ]
+    },
+    {
+     "id": "aktuell-g4",
+     "nr": 4,
+     "titel": "Wohnung gesucht",
+     "es": "Visitas un piso con mucha competencia.",
+     "partner": "Frau Teichmann, Vermieterin",
+     "ausdruecke": [
+      {
+       "de": "Danke, dass wir uns die Wohnung ansehen dürfen",
+       "es": "Gracias por dejarnos ver el piso"
+      },
+      {
+       "de": "Die Wohnung, die wir jetzt haben",
+       "es": "El piso que tenemos ahora"
+      },
+      {
+       "de": "Uns ist wichtig, dass",
+       "es": "Para nosotros es importante que"
+      },
+      {
+       "de": "Wie viele Leute haben sich denn beworben",
+       "es": "¿Cuánta gente se ha presentado?"
+      },
+      {
+       "de": "Ich verstehe, dass Sie",
+       "es": "Entiendo que usted"
+      },
+      {
+       "de": "Wir würden uns sehr freuen",
+       "es": "Nos alegraría mucho"
+      },
+      {
+       "de": "Wann hören wir von Ihnen",
+       "es": "¿Cuándo sabremos algo?"
+      },
+      {
+       "de": "Vielen Dank für Ihre Zeit",
+       "es": "Muchas gracias por su tiempo"
+      }
+     ],
+     "turns": [
+      {
+       "id": "aktuell-g4-t01",
+       "wer": "p",
+       "de": "Kommen Sie rein. Viel Zeit habe ich nicht, gleich kommen die Nächsten."
+      },
+      {
+       "id": "aktuell-g4-t02",
+       "wer": "ich",
+       "es": "Da las gracias por poder verlo y di que el piso es muy bonito.",
+       "modell": "Danke, dass wir uns die Wohnung ansehen dürfen. Sie ist wirklich schön.",
+       "akzeptiert": [
+        "Danke, dass wir uns die Wohnung ansehen dürfen. Sie ist wirklich schön.",
+        "Danke, dass wir uns die Wohnung ansehen dürfen. Sie ist sehr schön.",
+        "Danke, dass wir uns die Wohnung ansehen dürfen. Sie gefällt uns wirklich."
+       ],
+       "luecken": [
+        "dürfen",
+        "schön"
+       ],
+       "hinweis": "«ansehen» o «anschauen», las dos valen."
+      },
+      {
+       "id": "aktuell-g4-t03",
+       "wer": "p",
+       "de": "Das sagen alle. Erzählen Sie: Warum wollen Sie denn umziehen?"
+      },
+      {
+       "id": "aktuell-g4-t04",
+       "wer": "ich",
+       "es": "Di que el piso que tenéis ahora se ha vuelto demasiado pequeño.",
+       "modell": "Die Wohnung, die wir jetzt haben, ist uns zu klein geworden.",
+       "akzeptiert": [
+        "Die Wohnung, die wir jetzt haben, ist uns zu klein geworden.",
+        "Die Wohnung, die wir jetzt haben, ist einfach zu klein geworden.",
+        "Die Wohnung, die wir jetzt haben, ist für uns zu klein geworden."
+       ],
+       "luecken": [
+        "die",
+        "klein"
+       ],
+       "hinweis": "Relativo en acusativo: die Wohnung, die wir haben."
+      },
+      {
+       "id": "aktuell-g4-t05",
+       "wer": "p",
+       "de": "Verstehe. Die Miete hier ist ja auch nicht niedrig. Und Sie arbeiten beide? Ich frage wegen der Sicherheit."
+      },
+      {
+       "id": "aktuell-g4-t06",
+       "wer": "ich",
+       "es": "Di que sí, los dos fijos, y que para vosotros es importante quedaros mucho tiempo.",
+       "modell": "Ja, beide fest. Uns ist wichtig, dass wir lange bleiben können.",
+       "akzeptiert": [
+        "Ja, beide fest. Uns ist wichtig, dass wir lange bleiben können.",
+        "Ja, wir beide fest. Uns ist wichtig, dass wir lange bleiben können.",
+        "Ja, beide unbefristet. Uns ist wichtig, dass wir lange bleiben können."
+       ],
+       "luecken": [
+        "fest",
+        "bleiben"
+       ],
+       "hinweis": "«fest» = con contrato fijo; «Uns ist wichtig, dass …»."
+      },
+      {
+       "id": "aktuell-g4-t07",
+       "wer": "p",
+       "de": "Das höre ich gern. Nur ehrlich: Es haben sich sehr viele gemeldet."
+      },
+      {
+       "id": "aktuell-g4-t08",
+       "wer": "ich",
+       "es": "Pregunta cuánta gente se ha presentado al piso.",
+       "modell": "Wie viele Leute haben sich denn beworben?",
+       "akzeptiert": [
+        "Wie viele Leute haben sich denn beworben?",
+        "Wie viele Leute haben sich bisher beworben?",
+        "Wie viele Leute haben sich eigentlich beworben?"
+       ],
+       "luecken": [
+        "viele",
+        "beworben"
+       ],
+       "hinweis": "«sich bewerben» = presentarse, solicitar."
+      },
+      {
+       "id": "aktuell-g4-t09",
+       "wer": "p",
+       "de": "Über sechzig. So ist der Wohnungsmarkt hier inzwischen, davon wird ja auch in den Nachrichten berichtet."
+      },
+      {
+       "id": "aktuell-g4-t10",
+       "wer": "ich",
+       "es": "Di que entiendes que tenga que elegir, pero que os presentáis con gusto.",
+       "modell": "Ich verstehe, dass Sie sich entscheiden müssen. Wir bewerben uns trotzdem gern.",
+       "akzeptiert": [
+        "Ich verstehe, dass Sie sich entscheiden müssen. Wir bewerben uns trotzdem gern.",
+        "Ich verstehe, dass Sie sich entscheiden müssen. Trotzdem bewerben wir uns gern.",
+        "Ich verstehe, dass Sie sich entscheiden müssen. Wir bewerben uns aber trotzdem gern."
+       ],
+       "luecken": [
+        "entscheiden",
+        "bewerben"
+       ],
+       "hinweis": "«Ich verstehe, dass Sie …» muestra respeto sin rendirse."
+      },
+      {
+       "id": "aktuell-g4-t11",
+       "wer": "p",
+       "de": "Die Unterlagen schicken Sie mir am besten per E-Mail."
+      },
+      {
+       "id": "aktuell-g4-t12",
+       "wer": "ich",
+       "es": "Di que los mandas esta misma tarde, que ya lo tienes todo preparado.",
+       "modell": "Die schicke ich heute Abend, es liegt alles bereit.",
+       "akzeptiert": [
+        "Die schicke ich heute Abend, es liegt alles bereit.",
+        "Die schicke ich noch heute Abend, es liegt alles bereit.",
+        "Die schicke ich heute Abend, ich habe alles bereitliegen."
+       ],
+       "luecken": [
+        "schicke",
+        "bereit"
+       ],
+       "hinweis": "«bereitliegen» o «bereit liegen»: estar preparado."
+      },
+      {
+       "id": "aktuell-g4-t13",
+       "wer": "p",
+       "de": "Gut. Ich melde mich dann, wenn ich alle gesehen habe."
+      },
+      {
+       "id": "aktuell-g4-t14",
+       "wer": "ich",
+       "es": "Di que os alegraría mucho y pregunta cuándo sabréis algo.",
+       "modell": "Wir würden uns sehr freuen. Wann hören wir von Ihnen?",
+       "akzeptiert": [
+        "Wir würden uns sehr freuen. Wann hören wir von Ihnen?",
+        "Wir würden uns wirklich sehr freuen. Wann hören wir von Ihnen?",
+        "Wir würden uns sehr freuen. Wann hören wir ungefähr von Ihnen?"
+       ],
+       "luecken": [
+        "freuen",
+        "hören"
+       ],
+       "hinweis": "«von jemandem hören» = tener noticias de alguien."
+      },
+      {
+       "id": "aktuell-g4-t15",
+       "wer": "p",
+       "de": "Bis Ende der Woche, das verspreche ich Ihnen."
+      },
+      {
+       "id": "aktuell-g4-t16",
+       "wer": "ich",
+       "es": "Dale las gracias por su tiempo y despídete.",
+       "modell": "Vielen Dank für Ihre Zeit. Auf Wiedersehen!",
+       "akzeptiert": [
+        "Vielen Dank für Ihre Zeit. Auf Wiedersehen!",
+        "Vielen Dank für Ihre Zeit und auf Wiedersehen!",
+        "Herzlichen Dank für Ihre Zeit. Auf Wiedersehen!"
+       ],
+       "luecken": [
+        "Zeit",
+        "Wiedersehen"
+       ],
+       "hinweis": "«Vielen Dank für Ihre Zeit» cierra bien una visita."
+      }
+     ]
+    },
+    {
+     "id": "aktuell-g5",
+     "nr": 5,
+     "titel": "Wetter und Klima",
+     "es": "Un amigo habla del calor y del cambio climático.",
+     "partner": "Tobias, Freund",
+     "ausdruecke": [
+      {
+       "de": "So warm war es früher nie",
+       "es": "Antes nunca hacía tanto calor"
+      },
+      {
+       "de": "Darüber wird viel berichtet",
+       "es": "Se habla mucho de ello"
+      },
+      {
+       "de": "Ich bin mir nicht sicher, was",
+       "es": "No estoy seguro de qué"
+      },
+      {
+       "de": "Wenn ich ehrlich bin",
+       "es": "Si soy sincero"
+      },
+      {
+       "de": "Jeder könnte etwas Kleines tun",
+       "es": "Cada uno podría hacer algo pequeño"
+      },
+      {
+       "de": "allein das nicht reicht",
+       "es": "uno solo no basta"
+      },
+      {
+       "de": "Das hat sich für uns gelohnt",
+       "es": "A nosotros nos ha merecido la pena"
+      },
+      {
+       "de": "Probier es doch einfach aus",
+       "es": "Pruébalo sin más"
+      }
+     ],
+     "turns": [
+      {
+       "id": "aktuell-g5-t01",
+       "wer": "p",
+       "de": "Diese Hitze halte ich kaum aus. Und das im Mai!"
+      },
+      {
+       "id": "aktuell-g5-t02",
+       "wer": "ich",
+       "es": "Di que antes nunca hacía tanto calor en mayo.",
+       "modell": "So warm war es früher nie, jedenfalls nicht im Mai.",
+       "akzeptiert": [
+        "So warm war es früher nie, jedenfalls nicht im Mai.",
+        "So warm war es früher nie, zumindest nicht im Mai.",
+        "So warm war es früher nie, vor allem nicht im Mai."
+       ],
+       "luecken": [
+        "warm",
+        "Mai"
+       ],
+       "hinweis": "Tras «So warm» el verbo va en segunda posición: war es."
+      },
+      {
+       "id": "aktuell-g5-t03",
+       "wer": "p",
+       "de": "Meine Oma sagt das Gleiche. Und im Radio reden sie auch dauernd davon."
+      },
+      {
+       "id": "aktuell-g5-t04",
+       "wer": "ich",
+       "es": "Di que se habla mucho de ello, sobre todo del cambio climático.",
+       "modell": "Darüber wird viel berichtet, vor allem über den Klimawandel.",
+       "akzeptiert": [
+        "Darüber wird viel berichtet, vor allem über den Klimawandel.",
+        "Darüber wird viel berichtet, besonders über den Klimawandel.",
+        "Darüber wird gerade viel berichtet, vor allem über den Klimawandel."
+       ],
+       "luecken": [
+        "berichtet",
+        "Klimawandel"
+       ],
+       "hinweis": "Pasiva: «Darüber wird berichtet» = se informa sobre ello."
+      },
+      {
+       "id": "aktuell-g5-t05",
+       "wer": "p",
+       "de": "Nur was soll ich machen? Ich kann die Welt nicht retten."
+      },
+      {
+       "id": "aktuell-g5-t06",
+       "wer": "ich",
+       "es": "Di que tú tampoco estás seguro de qué ayuda de verdad.",
+       "modell": "Ich bin mir nicht sicher, was wirklich hilft.",
+       "akzeptiert": [
+        "Ich bin mir nicht sicher, was wirklich hilft.",
+        "Ich bin mir auch nicht sicher, was wirklich hilft.",
+        "Ich bin mir nicht sicher, was am Ende wirklich hilft."
+       ],
+       "luecken": [
+        "sicher",
+        "hilft"
+       ],
+       "hinweis": "Pregunta indirecta con «was» y el verbo al final."
+      },
+      {
+       "id": "aktuell-g5-t07",
+       "wer": "p",
+       "de": "Eben. Und die Preise für alles Nachhaltige sind auch nicht ohne."
+      },
+      {
+       "id": "aktuell-g5-t08",
+       "wer": "ich",
+       "es": "Di que, si eres sincero, a ti también te asustan los precios.",
+       "modell": "Wenn ich ehrlich bin, schrecken mich die Preise auch ab.",
+       "akzeptiert": [
+        "Wenn ich ehrlich bin, schrecken mich die Preise auch ab.",
+        "Wenn ich ehrlich bin, schrecken mich die Preise ebenfalls ab.",
+        "Wenn ich ganz ehrlich bin, schrecken mich die Preise auch ab."
+       ],
+       "luecken": [
+        "ehrlich",
+        "Preise"
+       ],
+       "hinweis": "Subordinada primero → el verbo de la principal va justo después."
+      },
+      {
+       "id": "aktuell-g5-t09",
+       "wer": "p",
+       "de": "Siehst du. Deshalb mache ich erst mal gar nichts."
+      },
+      {
+       "id": "aktuell-g5-t10",
+       "wer": "ich",
+       "es": "Di que cada uno podría hacer algo pequeño, aunque uno solo no baste.",
+       "modell": "Jeder könnte etwas Kleines tun, auch wenn allein das nicht reicht.",
+       "akzeptiert": [
+        "Jeder könnte etwas Kleines tun, auch wenn allein das nicht reicht.",
+        "Jeder könnte etwas Kleines tun, auch wenn das allein nicht reicht.",
+        "Jeder könnte wenigstens etwas Kleines tun, auch wenn allein das nicht reicht."
+       ],
+       "luecken": [
+        "könnte",
+        "reicht"
+       ],
+       "hinweis": "«auch wenn» = aunque, con el verbo al final."
+      },
+      {
+       "id": "aktuell-g5-t11",
+       "wer": "p",
+       "de": "Was macht ihr denn zu Hause? Nur so, damit ich eine Idee habe."
+      },
+      {
+       "id": "aktuell-g5-t12",
+       "wer": "ich",
+       "es": "Di que habéis cambiado la calefacción y que desde entonces pagáis menos.",
+       "modell": "Wir haben die Heizung umstellen lassen, seitdem zahlen wir weniger.",
+       "akzeptiert": [
+        "Wir haben die Heizung umstellen lassen, seitdem zahlen wir weniger.",
+        "Wir haben die Heizung umstellen lassen, und seitdem zahlen wir weniger.",
+        "Wir haben die Heizung neu einstellen lassen, seitdem zahlen wir weniger."
+       ],
+       "luecken": [
+        "lassen",
+        "zahlen"
+       ],
+       "hinweis": "«etwas machen lassen» = mandar hacer algo."
+      },
+      {
+       "id": "aktuell-g5-t13",
+       "wer": "p",
+       "de": "Und das war teuer, oder? Ich kenne das von meinen Eltern."
+      },
+      {
+       "id": "aktuell-g5-t14",
+       "wer": "ich",
+       "es": "Di que al principio costó, pero que a vosotros os ha merecido la pena.",
+       "modell": "Am Anfang war es teuer, aber das hat sich für uns gelohnt.",
+       "akzeptiert": [
+        "Am Anfang war es teuer, aber das hat sich für uns gelohnt.",
+        "Am Anfang hat es etwas gekostet, aber das hat sich für uns gelohnt.",
+        "Am Anfang war es wirklich teuer, aber das hat sich für uns gelohnt."
+       ],
+       "luecken": [
+        "Anfang",
+        "gelohnt"
+       ],
+       "hinweis": "«sich lohnen» = merecer la pena."
+      },
+      {
+       "id": "aktuell-g5-t15",
+       "wer": "p",
+       "de": "Hm. Vielleicht frage ich doch mal jemanden, der sich damit auskennt."
+      },
+      {
+       "id": "aktuell-g5-t16",
+       "wer": "ich",
+       "es": "Dile que lo pruebe sin más, que preguntar no cuesta nada.",
+       "modell": "Probier es doch einfach aus, fragen kostet ja nichts.",
+       "akzeptiert": [
+        "Probier es doch einfach aus, fragen kostet ja nichts.",
+        "Probier es doch einfach aus, denn fragen kostet nichts.",
+        "Probier es doch einfach mal aus, fragen kostet ja nichts."
+       ],
+       "luecken": [
+        "Probier",
+        "kostet"
+       ],
+       "hinweis": "Imperativo informal: Probier … aus."
+      },
+      {
+       "id": "aktuell-g5-t17",
+       "wer": "p",
+       "de": "Mal sehen. Übrigens, die Umfrage neulich: Die meisten sehen das wie du."
+      },
+      {
+       "id": "aktuell-g5-t18",
+       "wer": "ich",
+       "es": "Di que eso te sorprende, porque en las noticias suena distinto.",
+       "modell": "Das überrascht mich, weil es in den Nachrichten anders klingt.",
+       "akzeptiert": [
+        "Das überrascht mich, weil es in den Nachrichten anders klingt.",
+        "Das überrascht mich, denn in den Nachrichten klingt es anders.",
+        "Das überrascht mich schon, weil es in den Nachrichten anders klingt."
+       ],
+       "luecken": [
+        "überrascht",
+        "klingt"
+       ],
+       "hinweis": "«klingen» = sonar (dar la impresión)."
+      },
+      {
+       "id": "aktuell-g5-t19",
+       "wer": "p",
+       "de": "Nachrichten eben. Komm, wir setzen uns in den Schatten."
+      },
+      {
+       "id": "aktuell-g5-t20",
+       "wer": "ich",
+       "es": "Di que es la mejor idea del día.",
+       "modell": "Das ist die beste Idee des Tages.",
+       "akzeptiert": [
+        "Das ist die beste Idee des Tages.",
+        "Das ist die beste Idee heute.",
+        "Das ist eindeutig die beste Idee des Tages."
+       ],
+       "luecken": [
+        "beste",
+        "Tages"
+       ],
+       "hinweis": "Genitivo: die beste Idee des Tages."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "alltag",
+   "emoji": "🏠",
+   "titel": "Alltag und Nachbarschaft",
+   "es": "Vecinos, médico, tiendas y ocio",
+   "hinweis": "Las frases del día a día: vecino, médico, tienda, piso, restaurante y ocio. Se repiten a propósito.",
+   "gespraeche": [
+    {
+     "id": "alltag-g1",
+     "nr": 1,
+     "titel": "In der Waschküche",
+     "es": "Tu lavadora no arranca y pides ayuda al vecino.",
+     "partner": "Herr Kolbe, Nachbar",
+     "ausdruecke": [
+      {
+       "de": "Entschuldigung, darf ich kurz stören",
+       "es": "Perdone, ¿le puedo molestar un momento?"
+      },
+      {
+       "de": "Ich hätte eine Bitte",
+       "es": "Tengo que pedirle una cosa"
+      },
+      {
+       "de": "Könnten Sie mir vielleicht helfen",
+       "es": "¿Me podría ayudar?"
+      },
+      {
+       "de": "Das wäre super",
+       "es": "Sería estupendo"
+      },
+      {
+       "de": "Tut mir leid, das wusste ich nicht",
+       "es": "Lo siento, no lo sabía"
+      },
+      {
+       "de": "Vielen Dank für Ihre Mühe",
+       "es": "Muchas gracias por la molestia"
+      }
+     ],
+     "turns": [
+      {
+       "id": "alltag-g1-t01",
+       "wer": "p",
+       "de": "Hallo! Wollten Sie auch waschen? Ich bin gleich fertig."
+      },
+      {
+       "id": "alltag-g1-t02",
+       "wer": "ich",
+       "es": "Pide perdón por molestar y di que tienes que pedirle una cosa.",
+       "modell": "Entschuldigung, darf ich kurz stören? Ich hätte eine Bitte.",
+       "akzeptiert": [
+        "Entschuldigung, darf ich kurz stören? Ich hätte eine Bitte.",
+        "Entschuldigung, darf ich kurz stören? Ich hätte da eine Bitte.",
+        "Entschuldigung, darf ich kurz stören? Ich hätte nämlich eine Bitte."
+       ],
+       "luecken": [
+        "stören",
+        "Bitte"
+       ],
+       "hinweis": "«stören» = molestar; «Ich hätte eine Bitte» abre el favor con suavidad."
+      },
+      {
+       "id": "alltag-g1-t03",
+       "wer": "p",
+       "de": "Natürlich, fragen Sie ruhig."
+      },
+      {
+       "id": "alltag-g1-t04",
+       "wer": "ich",
+       "es": "Pregunta si te podría ayudar: tu lavadora no arranca.",
+       "modell": "Könnten Sie mir vielleicht helfen? Meine Maschine springt nicht an.",
+       "akzeptiert": [
+        "Könnten Sie mir vielleicht helfen? Meine Maschine springt nicht an.",
+        "Könnten Sie mir vielleicht helfen? Meine Maschine geht nicht an.",
+        "Könnten Sie mir vielleicht kurz helfen? Meine Maschine springt nicht an."
+       ],
+       "luecken": [
+        "helfen",
+        "an"
+       ],
+       "hinweis": "«anspringen» = arrancar (una máquina)."
+      },
+      {
+       "id": "alltag-g1-t05",
+       "wer": "p",
+       "de": "Ah, da muss man den Hahn aufdrehen. Den sieht man kaum. Soll ich es Ihnen zeigen?"
+      },
+      {
+       "id": "alltag-g1-t06",
+       "wer": "ich",
+       "es": "Di que sería estupendo y que lo sientes, no lo sabías.",
+       "modell": "Das wäre super. Tut mir leid, das wusste ich nicht.",
+       "akzeptiert": [
+        "Das wäre super. Tut mir leid, das wusste ich nicht.",
+        "Das wäre super. Es tut mir leid, das wusste ich nicht.",
+        "Das wäre wirklich super. Tut mir leid, das wusste ich nicht."
+       ],
+       "luecken": [
+        "super",
+        "wusste"
+       ],
+       "hinweis": "«Tut mir leid» sin «es» es lo normal al hablar."
+      },
+      {
+       "id": "alltag-g1-t07",
+       "wer": "p",
+       "de": "Kein Problem, das ging uns allen so. So, jetzt läuft sie."
+      },
+      {
+       "id": "alltag-g1-t08",
+       "wer": "ich",
+       "es": "Dale las gracias por la molestia y di que tú nunca lo habrías encontrado.",
+       "modell": "Vielen Dank für Ihre Mühe. Das hätte ich nie gefunden.",
+       "akzeptiert": [
+        "Vielen Dank für Ihre Mühe. Das hätte ich nie gefunden.",
+        "Vielen Dank für Ihre Mühe. Das hätte ich nie im Leben gefunden.",
+        "Vielen Dank für Ihre Mühe, das hätte ich nie gefunden."
+       ],
+       "luecken": [
+        "Mühe",
+        "gefunden"
+       ],
+       "hinweis": "«die Mühe» = el esfuerzo, la molestia; «hätte ich nie gefunden» (Konjunktiv II)."
+      },
+      {
+       "id": "alltag-g1-t09",
+       "wer": "p",
+       "de": "Gern. Wenn wieder etwas ist, klopfen Sie einfach."
+      }
+     ]
+    },
+    {
+     "id": "alltag-g2",
+     "nr": 2,
+     "titel": "Beim Arzt anrufen",
+     "es": "Llamas a la consulta para pedir cita.",
+     "partner": "Frau Semmler, Praxis Dr. Hanke",
+     "ausdruecke": [
+      {
+       "de": "Ich hätte eine Bitte",
+       "es": "Tengo que pedirle una cosa"
+      },
+      {
+       "de": "Könnten Sie mir vielleicht helfen",
+       "es": "¿Me podría ayudar?"
+      },
+      {
+       "de": "Das wäre super",
+       "es": "Sería estupendo"
+      },
+      {
+       "de": "Tut mir leid, das wusste ich nicht",
+       "es": "Lo siento, no lo sabía"
+      },
+      {
+       "de": "Vielen Dank für Ihre Mühe",
+       "es": "Muchas gracias por la molestia"
+      },
+      {
+       "de": "seit drei Tagen",
+       "es": "desde hace tres días"
+      },
+      {
+       "de": "Es ist nichts Schlimmes",
+       "es": "No es nada grave"
+      }
+     ],
+     "turns": [
+      {
+       "id": "alltag-g2-t01",
+       "wer": "p",
+       "de": "Praxis Dr. Hanke, Semmler, guten Tag."
+      },
+      {
+       "id": "alltag-g2-t02",
+       "wer": "ich",
+       "es": "Saluda, di que tienes que pedir una cosa y pregunta si te puede ayudar.",
+       "modell": "Guten Tag. Ich hätte eine Bitte: Könnten Sie mir vielleicht helfen?",
+       "akzeptiert": [
+        "Guten Tag. Ich hätte eine Bitte: Könnten Sie mir vielleicht helfen?",
+        "Guten Tag. Ich hätte eine Bitte. Könnten Sie mir dabei vielleicht helfen?",
+        "Guten Tag. Ich hätte da eine Bitte: Könnten Sie mir vielleicht helfen?"
+       ],
+       "luecken": [
+        "Bitte",
+        "helfen"
+       ],
+       "hinweis": "Dos pasos educados seguidos: anuncio y pregunta."
+      },
+      {
+       "id": "alltag-g2-t03",
+       "wer": "p",
+       "de": "Dafür bin ich da. Worum geht es denn?"
+      },
+      {
+       "id": "alltag-g2-t04",
+       "wer": "ich",
+       "es": "Di que llevas tres días con dolor de garganta y que necesitas cita.",
+       "modell": "Ich habe seit drei Tagen Halsschmerzen und bräuchte einen Termin.",
+       "akzeptiert": [
+        "Ich habe seit drei Tagen Halsschmerzen und bräuchte einen Termin.",
+        "Ich habe seit drei Tagen Halsschmerzen und brauche einen Termin.",
+        "Ich habe seit drei Tagen Halsschmerzen und hätte gern einen Termin."
+       ],
+       "luecken": [
+        "seit",
+        "Termin"
+       ],
+       "hinweis": "«bräuchte» (Konjunktiv II) suena más suave que «brauche»."
+      },
+      {
+       "id": "alltag-g2-t05",
+       "wer": "p",
+       "de": "Diese Woche sieht es schlecht aus. Nächsten Montag um acht hätte ich etwas."
+      },
+      {
+       "id": "alltag-g2-t06",
+       "wer": "ich",
+       "es": "Di que el lunes a las ocho sería estupendo.",
+       "modell": "Montag um acht, das wäre super.",
+       "akzeptiert": [
+        "Montag um acht, das wäre super.",
+        "Am Montag um acht, das wäre super.",
+        "Montag um acht wäre super."
+       ],
+       "luecken": [
+        "acht",
+        "super"
+       ],
+       "hinweis": "Apunta la hora y confirma: así no hay malentendidos."
+      },
+      {
+       "id": "alltag-g2-t07",
+       "wer": "p",
+       "de": "Gut. Denken Sie an die Versichertenkarte, sonst muss ich Sie wegschicken."
+      },
+      {
+       "id": "alltag-g2-t08",
+       "wer": "ich",
+       "es": "Di que lo sientes, que no lo sabías, y que la llevarás.",
+       "modell": "Tut mir leid, das wusste ich nicht. Ich bringe sie mit.",
+       "akzeptiert": [
+        "Tut mir leid, das wusste ich nicht. Ich bringe sie mit.",
+        "Tut mir leid, das wusste ich nicht. Ich bringe die Karte mit.",
+        "Tut mir leid, das wusste ich wirklich nicht. Ich bringe sie mit."
+       ],
+       "luecken": [
+        "leid",
+        "mit"
+       ],
+       "hinweis": "«mitbringen» separable: ich bringe sie mit."
+      },
+      {
+       "id": "alltag-g2-t09",
+       "wer": "p",
+       "de": "Kein Problem. Brauchen Sie heute noch etwas gegen die Schmerzen?"
+      },
+      {
+       "id": "alltag-g2-t10",
+       "wer": "ich",
+       "es": "Di que no es nada grave y dale las gracias por la molestia.",
+       "modell": "Es ist nichts Schlimmes. Vielen Dank für Ihre Mühe.",
+       "akzeptiert": [
+        "Es ist nichts Schlimmes. Vielen Dank für Ihre Mühe.",
+        "Es ist nichts Schlimmes, danke. Vielen Dank für Ihre Mühe.",
+        "Es ist nichts Schlimmes. Herzlichen Dank für Ihre Mühe."
+       ],
+       "luecken": [
+        "Schlimmes",
+        "Mühe"
+       ],
+       "hinweis": "«nichts Schlimmes» en mayúscula tras «nichts»."
+      },
+      {
+       "id": "alltag-g2-t11",
+       "wer": "p",
+       "de": "Dann bis Montag. Gute Besserung!"
+      }
+     ]
+    },
+    {
+     "id": "alltag-g3",
+     "nr": 3,
+     "titel": "Umtausch im Laden",
+     "es": "Quieres cambiar unos zapatos que te quedan pequeños.",
+     "partner": "Herr Dressel, Verkäufer",
+     "ausdruecke": [
+      {
+       "de": "Entschuldigung, darf ich kurz stören",
+       "es": "Perdone, ¿le puedo molestar un momento?"
+      },
+      {
+       "de": "Ich hätte eine Bitte",
+       "es": "Tengo que pedirle una cosa"
+      },
+      {
+       "de": "Das wäre super",
+       "es": "Sería estupendo"
+      },
+      {
+       "de": "Tut mir leid, das wusste ich nicht",
+       "es": "Lo siento, no lo sabía"
+      },
+      {
+       "de": "Vielen Dank für Ihre Mühe",
+       "es": "Muchas gracias por la molestia"
+      },
+      {
+       "de": "Ich habe sie nur einmal anprobiert",
+       "es": "Solo me los he probado una vez"
+      },
+      {
+       "de": "Geht das auch ohne Kassenbon",
+       "es": "¿Se puede también sin el tique?"
+      }
+     ],
+     "turns": [
+      {
+       "id": "alltag-g3-t01",
+       "wer": "p",
+       "de": "Einen Moment, ich bin gleich bei Ihnen … So, bitte sehr?"
+      },
+      {
+       "id": "alltag-g3-t02",
+       "wer": "ich",
+       "es": "Pide perdón por molestar y di que tienes que pedirle una cosa sobre unos zapatos.",
+       "modell": "Entschuldigung, darf ich kurz stören? Ich hätte eine Bitte wegen dieser Schuhe.",
+       "akzeptiert": [
+        "Entschuldigung, darf ich kurz stören? Ich hätte eine Bitte wegen dieser Schuhe.",
+        "Entschuldigung, darf ich kurz stören? Ich hätte eine Bitte, es geht um diese Schuhe.",
+        "Entschuldigung, darf ich kurz stören? Ich hätte eine Bitte zu diesen Schuhen."
+       ],
+       "luecken": [
+        "stören",
+        "Schuhe"
+       ],
+       "hinweis": "«wegen dieser Schuhe»: wegen + Genitiv."
+      },
+      {
+       "id": "alltag-g3-t03",
+       "wer": "p",
+       "de": "Gern. Was ist denn damit?"
+      },
+      {
+       "id": "alltag-g3-t04",
+       "wer": "ich",
+       "es": "Di que te quedan demasiado pequeños y que solo te los has probado una vez.",
+       "modell": "Sie sind mir zu klein. Ich habe sie nur einmal anprobiert.",
+       "akzeptiert": [
+        "Sie sind mir zu klein. Ich habe sie nur einmal anprobiert.",
+        "Sie sind mir leider zu klein. Ich habe sie nur einmal anprobiert.",
+        "Sie sind mir zu eng. Ich habe sie nur einmal anprobiert."
+       ],
+       "luecken": [
+        "klein",
+        "anprobiert"
+       ],
+       "hinweis": "«Sie sind mir zu klein» con Dativ: me quedan pequeños."
+      },
+      {
+       "id": "alltag-g3-t05",
+       "wer": "p",
+       "de": "Haben Sie den Kassenbon dabei? Ohne wird es schwierig."
+      },
+      {
+       "id": "alltag-g3-t06",
+       "wer": "ich",
+       "es": "Di que lo sientes, que no lo sabías, y pregunta si se puede también sin tique.",
+       "modell": "Tut mir leid, das wusste ich nicht. Geht das auch ohne Kassenbon?",
+       "akzeptiert": [
+        "Tut mir leid, das wusste ich nicht. Geht das auch ohne Kassenbon?",
+        "Tut mir leid, das wusste ich nicht. Geht es auch ohne Kassenbon?",
+        "Tut mir leid, das wusste ich leider nicht. Geht das auch ohne Kassenbon?"
+       ],
+       "luecken": [
+        "wusste",
+        "Kassenbon"
+       ],
+       "hinweis": "«Geht das?» = ¿se puede? Muy frecuente al hablar."
+      },
+      {
+       "id": "alltag-g3-t07",
+       "wer": "p",
+       "de": "Mit Karte bezahlt? Dann finde ich den Kauf im System."
+      },
+      {
+       "id": "alltag-g3-t08",
+       "wer": "ich",
+       "es": "Di que sería estupendo, que pagaste con tarjeta.",
+       "modell": "Das wäre super, ich habe mit Karte bezahlt.",
+       "akzeptiert": [
+        "Das wäre super, ich habe mit Karte bezahlt.",
+        "Das wäre super, denn ich habe mit Karte bezahlt.",
+        "Das wäre super, bezahlt habe ich mit Karte."
+       ],
+       "luecken": [
+        "super",
+        "Karte"
+       ],
+       "hinweis": "«mit Karte bezahlen» sin artículo."
+      },
+      {
+       "id": "alltag-g3-t09",
+       "wer": "p",
+       "de": "Gefunden. Möchten Sie eine Nummer größer oder lieber das Geld zurück?"
+      },
+      {
+       "id": "alltag-g3-t10",
+       "wer": "ich",
+       "es": "Di que prefieres una talla más, si todavía tienen en ese color.",
+       "modell": "Lieber eine Nummer größer, wenn Sie die Farbe noch haben.",
+       "akzeptiert": [
+        "Lieber eine Nummer größer, wenn Sie die Farbe noch haben.",
+        "Lieber eine Nummer größer, falls Sie die Farbe noch haben.",
+        "Lieber eine Nummer größer, sofern Sie die Farbe noch haben."
+       ],
+       "luecken": [
+        "größer",
+        "Farbe"
+       ],
+       "hinweis": "«eine Nummer größer» = una talla más."
+      },
+      {
+       "id": "alltag-g3-t11",
+       "wer": "p",
+       "de": "In Blau habe ich noch eine 43. Ich hole sie schnell aus dem Lager."
+      },
+      {
+       "id": "alltag-g3-t12",
+       "wer": "ich",
+       "es": "Dale las gracias por la molestia y di que esperas aquí tranquilamente.",
+       "modell": "Vielen Dank für Ihre Mühe. Ich warte hier in Ruhe.",
+       "akzeptiert": [
+        "Vielen Dank für Ihre Mühe. Ich warte hier in Ruhe.",
+        "Vielen Dank für Ihre Mühe, ich warte hier in Ruhe.",
+        "Vielen Dank für Ihre Mühe. Ich warte hier ganz in Ruhe."
+       ],
+       "luecken": [
+        "Mühe",
+        "Ruhe"
+       ],
+       "hinweis": "«in Ruhe» = con calma, sin prisa."
+      },
+      {
+       "id": "alltag-g3-t13",
+       "wer": "p",
+       "de": "Bin gleich wieder da."
+      }
+     ]
+    },
+    {
+     "id": "alltag-g4",
+     "nr": 4,
+     "titel": "In der Wohnung ist etwas kaputt",
+     "es": "Llamas al casero: gotea el grifo del baño.",
+     "partner": "Frau Zilles, Hausverwaltung",
+     "ausdruecke": [
+      {
+       "de": "Entschuldigung, darf ich kurz stören",
+       "es": "Perdone, ¿le puedo molestar un momento?"
+      },
+      {
+       "de": "Könnten Sie mir vielleicht helfen",
+       "es": "¿Me podría ayudar?"
+      },
+      {
+       "de": "Das wäre super",
+       "es": "Sería estupendo"
+      },
+      {
+       "de": "Vielen Dank für Ihre Mühe",
+       "es": "Muchas gracias por la molestia"
+      },
+      {
+       "de": "Es tropft seit gestern",
+       "es": "Gotea desde ayer"
+      },
+      {
+       "de": "der letztes Jahr da war",
+       "es": "que vino el año pasado"
+      },
+      {
+       "de": "Es wäre mir lieb, wenn",
+       "es": "Me vendría bien que"
+      },
+      {
+       "de": "Ich bin ab vier zu Hause",
+       "es": "Estoy en casa a partir de las cuatro"
+      }
+     ],
+     "turns": [
+      {
+       "id": "alltag-g4-t01",
+       "wer": "p",
+       "de": "Hausverwaltung Zilles, guten Tag."
+      },
+      {
+       "id": "alltag-g4-t02",
+       "wer": "ich",
+       "es": "Pide perdón por molestar y pregunta si te podría ayudar.",
+       "modell": "Guten Tag, Entschuldigung, darf ich kurz stören? Könnten Sie mir vielleicht helfen?",
+       "akzeptiert": [
+        "Guten Tag, Entschuldigung, darf ich kurz stören? Könnten Sie mir vielleicht helfen?",
+        "Guten Tag, Entschuldigung, darf ich kurz stören? Könnten Sie mir vielleicht weiterhelfen?",
+        "Guten Tag. Entschuldigung, darf ich kurz stören? Könnten Sie mir bitte helfen?"
+       ],
+       "luecken": [
+        "stören",
+        "helfen"
+       ],
+       "hinweis": "Al teléfono: saludo, disculpa y petición, en ese orden."
+      },
+      {
+       "id": "alltag-g4-t03",
+       "wer": "p",
+       "de": "Dafür sind wir da. Was ist denn passiert?"
+      },
+      {
+       "id": "alltag-g4-t04",
+       "wer": "ich",
+       "es": "Di que gotea desde ayer el grifo del baño.",
+       "modell": "Es tropft seit gestern, der Hahn im Bad.",
+       "akzeptiert": [
+        "Es tropft seit gestern, der Hahn im Bad.",
+        "Es tropft seit gestern, und zwar der Hahn im Bad.",
+        "Seit gestern tropft der Hahn im Bad."
+       ],
+       "luecken": [
+        "tropft",
+        "Bad"
+       ],
+       "hinweis": "«tropfen» = gotear; «der Hahn» = el grifo."
+      },
+      {
+       "id": "alltag-g4-t05",
+       "wer": "p",
+       "de": "Verstehe. Steht das Wasser schon auf dem Boden?"
+      },
+      {
+       "id": "alltag-g4-t06",
+       "wer": "ich",
+       "es": "Di que no, que has puesto un cubo debajo, pero que así no puede seguir.",
+       "modell": "Nein, ich habe einen Eimer daruntergestellt, aber so kann es nicht weitergehen.",
+       "akzeptiert": [
+        "Nein, ich habe einen Eimer daruntergestellt, aber so kann es nicht weitergehen.",
+        "Nein, ich habe einen Eimer darunter gestellt, aber so kann es nicht weitergehen.",
+        "Nein, unter dem Hahn steht ein Eimer, aber so kann es nicht weitergehen."
+       ],
+       "luecken": [
+        "Eimer",
+        "weitergehen"
+       ],
+       "hinweis": "«darunterstellen» = poner debajo."
+      },
+      {
+       "id": "alltag-g4-t07",
+       "wer": "p",
+       "de": "Natürlich nicht. Ich schicke jemanden, nur diese Woche wird es eng."
+      },
+      {
+       "id": "alltag-g4-t08",
+       "wer": "ich",
+       "es": "Pregunta si podría venir el operario que vino el año pasado.",
+       "modell": "Könnte der Handwerker kommen, der letztes Jahr da war?",
+       "akzeptiert": [
+        "Könnte der Handwerker kommen, der letztes Jahr da war?",
+        "Könnte der Handwerker kommen, der letztes Jahr schon da war?",
+        "Könnte wieder der Handwerker kommen, der letztes Jahr da war?"
+       ],
+       "luecken": [
+        "Handwerker",
+        "war"
+       ],
+       "hinweis": "Relativo: der Handwerker, der … war."
+      },
+      {
+       "id": "alltag-g4-t09",
+       "wer": "p",
+       "de": "Herr Nowak? Den frage ich. Der kennt das Haus und die alten Leitungen."
+      },
+      {
+       "id": "alltag-g4-t10",
+       "wer": "ich",
+       "es": "Di que te vendría bien que fuese esta semana.",
+       "modell": "Es wäre mir lieb, wenn er noch diese Woche käme.",
+       "akzeptiert": [
+        "Es wäre mir lieb, wenn er noch diese Woche käme.",
+        "Es wäre mir lieb, wenn er noch diese Woche kommen könnte.",
+        "Es wäre mir lieb, wenn er diese Woche noch käme."
+       ],
+       "luecken": [
+        "lieb",
+        "käme"
+       ],
+       "hinweis": "«käme» (Konjunktiv II de kommen) para un deseo cortés."
+      },
+      {
+       "id": "alltag-g4-t11",
+       "wer": "p",
+       "de": "Ich versuche es. Wann sind Sie denn überhaupt zu Hause?"
+      },
+      {
+       "id": "alltag-g4-t12",
+       "wer": "ich",
+       "es": "Di que estás en casa a partir de las cuatro, y los viernes antes.",
+       "modell": "Ich bin ab vier zu Hause, freitags schon früher.",
+       "akzeptiert": [
+        "Ich bin ab vier zu Hause, freitags schon früher.",
+        "Ich bin ab vier zu Hause, am Freitag schon früher.",
+        "Ich bin ab vier Uhr zu Hause, freitags schon früher."
+       ],
+       "luecken": [
+        "vier",
+        "früher"
+       ],
+       "hinweis": "«freitags» = los viernes (todos)."
+      },
+      {
+       "id": "alltag-g4-t13",
+       "wer": "p",
+       "de": "Gut, das gebe ich so weiter. Er meldet sich bei Ihnen."
+      },
+      {
+       "id": "alltag-g4-t14",
+       "wer": "ich",
+       "es": "Di que sería estupendo y pregunta si te avisa por teléfono.",
+       "modell": "Das wäre super. Ruft er vorher an?",
+       "akzeptiert": [
+        "Das wäre super. Ruft er vorher an?",
+        "Das wäre super. Meldet er sich vorher telefonisch?",
+        "Das wäre super. Ruft er vorher kurz an?"
+       ],
+       "luecken": [
+        "super",
+        "an"
+       ],
+       "hinweis": "«anrufen» separable: Ruft er an?"
+      },
+      {
+       "id": "alltag-g4-t15",
+       "wer": "p",
+       "de": "Ja, er ruft immer vorher an. Sonst steht er vor verschlossener Tür."
+      },
+      {
+       "id": "alltag-g4-t16",
+       "wer": "ich",
+       "es": "Dale las gracias por la molestia y despídete.",
+       "modell": "Vielen Dank für Ihre Mühe. Auf Wiederhören!",
+       "akzeptiert": [
+        "Vielen Dank für Ihre Mühe. Auf Wiederhören!",
+        "Vielen Dank für Ihre Mühe und auf Wiederhören!",
+        "Vielen Dank für Ihre Mühe. Schönen Tag noch, auf Wiederhören!"
+       ],
+       "luecken": [
+        "Mühe",
+        "Wiederhören"
+       ],
+       "hinweis": "Al teléfono siempre «Auf Wiederhören»."
+      }
+     ]
+    },
+    {
+     "id": "alltag-g5",
+     "nr": 5,
+     "titel": "Essen gehen und ins Kino",
+     "es": "Cenas fuera con una amiga y planeáis el cine.",
+     "partner": "Mira, Freundin",
+     "ausdruecke": [
+      {
+       "de": "Ich hätte eine Bitte",
+       "es": "Tengo que pedirte una cosa"
+      },
+      {
+       "de": "Das wäre super",
+       "es": "Sería estupendo"
+      },
+      {
+       "de": "Tut mir leid, das wusste ich nicht",
+       "es": "Lo siento, no lo sabía"
+      },
+      {
+       "de": "Vielen Dank für Ihre Mühe",
+       "es": "Muchas gracias por la molestia"
+      },
+      {
+       "de": "Ich nehme lieber",
+       "es": "Yo prefiero (tomar)"
+      },
+      {
+       "de": "Zahlen wir getrennt",
+       "es": "¿Pagamos por separado?"
+      },
+      {
+       "de": "Hättest du Lust, dass",
+       "es": "¿Te apetecería que…?"
+      },
+      {
+       "de": "Das machen wir wieder",
+       "es": "Lo repetimos"
+      }
+     ],
+     "turns": [
+      {
+       "id": "alltag-g5-t01",
+       "wer": "p",
+       "de": "Schön, dass es geklappt hat! Ich war ewig nicht mehr hier."
+      },
+      {
+       "id": "alltag-g5-t02",
+       "wer": "ich",
+       "es": "Di que a ti te pasa igual y que tienes que pedirle una cosa: elegir ella.",
+       "modell": "Mir geht es auch so. Ich hätte eine Bitte: Such du aus, ja?",
+       "akzeptiert": [
+        "Mir geht es auch so. Ich hätte eine Bitte: Such du aus, ja?",
+        "Mir geht es genauso. Ich hätte eine Bitte: Such du aus, ja?",
+        "Mir geht es auch so. Ich hätte eine Bitte: Such du doch aus."
+       ],
+       "luecken": [
+        "Bitte",
+        "aus"
+       ],
+       "hinweis": "«aussuchen» separable: Such du aus."
+      },
+      {
+       "id": "alltag-g5-t03",
+       "wer": "p",
+       "de": "Gern. Die Suppe hier ist super, und der Fisch angeblich auch."
+      },
+      {
+       "id": "alltag-g5-t04",
+       "wer": "ich",
+       "es": "Di que tú prefieres la sopa, porque al mediodía ya has comido mucho.",
+       "modell": "Ich nehme lieber die Suppe, weil ich mittags schon viel gegessen habe.",
+       "akzeptiert": [
+        "Ich nehme lieber die Suppe, weil ich mittags schon viel gegessen habe.",
+        "Ich nehme lieber die Suppe, denn mittags habe ich schon viel gegessen.",
+        "Ich nehme lieber die Suppe, weil ich mittags schon so viel gegessen habe."
+       ],
+       "luecken": [
+        "lieber",
+        "gegessen"
+       ],
+       "hinweis": "«mittags» = al mediodía (en general)."
+      },
+      {
+       "id": "alltag-g5-t05",
+       "wer": "p",
+       "de": "Dann teile ich mir mit dir eine Vorspeise, ja? Hier gibt es nur große Portionen."
+      },
+      {
+       "id": "alltag-g5-t06",
+       "wer": "ich",
+       "es": "Di que sería estupendo, y que no lo sabías.",
+       "modell": "Das wäre super. Tut mir leid, das wusste ich nicht.",
+       "akzeptiert": [
+        "Das wäre super. Tut mir leid, das wusste ich nicht.",
+        "Das wäre super, dann teilen wir. Tut mir leid, das wusste ich nicht.",
+        "Das wäre super. Es tut mir leid, das wusste ich nicht."
+       ],
+       "luecken": [
+        "super",
+        "wusste"
+       ],
+       "hinweis": "Repetir frases hechas está bien: así se quedan."
+      },
+      {
+       "id": "alltag-g5-t07",
+       "wer": "p",
+       "de": "Kein Wunder, du bist ja zum ersten Mal hier. Ich bestelle, ja?"
+      },
+      {
+       "id": "alltag-g5-t08",
+       "wer": "ich",
+       "es": "Di que sí y pide también agua sin gas para los dos.",
+       "modell": "Ja, bestell ruhig. Und bitte zweimal stilles Wasser.",
+       "akzeptiert": [
+        "Ja, bestell ruhig. Und bitte zweimal stilles Wasser.",
+        "Ja, bestell ruhig. Und bitte zwei stille Wasser.",
+        "Ja, bestell du. Und bitte zweimal stilles Wasser."
+       ],
+       "luecken": [
+        "bestell",
+        "Wasser"
+       ],
+       "hinweis": "«stilles Wasser» = agua sin gas."
+      },
+      {
+       "id": "alltag-g5-t09",
+       "wer": "p",
+       "de": "Mache ich … So. Und, wie läuft es bei dir auf der Arbeit?"
+      },
+      {
+       "id": "alltag-g5-t10",
+       "wer": "ich",
+       "es": "Di que mejor que el mes pasado, porque por fin hay gente nueva.",
+       "modell": "Besser als letzten Monat, weil wir endlich neue Leute haben.",
+       "akzeptiert": [
+        "Besser als letzten Monat, weil wir endlich neue Leute haben.",
+        "Besser als im letzten Monat, weil wir endlich neue Leute haben.",
+        "Besser als letzten Monat, denn wir haben endlich neue Leute."
+       ],
+       "luecken": [
+        "Besser",
+        "Leute"
+       ],
+       "hinweis": "«besser als» + acusativo de tiempo: letzten Monat."
+      },
+      {
+       "id": "alltag-g5-t11",
+       "wer": "p",
+       "de": "Das freut mich. Bei mir ist gerade ziemlich viel los, ehrlich gesagt."
+      },
+      {
+       "id": "alltag-g5-t12",
+       "wer": "ich",
+       "es": "Pregunta si le apetecería que quedarais más a menudo.",
+       "modell": "Hättest du Lust, dass wir uns öfter treffen?",
+       "akzeptiert": [
+        "Hättest du Lust, dass wir uns öfter treffen?",
+        "Hättest du Lust, dass wir uns öfter sehen?",
+        "Hättest du vielleicht Lust, dass wir uns öfter treffen?"
+       ],
+       "luecken": [
+        "Lust",
+        "treffen"
+       ],
+       "hinweis": "«Hättest du Lust …?» = ¿te apetecería…? (Konjunktiv II)."
+      },
+      {
+       "id": "alltag-g5-t13",
+       "wer": "p",
+       "de": "Unbedingt. Sonst vergeht wieder ein halbes Jahr. Sollen wir zahlen?"
+      },
+      {
+       "id": "alltag-g5-t14",
+       "wer": "ich",
+       "es": "Pregunta si pagáis por separado y llama a la camarera.",
+       "modell": "Zahlen wir getrennt? Ich winke mal der Bedienung.",
+       "akzeptiert": [
+        "Zahlen wir getrennt? Ich winke mal der Bedienung.",
+        "Zahlen wir getrennt? Ich winke der Bedienung.",
+        "Zahlen wir getrennt? Ich mache der Bedienung ein Zeichen."
+       ],
+       "luecken": [
+        "getrennt",
+        "Bedienung"
+       ],
+       "hinweis": "«getrennt zahlen» = pagar por separado."
+      },
+      {
+       "id": "alltag-g5-t15",
+       "wer": "p",
+       "de": "Danke, dass du mitgedacht hast. Ich habe nämlich nur Karte dabei."
+      },
+      {
+       "id": "alltag-g5-t16",
+       "wer": "ich",
+       "es": "Agradece a la camarera su esfuerzo cuando trae la cuenta.",
+       "modell": "Vielen Dank für Ihre Mühe. Wir zahlen bitte getrennt.",
+       "akzeptiert": [
+        "Vielen Dank für Ihre Mühe. Wir zahlen bitte getrennt.",
+        "Vielen Dank für Ihre Mühe, wir zahlen bitte getrennt.",
+        "Vielen Dank für Ihre Mühe. Könnten wir bitte getrennt zahlen?"
+       ],
+       "luecken": [
+        "Mühe",
+        "getrennt"
+       ],
+       "hinweis": "Al personal se le habla de «Sie», aunque la amiga sea «du»."
+      },
+      {
+       "id": "alltag-g5-t17",
+       "wer": "p",
+       "de": "So, erledigt. Und jetzt? Der Film fängt in zwanzig Minuten an."
+      },
+      {
+       "id": "alltag-g5-t18",
+       "wer": "ich",
+       "es": "Di que si vais andando deprisa, llegáis justo.",
+       "modell": "Wenn wir schnell gehen, schaffen wir es gerade noch.",
+       "akzeptiert": [
+        "Wenn wir schnell gehen, schaffen wir es gerade noch.",
+        "Wenn wir zügig gehen, schaffen wir es gerade noch.",
+        "Wenn wir schnell laufen, schaffen wir es gerade noch."
+       ],
+       "luecken": [
+        "gehen",
+        "schaffen"
+       ],
+       "hinweis": "«es schaffen» = conseguirlo, llegar a tiempo."
+      },
+      {
+       "id": "alltag-g5-t19",
+       "wer": "p",
+       "de": "Dann los! Karten habe ich schon online gekauft."
+      },
+      {
+       "id": "alltag-g5-t20",
+       "wer": "ich",
+       "es": "Di que lo repetís, que ha sido una tarde estupenda.",
+       "modell": "Das machen wir wieder, das war ein schöner Abend.",
+       "akzeptiert": [
+        "Das machen wir wieder, das war ein schöner Abend.",
+        "Das machen wir wieder, es war ein schöner Abend.",
+        "Das machen wir bald wieder, das war ein schöner Abend."
+       ],
+       "luecken": [
+        "wieder",
+        "Abend"
+       ],
+       "hinweis": "«Das machen wir wieder» cierra el plan con ganas de repetir."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kollegen",
+   "emoji": "👷",
+   "titel": "Mit den Kollegen",
+   "es": "Charla con los compañeros",
+   "hinweis": "Fin de semana, pausa, pedir un favor, aclarar un malentendido y despedirse.",
+   "gespraeche": [
+    {
+     "id": "kollegen-g1",
+     "nr": 1,
+     "titel": "Montagmorgen",
+     "es": "Un compañero pregunta por tu fin de semana.",
+     "partner": "Marek, Kollege",
+     "ausdruecke": [
+      {
+       "de": "Wie war dein Wochenende",
+       "es": "¿Qué tal el fin de semana?"
+      },
+      {
+       "de": "Bei mir war nicht viel los",
+       "es": "Yo no hice gran cosa"
+      },
+      {
+       "de": "Und bei dir",
+       "es": "¿Y tú?"
+      },
+      {
+       "de": "Das klingt gut",
+       "es": "Suena bien"
+      },
+      {
+       "de": "Da beneide ich dich",
+       "es": "Te envidio"
+      },
+      {
+       "de": "Dann mal los",
+       "es": "¡Venga, al lío!"
+      }
+     ],
+     "turns": [
+      {
+       "id": "kollegen-g1-t01",
+       "wer": "p",
+       "de": "Morgen! Na, gut erholt?"
+      },
+      {
+       "id": "kollegen-g1-t02",
+       "wer": "ich",
+       "es": "Saluda y pregúntale qué tal su fin de semana.",
+       "modell": "Morgen! Wie war dein Wochenende?",
+       "akzeptiert": [
+        "Morgen! Wie war dein Wochenende?",
+        "Guten Morgen! Wie war dein Wochenende?",
+        "Morgen! Und wie war dein Wochenende?"
+       ],
+       "luecken": [
+        "Wie",
+        "Wochenende"
+       ],
+       "hinweis": "Entre compañeros basta «Morgen!» sin más."
+      },
+      {
+       "id": "kollegen-g1-t03",
+       "wer": "p",
+       "de": "Richtig gut. Wir waren mit den Kindern am See, zwei Tage Zelten."
+      },
+      {
+       "id": "kollegen-g1-t04",
+       "wer": "ich",
+       "es": "Di que suena bien y que tú no hiciste gran cosa.",
+       "modell": "Das klingt gut. Bei mir war nicht viel los.",
+       "akzeptiert": [
+        "Das klingt gut. Bei mir war nicht viel los.",
+        "Das klingt gut! Bei mir war dagegen nicht viel los.",
+        "Das klingt wirklich gut. Bei mir war nicht viel los."
+       ],
+       "luecken": [
+        "klingt",
+        "los"
+       ],
+       "hinweis": "«Es ist viel los» = hay mucho movimiento."
+      },
+      {
+       "id": "kollegen-g1-t05",
+       "wer": "p",
+       "de": "Gar nichts gemacht? Auch mal schön, ehrlich gesagt."
+      },
+      {
+       "id": "kollegen-g1-t06",
+       "wer": "ich",
+       "es": "Di que dormiste mucho y arreglaste la bici, y pregunta otra vez por él.",
+       "modell": "Ich habe viel geschlafen und das Rad repariert. Und bei dir, war es warm?",
+       "akzeptiert": [
+        "Ich habe viel geschlafen und das Rad repariert. Und bei dir, war es warm?",
+        "Ich habe viel geschlafen und mein Rad repariert. Und bei dir, war es warm?",
+        "Ich habe lange geschlafen und das Rad repariert. Und bei dir, war es warm?"
+       ],
+       "luecken": [
+        "geschlafen",
+        "repariert"
+       ],
+       "hinweis": "Perfekt con «haben» para las dos acciones."
+      },
+      {
+       "id": "kollegen-g1-t07",
+       "wer": "p",
+       "de": "Sehr warm, wir konnten sogar schwimmen. Die Kinder wollten gar nicht mehr raus."
+      },
+      {
+       "id": "kollegen-g1-t08",
+       "wer": "ich",
+       "es": "Di que le envidias y que hay que empezar a trabajar.",
+       "modell": "Da beneide ich dich. Dann mal los, die Arbeit wartet.",
+       "akzeptiert": [
+        "Da beneide ich dich. Dann mal los, die Arbeit wartet.",
+        "Da beneide ich dich wirklich. Dann mal los, die Arbeit wartet.",
+        "Da beneide ich dich. Also dann mal los, die Arbeit wartet."
+       ],
+       "luecken": [
+        "beneide",
+        "los"
+       ],
+       "hinweis": "«jemanden beneiden» con acusativo: ich beneide dich."
+      },
+      {
+       "id": "kollegen-g1-t09",
+       "wer": "p",
+       "de": "Stimmt. Bis später in der Pause!"
+      }
+     ]
+    },
+    {
+     "id": "kollegen-g2",
+     "nr": 2,
+     "titel": "In der Pause",
+     "es": "Cinco minutos de charla en la pausa.",
+     "partner": "Dilara, Kollegin",
+     "ausdruecke": [
+      {
+       "de": "Bei mir war nicht viel los",
+       "es": "Yo no hice gran cosa"
+      },
+      {
+       "de": "Und bei dir",
+       "es": "¿Y tú?"
+      },
+      {
+       "de": "Das klingt gut",
+       "es": "Suena bien"
+      },
+      {
+       "de": "Da beneide ich dich",
+       "es": "Te envidio"
+      },
+      {
+       "de": "Ich bin ziemlich kaputt",
+       "es": "Estoy bastante hecho polvo"
+      },
+      {
+       "de": "Setz dich doch dazu",
+       "es": "Siéntate con nosotros"
+      }
+     ],
+     "turns": [
+      {
+       "id": "kollegen-g2-t01",
+       "wer": "p",
+       "de": "Ist hier noch frei? Überall sitzt schon jemand."
+      },
+      {
+       "id": "kollegen-g2-t02",
+       "wer": "ich",
+       "es": "Dile que se siente con vosotros, que hay sitio de sobra.",
+       "modell": "Klar, setz dich doch dazu, hier ist genug Platz.",
+       "akzeptiert": [
+        "Klar, setz dich doch dazu, hier ist genug Platz.",
+        "Natürlich, setz dich doch dazu, hier ist genug Platz.",
+        "Klar, setz dich doch dazu, es ist genug Platz da."
+       ],
+       "luecken": [
+        "setz",
+        "Platz"
+       ],
+       "hinweis": "Imperativo informal: «setz dich» (sin -e)."
+      },
+      {
+       "id": "kollegen-g2-t03",
+       "wer": "p",
+       "de": "Danke. Puh, heute ist echt viel zu tun. Wie läuft es bei dir?"
+      },
+      {
+       "id": "kollegen-g2-t04",
+       "wer": "ich",
+       "es": "Di que estás bastante hecho polvo porque la máquina estuvo parada.",
+       "modell": "Ich bin ziemlich kaputt, weil die Maschine stillstand.",
+       "akzeptiert": [
+        "Ich bin ziemlich kaputt, weil die Maschine stillstand.",
+        "Ich bin ziemlich kaputt, weil die Maschine stillgestanden hat.",
+        "Ich bin ziemlich kaputt, denn die Maschine stand still."
+       ],
+       "luecken": [
+        "kaputt",
+        "stillstand"
+       ],
+       "hinweis": "«stillstehen» = estar parado; en la subordinada va al final."
+      },
+      {
+       "id": "kollegen-g2-t05",
+       "wer": "p",
+       "de": "Schon wieder? Letzte Woche stand sie doch auch. War am Montag auch so viel los?"
+      },
+      {
+       "id": "kollegen-g2-t06",
+       "wer": "ich",
+       "es": "Di que el lunes no, que ese día no hubo mucho lío, y pregunta por ella.",
+       "modell": "Nein, am Montag nicht. Bei mir war nicht viel los. Und bei dir?",
+       "akzeptiert": [
+        "Nein, am Montag nicht. Bei mir war nicht viel los. Und bei dir?",
+        "Nein, am Montag war es ruhig. Bei mir war nicht viel los. Und bei dir?",
+        "Nein, Montag ging es. Bei mir war nicht viel los. Und bei dir?"
+       ],
+       "luecken": [
+        "Montag",
+        "los"
+       ],
+       "hinweis": "Tras «am Montag» el verbo va en segunda posición."
+      },
+      {
+       "id": "kollegen-g2-t07",
+       "wer": "p",
+       "de": "Bei mir ist gerade Urlaub geplant. Drei Wochen, ab Juli."
+      },
+      {
+       "id": "kollegen-g2-t08",
+       "wer": "ich",
+       "es": "Di que suena bien y que la envidias.",
+       "modell": "Das klingt gut. Da beneide ich dich.",
+       "akzeptiert": [
+        "Das klingt gut. Da beneide ich dich.",
+        "Das klingt gut, da beneide ich dich.",
+        "Das klingt sehr gut. Da beneide ich dich wirklich."
+       ],
+       "luecken": [
+        "klingt",
+        "beneide"
+       ],
+       "hinweis": "Dos frases cortas seguidas suenan muy naturales."
+      },
+      {
+       "id": "kollegen-g2-t09",
+       "wer": "p",
+       "de": "Nimm du doch auch frei. Im August ist hier eh wenig los."
+      },
+      {
+       "id": "kollegen-g2-t10",
+       "wer": "ich",
+       "es": "Di que lo pensarás, pero que antes tienes que hablar con el jefe de turno.",
+       "modell": "Das überlege ich mir, aber vorher muss ich mit dem Schichtleiter reden.",
+       "akzeptiert": [
+        "Das überlege ich mir, aber vorher muss ich mit dem Schichtleiter reden.",
+        "Das überlege ich mir, zuerst muss ich aber mit dem Schichtleiter reden.",
+        "Das überlege ich mir, aber vorher muss ich mit dem Schichtleiter sprechen."
+       ],
+       "luecken": [
+        "überlege",
+        "reden"
+       ],
+       "hinweis": "«sich etwas überlegen» = pensárselo."
+      },
+      {
+       "id": "kollegen-g2-t11",
+       "wer": "p",
+       "de": "Mach das früh, sonst sind alle Wochen weg."
+      }
+     ]
+    },
+    {
+     "id": "kollegen-g3",
+     "nr": 3,
+     "titel": "Ein Gefallen",
+     "es": "Necesitas cambiar un turno y pides un favor.",
+     "partner": "Kerstin, Kollegin",
+     "ausdruecke": [
+      {
+       "de": "Und bei dir",
+       "es": "¿Y tú?"
+      },
+      {
+       "de": "Das klingt gut",
+       "es": "Suena bien"
+      },
+      {
+       "de": "Da beneide ich dich",
+       "es": "Te envidio"
+      },
+      {
+       "de": "Dann mal los",
+       "es": "¡Venga, al lío!"
+      },
+      {
+       "de": "Kannst du mir einen Gefallen tun",
+       "es": "¿Me puedes hacer un favor?"
+      },
+      {
+       "de": "Es ist mir unangenehm, aber",
+       "es": "Me da apuro, pero"
+      },
+      {
+       "de": "Ich revanchiere mich",
+       "es": "Te lo devuelvo"
+      }
+     ],
+     "turns": [
+      {
+       "id": "kollegen-g3-t01",
+       "wer": "p",
+       "de": "Du schaust so, als ob du etwas willst. Stimmt's?"
+      },
+      {
+       "id": "kollegen-g3-t02",
+       "wer": "ich",
+       "es": "Pregunta si te puede hacer un favor: necesitas cambiar el turno del jueves.",
+       "modell": "Kannst du mir einen Gefallen tun? Ich müsste am Donnerstag die Schicht tauschen.",
+       "akzeptiert": [
+        "Kannst du mir einen Gefallen tun? Ich müsste am Donnerstag die Schicht tauschen.",
+        "Kannst du mir einen Gefallen tun? Ich müsste am Donnerstag tauschen.",
+        "Kannst du mir einen Gefallen tun? Am Donnerstag müsste ich die Schicht tauschen."
+       ],
+       "luecken": [
+        "Gefallen",
+        "tauschen"
+       ],
+       "hinweis": "«müsste» (Konjunktiv II) suaviza la petición."
+      },
+      {
+       "id": "kollegen-g3-t03",
+       "wer": "p",
+       "de": "Donnerstag? Da wollte ich eigentlich früher weg."
+      },
+      {
+       "id": "kollegen-g3-t04",
+       "wer": "ich",
+       "es": "Di que te da apuro, pero que tienes cita en el médico.",
+       "modell": "Es ist mir unangenehm, aber ich habe einen Arzttermin bekommen.",
+       "akzeptiert": [
+        "Es ist mir unangenehm, aber ich habe einen Arzttermin bekommen.",
+        "Es ist mir unangenehm, aber ich habe endlich einen Arzttermin bekommen.",
+        "Es ist mir unangenehm, aber ich habe einen Termin beim Arzt bekommen."
+       ],
+       "luecken": [
+        "unangenehm",
+        "Arzttermin"
+       ],
+       "hinweis": "«Es ist mir unangenehm» = me da apuro, me sabe mal."
+      },
+      {
+       "id": "kollegen-g3-t05",
+       "wer": "p",
+       "de": "Ach so, das ist etwas anderes. Termine bekommt man ja kaum."
+      },
+      {
+       "id": "kollegen-g3-t06",
+       "wer": "ich",
+       "es": "Di que lo sabes, que esperaste seis semanas por esa cita.",
+       "modell": "Ich weiß, auf diesen Termin habe ich sechs Wochen gewartet.",
+       "akzeptiert": [
+        "Ich weiß, auf diesen Termin habe ich sechs Wochen gewartet.",
+        "Ich weiß, auf den Termin habe ich sechs Wochen gewartet.",
+        "Ich weiß, ich habe auf diesen Termin sechs Wochen gewartet."
+       ],
+       "luecken": [
+        "weiß",
+        "gewartet"
+       ],
+       "hinweis": "«auf etwas warten» con acusativo: auf diesen Termin."
+      },
+      {
+       "id": "kollegen-g3-t07",
+       "wer": "p",
+       "de": "Gut, ich mache den Donnerstag. Dafür gehst du am Samstag für mich rein."
+      },
+      {
+       "id": "kollegen-g3-t08",
+       "wer": "ich",
+       "es": "Di que suena bien y que te parece justo, y pregunta si a ella le va bien el sábado.",
+       "modell": "Das klingt gut, das finde ich fair. Und bei dir, passt der Samstag?",
+       "akzeptiert": [
+        "Das klingt gut, das finde ich fair. Und bei dir, passt der Samstag?",
+        "Das klingt gut, das finde ich fair. Und bei dir, geht der Samstag?",
+        "Das klingt gut und ich finde es fair. Und bei dir, passt der Samstag?"
+       ],
+       "luecken": [
+        "klingt",
+        "Samstag"
+       ],
+       "hinweis": "«fair» se usa tal cual en alemán hablado."
+      },
+      {
+       "id": "kollegen-g3-t09",
+       "wer": "p",
+       "de": "Samstag ist kein Problem, da schlafe ich sowieso aus. Ich trage uns beide gleich in den Plan ein."
+      },
+      {
+       "id": "kollegen-g3-t10",
+       "wer": "ich",
+       "es": "Dile que la envidias y que se lo devolverás cuando necesite algo.",
+       "modell": "Da beneide ich dich. Ich revanchiere mich, wenn du mal etwas brauchst.",
+       "akzeptiert": [
+        "Da beneide ich dich. Ich revanchiere mich, wenn du mal etwas brauchst.",
+        "Da beneide ich dich! Ich revanchiere mich, sobald du mal etwas brauchst.",
+        "Da beneide ich dich. Ich revanchiere mich bestimmt, wenn du etwas brauchst."
+       ],
+       "luecken": [
+        "beneide",
+        "revanchiere"
+       ],
+       "hinweis": "«sich revanchieren» = devolver el favor."
+      },
+      {
+       "id": "kollegen-g3-t11",
+       "wer": "p",
+       "de": "Darauf komme ich zurück, verlass dich drauf!"
+      },
+      {
+       "id": "kollegen-g3-t12",
+       "wer": "ich",
+       "es": "Di que estás seguro de ello y que hay que volver al trabajo.",
+       "modell": "Davon gehe ich aus. Dann mal los, sonst merkt es der Chef.",
+       "akzeptiert": [
+        "Davon gehe ich aus. Dann mal los, sonst merkt es der Chef.",
+        "Davon gehe ich aus. Dann mal los, sonst merkt es noch der Chef.",
+        "Davon gehe ich fest aus. Dann mal los, sonst merkt es der Chef."
+       ],
+       "luecken": [
+        "aus",
+        "los"
+       ],
+       "hinweis": "«von etwas ausgehen» = dar algo por hecho."
+      },
+      {
+       "id": "kollegen-g3-t13",
+       "wer": "p",
+       "de": "Der merkt sowieso alles. Bis Donnerstag!"
+      }
+     ]
+    },
+    {
+     "id": "kollegen-g4",
+     "nr": 4,
+     "titel": "Ein Missverständnis",
+     "es": "Alguien ha entendido mal lo que dijiste.",
+     "partner": "Thomas, Kollege",
+     "ausdruecke": [
+      {
+       "de": "Und bei dir",
+       "es": "¿Y tú?"
+      },
+      {
+       "de": "Das klingt gut",
+       "es": "Suena bien"
+      },
+      {
+       "de": "Dann mal los",
+       "es": "¡Venga, al lío!"
+      },
+      {
+       "de": "Es ist mir unangenehm, aber",
+       "es": "Me da apuro, pero"
+      },
+      {
+       "de": "So war das nicht gemeint",
+       "es": "No lo dije con esa intención"
+      },
+      {
+       "de": "Ich glaube, da gab es ein Missverständnis",
+       "es": "Creo que ha habido un malentendido"
+      },
+      {
+       "de": "Es tut mir leid, wenn",
+       "es": "Lo siento si"
+      },
+      {
+       "de": "Lass uns das klären",
+       "es": "Vamos a aclararlo"
+      }
+     ],
+     "turns": [
+      {
+       "id": "kollegen-g4-t01",
+       "wer": "p",
+       "de": "Kurz unter uns: Warum hast du dich bei der Leitung über mich beschwert?"
+      },
+      {
+       "id": "kollegen-g4-t02",
+       "wer": "ich",
+       "es": "Di que crees que ha habido un malentendido, que no lo dijiste con esa intención.",
+       "modell": "Es ist mir unangenehm, aber ich glaube, da gab es ein Missverständnis. So war das nicht gemeint.",
+       "akzeptiert": [
+        "Es ist mir unangenehm, aber ich glaube, da gab es ein Missverständnis. So war das nicht gemeint.",
+        "Es ist mir unangenehm, aber ich glaube, da gab es ein Missverständnis. Gemeint war das so nicht.",
+        "Es ist mir unangenehm, aber ich glaube, da gab es ein Missverständnis, denn so war das nicht gemeint."
+       ],
+       "luecken": [
+        "Missverständnis",
+        "gemeint"
+       ],
+       "hinweis": "«So war das nicht gemeint» es la frase clave para deshacer un malentendido."
+      },
+      {
+       "id": "kollegen-g4-t03",
+       "wer": "p",
+       "de": "Es stand aber schwarz auf weiß da, dass die Übergabe nicht funktioniert hat."
+      },
+      {
+       "id": "kollegen-g4-t04",
+       "wer": "ich",
+       "es": "Di que el correo que escribiste iba sobre el proceso, no sobre él.",
+       "modell": "In der Mail, die ich geschrieben habe, ging es um den Ablauf, nicht um dich.",
+       "akzeptiert": [
+        "In der Mail, die ich geschrieben habe, ging es um den Ablauf, nicht um dich.",
+        "In der Mail, die ich geschrieben habe, ging es um den Ablauf und nicht um dich.",
+        "In meiner Mail ging es um den Ablauf, den wir vereinbart haben, nicht um dich."
+       ],
+       "luecken": [
+        "die",
+        "Ablauf"
+       ],
+       "hinweis": "Relativo en acusativo: die Mail, die ich geschrieben habe."
+      },
+      {
+       "id": "kollegen-g4-t05",
+       "wer": "p",
+       "de": "So liest sich das nicht. Bei mir kam an: Thomas hat gepennt."
+      },
+      {
+       "id": "kollegen-g4-t06",
+       "wer": "ich",
+       "es": "Di que lo sientes si sonó así, porque no era tu intención.",
+       "modell": "Es tut mir leid, wenn es so geklungen hat, denn das wollte ich nicht.",
+       "akzeptiert": [
+        "Es tut mir leid, wenn es so geklungen hat, denn das wollte ich nicht.",
+        "Es tut mir leid, wenn es so geklungen hat, weil ich das nicht wollte.",
+        "Es tut mir wirklich leid, wenn es so geklungen hat, denn das wollte ich nicht."
+       ],
+       "luecken": [
+        "leid",
+        "wollte"
+       ],
+       "hinweis": "«Es tut mir leid, wenn …» reconoce el efecto sin rendirse en lo tuyo."
+      },
+      {
+       "id": "kollegen-g4-t07",
+       "wer": "p",
+       "de": "Und jetzt? Die Leitung hat mich schon angesprochen."
+      },
+      {
+       "id": "kollegen-g4-t08",
+       "wer": "ich",
+       "es": "Di que lo aclararéis juntos, y que tú mismo hablas con la dirección.",
+       "modell": "Lass uns das klären, ich rede selbst mit der Leitung.",
+       "akzeptiert": [
+        "Lass uns das klären, ich rede selbst mit der Leitung.",
+        "Lass uns das klären, ich spreche selbst mit der Leitung.",
+        "Lass uns das zusammen klären, ich rede selbst mit der Leitung."
+       ],
+       "luecken": [
+        "klären",
+        "Leitung"
+       ],
+       "hinweis": "«Lass uns …» propone actuar juntos."
+      },
+      {
+       "id": "kollegen-g4-t09",
+       "wer": "p",
+       "de": "Das würdest du machen? Ich dachte schon, das bleibt an mir hängen."
+      },
+      {
+       "id": "kollegen-g4-t10",
+       "wer": "ich",
+       "es": "Di que por supuesto, porque la entrega se organizó mal por todos.",
+       "modell": "Natürlich, weil die Übergabe von uns allen schlecht organisiert wurde.",
+       "akzeptiert": [
+        "Natürlich, weil die Übergabe von uns allen schlecht organisiert wurde.",
+        "Natürlich, denn die Übergabe wurde von uns allen schlecht organisiert.",
+        "Selbstverständlich, weil die Übergabe von uns allen schlecht organisiert wurde."
+       ],
+       "luecken": [
+        "Übergabe",
+        "wurde"
+       ],
+       "hinweis": "Pasiva con agente: von uns allen … organisiert wurde."
+      },
+      {
+       "id": "kollegen-g4-t11",
+       "wer": "p",
+       "de": "Das sieht oben aber keiner so."
+      },
+      {
+       "id": "kollegen-g4-t12",
+       "wer": "ich",
+       "es": "Propón que escribáis juntos una propuesta para la entrega.",
+       "modell": "Wir könnten zusammen einen Vorschlag für die Übergabe schreiben.",
+       "akzeptiert": [
+        "Wir könnten zusammen einen Vorschlag für die Übergabe schreiben.",
+        "Wir könnten gemeinsam einen Vorschlag für die Übergabe schreiben.",
+        "Wir könnten zusammen einen Vorschlag zur Übergabe schreiben."
+       ],
+       "luecken": [
+        "könnten",
+        "Vorschlag"
+       ],
+       "hinweis": "«Wir könnten …» convierte el conflicto en trabajo en común."
+      },
+      {
+       "id": "kollegen-g4-t13",
+       "wer": "p",
+       "de": "Das klingt besser als streiten. Und bei dir? Hast du Zeit dafür?"
+      },
+      {
+       "id": "kollegen-g4-t14",
+       "wer": "ich",
+       "es": "Di que sacas tiempo mañana por la mañana y pregunta si a él también le va bien.",
+       "modell": "Morgen früh nehme ich mir die Zeit. Und bei dir, geht das auch?",
+       "akzeptiert": [
+        "Morgen früh nehme ich mir die Zeit. Und bei dir, geht das auch?",
+        "Morgen früh nehme ich mir dafür Zeit. Und bei dir, geht das auch?",
+        "Morgen Vormittag nehme ich mir die Zeit. Und bei dir, geht das auch?"
+       ],
+       "luecken": [
+        "früh",
+        "Zeit"
+       ],
+       "hinweis": "«sich Zeit nehmen» = sacar tiempo."
+      },
+      {
+       "id": "kollegen-g4-t15",
+       "wer": "p",
+       "de": "Gut. Ehrlich gesagt bin ich froh, dass wir geredet haben."
+      },
+      {
+       "id": "kollegen-g4-t16",
+       "wer": "ich",
+       "es": "Di que suena bien y que hay que volver al trabajo.",
+       "modell": "Das klingt gut. Dann mal los, die Schicht läuft.",
+       "akzeptiert": [
+        "Das klingt gut. Dann mal los, die Schicht läuft.",
+        "Das klingt gut. Dann mal los, unsere Schicht läuft.",
+        "Das klingt gut. Also dann mal los, die Schicht läuft."
+       ],
+       "luecken": [
+        "klingt",
+        "Schicht"
+       ],
+       "hinweis": "Cerrar con una frase corta evita volver a abrir el tema."
+      }
+     ]
+    },
+    {
+     "id": "kollegen-g5",
+     "nr": 5,
+     "titel": "Abschied von einer Kollegin",
+     "es": "Dilara se va de la empresa y te despides.",
+     "partner": "Dilara, Kollegin",
+     "ausdruecke": [
+      {
+       "de": "Das klingt gut",
+       "es": "Suena bien"
+      },
+      {
+       "de": "Da beneide ich dich",
+       "es": "Te envidio"
+      },
+      {
+       "de": "Es ist mir unangenehm, aber",
+       "es": "Me da apuro, pero"
+      },
+      {
+       "de": "Kannst du mir einen Gefallen tun",
+       "es": "¿Me puedes hacer un favor?"
+      },
+      {
+       "de": "Ich hätte nicht gedacht, dass du",
+       "es": "No pensaba que tú"
+      },
+      {
+       "de": "Schade, dass du gehst",
+       "es": "Qué pena que te vayas"
+      },
+      {
+       "de": "bleiben wir in Kontakt",
+       "es": "seguimos en contacto"
+      },
+      {
+       "de": "Alles Gute für dich",
+       "es": "Que te vaya muy bien"
+      }
+     ],
+     "turns": [
+      {
+       "id": "kollegen-g5-t01",
+       "wer": "p",
+       "de": "Du hast es bestimmt schon gehört: Freitag ist mein letzter Tag."
+      },
+      {
+       "id": "kollegen-g5-t02",
+       "wer": "ich",
+       "es": "Di que no pensabas que fuera tan rápido.",
+       "modell": "Ich hätte nicht gedacht, dass du so schnell gehst.",
+       "akzeptiert": [
+        "Ich hätte nicht gedacht, dass du so schnell gehst.",
+        "Ich hätte nicht gedacht, dass du so bald gehst.",
+        "Ich hätte wirklich nicht gedacht, dass du so schnell gehst."
+       ],
+       "luecken": [
+        "hätte",
+        "gehst"
+       ],
+       "hinweis": "Konjunktiv II para una sorpresa: Ich hätte nicht gedacht, dass …"
+      },
+      {
+       "id": "kollegen-g5-t03",
+       "wer": "p",
+       "de": "Ging alles sehr fix. Die neue Stelle ist näher an zu Hause."
+      },
+      {
+       "id": "kollegen-g5-t04",
+       "wer": "ich",
+       "es": "Di que suena bien y que la envidias un poco por el trayecto.",
+       "modell": "Das klingt gut. Da beneide ich dich, so ein kurzer Weg!",
+       "akzeptiert": [
+        "Das klingt gut. Da beneide ich dich, so ein kurzer Weg!",
+        "Das klingt gut. Da beneide ich dich um den kurzen Weg.",
+        "Das klingt gut. Da beneide ich dich wirklich, so ein kurzer Weg!"
+       ],
+       "luecken": [
+        "klingt",
+        "beneide"
+       ],
+       "hinweis": "«Da beneide ich dich» con acusativo; también «um etwas beneiden»."
+      },
+      {
+       "id": "kollegen-g5-t05",
+       "wer": "p",
+       "de": "Zwanzig Minuten mit dem Rad. Vorher war ich jeden Tag zwei Stunden unterwegs."
+      },
+      {
+       "id": "kollegen-g5-t06",
+       "wer": "ich",
+       "es": "Di que qué pena que se vaya, porque trabajabais muy bien juntos.",
+       "modell": "Schade, dass du gehst, weil wir so gut zusammengearbeitet haben.",
+       "akzeptiert": [
+        "Schade, dass du gehst, weil wir so gut zusammengearbeitet haben.",
+        "Schade, dass du gehst, denn wir haben so gut zusammengearbeitet.",
+        "Sehr schade, dass du gehst, weil wir so gut zusammengearbeitet haben."
+       ],
+       "luecken": [
+        "Schade",
+        "zusammengearbeitet"
+       ],
+       "hinweis": "«Schade, dass …» con el verbo al final."
+      },
+      {
+       "id": "kollegen-g5-t07",
+       "wer": "p",
+       "de": "Das fand ich auch. Besonders in der Zeit, als die Halle umgebaut wurde."
+      },
+      {
+       "id": "kollegen-g5-t08",
+       "wer": "ich",
+       "es": "Di que de esa época aprendiste mucho de ella.",
+       "modell": "In der Zeit habe ich viel von dir gelernt.",
+       "akzeptiert": [
+        "In der Zeit habe ich viel von dir gelernt.",
+        "In dieser Zeit habe ich viel von dir gelernt.",
+        "Aus der Zeit habe ich viel von dir mitgenommen."
+       ],
+       "luecken": [
+        "Zeit",
+        "gelernt"
+       ],
+       "hinweis": "«von jemandem lernen» con Dativ."
+      },
+      {
+       "id": "kollegen-g5-t09",
+       "wer": "p",
+       "de": "Das höre ich gern. Wer macht jetzt eigentlich deine Einarbeitung weiter?"
+      },
+      {
+       "id": "kollegen-g5-t10",
+       "wer": "ich",
+       "es": "Di que todavía no se sabe, y que te da apuro, pero que quieres pedirle un favor.",
+       "modell": "Das ist noch nicht entschieden. Es ist mir unangenehm, aber kannst du mir einen Gefallen tun?",
+       "akzeptiert": [
+        "Das ist noch nicht entschieden. Es ist mir unangenehm, aber kannst du mir einen Gefallen tun?",
+        "Das ist noch offen. Es ist mir unangenehm, aber kannst du mir einen Gefallen tun?",
+        "Das ist noch nicht entschieden. Es ist mir unangenehm, aber kannst du mir kurz einen Gefallen tun?"
+       ],
+       "luecken": [
+        "entschieden",
+        "unangenehm"
+       ],
+       "hinweis": "Pasiva: «Das ist noch nicht entschieden» = aún no se ha decidido."
+      },
+      {
+       "id": "kollegen-g5-t11",
+       "wer": "p",
+       "de": "Frag ruhig, ich bin ja noch da."
+      },
+      {
+       "id": "kollegen-g5-t12",
+       "wer": "ich",
+       "es": "Pregunta si podrías escribirle si te atascas con el programa nuevo.",
+       "modell": "Dürfte ich dir schreiben, wenn ich beim neuen Programm nicht weiterkomme?",
+       "akzeptiert": [
+        "Dürfte ich dir schreiben, wenn ich beim neuen Programm nicht weiterkomme?",
+        "Dürfte ich dir schreiben, falls ich beim neuen Programm nicht weiterkomme?",
+        "Könnte ich dir schreiben, wenn ich beim neuen Programm nicht weiterkomme?"
+       ],
+       "luecken": [
+        "Dürfte",
+        "weiterkomme"
+       ],
+       "hinweis": "«Dürfte ich …?» es la pregunta más cuidada que existe."
+      },
+      {
+       "id": "kollegen-g5-t13",
+       "wer": "p",
+       "de": "Klar, jederzeit. Ich gebe dir nachher meine private Nummer."
+      },
+      {
+       "id": "kollegen-g5-t14",
+       "wer": "ich",
+       "es": "Di que te alegra y que así seguís en contacto.",
+       "modell": "Das freut mich, dann bleiben wir in Kontakt.",
+       "akzeptiert": [
+        "Das freut mich, dann bleiben wir in Kontakt.",
+        "Das freut mich, so bleiben wir in Kontakt.",
+        "Das freut mich sehr, dann bleiben wir in Kontakt."
+       ],
+       "luecken": [
+        "freut",
+        "Kontakt"
+       ],
+       "hinweis": "«in Kontakt bleiben» sin artículo."
+      },
+      {
+       "id": "kollegen-g5-t15",
+       "wer": "p",
+       "de": "Unbedingt. Am Freitag bringe ich Kuchen mit, für alle."
+      },
+      {
+       "id": "kollegen-g5-t16",
+       "wer": "ich",
+       "es": "Di que entonces vienes temprano, y pregunta si quiere que traigas algo.",
+       "modell": "Dann komme ich früher. Soll ich etwas mitbringen?",
+       "akzeptiert": [
+        "Dann komme ich früher. Soll ich etwas mitbringen?",
+        "Dann komme ich früher. Soll ich auch etwas mitbringen?",
+        "Dann komme ich eben früher. Soll ich etwas mitbringen?"
+       ],
+       "luecken": [
+        "früher",
+        "mitbringen"
+       ],
+       "hinweis": "«Soll ich …?» ofrece ayuda sin dar por hecho."
+      },
+      {
+       "id": "kollegen-g5-t17",
+       "wer": "p",
+       "de": "Bring deine gute Laune mit, das reicht völlig."
+      },
+      {
+       "id": "kollegen-g5-t18",
+       "wer": "ich",
+       "es": "Di que lo intentarás, aunque el viernes será raro.",
+       "modell": "Das versuche ich, auch wenn der Freitag komisch wird.",
+       "akzeptiert": [
+        "Das versuche ich, auch wenn der Freitag komisch wird.",
+        "Das versuche ich, selbst wenn der Freitag komisch wird.",
+        "Das versuche ich, auch wenn es am Freitag komisch wird."
+       ],
+       "luecken": [
+        "versuche",
+        "komisch"
+       ],
+       "hinweis": "«komisch» aquí = raro, extraño (no gracioso)."
+      },
+      {
+       "id": "kollegen-g5-t19",
+       "wer": "p",
+       "de": "Abschiede sind immer komisch. Aber wir sehen uns ja wieder."
+      },
+      {
+       "id": "kollegen-g5-t20",
+       "wer": "ich",
+       "es": "Deséale que le vaya muy bien en el nuevo puesto.",
+       "modell": "Alles Gute für dich an der neuen Stelle!",
+       "akzeptiert": [
+        "Alles Gute für dich an der neuen Stelle!",
+        "Alles Gute für dich in der neuen Firma!",
+        "Alles Gute für dich im neuen Job!"
+       ],
+       "luecken": [
+        "Gute",
+        "Stelle"
+       ],
+       "hinweis": "«Alles Gute für dich» es la despedida estándar."
       }
      ]
     }

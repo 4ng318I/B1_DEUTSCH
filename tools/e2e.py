@@ -1437,6 +1437,24 @@ with sync_playwright() as p:
     page.wait_for_selector("textarea")
     check(page.locator(".bubble.p").count() == 1, "Gespräche: Runde nur mit den schwachen Sätzen")
 
+    # Nach der letzten Wiederholung (30 Tage) sitzt das Gespräch
+    page.goto(base + "#/gespraeche")   # erst die offene Runde verlassen, dann den Stand setzen
+    page.wait_for_selector("text=Heute dran")
+    page.evaluate("""() => { const k = 'deutschb1:gespraeche', P = JSON.parse(localStorage[k]), z = P.g['staat-g1'];
+        z.ph = 4; z.wdh = 5; z.pos = null;
+        const d = new Date(); d.setDate(d.getDate() - 1); z.due = d.toISOString().slice(0, 10);
+        localStorage[k] = JSON.stringify(P); }""")
+    g_phase(g1["id"], 4)
+    for _ in g1_meine:
+        g_laut()
+    page.wait_for_selector("h2")
+    z = g_stand()
+    check(z["sitzt"] and not z["due"] and page.locator("text=Sitzt").count() >= 1,
+          f"Gespräche: nach der letzten Wiederholung steht „Sitzt“ {z}")
+    page.goto(base + "#/gespraeche/staat")
+    page.wait_for_selector(".grid")
+    check(page.locator(".card .emo", has_text="🏆").count() == 1, "Gespräche: das Thema zeigt das Gespräch als „sitzt“")
+
     # „Heute im echten Leben“: ein Ausdruck wird abgehakt und kommt nicht wieder
     page.goto(base + "#/gespraeche")
     page.wait_for_selector(".echt")

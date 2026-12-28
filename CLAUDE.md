@@ -32,6 +32,7 @@ python tools/screenshots.py        # capturas de docs/img/
 python tools/gen_geschichte.py [kapXX …]  # tools/geschichte/kapXX.py → data/geschichte-kapXX.json
 python tools/gen_uebungen.py [tipo …]     # tools/uebungen/<tipo>.py → data/uebungen-<tipo>.json
 python tools/gen_praxis.py         # data/praxis.json (Práctica extra por capítulo)
+python tools/gespraeche.py         # data/gespraeche.json (Gespräche: 5 temas × 5 conversaciones)
 python tools/gen_kasus.py          # tools/kasus/ → data/kasus.json
 python tools/themen.py             # data/themen.json (Themen: vocabulario, gramática, huecos)
 python tools/satzbau.py            # data/satzbau.json (papeles de las piezas, órdenes extra)
@@ -44,11 +45,12 @@ python tools/make_icons.py         # icons/*.png desde icons/icon.svg
 - `js/`: `content.js` (carga de datos, `NEUE_TYPEN`), `store.js` (progreso, `SCHEMA`, migraciones),
   `scheduler.js` (Leitner, `verfuegbar`), `kapitel.js`, `satzfehler.js`, `views/` (pantallas), `exercises/` (un tipo por archivo).
 - `data/`: frases por bloque (`saetze-<bloque>.json`), `index.json` (bloques y capítulos, `bereit`, `schwelle`),
-  `geschichte-kap01…16.json`, `uebungen-<tipo>.json`, `praxis.json`, `kasus.json`, `satzbau.json`, `etiketten.json`…
+  `geschichte-kap01…16.json`, `uebungen-<tipo>.json`, `praxis.json`, `kasus.json`, `satzbau.json`, `etiketten.json`,
+  `gespraeche.json` (Gespräche)…
 - `data/themen.json` (sección Themen), `data/einbuergerung.json` y `data/ebt/` (catálogo BAMF, importado; no se genera).
 - `tools/`: generadores y pruebas; fuentes en `tools/geschichte/` (kap01–16), `tools/uebungen/` (6 tipos), `tools/kasus/`.
 - `docs/`: `geschichte-plan.md` (plan y dudas de la novela), `uebungstypen-dudas.md` (tipos nuevos y Práctica extra),
-  `kasus-plan.md`, `img/`.
+  `kasus-plan.md`, `gespraeche-dudas.md` (Gespräche), `img/`.
 
 ## Reglas vigentes
 **Publicar**
@@ -84,11 +86,24 @@ python tools/make_icons.py         # icons/*.png desde icons/icon.svg
   nombra y el de su k-…). Kap. 11 (15) y 12 (20): solo reglas de los Kap. 1–10, sin repetir entre ellos.
 - No cuenta para el 70 % ni cambia el estado del capítulo; sin voz alemana se quitan los Diktat.
 
+**Gespräche** (`tools/gespraeche.py`, comprobado por validate.py)
+- 5 temas × 5 conversaciones; mis turnos por conversación: 4, 5, 6, 8 y 10 (165 en total). No reordenar: los IDs
+  salen del orden (`staat-g1-t01`…).
+- Cada turno mío: `es`, `modell`, `akzeptiert` (≥ 2, con el modelo, distintas tras `tools/uebnorm.py`),
+  `luecken` (1–3 palabras del modelo, en su orden) y `hinweis`. La `es` no se repite en todo gespraeche.json.
+- 5–8 `ausdruecke` por conversación, cada una literal en algún modelo. staat/politik/aktuell reutilizan ≥ 4
+  palabras de `data/themen.json`; alltag/kollegen repiten ≥ 4 expresiones de conversaciones anteriores del tema.
+- Sin partidos ni políticos reales, sin noticias concretas ni datos legales; nadie me llama Herr ni Frau.
+- Fases: 80 % a la primera abre la siguiente; la conversación siguiente se abre al superar la fase 3 de la
+  anterior («Trotzdem öffnen» la fuerza). Tras la fase 4: repasos a 1, 3, 7, 14 y 30 días; bajar del 80 % en un
+  repaso devuelve a la fase 3. Las dudas de alemán van a `docs/gespraeche-dudas.md`.
+
 **Almacenamiento** (origen compartido `4ng318i.github.io` con otras apps de Pages)
 - Claves de `localStorage` con prefijo `deutschb1:`; caché `deutschb1-vN`; el SW solo controla `/B1_DEUTSCH/`
   y solo borra sus cachés.
-- Themen y Einbürgerungstest guardan aparte (`deutschb1:themen`, `deutschb1:ebt`); `BEREICHE` en `js/store.js` los
-  incluye en exportar, importar y borrar.
+- Themen, Einbürgerungstest y Gespräche guardan aparte (`deutschb1:themen`, `deutschb1:ebt`,
+  `deutschb1:gespraeche`); `BEREICHE` en `js/store.js` los incluye en exportar, importar y borrar.
+  Al importar, Gespräche se fusiona por el estado más avanzado (sitzt, repaso, fase) y la mejor cuota.
 - `deutschb1:stimme-ok` («1») marca que el usuario confirmó oír el alemán aunque `getVoices()` no dé ninguna voz
   «de» (Android con SherpaTTS). Depende del dispositivo: va en `js/speech.js`, no en `S.settings` ni en el export.
 - Progreso con esquema `SCHEMA = 2` en `js/store.js`; un cambio de formato exige migración en `MIGRATIONS`
