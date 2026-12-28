@@ -66,7 +66,7 @@ function aufgabe(it, fertig) {
 }
 
 function runde(root, items, titel) {
-  let pos = 0, richtig0 = lesen().tage[today()] || 0;
+  let pos = 0;
   const zeig = () => {
     if (pos >= items.length) {
       const P = lesen();
@@ -81,13 +81,13 @@ function runde(root, items, titel) {
       h('div', { class: 'meter' }, h('i', { style: `width:${pct(pos, items.length)}%` })),
       aufgabe(items[pos], () => { pos++; zeig(); }));
   };
-  void richtig0; zeig();
+  zeig();
 }
 
 function uebersicht(root) {
   const P = lesen(), a = alle(), f = faellig(P, a), neu = a.filter(i => !P.b[i.id]);
   const heute = P.tage[today()] || 0;
-  put(root, h('h1', {}, '🧩 Themen'),
+  put(root, h('h1', {}, '🌍 Themen'),
     h('p', { class: 'muted' }, 'Wortschatz, Grammatik und Aufgaben zu Themen außerhalb der Arbeit. Alle Namen sind erfunden.'),
     h('div', { class: 'card c-geschichte' },
       h('h3', {}, h('span', { class: 'emo' }, '📅'), 'Tägliche Runde'),
@@ -113,8 +113,8 @@ function thema(root, t) {
     h('ul', { class: 'plain' }, g.beispiele.map(b => h('li', {}, b, ' ', speakBtn(b)))),
     h('ul', { class: 'plain fehler' }, g.fehler.map(b => h('li', {}, b))),
     h('h2', {}, '📚 Wörter'),
-    h('table', { class: 't' }, t.items.filter(i => i.typ === 'wort').map(w =>
-      h('tr', {}, h('td', {}, h('b', {}, w.de), ' ', speakBtn(w.de)), h('td', {}, w.es), h('td', { class: 'muted small' }, w.bsp)))));
+    h('table', { class: 't themen-w' }, t.items.filter(i => i.typ === 'wort').map(w =>
+      h('tr', {}, h('td', {}, h('b', {}, w.de), ' ', speakBtn(w.de), h('div', { class: 'muted small' }, w.bsp)), h('td', {}, w.es)))));
 }
 
 export async function themenView(root, arg, params) {
@@ -124,8 +124,7 @@ export async function themenView(root, arg, params) {
   const P = lesen();
   if (params.heute) {
     const a = alle(), f = shuffle(faellig(P, a)), neu = a.filter(i => !P.b[i.id]);
-    // Neues in Textreihenfolge, aber Wörter vor Lücken eines Themas bleiben gemischt
-    const items = [...f, ...neu.sort(() => Math.random() - .5)].slice(0, TAGESZIEL);
+    const items = [...f, ...shuffle(neu)].slice(0, TAGESZIEL);
     return items.length ? runde(root, items, 'Heute') : put(root, h('a', { href: '#/themen', class: 'back' }, '← Themen'), h('p', {}, '🎉 Alles erledigt.'));
   }
   const t = D.themen.find(x => x.id === arg);

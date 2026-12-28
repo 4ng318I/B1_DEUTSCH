@@ -1,6 +1,7 @@
 // Einbürgerungstest: Fragenkatalog des BAMF (300 allgemeine + 16 × 10 Landesfragen), eigener Bereich.
 //   #/einbuergerung              Start: Probetest, Übungen, Katalog
 //   #/einbuergerung?m=test       Probetest: 33 Fragen (30 allgemeine + 3 des Bundeslands), 60 Min., bestanden ab 17
+//   #/einbuergerung?m=weiter     unterbrochenen Probetest fortsetzen (die Uhr läuft nur, solange er offen ist)
 //   #/einbuergerung?m=fehler     Meine Fehler (raus nach 2 richtigen Antworten in Folge)
 //   #/einbuergerung?m=zehn       10 schnelle Fragen (zuerst ungesehene)
 //   #/einbuergerung?m=land       10 Fragen des gewählten Bundeslands
@@ -77,16 +78,17 @@ function frageKarte(q, { sofort, gewaehlt, onWahl }) {
 }
 
 // Eine Runde (Übung oder Probetest)
-function runde(root, fragen, { titel, test }) {
-  const antw = {};
-  let pos = 0, rest = DAUER, beendet = false;
+function runde(root, fragen, { titel, test, stand }) {
+  const antw = stand ? { ...stand.antw } : {};
+  let pos = stand ? stand.pos : 0, rest = stand ? stand.rest : DAUER, beendet = false;
+  const sichern = () => { if (test && !beendet) { E.lauf = { ids: fragen.map(q => q.id), antw, pos, rest }; speichern(); } };
   const kopf = h('div', { class: 'sess-head' });
   const body = h('div');
   const uhr = h('span', { class: 'tag' });
   const tick = () => { uhr.textContent = '⏱️ ' + String(Math.floor(rest / 60)).padStart(2, '0') + ':' + String(rest % 60).padStart(2, '0'); };
 
   const fertig = () => {
-    if (beendet) return; beendet = true; clearInterval(timer);
+    if (beendet) return; beendet = true; clearInterval(timer); if (test) delete E.lauf;
     const ok = fragen.filter(q => antw[q.id] === q.s).length;
     if (test) { E.ex.push({ t: Date.now(), ok, n: fragen.length, sec: DAUER - rest }); E.ex = E.ex.slice(-30); }
     if (test) fragen.forEach(q => { if (antw[q.id] != null) merken(q, antw[q.id] === q.s); });
@@ -106,10 +108,11 @@ function runde(root, fragen, { titel, test }) {
 
   const zeigeFrage = () => {
     const q = fragen[pos];
+    sichern();
     put(kopf, h('span', { class: 'tag' }, `${titel} · ${pos + 1}/${fragen.length}`), test ? uhr : null);
     put(body,
       h('div', { class: 'meter' }, h('i', { style: `width:${pct(pos, fragen.length)}%` })),
-      frageKarte(q, { sofort: !test, gewaehlt: antw[q.id], onWahl: i => { if (!test && antw[q.id] != null) return; antw[q.id] = i; if (!test) { merken(q, i === q.s); speichern(); } } }),
+      frageKarte(q, { sofort: !test, gewaehlt: antw[q.id], onWahl: i => { if (!test && antw[q.id] != null) return; antw[q.id] = i; if (test) sichern(); else { merken(q, i === q.s); speichern(); } } }),
       h('div', { class: 'row', style: 'margin-top:12px' },
         pos > 0 && test ? h('button', { class: 'btn', onclick: () => { pos--; zeigeFrage(); } }, '← Zurück') : null,
         h('button', { class: 'btn primary', onclick: () => { if (pos + 1 < fragen.length) { pos++; zeigeFrage(); } else fertig(); } },
@@ -118,7 +121,13 @@ function runde(root, fragen, { titel, test }) {
   };
   // Übung: merken() läuft beim Antworten; im Probetest erst in fertig()
   put(root, zurueck(), kopf, body);
-  if (test) { tick(); timer = setInterval(() => { rest--; tick(); if (rest <= 0) fertig(); }, 1000); }
+  if (test) {
+    tick();
+    timer = setInterval(() => { rest--; tick(); if (rest <= 0) fertig(); else if (rest % 5 === 0) sichern(); }, 1000);
+    // Beim Verlassen der Ansicht anhalten, sonst schriebe der Test später in eine andere Seite
+    const lauf = timer;
+    window.addEventListener('hashchange', () => { clearInterval(lauf); sichern(); }, { once: true });
+  }
   zeigeFrage();
 }
 
@@ -163,6 +172,7 @@ function start(root) {
     h('div', { class: 'field' }, h('label', {}, 'Dein Bundesland (3 von 33 Fragen)'), sel),
     h('p', { class: 'muted small' }, `${gesehen} von ${allg().length} allgemeinen Fragen gesehen.`),
     h('div', { class: 'grid' },
+      E.lauf ? kachel('⏯️', 'Probetest fortsetzen', `Frage ${E.lauf.pos + 1} von ${E.lauf.ids.length} · noch ${Math.ceil(E.lauf.rest / 60)} Min.`, 'weiter') : null,
       kachel('📝', 'Probetest', '33 Fragen, Zeit, Auswertung am Ende', 'test'),
       kachel('🔁', 'Meine Fehler', 'Weg nach 2 richtigen Antworten in Folge', 'fehler', fehler.length),
       kachel('⚡', '10 schnelle Fragen', 'Zuerst die ungesehenen', 'zehn'),
@@ -178,6 +188,10 @@ export async function einbuergerungView(root, _arg, params) {
   E = lesen();
   const m = params.m;
   FRAGEN.forEach(q => delete q._reihe);
+  if (m === 'weiter' && E.lauf) {
+    const f = E.lauf.ids.map(id => FRAGEN.find(q => q.id === id)).filter(Boolean);
+    return runde(root, f, { titel: 'Probetest', test: true, stand: E.lauf });
+  }
   if (m === 'test') return runde(root, shuffle([...shuffle(allg()).slice(0, 30), ...shuffle(landFragen(E.land)).slice(0, 3)]), { titel: 'Probetest', test: true });
   if (m === 'fehler') {
     const f = shuffle(FRAGEN.filter(q => offenerFehler(q.id))).slice(0, 20);

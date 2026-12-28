@@ -212,7 +212,7 @@
       "worden"
      ],
      "ok": 0,
-     "es": "La solicitud debe presentarse antes del viernes."
+     "es": "La solicitud debe presentarse el viernes como muy tarde."
     }
    ]
   },
@@ -391,7 +391,7 @@
       "so"
      ],
      "ok": 0,
-     "es": "Mucha gente vota para participar en la política."
+     "es": "Mucha gente va a votar para influir en la política."
     },
     {
      "id": "politik-l06",
@@ -594,7 +594,7 @@
       "gestieg"
      ],
      "ok": 0,
-     "es": "Los precios han subido mucho el año pasado."
+     "es": "El año pasado los precios subieron mucho."
     },
     {
      "id": "aktuell-l05",

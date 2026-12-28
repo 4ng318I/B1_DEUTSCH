@@ -18,7 +18,7 @@ const VIEWS = {
   '': startView, ueben: sessionView, anrufe: anrufeView, anruf: anrufView, geschichte: geschichteView, kapitel: kapitelView, kasus: kasusView, einbuergerung: einbuergerungView, themen: themenView,
   nachschlagen: nachschlagenView, fortschritt: fortschrittView, einstellungen: einstellungenView
 };
-const NAV = [['', 'ueben', '🎯'], ['geschichte', 'geschichte', '📖'], ['kasus', 'kasus', '🔍'], ['themen', 'themen', '🧩'], ['einbuergerung', 'einbuergerung', '🇩🇪'], ['anrufe', 'anrufe', '📞'], ['nachschlagen', 'nachschlagen', '📚'], ['fortschritt', 'fortschritt', '📈'], ['einstellungen', 'einstellungen', '⚙️']];
+const NAV = [['', 'ueben', '🎯'], ['geschichte', 'geschichte', '📖'], ['kasus', 'kasus', '🔍'], ['themen', 'themen', '🌍'], ['einbuergerung', 'einbuergerung', '🇩🇪'], ['anrufe', 'anrufe', '📞'], ['nachschlagen', 'nachschlagen', '📚'], ['fortschritt', 'fortschritt', '📈'], ['einstellungen', 'einstellungen', '⚙️']];
 const NAV_OF = { ueben: '', anruf: 'anrufe', kapitel: 'geschichte' };
 
 const root = document.getElementById('view');

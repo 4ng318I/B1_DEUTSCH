@@ -33,6 +33,7 @@ python tools/gen_geschichte.py [kapXX …]  # tools/geschichte/kapXX.py → data
 python tools/gen_uebungen.py [tipo …]     # tools/uebungen/<tipo>.py → data/uebungen-<tipo>.json
 python tools/gen_praxis.py         # data/praxis.json (Práctica extra por capítulo)
 python tools/gen_kasus.py          # tools/kasus/ → data/kasus.json
+python tools/themen.py             # data/themen.json (Themen: vocabulario, gramática, huecos)
 python tools/satzbau.py            # data/satzbau.json (papeles de las piezas, órdenes extra)
 python tools/etiketten.py          # data/etiketten.json (caso × género × tipo de palabra)
 python tools/make_icons.py         # icons/*.png desde icons/icon.svg
@@ -44,13 +45,14 @@ python tools/make_icons.py         # icons/*.png desde icons/icon.svg
   `scheduler.js` (Leitner, `verfuegbar`), `kapitel.js`, `satzfehler.js`, `views/` (pantallas), `exercises/` (un tipo por archivo).
 - `data/`: frases por bloque (`saetze-<bloque>.json`), `index.json` (bloques y capítulos, `bereit`, `schwelle`),
   `geschichte-kap01…16.json`, `uebungen-<tipo>.json`, `praxis.json`, `kasus.json`, `satzbau.json`, `etiketten.json`…
+- `data/themen.json` (sección Themen), `data/einbuergerung.json` y `data/ebt/` (catálogo BAMF, importado; no se genera).
 - `tools/`: generadores y pruebas; fuentes en `tools/geschichte/` (kap01–16), `tools/uebungen/` (6 tipos), `tools/kasus/`.
 - `docs/`: `geschichte-plan.md` (plan y dudas de la novela), `uebungstypen-dudas.md` (tipos nuevos y Práctica extra),
   `kasus-plan.md`, `img/`.
 
 ## Reglas vigentes
 **Publicar**
-- Cada push que cambie archivos servidos sube `const VERSION` en `sw.js` (hoy 28). Todo archivo de `js/`, `data/`,
+- Cada push que cambie archivos servidos sube `const VERSION` en `sw.js` (hoy 31). Todo archivo de `js/`, `data/`,
   `css/` e `icons/` debe estar en `ASSETS`; validate.py lo comprueba.
 - No se editan a mano los JSON generados: se cambia la fuente en `tools/` y se regenera.
 
@@ -67,6 +69,9 @@ python tools/make_icons.py         # icons/*.png desde icons/icon.svg
   necesita etiqueta en `tools/etiketten.py` o estar en `OHNE`.
 - Las dudas de contenido se anotan en `docs/geschichte-plan.md` o `docs/uebungstypen-dudas.md`.
 
+**Themen** (`tools/themen.py`)
+- Personas y empresas siempre con nombres inventados. IDs según el orden: solo añadir al final.
+
 **Geschichte** (validate.py, solo capítulos con `bereit: true` en `index.json`)
 - 3–4 escenas de 150–250 palabras, 5–8 ejercicios por escena, Abschluss de 5–16 (examen del Kap. 12: 20–32);
   media de 660–760 palabras por capítulo; 50–70 % de ejercicios nuevos; vocabulario 10–15; cada regla con
@@ -82,6 +87,8 @@ python tools/make_icons.py         # icons/*.png desde icons/icon.svg
 **Almacenamiento** (origen compartido `4ng318i.github.io` con otras apps de Pages)
 - Claves de `localStorage` con prefijo `deutschb1:`; caché `deutschb1-vN`; el SW solo controla `/B1_DEUTSCH/`
   y solo borra sus cachés.
+- Themen y Einbürgerungstest guardan aparte (`deutschb1:themen`, `deutschb1:ebt`); `BEREICHE` en `js/store.js` los
+  incluye en exportar, importar y borrar.
 - Progreso con esquema `SCHEMA = 2` en `js/store.js`; un cambio de formato exige migración en `MIGRATIONS`
   y un caso en `tools/e2e.py`.
 

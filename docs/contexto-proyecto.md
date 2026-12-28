@@ -1,6 +1,6 @@
 # Contexto del proyecto: Satzbau B1 · Deutsch im Betrieb
 
-Resumen para el proyecto de Claude (25-12-2026). Las reglas de trabajo completas están en [CLAUDE.md](../CLAUDE.md).
+Resumen para el proyecto de Claude (28-12-2026). Las reglas de trabajo completas están en [CLAUDE.md](../CLAUDE.md).
 
 ## Qué hace
 - App web instalable (PWA) para repasar alemán B1 del trabajo: construir frases, conectores, huecos, llamadas
@@ -8,13 +8,16 @@ Resumen para el proyecto de Claude (25-12-2026). Las reglas de trabajo completas
 - Abrir: https://4ng318I.github.io/B1_DEUTSCH/ · Repo: `4ng318I/B1_DEUTSCH`.
 - HTML, CSS y JavaScript sin framework ni build. Datos en `data/*.json`, generados desde `tools/`.
 
-## Estado actual (VERSION 28 en `sw.js`)
+## Estado actual (VERSION 31 en `sw.js`)
 - Üben: 243 frases en 6 bloques (telefon, anfrage, termin, email, abteilung, dienstleister) → 235 Satzbau,
   77 conectores, 136 Lückentext.
 - Seis tipos nuevos: 44 Natürlich?, 66 Fehlersuche, 60 Umformen, 51 Kurz & klar, 17 textos con huecos, 57 Diktat.
 - Geschichte «Ein Jahr bei Brenner Technik»: 16 de 16 capítulos, 11 490 palabras. Cada capítulo tiene un
   botón opcional «💪 Práctica extra» con 12–20 ejercicios de los tipos nuevos (255 en total).
 - Kasus: 2 de 7 niveles, 83 ejercicios. Satzbau: 347 tareas con papeles de las piezas.
+- Themen (`#/themen`): 3 temas fuera del trabajo (Staatsbürgerschaft, Politik, Aktuelles), 36 palabras, 24 huecos,
+  3 notas de gramática y ronda diaria de 10 con repaso espaciado. Fortschritt todavía no los incluye.
+- Einbürgerungstest (`#/einbuergerung`): 460 preguntas del BAMF (07.05.2025), 55 imágenes, Probetest de 33.
 - 200 palabras de vocabulario, 100 Redemittel, 20 reglas de gramática, 8 llamadas (47 turnos propios).
 - Pendiente de revisión por el usuario: Kap. 13–16, los tipos nuevos y la Práctica extra (dudas en `docs/`).
 
@@ -28,6 +31,7 @@ Resumen para el proyecto de Claude (25-12-2026). Las reglas de trabajo completas
   como acierto y se guarda.
 - Geschichte: 3–4 escenas de 150–250 palabras; 5–8 ejercicios por escena; media de 660–760 palabras por
   capítulo; 50–70 % de ejercicios nuevos; se pasa con un 70 %.
+- Themen: personas y empresas siempre con nombres inventados; sin datos personales del usuario.
 - Kasus: se pasa de nivel con un 80 %.
 - Práctica extra: 12–20 ejercicios y al menos 4 tipos por capítulo. Nunca usa una regla de un capítulo posterior.
   No cuenta para el 70 %. Kap. 11 y 12 repasan solo los Kap. 1–10.
@@ -38,7 +42,7 @@ Resumen para el proyecto de Claude (25-12-2026). Las reglas de trabajo completas
 ## Ramas y rutas
 - Rama única `main`; hook de pre-commit en `.githooks/` (control de VERSION).
 - Fuentes: `tools/geschichte/kapXX.py`, `tools/uebungen/<tipo>.py`, `tools/kasus/`, `tools/satzbau.py`,
-  `tools/etiketten.py`.
+  `tools/etiketten.py`, `tools/themen.py`.
 - Datos generados: `data/geschichte-kapXX.json`, `data/uebungen-<tipo>.json`, `data/praxis.json`, `data/kasus.json`.
 - Documentación: `README.md` (uso y desarrollo), `docs/geschichte-plan.md`, `docs/uebungstypen-dudas.md`,
   `docs/kasus-plan.md`.
