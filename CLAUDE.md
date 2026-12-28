@@ -54,7 +54,7 @@ python tools/make_icons.py         # icons/*.png desde icons/icon.svg
 
 ## Reglas vigentes
 **Publicar**
-- Cada push que cambie archivos servidos sube `const VERSION` en `sw.js` (hoy 34). Todo archivo de `js/`, `data/`,
+- Cada push que cambie archivos servidos sube `const VERSION` en `sw.js` (hoy 35). Todo archivo de `js/`, `data/`,
   `css/` e `icons/` debe estar en `ASSETS`; validate.py lo comprueba.
 - No se editan a mano los JSON generados: se cambia la fuente en `tools/` y se regenera.
 

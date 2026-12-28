@@ -1298,7 +1298,7 @@
        "id": "politik-g3-t03",
        "wer": "p",
        "de": "Und? Was hältst du davon? Ich bin da ziemlich skeptisch.",
-       "es": "¿Y? ¿Qué te parece? Yo soy bastante escéptico."
+       "es": "¿Y? ¿Qué te parece? Yo soy bastante escéptica."
       },
       {
        "id": "politik-g3-t04",
@@ -1607,7 +1607,7 @@
        "id": "politik-g4-t15",
        "wer": "p",
        "de": "Gut, machen wir. Zusammen traut man sich eben mehr. Ich klingle morgen bei den anderen im Haus.",
-       "es": "Bien, hagámoslo. Juntos uno se atreve más. Mañana llamo a los demás del edificio."
+       "es": "Bien, hagámoslo. Juntos uno se atreve más. Mañana llamo a la puerta de los demás vecinos."
       },
       {
        "id": "politik-g4-t16",
@@ -2136,7 +2136,7 @@
       {
        "id": "aktuell-g2-t08",
        "wer": "ich",
-       "es": "Propón ir juntos: alquilas un coche y lo recoges.",
+       "es": "Propón ir juntos: pides prestado un coche y lo recoges.",
        "modell": "Wir könnten zusammen fahren. Ich leihe mir ein Auto und hole dich ab.",
        "akzeptiert": [
         "Wir könnten zusammen fahren. Ich leihe mir ein Auto und hole dich ab.",
@@ -4382,7 +4382,7 @@
       {
        "id": "kollegen-g4-t10",
        "wer": "ich",
-       "es": "Di que por supuesto: la entrega la organizasteis mal entre todos.",
+       "es": "Di que por supuesto: el relevo lo organizasteis mal entre todos.",
        "modell": "Natürlich. Die Übergabe wurde ja von uns allen schlecht organisiert.",
        "akzeptiert": [
         "Natürlich. Die Übergabe wurde ja von uns allen schlecht organisiert.",
@@ -4404,7 +4404,7 @@
       {
        "id": "kollegen-g4-t12",
        "wer": "ich",
-       "es": "Propón que escribáis juntos una propuesta para la entrega.",
+       "es": "Propón que escribáis juntos una propuesta para el relevo.",
        "modell": "Wir könnten zusammen einen Vorschlag für die Übergabe schreiben.",
        "akzeptiert": [
         "Wir könnten zusammen einen Vorschlag für die Übergabe schreiben.",
