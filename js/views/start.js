@@ -8,6 +8,7 @@ import { L, T, G } from '../i18n.js';
 import { aktuelleStufe, stufeStatus } from '../kasus.js';
 import { stufeState } from '../store.js';
 import { themenInfo } from './themen.js';
+import { gespraecheInfo } from './gespraeche.js';
 
 export const TYP_EMOJI = { '': '🎲', satzbau: '🧩', konnektor: '🔗', luecke: '✏️', detektiv: '🔍',
   natuerlich: '🌿', fehler: '🐞', umformen: '🔄', kurz: '✂️', cloze: '📄', diktat: '🎧' };
@@ -76,6 +77,19 @@ export function startView(root) {
         h('a', { class: 'btn', href: '#/themen' }, 'Themen'))));
   }).catch(() => {});
 
+  // Tägliche Gesprächsrunde: Wiederholungen zuerst, danach das Gespräch, an dem gerade gearbeitet wird
+  const gespraechKarte = h('div');
+  gespraecheInfo().then(i => {
+    const ziel = i.aktuell;
+    put(gespraechKarte, h('div', { class: 'card c-geschichte' },
+      h('h3', {}, h('span', { class: 'emo' }, '💬'), 'Gespräche heute'),
+      h('div', { class: 'muted small' }, `${i.faellig} Wiederholung(en) · ${i.sitzt} von ${i.gesamt} sitzen · Serie ${i.serie} Tag(e)`),
+      h('div', { class: 'row', style: 'margin-top:10px' },
+        ziel ? h('a', { class: 'btn primary', href: `#/gespraeche/${ziel.thema}?g=${ziel.id}&ph=${ziel.ph}` },
+          (i.faellig ? '🔁 ' : '▶ ') + ziel.titel) : null,
+        h('a', { class: 'btn', href: '#/gespraeche' }, 'Alle Gespräche'))));
+  }).catch(() => {});
+
   add(root,
     h('h1', {}, '👋 ', L('start_titel')),
     runde,
@@ -84,6 +98,7 @@ export function startView(root) {
       NEUE_TYPEN.filter(t => t !== 'diktat' || hatDeutscheStimme()).map(t => typBtn(t, t))),
     hatDeutscheStimme() ? null : h('p', { class: 'note keine-stimme' }, '🎧 ', KEINE_STIMME),
     tagesKarte,
+    gespraechKarte,
     kasusKarte(),
     geschichteKarte(),
     h('h2', {}, '🗂️ ', L('bloecke')),

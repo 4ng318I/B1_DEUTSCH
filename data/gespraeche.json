@@ -1,0 +1,920 @@
+{
+ "titel": "Gespräche",
+ "zuege": [
+  4,
+  5,
+  6,
+  8,
+  10
+ ],
+ "themen": [
+  {
+   "id": "staat",
+   "emoji": "🛂",
+   "titel": "Beim Amt",
+   "es": "Trámites de nacionalidad",
+   "hinweis": "Pedir cita, preguntar por los papeles, entregar la solicitud y preguntar cómo va.",
+   "gespraeche": [
+    {
+     "id": "staat-g1",
+     "nr": 1,
+     "titel": "Einen Termin machen",
+     "es": "Llamas al ayuntamiento para pedir cita.",
+     "partner": "Frau Teicher, Bürgerbüro",
+     "ausdruecke": [
+      {
+       "de": "Ich hätte gern",
+       "es": "Querría / Quisiera"
+      },
+      {
+       "de": "wegen der Einbürgerung",
+       "es": "por el tema de la naturalización"
+      },
+      {
+       "de": "zum ersten Mal",
+       "es": "por primera vez"
+      },
+      {
+       "de": "passt mir gut",
+       "es": "me viene bien"
+      },
+      {
+       "de": "Welche Unterlagen soll ich mitbringen",
+       "es": "¿Qué documentos tengo que traer?"
+      },
+      {
+       "de": "Vielen Dank",
+       "es": "Muchas gracias"
+      }
+     ],
+     "turns": [
+      {
+       "id": "staat-g1-t01",
+       "wer": "p",
+       "de": "Stadtverwaltung Lindhausen, Bürgerbüro, Teicher. Guten Tag!"
+      },
+      {
+       "id": "staat-g1-t02",
+       "wer": "ich",
+       "es": "Saluda y di que querrías una cita por el tema de la naturalización.",
+       "modell": "Guten Tag, ich hätte gern einen Termin wegen der Einbürgerung.",
+       "akzeptiert": [
+        "Guten Tag, ich hätte gern einen Termin wegen der Einbürgerung.",
+        "Guten Tag, ich möchte einen Termin wegen der Einbürgerung.",
+        "Guten Tag, ich brauche einen Termin wegen der Einbürgerung."
+       ],
+       "luecken": [
+        "hätte",
+        "Einbürgerung"
+       ],
+       "hinweis": "«Ich hätte gern» suena más amable que «ich will»."
+      },
+      {
+       "id": "staat-g1-t03",
+       "wer": "p",
+       "de": "Das mache ich gern. Waren Sie bei uns schon einmal da?"
+      },
+      {
+       "id": "staat-g1-t04",
+       "wer": "ich",
+       "es": "Di que es la primera vez y que todavía no has presentado la solicitud.",
+       "modell": "Nein, zum ersten Mal. Den Antrag habe ich noch nicht eingereicht.",
+       "akzeptiert": [
+        "Nein, zum ersten Mal. Den Antrag habe ich noch nicht eingereicht.",
+        "Nein, das ist das erste Mal. Ich habe den Antrag noch nicht eingereicht.",
+        "Nein, ich war noch nie hier. Den Antrag habe ich noch nicht eingereicht."
+       ],
+       "luecken": [
+        "ersten",
+        "eingereicht"
+       ],
+       "hinweis": "Perfecto de «einreichen»: habe … eingereicht, con el prefijo pegado."
+      },
+      {
+       "id": "staat-g1-t05",
+       "wer": "p",
+       "de": "Kein Problem. Passt Ihnen Dienstagvormittag oder lieber Donnerstagnachmittag?"
+      },
+      {
+       "id": "staat-g1-t06",
+       "wer": "ich",
+       "es": "Di que el martes por la mañana te viene bien, porque por la tarde trabajas.",
+       "modell": "Dienstagvormittag passt mir gut, nachmittags arbeite ich.",
+       "akzeptiert": [
+        "Dienstagvormittag passt mir gut, nachmittags arbeite ich.",
+        "Dienstagvormittag passt mir besser, denn nachmittags arbeite ich.",
+        "Der Dienstagvormittag passt mir gut, nachmittags arbeite ich."
+       ],
+       "luecken": [
+        "passt",
+        "arbeite"
+       ],
+       "hinweis": "Detrás de «nachmittags» el verbo va en segundo lugar: nachmittags arbeite ich."
+      },
+      {
+       "id": "staat-g1-t07",
+       "wer": "p",
+       "de": "Dann trage ich Sie für Dienstag um neun ein. Die Bestätigung kommt per E-Mail."
+      },
+      {
+       "id": "staat-g1-t08",
+       "wer": "ich",
+       "es": "Da las gracias y pregunta qué documentos tienes que llevar.",
+       "modell": "Vielen Dank. Welche Unterlagen soll ich mitbringen?",
+       "akzeptiert": [
+        "Vielen Dank. Welche Unterlagen soll ich mitbringen?",
+        "Danke schön. Welche Unterlagen soll ich mitbringen?",
+        "Vielen Dank. Welche Unterlagen muss ich mitbringen?"
+       ],
+       "luecken": [
+        "Unterlagen",
+        "mitbringen"
+       ],
+       "hinweis": "Con verbo modal, el infinitivo va al final: soll ich mitbringen?"
+      },
+      {
+       "id": "staat-g1-t09",
+       "wer": "p",
+       "de": "Den Pass, Ihre Urkunden und einen Nachweis über Ihre Arbeit. Bis Dienstag!"
+      }
+     ]
+    },
+    {
+     "id": "staat-g2",
+     "nr": 2,
+     "titel": "Nach den Unterlagen fragen",
+     "es": "Preguntas qué papeles hacen falta.",
+     "partner": "Herr Sowada, Sachbearbeiter",
+     "ausdruecke": [
+      {
+       "de": "Könnten Sie mir sagen",
+       "es": "¿Me podría decir…?"
+      },
+      {
+       "de": "Ich bin mir nicht sicher, ob",
+       "es": "No estoy seguro de si"
+      },
+      {
+       "de": "Das heißt also, dass",
+       "es": "O sea, que"
+      },
+      {
+       "de": "Könnten Sie das bitte wiederholen",
+       "es": "¿Me lo puede repetir, por favor?"
+      },
+      {
+       "de": "Dann mache ich das so",
+       "es": "Entonces lo hago así"
+      },
+      {
+       "de": "Ich habe noch eine Frage",
+       "es": "Tengo otra pregunta"
+      }
+     ],
+     "turns": [
+      {
+       "id": "staat-g2-t01",
+       "wer": "p",
+       "de": "So, Sie haben einen Termin wegen der Einbürgerung. Was kann ich für Sie tun?"
+      },
+      {
+       "id": "staat-g2-t02",
+       "wer": "ich",
+       "es": "Pregunta si te podría decir qué documentos hacen falta.",
+       "modell": "Könnten Sie mir sagen, welche Unterlagen ich brauche?",
+       "akzeptiert": [
+        "Könnten Sie mir sagen, welche Unterlagen ich brauche?",
+        "Könnten Sie mir bitte sagen, welche Unterlagen ich brauche?",
+        "Könnten Sie mir sagen, welche Unterlagen nötig sind?"
+       ],
+       "luecken": [
+        "Könnten",
+        "brauche"
+       ],
+       "hinweis": "En la subordinada con «welche» el verbo va al final: welche Unterlagen ich brauche."
+      },
+      {
+       "id": "staat-g2-t03",
+       "wer": "p",
+       "de": "Sie brauchen den Pass, die Geburtsurkunde und einen Nachweis über Ihr Einkommen."
+      },
+      {
+       "id": "staat-g2-t04",
+       "wer": "ich",
+       "es": "Di que no estás seguro de si el certificado tiene que estar compulsado.",
+       "modell": "Ich bin mir nicht sicher, ob die Urkunde beglaubigt sein muss.",
+       "akzeptiert": [
+        "Ich bin mir nicht sicher, ob die Urkunde beglaubigt sein muss.",
+        "Ich bin mir nicht sicher, ob die Urkunde beglaubigt werden muss.",
+        "Ich weiß nicht genau, ob die Urkunde beglaubigt sein muss."
+       ],
+       "luecken": [
+        "sicher",
+        "beglaubigt"
+       ],
+       "hinweis": "Con «ob» el verbo conjugado va al final: ob die Urkunde beglaubigt sein muss."
+      },
+      {
+       "id": "staat-g2-t05",
+       "wer": "p",
+       "de": "Eine beglaubigte Kopie reicht. Die bekommen Sie bei uns im Haus."
+      },
+      {
+       "id": "staat-g2-t06",
+       "wer": "ich",
+       "es": "Resume: o sea, que no tienes que traer el original.",
+       "modell": "Das heißt also, dass ich das Original nicht mitbringen muss.",
+       "akzeptiert": [
+        "Das heißt also, dass ich das Original nicht mitbringen muss.",
+        "Das heißt also, dass ich das Original nicht brauche.",
+        "Das heißt also, dass ich das Original nicht mitzubringen brauche."
+       ],
+       "luecken": [
+        "heißt",
+        "mitbringen"
+       ],
+       "hinweis": "Con «dass» todo el verbo va al final: dass ich das Original nicht mitbringen muss."
+      },
+      {
+       "id": "staat-g2-t07",
+       "wer": "p",
+       "de": "Genau. Und das Formular füllen Sie am besten zu Hause in Ruhe aus."
+      },
+      {
+       "id": "staat-g2-t08",
+       "wer": "ich",
+       "es": "Di que no has entendido bien la última frase y pide que la repita.",
+       "modell": "Entschuldigung, das habe ich nicht ganz verstanden. Könnten Sie das bitte wiederholen?",
+       "akzeptiert": [
+        "Entschuldigung, das habe ich nicht ganz verstanden. Könnten Sie das bitte wiederholen?",
+        "Entschuldigung, das habe ich nicht verstanden. Könnten Sie das bitte wiederholen?",
+        "Tut mir leid, ich habe das nicht ganz verstanden. Könnten Sie das bitte wiederholen?"
+       ],
+       "luecken": [
+        "verstanden",
+        "wiederholen"
+       ],
+       "hinweis": "Pedir repetición es normal y educado: no te disculpes de más."
+      },
+      {
+       "id": "staat-g2-t09",
+       "wer": "p",
+       "de": "Natürlich. Füllen Sie das Formular zu Hause aus und bringen Sie es zum nächsten Termin mit."
+      },
+      {
+       "id": "staat-g2-t10",
+       "wer": "ich",
+       "es": "Di que entonces lo harás así y que tienes otra pregunta: dónde se paga la tasa.",
+       "modell": "Dann mache ich das so. Ich habe noch eine Frage: Wo wird die Gebühr bezahlt?",
+       "akzeptiert": [
+        "Dann mache ich das so. Ich habe noch eine Frage: Wo wird die Gebühr bezahlt?",
+        "Dann mache ich das so. Ich habe noch eine Frage: Wo bezahle ich die Gebühr?",
+        "Gut, dann mache ich das so. Ich habe noch eine Frage: Wo wird die Gebühr bezahlt?"
+       ],
+       "luecken": [
+        "Frage",
+        "Gebühr"
+       ],
+       "hinweis": "Pasiva en pregunta: Wo wird … bezahlt? Suena a lenguaje de oficina."
+      },
+      {
+       "id": "staat-g2-t11",
+       "wer": "p",
+       "de": "Unten am Schalter 3. Bringen Sie den Beleg dann einfach mit."
+      }
+     ]
+    },
+    {
+     "id": "staat-g3",
+     "nr": 3,
+     "titel": "Den Antrag abgeben",
+     "es": "Entregas la solicitud en la ventanilla.",
+     "partner": "Frau Ohlert, Schalter 2",
+     "ausdruecke": [
+      {
+       "de": "Ich möchte den Antrag abgeben",
+       "es": "Quiero entregar la solicitud"
+      },
+      {
+       "de": "Ich glaube, dass",
+       "es": "Creo que"
+      },
+      {
+       "de": "bin ich mir nicht ganz sicher",
+       "es": "no estoy del todo seguro"
+      },
+      {
+       "de": "Wenn ich das richtig verstanden habe",
+       "es": "Si lo he entendido bien"
+      },
+      {
+       "de": "Was passiert, wenn",
+       "es": "¿Qué pasa si…?"
+      },
+      {
+       "de": "Vielen Dank für Ihre Hilfe",
+       "es": "Muchas gracias por su ayuda"
+      }
+     ],
+     "turns": [
+      {
+       "id": "staat-g3-t01",
+       "wer": "p",
+       "de": "Guten Tag, Schalter 2, Ohlert. Was kann ich für Sie tun?"
+      },
+      {
+       "id": "staat-g3-t02",
+       "wer": "ich",
+       "es": "Saluda y di que quieres entregar la solicitud.",
+       "modell": "Guten Tag, ich möchte den Antrag abgeben.",
+       "akzeptiert": [
+        "Guten Tag, ich möchte den Antrag abgeben.",
+        "Guten Tag, ich möchte gern den Antrag abgeben.",
+        "Guten Tag, ich will den Antrag abgeben."
+       ],
+       "luecken": [
+        "möchte",
+        "abgeben"
+       ],
+       "hinweis": "«abgeben» = entregar en mano; «einreichen» suena más formal."
+      },
+      {
+       "id": "staat-g3-t03",
+       "wer": "p",
+       "de": "Sehr gern. Ist das Formular vollständig ausgefüllt?"
+      },
+      {
+       "id": "staat-g3-t04",
+       "wer": "ich",
+       "es": "Di que crees que está todo relleno, aunque de una pregunta no estás seguro del todo.",
+       "modell": "Ich glaube, dass alles ausgefüllt ist. Bei einer Frage bin ich mir nicht ganz sicher.",
+       "akzeptiert": [
+        "Ich glaube, dass alles ausgefüllt ist. Bei einer Frage bin ich mir nicht ganz sicher.",
+        "Ich glaube, dass ich alles ausgefüllt habe. Bei einer Frage bin ich mir nicht ganz sicher.",
+        "Ich glaube, dass alles vollständig ist. Bei einer Frage bin ich mir nicht ganz sicher."
+       ],
+       "luecken": [
+        "glaube",
+        "sicher"
+       ],
+       "hinweis": "«Ich glaube, dass …» con el verbo al final."
+      },
+      {
+       "id": "staat-g3-t05",
+       "wer": "p",
+       "de": "Zeigen Sie mal. Ah, hier bei der Arbeitsstelle fehlt noch das Datum."
+      },
+      {
+       "id": "staat-g3-t06",
+       "wer": "ich",
+       "es": "Pregunta si lo puedes escribir ahora mismo a mano.",
+       "modell": "Kann ich das gleich mit der Hand eintragen?",
+       "akzeptiert": [
+        "Kann ich das gleich mit der Hand eintragen?",
+        "Darf ich das gleich mit der Hand eintragen?",
+        "Kann ich das jetzt mit der Hand eintragen?"
+       ],
+       "luecken": [
+        "gleich",
+        "eintragen"
+       ],
+       "hinweis": "«eintragen» = anotar en un impreso."
+      },
+      {
+       "id": "staat-g3-t07",
+       "wer": "p",
+       "de": "Ja, mit Kugelschreiber ist das kein Problem. Die Kopien sind beglaubigt, oder?"
+      },
+      {
+       "id": "staat-g3-t08",
+       "wer": "ich",
+       "es": "Confirma que sí y di que las compulsaron la semana pasada.",
+       "modell": "Ja, die sind beglaubigt. Das wurde letzte Woche hier im Haus gemacht.",
+       "akzeptiert": [
+        "Ja, die sind beglaubigt. Das wurde letzte Woche hier im Haus gemacht.",
+        "Ja, die sind beglaubigt. Das ist letzte Woche hier im Haus gemacht worden.",
+        "Ja, die Kopien sind beglaubigt. Das wurde letzte Woche hier im Haus gemacht."
+       ],
+       "luecken": [
+        "beglaubigt",
+        "wurde"
+       ],
+       "hinweis": "Pasado de la pasiva: wurde … gemacht."
+      },
+      {
+       "id": "staat-g3-t09",
+       "wer": "p",
+       "de": "Dann nehme ich den Antrag so an. Sie hören von uns, sobald er geprüft ist."
+      },
+      {
+       "id": "staat-g3-t10",
+       "wer": "ich",
+       "es": "Di que, si lo has entendido bien, ahora solo tienes que esperar.",
+       "modell": "Wenn ich das richtig verstanden habe, muss ich jetzt nur noch warten.",
+       "akzeptiert": [
+        "Wenn ich das richtig verstanden habe, muss ich jetzt nur noch warten.",
+        "Wenn ich das richtig verstanden habe, muss ich jetzt einfach warten.",
+        "Wenn ich Sie richtig verstanden habe, muss ich jetzt nur noch warten."
+       ],
+       "luecken": [
+        "richtig",
+        "warten"
+       ],
+       "hinweis": "Subordinada primero, luego el verbo de la principal: Wenn …, muss ich …"
+      },
+      {
+       "id": "staat-g3-t11",
+       "wer": "p",
+       "de": "Richtig. Falls etwas fehlt, melden wir uns bei Ihnen."
+      },
+      {
+       "id": "staat-g3-t12",
+       "wer": "ich",
+       "es": "Pregunta qué pasa si falta un papel, y dale las gracias por su ayuda.",
+       "modell": "Was passiert, wenn ein Papier fehlt? Vielen Dank für Ihre Hilfe.",
+       "akzeptiert": [
+        "Was passiert, wenn ein Papier fehlt? Vielen Dank für Ihre Hilfe.",
+        "Und was passiert, wenn ein Papier fehlt? Vielen Dank für Ihre Hilfe.",
+        "Was passiert, wenn ein Dokument fehlt? Vielen Dank für Ihre Hilfe."
+       ],
+       "luecken": [
+        "passiert",
+        "Hilfe"
+       ],
+       "hinweis": "«Was passiert, wenn …?» es la forma normal de preguntar por consecuencias."
+      },
+      {
+       "id": "staat-g3-t13",
+       "wer": "p",
+       "de": "Dann schreiben wir Ihnen, und Sie reichen es einfach nach. Die Gebühr haben Sie ja schon bezahlt. Auf Wiedersehen!"
+      }
+     ]
+    },
+    {
+     "id": "staat-g4",
+     "nr": 4,
+     "titel": "Ein Papier fehlt",
+     "es": "Te llega una carta: falta un documento.",
+     "partner": "Frau Ohlert, Schalter 2",
+     "ausdruecke": [
+      {
+       "de": "Ich habe einen Brief bekommen",
+       "es": "He recibido una carta"
+      },
+      {
+       "de": "in dem steht, dass",
+       "es": "en la que dice que"
+      },
+      {
+       "de": "Darüber habe ich mich geärgert",
+       "es": "Me ha fastidiado"
+      },
+      {
+       "de": "Ich hätte nicht gedacht, dass",
+       "es": "No habría pensado que"
+      },
+      {
+       "de": "auch per E-Mail schicken",
+       "es": "mandarlo también por correo electrónico"
+      },
+      {
+       "de": "Das wäre mir lieber",
+       "es": "Lo preferiría"
+      },
+      {
+       "de": "Ich kümmere mich",
+       "es": "Me ocupo / Yo me encargo"
+      },
+      {
+       "de": "Dann sind wir uns einig",
+       "es": "Entonces estamos de acuerdo"
+      }
+     ],
+     "turns": [
+      {
+       "id": "staat-g4-t01",
+       "wer": "p",
+       "de": "Guten Tag! Sie kommen wegen des Schreibens, nehme ich an."
+      },
+      {
+       "id": "staat-g4-t02",
+       "wer": "ich",
+       "es": "Di que has recibido una carta en la que dice que falta un justificante.",
+       "modell": "Ja, ich habe einen Brief bekommen, in dem steht, dass ein Nachweis fehlt.",
+       "akzeptiert": [
+        "Ja, ich habe einen Brief bekommen, in dem steht, dass ein Nachweis fehlt.",
+        "Ja, ich habe einen Brief bekommen, in dem steht, dass noch ein Nachweis fehlt.",
+        "Ja, ich habe ein Schreiben bekommen, in dem steht, dass ein Nachweis fehlt."
+       ],
+       "luecken": [
+        "bekommen",
+        "steht"
+       ],
+       "hinweis": "Relativo con preposición: der Brief, in dem steht … (Dativ tras «in»)."
+      },
+      {
+       "id": "staat-g4-t03",
+       "wer": "p",
+       "de": "Das stimmt. Die Urkunden sind in Ordnung, es geht nur um den Nachweis über Ihre Arbeitsstelle."
+      },
+      {
+       "id": "staat-g4-t04",
+       "wer": "ich",
+       "es": "Di que te ha fastidiado, porque creías que habías entregado todo.",
+       "modell": "Darüber habe ich mich geärgert, weil ich dachte, dass ich alles eingereicht hätte.",
+       "akzeptiert": [
+        "Darüber habe ich mich geärgert, weil ich dachte, dass ich alles eingereicht hätte.",
+        "Darüber habe ich mich geärgert, weil ich dachte, ich hätte alles eingereicht.",
+        "Darüber habe ich mich geärgert, denn ich dachte, dass ich alles eingereicht hätte."
+       ],
+       "luecken": [
+        "geärgert",
+        "eingereicht"
+       ],
+       "hinweis": "«sich über etwas ärgern»; «Darüber» recoge el tema de la frase anterior."
+      },
+      {
+       "id": "staat-g4-t05",
+       "wer": "p",
+       "de": "Das kann passieren. Manchmal geht ein Blatt bei der Post verloren."
+      },
+      {
+       "id": "staat-g4-t06",
+       "wer": "ich",
+       "es": "Di que no habrías pensado que se puede perder algo por correo.",
+       "modell": "Ich hätte nicht gedacht, dass bei der Post etwas verloren gehen kann.",
+       "akzeptiert": [
+        "Ich hätte nicht gedacht, dass bei der Post etwas verloren gehen kann.",
+        "Ich hätte nicht gedacht, dass auf dem Postweg etwas verloren gehen kann.",
+        "Ich hätte nicht gedacht, dass bei der Post ein Blatt verloren gehen kann."
+       ],
+       "luecken": [
+        "hätte",
+        "verloren"
+       ],
+       "hinweis": "Konjunktiv II del pasado: ich hätte nicht gedacht."
+      },
+      {
+       "id": "staat-g4-t07",
+       "wer": "p",
+       "de": "Bringen Sie den Nachweis einfach noch einmal vorbei."
+      },
+      {
+       "id": "staat-g4-t08",
+       "wer": "ich",
+       "es": "Pregunta si lo podrías mandar también por correo electrónico.",
+       "modell": "Könnte ich den Nachweis auch per E-Mail schicken?",
+       "akzeptiert": [
+        "Könnte ich den Nachweis auch per E-Mail schicken?",
+        "Könnte ich ihn auch per E-Mail schicken?",
+        "Könnte ich den Nachweis auch per E-Mail schicken oder muss ich kommen?"
+       ],
+       "luecken": [
+        "Könnte",
+        "E-Mail"
+       ],
+       "hinweis": "«Könnte ich …?» es la pregunta amable por excelencia."
+      },
+      {
+       "id": "staat-g4-t09",
+       "wer": "p",
+       "de": "Das geht, wenn die Datei gut lesbar ist. Als PDF, bitte."
+      },
+      {
+       "id": "staat-g4-t10",
+       "wer": "ich",
+       "es": "Di que lo prefieres, porque desde el trabajo no te es fácil venir.",
+       "modell": "Das wäre mir lieber, weil ich von der Arbeit aus schlecht wegkomme.",
+       "akzeptiert": [
+        "Das wäre mir lieber, weil ich von der Arbeit aus schlecht wegkomme.",
+        "Das wäre mir lieber, weil ich von der Arbeit schlecht wegkomme.",
+        "Das wäre mir lieber, denn ich komme von der Arbeit aus schlecht weg."
+       ],
+       "luecken": [
+        "wäre",
+        "wegkomme"
+       ],
+       "hinweis": "«Das wäre mir lieber» = lo preferiría. «wegkommen» = poder escaparse."
+      },
+      {
+       "id": "staat-g4-t11",
+       "wer": "p",
+       "de": "Verstehe. Schicken Sie es an die Adresse im Briefkopf."
+      },
+      {
+       "id": "staat-g4-t12",
+       "wer": "ich",
+       "es": "Di que te ocupas de ello esta misma semana.",
+       "modell": "Ich kümmere mich noch diese Woche darum.",
+       "akzeptiert": [
+        "Ich kümmere mich noch diese Woche darum.",
+        "Ich kümmere mich diese Woche darum.",
+        "Darum kümmere ich mich noch diese Woche."
+       ],
+       "luecken": [
+        "kümmere",
+        "Woche"
+       ],
+       "hinweis": "«sich um etwas kümmern» con «darum» cuando ya se sabe de qué se habla."
+      },
+      {
+       "id": "staat-g4-t13",
+       "wer": "p",
+       "de": "Sehr gut. Dann warten wir auf die Datei und prüfen den Antrag weiter."
+      },
+      {
+       "id": "staat-g4-t14",
+       "wer": "ich",
+       "es": "Pregunta si te avisan en cuanto esté revisada la solicitud.",
+       "modell": "Bekomme ich eine Nachricht, sobald der Antrag geprüft ist?",
+       "akzeptiert": [
+        "Bekomme ich eine Nachricht, sobald der Antrag geprüft ist?",
+        "Bekomme ich Bescheid, sobald der Antrag geprüft ist?",
+        "Bekomme ich eine Nachricht, sobald der Antrag geprüft wurde?"
+       ],
+       "luecken": [
+        "Nachricht",
+        "geprüft"
+       ],
+       "hinweis": "«sobald» = en cuanto, con el verbo al final."
+      },
+      {
+       "id": "staat-g4-t15",
+       "wer": "p",
+       "de": "Ja, per Post. Das dauert aber eine Weile, dafür bitte ich um Geduld."
+      },
+      {
+       "id": "staat-g4-t16",
+       "wer": "ich",
+       "es": "Di que estáis de acuerdo y despídete amablemente.",
+       "modell": "Dann sind wir uns einig. Vielen Dank und einen schönen Tag noch!",
+       "akzeptiert": [
+        "Dann sind wir uns einig. Vielen Dank und einen schönen Tag noch!",
+        "Dann sind wir uns einig. Vielen Dank und noch einen schönen Tag!",
+        "Gut, dann sind wir uns einig. Vielen Dank und einen schönen Tag noch!"
+       ],
+       "luecken": [
+        "einig",
+        "schönen"
+       ],
+       "hinweis": "«einen schönen Tag noch» es la despedida habitual en ventanilla."
+      }
+     ]
+    },
+    {
+     "id": "staat-g5",
+     "nr": 5,
+     "titel": "Nachfragen, wie es steht",
+     "es": "Preguntas cómo va tu expediente.",
+     "partner": "Herr Sowada, Sachbearbeiter",
+     "ausdruecke": [
+      {
+       "de": "Ich wollte nachfragen, wie es",
+       "es": "Quería preguntar cómo va"
+      },
+      {
+       "de": "Es geht um den Antrag, den ich",
+       "es": "Se trata de la solicitud que"
+      },
+      {
+       "de": "Haben Sie eine Ahnung, wie lange",
+       "es": "¿Tiene idea de cuánto…?"
+      },
+      {
+       "de": "Ich würde gern wissen, ob",
+       "es": "Me gustaría saber si"
+      },
+      {
+       "de": "An wen kann ich mich wenden",
+       "es": "¿A quién me puedo dirigir?"
+      },
+      {
+       "de": "Das beruhigt mich",
+       "es": "Eso me tranquiliza"
+      },
+      {
+       "de": "Ich melde mich wieder",
+       "es": "Vuelvo a dar señales"
+      },
+      {
+       "de": "Danke, dass Sie sich Zeit genommen haben",
+       "es": "Gracias por dedicarme su tiempo"
+      }
+     ],
+     "turns": [
+      {
+       "id": "staat-g5-t01",
+       "wer": "p",
+       "de": "Sowada, guten Tag. Sie hatten angerufen?"
+      },
+      {
+       "id": "staat-g5-t02",
+       "wer": "ich",
+       "es": "Saluda y di que querías preguntar cómo va tu expediente.",
+       "modell": "Guten Tag, ich wollte nachfragen, wie es bei mir weitergeht.",
+       "akzeptiert": [
+        "Guten Tag, ich wollte nachfragen, wie es bei mir weitergeht.",
+        "Guten Tag, ich wollte nachfragen, wie es bei mir aussieht.",
+        "Guten Tag, ich wollte nachfragen, wie es mit meiner Sache weitergeht."
+       ],
+       "luecken": [
+        "nachfragen",
+        "weitergeht"
+       ],
+       "hinweis": "«nachfragen» = preguntar por algo que ya está en marcha."
+      },
+      {
+       "id": "staat-g5-t03",
+       "wer": "p",
+       "de": "Gern. Sagen Sie mir kurz, worum es geht?"
+      },
+      {
+       "id": "staat-g5-t04",
+       "wer": "ich",
+       "es": "Di que se trata de la solicitud que entregaste en primavera.",
+       "modell": "Es geht um den Antrag, den ich im Frühjahr eingereicht habe.",
+       "akzeptiert": [
+        "Es geht um den Antrag, den ich im Frühjahr eingereicht habe.",
+        "Es geht um den Antrag, den ich im Frühjahr abgegeben habe.",
+        "Es geht um den Antrag, den ich im Frühjahr hier eingereicht habe."
+       ],
+       "luecken": [
+        "den",
+        "eingereicht"
+       ],
+       "hinweis": "Relativo en acusativo: der Antrag, den ich … habe."
+      },
+      {
+       "id": "staat-g5-t05",
+       "wer": "p",
+       "de": "Ich schaue nach. Der Antrag ist bei der Kollegin, die die Urkunden prüft."
+      },
+      {
+       "id": "staat-g5-t06",
+       "wer": "ich",
+       "es": "Pregunta si tiene idea de cuánto puede durar eso.",
+       "modell": "Haben Sie eine Ahnung, wie lange das dauern kann?",
+       "akzeptiert": [
+        "Haben Sie eine Ahnung, wie lange das dauern kann?",
+        "Haben Sie eine Ahnung, wie lange das noch dauern kann?",
+        "Haben Sie eine Ahnung, wie lange das ungefähr dauert?"
+       ],
+       "luecken": [
+        "Ahnung",
+        "dauern"
+       ],
+       "hinweis": "«Haben Sie eine Ahnung …?» suena más suave que «Wie lange dauert das?»."
+      },
+      {
+       "id": "staat-g5-t07",
+       "wer": "p",
+       "de": "Genau sagen kann ich das leider nicht. Im Moment haben wir viel zu tun."
+      },
+      {
+       "id": "staat-g5-t08",
+       "wer": "ich",
+       "es": "Di que lo entiendes, pero que te gustaría saber si falta algo por tu parte.",
+       "modell": "Das verstehe ich. Ich würde gern wissen, ob von mir noch etwas fehlt.",
+       "akzeptiert": [
+        "Das verstehe ich. Ich würde gern wissen, ob von mir noch etwas fehlt.",
+        "Das verstehe ich gut. Ich würde gern wissen, ob von mir noch etwas fehlt.",
+        "Das verstehe ich. Ich würde aber gern wissen, ob von mir noch etwas fehlt."
+       ],
+       "luecken": [
+        "würde",
+        "fehlt"
+       ],
+       "hinweis": "«Ich würde gern wissen, ob …» para pedir información sin presionar."
+      },
+      {
+       "id": "staat-g5-t09",
+       "wer": "p",
+       "de": "Von Ihnen fehlt nichts. Alle Unterlagen sind da und sind auch schon erfasst."
+      },
+      {
+       "id": "staat-g5-t10",
+       "wer": "ich",
+       "es": "Di que eso te tranquiliza, porque ya te habían pedido un papel una vez.",
+       "modell": "Das beruhigt mich, weil schon einmal ein Papier nachgefordert wurde.",
+       "akzeptiert": [
+        "Das beruhigt mich, weil schon einmal ein Papier nachgefordert wurde.",
+        "Das beruhigt mich, weil ich schon einmal ein Papier nachreichen musste.",
+        "Das beruhigt mich, denn einmal wurde schon ein Papier nachgefordert."
+       ],
+       "luecken": [
+        "beruhigt",
+        "wurde"
+       ],
+       "hinweis": "Pasiva impersonal: … wurde nachgefordert, sin decir quién."
+      },
+      {
+       "id": "staat-g5-t11",
+       "wer": "p",
+       "de": "Das war damals die Sache mit dem Nachweis. Die ist erledigt."
+      },
+      {
+       "id": "staat-g5-t12",
+       "wer": "ich",
+       "es": "Pregunta a quién te puedes dirigir si después de las vacaciones sigues sin saber nada.",
+       "modell": "An wen kann ich mich wenden, wenn ich nach dem Urlaub nichts gehört habe?",
+       "akzeptiert": [
+        "An wen kann ich mich wenden, wenn ich nach dem Urlaub nichts gehört habe?",
+        "An wen kann ich mich wenden, wenn ich nach dem Urlaub noch nichts gehört habe?",
+        "An wen kann ich mich dann wenden, wenn ich nach dem Urlaub nichts gehört habe?"
+       ],
+       "luecken": [
+        "wenden",
+        "gehört"
+       ],
+       "hinweis": "«sich an jemanden wenden» = dirigirse a alguien."
+      },
+      {
+       "id": "staat-g5-t13",
+       "wer": "p",
+       "de": "Rufen Sie einfach wieder hier an. Meine Durchwahl steht auf dem Schreiben."
+      },
+      {
+       "id": "staat-g5-t14",
+       "wer": "ich",
+       "es": "Pregunta si sería mejor llamar por la mañana.",
+       "modell": "Wäre es besser, wenn ich vormittags anrufe?",
+       "akzeptiert": [
+        "Wäre es besser, wenn ich vormittags anrufe?",
+        "Wäre es besser, wenn ich am Vormittag anrufe?",
+        "Wäre es besser, vormittags anzurufen?"
+       ],
+       "luecken": [
+        "Wäre",
+        "anrufe"
+       ],
+       "hinweis": "«Wäre es besser, wenn …?» (Konjunktiv II) para pedir consejo."
+      },
+      {
+       "id": "staat-g5-t15",
+       "wer": "p",
+       "de": "Ja, vormittags erreichen Sie mich fast immer. Nachmittags bin ich oft in Terminen."
+      },
+      {
+       "id": "staat-g5-t16",
+       "wer": "ich",
+       "es": "Di que entonces llamarás por la mañana y que te acuerdas del número.",
+       "modell": "Dann rufe ich vormittags an. Die Nummer habe ich mir notiert.",
+       "akzeptiert": [
+        "Dann rufe ich vormittags an. Die Nummer habe ich mir notiert.",
+        "Dann rufe ich am Vormittag an. Die Nummer habe ich mir notiert.",
+        "Dann rufe ich vormittags an. Ich habe mir die Nummer notiert."
+       ],
+       "luecken": [
+        "rufe",
+        "notiert"
+       ],
+       "hinweis": "«sich etwas notieren» = apuntarse algo."
+      },
+      {
+       "id": "staat-g5-t17",
+       "wer": "p",
+       "de": "Prima. Und wenn sich etwas tut, melden wir uns natürlich von selbst."
+      },
+      {
+       "id": "staat-g5-t18",
+       "wer": "ich",
+       "es": "Di que vuelves a dar señales en unas semanas si no sabes nada.",
+       "modell": "Ich melde mich wieder, falls ich in ein paar Wochen nichts höre.",
+       "akzeptiert": [
+        "Ich melde mich wieder, falls ich in ein paar Wochen nichts höre.",
+        "Ich melde mich wieder, wenn ich in ein paar Wochen nichts höre.",
+        "Dann melde ich mich wieder, falls ich in ein paar Wochen nichts höre."
+       ],
+       "luecken": [
+        "melde",
+        "falls"
+       ],
+       "hinweis": "«falls» = en caso de que; se usa como «wenn» pero más condicional."
+      },
+      {
+       "id": "staat-g5-t19",
+       "wer": "p",
+       "de": "Machen Sie das. Ich notiere mir, dass Sie heute angerufen haben."
+      },
+      {
+       "id": "staat-g5-t20",
+       "wer": "ich",
+       "es": "Dale las gracias por el tiempo que te ha dedicado y despídete.",
+       "modell": "Danke, dass Sie sich Zeit genommen haben. Auf Wiederhören!",
+       "akzeptiert": [
+        "Danke, dass Sie sich Zeit genommen haben. Auf Wiederhören!",
+        "Vielen Dank, dass Sie sich Zeit genommen haben. Auf Wiederhören!",
+        "Danke, dass Sie sich die Zeit genommen haben. Auf Wiederhören!"
+       ],
+       "luecken": [
+        "Zeit",
+        "genommen"
+       ],
+       "hinweis": "Al teléfono se dice «Auf Wiederhören», no «Auf Wiedersehen»."
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

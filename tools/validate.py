@@ -468,6 +468,18 @@ errors.extend(thm.pruefen(thm.bauen()))
 if len(load("einbuergerung")) != 460:
     errors.append("data/einbuergerung.json: erwartet 460 Fragen")
 
+# ---------- Gespräche (data/gespraeche.json, erzeugt von tools/gespraeche.py) ----------
+import gespraeche as gsp  # noqa: E402
+
+gsp_d = gsp.bauen()
+if not (DATA / "gespraeche.json").exists() or load("gespraeche") != gsp_d:
+    errors.append("data/gespraeche.json fehlt oder passt nicht zu tools/gespraeche.py – python tools/gespraeche.py ausführen")
+errors.extend(gsp.pruefen(gsp_d))
+kas_lines.append("Gespräche: " + ", ".join(
+    f"{t['id']} {len(t['gespraeche'])}×{'/'.join(str(sum(1 for x in g['turns'] if x['wer'] == 'ich')) for g in t['gespraeche'])}"
+    for t in gsp_d["themen"]) + f" · {sum(1 for t in gsp_d['themen'] for g in t['gespraeche'] for x in g['turns'] if x['wer'] == 'ich')} eigene Züge"
+    + f", {sum(len(g['ausdruecke']) for t in gsp_d['themen'] for g in t['gespraeche'])} Ausdrücke")
+
 ui = load("ui")
 for path in (ROOT / "js").rglob("*.js"):
     for key in re.findall(r"\b[TGL]\('([a-z_]+)'\)", path.read_text(encoding="utf-8")):

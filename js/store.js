@@ -196,7 +196,7 @@ export function recordAnruf(id, turn, wert) {
 }
 
 // Eigene Bereiche mit eigenem Schlüssel (Themen, Einbürgerungstest): gehören zu Export, Import und Löschen dazu.
-const BEREICHE = ['themen', 'ebt'];
+const BEREICHE = ['themen', 'ebt', 'gespraeche'];
 const bereich = n => { try { return JSON.parse(ls.get(P + n)) || null; } catch { return null; } };
 const exportBereiche = () => Object.fromEntries(BEREICHE.map(n => [n, bereich(n)]).filter(([, v]) => v));
 
@@ -209,6 +209,24 @@ function importBereiche(neu, ersetzen) {
     for (const [k, v] of Object.entries(t.b || {})) if (!m.b[k] || v[1] > m.b[k][1]) m.b[k] = v;
     for (const [d, n] of Object.entries(t.tage || {})) m.tage[d] = Math.max(m.tage[d] || 0, n);
     ls.set(P + 'themen', JSON.stringify(m));
+  }
+  const sp = neu.gespraeche;
+  if (sp) {
+    const m = bereich('gespraeche') || { g: {}, s: {}, tage: {}, echt: null, getan: [], sek: 8 };
+    // Pro Gespräch gewinnt der weitere Stand (Phase, dann Wiederholung, dann beste Quoten).
+    for (const [k, v] of Object.entries(sp.g || {})) {
+      const a = m.g[k];
+      const weiter = !a || (v.sitzt && !a.sitzt) || v.wdh > (a.wdh || 0) || (v.wdh === (a.wdh || 0) && (v.ph || 1) > (a.ph || 1));
+      const best = { ...(a && a.best), ...(v.best || {}) };
+      for (const [ph, q] of Object.entries((a && a.best) || {})) best[ph] = Math.max(q, best[ph] || 0);
+      m.g[k] = weiter ? { ...v, best } : { ...a, best };
+    }
+    for (const [k, v] of Object.entries(sp.s || {})) m.s[k] = Math.max(m.s[k] || 0, v);
+    for (const [d, n] of Object.entries(sp.tage || {})) m.tage[d] = Math.max(m.tage[d] || 0, n);
+    m.getan = [...new Set([...(m.getan || []), ...(sp.getan || [])])];
+    if (sp.echt && (!m.echt || sp.echt.d > m.echt.d)) m.echt = sp.echt;
+    if (sp.sek) m.sek = sp.sek;
+    ls.set(P + 'gespraeche', JSON.stringify(m));
   }
   if (e) {
     const m = bereich('ebt') || { land: e.land || 'NW', st: {}, ex: [] };

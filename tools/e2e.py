@@ -1266,6 +1266,217 @@ with sync_playwright() as p:
           "Update: Knopf aktiviert die neue Version und lädt neu")
     check(page.locator(".toast").count() == 0, "Update: nach dem Neuladen kein Hinweis mehr")
 
+    # ---------- Gespräche (vier Phasen, Wiederholung, Freigabe) ----------
+    GES = json.loads((ROOT / "data" / "gespraeche.json").read_text(encoding="utf-8"))
+    g_staat = GES["themen"][0]["gespraeche"]
+    g1, g2 = g_staat[0], g_staat[1]
+    g1_meine = [x for x in g1["turns"] if x["wer"] == "ich"]
+    g_key = "localStorage['deutschb1:gespraeche']"
+
+    def g_stand(gid="staat-g1"):
+        return page.evaluate(f"() => (JSON.parse({g_key} || '{{}}').g || {{}})['{gid}'] || null")
+
+    def g_luecken(turn, richtig=True):
+        page.wait_for_selector(".luecke-eingabe")
+        felder = page.locator(".luecke-eingabe")
+        for k, w in enumerate(turn["luecken"]):
+            felder.nth(k).fill(w if richtig else "quatsch")
+        page.get_by_role("button", name="Prüfen", exact=True).click()
+        page.get_by_role("button", name="Weiter →" if richtig else "Noch einmal später", exact=True).click()
+
+    def g_schreiben(turn, richtig=True):
+        page.wait_for_selector("textarea")
+        page.locator("textarea").fill(turn["modell"] if richtig else "Das ist Quatsch")
+        page.get_by_role("button", name="Vergleichen", exact=True).click()
+        if richtig:
+            page.get_by_role("button", name="Weiter →", exact=True).click()
+        else:
+            page.get_by_role("button", name="🔁 Ich hatte es falsch", exact=True).click()
+
+    # Immer über die Gesprächsseite, damit auch bei gleichem Ziel ein hashchange entsteht
+    def g_phase(gid, ph):
+        page.goto(base + f"#/gespraeche/staat?g={gid}")
+        page.goto(base + f"#/gespraeche/staat?g={gid}&ph={ph}")
+
+    def g_laut(ok=True):
+        page.get_by_role("button", name="Modell zeigen", exact=True).click()
+        page.get_by_role("button", name="✅ Saß" if ok else "🔁 Noch nicht", exact=True).click()
+
+    page.evaluate("localStorage.removeItem('deutschb1:gespraeche')")
+    page.goto(base + "#/gespraeche")
+    page.wait_for_selector("text=Heute dran")
+    check(page.locator(".grid .card").count() >= len(GES["themen"])
+          and page.locator("text=Fang ein Gespräch an").count() == 1,
+          "Gespräche: Übersicht mit Themen und noch leerem „Heute im echten Leben“")
+
+    # Phase 1: Lesen öffnet Phase 2
+    g_phase(g1["id"], 1)
+    page.wait_for_selector(".chat")
+    check(page.locator(".chat .bubble.p").count() + page.locator(".chat .turn").count() == len(g1["turns"])
+          and page.locator(".chat .turn .es").count() == len(g1_meine),
+          "Gespräche Phase 1: ganzes Gespräch mit Übersetzung")
+    page.locator("input[type=checkbox]").first.uncheck()
+    check(not page.locator(".chat .es").first.is_visible(), "Gespräche Phase 1: die Übersetzung lässt sich ausblenden")
+    page.get_by_role("button", name="Gelesen – weiter zu den Lücken", exact=True).click()
+    page.wait_for_selector("text=Phase 2 ist offen")
+    check((g_stand() or {}).get("ph") == 2, "Gespräche: nach dem Lesen ist Phase 2 offen")
+
+    # Phase 2: ein Fehler kommt am Ende der Runde noch einmal; 75 % reichen nicht
+    g_phase(g1["id"], 2)
+    g_luecken(g1_meine[0], richtig=False)
+    for t in g1_meine[1:]:
+        g_luecken(t)
+    check("Noch 1 von 5" in page.locator("main .muted.small").nth(1).inner_text(),
+          "Gespräche: der falsche Satz hängt hinten wieder an")
+    g_luecken(g1_meine[0])
+    page.wait_for_selector("h2")
+    z = g_stand()
+    check("75 %" in page.locator("main h2").inner_text() and z["ph"] == 2 and z["best"]["2"] == 75,
+          f"Gespräche Phase 2: 75 % beim ersten Mal, Phase 3 bleibt zu {z}")
+    g_phase(g1["id"], 2)
+    for t in g1_meine:
+        g_luecken(t)
+    page.wait_for_selector("h2")
+    check((g_stand() or {}).get("ph") == 3, "Gespräche: 100 % in Phase 2 öffnet Phase 3")
+
+    # Freigabe: vor Phase 3 ist das zweite Gespräch zu, danach offen
+    page.goto(base + f"#/gespraeche/staat?g={g2['id']}")
+    check(page.locator("text=Trotzdem öffnen").count() == 1 and page.locator(".card.zu").count() == 4,
+          "Gespräche: das nächste Gespräch ist noch zu, mit Link „Trotzdem öffnen“")
+
+    # Phase 3: Auswendig, schreiben und mit den akzeptierten Antworten vergleichen
+    g_phase(g1["id"], 3)
+    page.wait_for_selector("textarea")
+    check(page.locator(".task").first.inner_text().strip() == g1_meine[0]["es"],
+          "Gespräche Phase 3: nur die spanische Absicht steht da")
+    for t in g1_meine:
+        g_schreiben(t)
+    page.wait_for_selector("h2")
+    check((g_stand() or {}).get("ph") == 4, "Gespräche: Phase 3 bestanden öffnet Phase 4")
+    page.goto(base + f"#/gespraeche/staat?g={g2['id']}")
+    check(page.locator("text=Trotzdem öffnen").count() == 0
+          and page.locator("a.btn", has_text="Üben").count() >= 1 and page.locator(".card.zu").count() == 3,
+          "Gespräche: nach Phase 3 ist das nächste Gespräch frei (nur seine Phasen 2-4 sind noch zu)")
+
+    # Phase 4: Uhr, Modell, Selbsteinschätzung – unter 80 % geht es zurück in Phase 3
+    g_phase(g1["id"], 4)
+    page.wait_for_selector(".uhr")
+    check(page.locator(".task").count() == 0 and page.locator(".cue.es").count() == 0,
+          "Gespräche Phase 4: kein Spanisch und keine Hilfe")
+    g_laut(ok=False)
+    for _ in g1_meine[1:]:
+        g_laut()
+    g_laut()
+    page.wait_for_selector("h2")
+    z = g_stand()
+    check(z["ph"] == 3 and z["wdh"] == 0 and not z["due"],
+          f"Gespräche: unter 80 % in Phase 4 geht es zurück in Phase 3 {z}")
+
+    # Wieder hoch: Phase 3, dann Phase 4 bestehen -> Wiederholung morgen
+    g_phase(g1["id"], 3)
+    for t in g1_meine:
+        g_schreiben(t)
+    page.wait_for_selector("h2")
+    g_phase(g1["id"], 4)
+    for _ in g1_meine:
+        g_laut()
+    page.wait_for_selector("h2")
+    z = g_stand()
+    morgen = page.evaluate("() => { const d = new Date(); d.setDate(d.getDate() + 1); return d.toISOString().slice(0, 10); }")
+    check(z["wdh"] == 1 and z["due"] == morgen and not z["sitzt"],
+          f"Gespräche: Phase 4 bestanden -> Wiederholung am nächsten Tag {z}")
+
+    # Wiederholung mit vorgestelltem Datum: das Gespräch steht wieder oben
+    page.evaluate("""() => { const k = 'deutschb1:gespraeche', P = JSON.parse(localStorage[k]);
+        const d = new Date(); d.setDate(d.getDate() - 1);
+        P.g['staat-g1'].due = d.toISOString().slice(0, 10); localStorage[k] = JSON.stringify(P); }""")
+    page.goto(base + "#/gespraeche")
+    page.wait_for_selector("text=Heute dran")
+    check(page.locator(".card.c-geschichte .btn.primary", has_text=g1["titel"]).count() == 1
+          and "1 Wiederholung" in page.locator(".card.c-geschichte .muted.small").first.inner_text(),
+          "Gespräche: fällige Wiederholung steht in der Tageskarte")
+    page.goto(base + "#/")
+    page.wait_for_selector("text=Gespräche heute")
+    check(page.locator(".card", has_text="Gespräche heute").locator("a.btn.primary").count() == 1,
+          "Gespräche: Tageskarte auch auf der Startseite")
+
+    # Mitten in der Runde aufhören: Stelle gemerkt, danach weiter
+    g_phase(g1["id"], 4)
+    page.wait_for_selector(".uhr")
+    g_laut()
+    page.goto(base + "#/gespraeche")
+    page.wait_for_selector("text=Heute dran")
+    pos = page.evaluate(f"() => JSON.parse({g_key}).g['staat-g1'].pos")
+    check(pos and pos["ph"] == 4 and len(pos["rest"]) == len(g1_meine) - 1,
+          f"Gespräche: beim Verlassen wird die Stelle gemerkt {pos}")
+    page.goto(base + f"#/gespraeche/staat?g={g1['id']}")
+    check(page.locator("a.btn", has_text="▶ Weiter").count() == 1, "Gespräche: das Gespräch bietet „Weiter“ an")
+    g_phase(g1["id"], 4)
+    page.wait_for_selector(".uhr")
+    check("Noch 3 von 3" in page.locator("main .muted.small").nth(1).inner_text(),
+          "Gespräche: die Runde läuft an der gemerkten Stelle weiter")
+    for _ in range(len(g1_meine) - 1):
+        g_laut()
+    page.wait_for_selector("h2")
+
+    # Schwache Sätze: ein verpatzter Satz bleibt in der eigenen Liste, bis er wieder sitzt
+    g_phase(g1["id"], 3)
+    g_schreiben(g1_meine[0])
+    g_schreiben(g1_meine[1], richtig=False)
+    for t in g1_meine[2:]:
+        g_schreiben(t)
+    g_schreiben(g1_meine[1])
+    page.wait_for_selector("h2")
+    check(page.evaluate(f"() => Object.keys(JSON.parse({g_key}).s)") == [g1_meine[1]["id"]],
+          "Gespräche: der verpatzte Satz steht unter den schwachen Sätzen")
+    page.goto(base + "#/gespraeche/staat")
+    page.wait_for_selector(".grid")
+    schwach = page.locator("a.btn", has_text="Nur meine schwachen Sätze")
+    check(schwach.count() == 1, "Gespräche: Knopf „Nur meine schwachen Sätze“ im Thema")
+    schwach.click()
+    page.wait_for_selector("textarea")
+    check(page.locator(".bubble.p").count() == 1, "Gespräche: Runde nur mit den schwachen Sätzen")
+
+    # „Heute im echten Leben“: ein Ausdruck wird abgehakt und kommt nicht wieder
+    page.goto(base + "#/gespraeche")
+    page.wait_for_selector(".echt")
+    check(page.locator(".echt li").count() == 3, "Gespräche: drei Ausdrücke für den echten Alltag")
+    erster = page.locator(".echt li b").first.inner_text()
+    page.locator(".echt input[type=checkbox]").first.click()   # nicht .check(): die Liste wird neu gezeichnet
+    page.wait_for_timeout(300)
+    getan = page.evaluate(f"() => JSON.parse({g_key}).getan")
+    check(len(getan) == 1 and page.locator(".echt li b").first.inner_text() != erster,
+          f"Gespräche: „Gesagt“ merkt sich den Ausdruck {getan}")
+
+    # Export, Löschen und Import nehmen den Bereich mit
+    check(page.evaluate("""async () => {
+      const st = await import('./js/store.js'), k = 'deutschb1:gespraeche';
+      const vorher = localStorage[k], datei = st.exportJSON();
+      st.resetAll(); const leer = localStorage[k] === undefined;
+      st.importJSON(datei, 'ersetzen');
+      const n = JSON.parse(localStorage[k]), v = JSON.parse(vorher);
+      return leer && n.g['staat-g1'].wdh === v.g['staat-g1'].wdh && n.getan.length === v.getan.length;
+    }"""), "Gespräche: Export, Löschen und Import")
+
+    # Ohne deutsche Stimme läuft alles als Text
+    page.evaluate("sessionStorage.setItem('test-stimme', 'keine')")
+    page.evaluate("localStorage.removeItem('deutschb1:gespraeche')")
+    g_phase(g1["id"], 1)
+    page.reload()
+    page.wait_for_selector(".chat")
+    check(page.locator(".chat .bubble.p").count() == len([x for x in g1["turns"] if x["wer"] == "p"])
+          and page.locator("button", has_text="Ganzes Gespräch").count() == 0,
+          "Gespräche: ohne deutsche Stimme bleibt der Text lesbar")
+    page.get_by_role("button", name="Gelesen – weiter zu den Lücken", exact=True).click()
+    page.wait_for_selector("h2")
+    g_phase(g1["id"], 2)
+    g_luecken(g1_meine[0])
+    check(page.locator(".luecke-eingabe").count() >= 1, "Gespräche: Lücken funktionieren auch ohne Stimme")
+    page.evaluate("sessionStorage.removeItem('test-stimme')")
+    page.goto(base + "#/")
+    page.reload()
+    page.wait_for_selector("main")
+
     # Themen: tägliche Runde mit 10 Aufgaben; Einbürgerungstest: unterbrechen und fortsetzen; Export, Löschen, Import
     page.goto(base + "#/themen?heute=1")
     for _ in range(10):
@@ -1300,7 +1511,9 @@ with sync_playwright() as p:
       return leer && JSON.stringify(lies().map(JSON.parse)) === JSON.stringify(vorher.map(JSON.parse));
     }"""), "Themen und Einbürgerungstest: Export, Löschen und Import")
     page.set_viewport_size({"width": 360, "height": 740})
-    for ziel in ("#/themen", "#/themen/staat", "#/themen/politik", "#/einbuergerung", "#/einbuergerung?m=test", "#/einbuergerung?m=katalog"):
+    for ziel in ("#/themen", "#/themen/staat", "#/themen/politik", "#/einbuergerung", "#/einbuergerung?m=test", "#/einbuergerung?m=katalog",
+                 "#/gespraeche", "#/gespraeche/staat", "#/gespraeche/staat?g=staat-g1",
+                 "#/gespraeche/staat?g=staat-g1&ph=1", "#/gespraeche/staat?g=staat-g1&ph=2"):
         page.goto(base + ziel)
         page.wait_for_timeout(300)
         b = page.evaluate("document.documentElement.scrollWidth")

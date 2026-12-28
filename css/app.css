@@ -363,6 +363,16 @@ ul.meine .deine { color: var(--crit); } ul.meine .richtig { color: var(--good); 
 .ex textarea { font-size: 1.1rem; line-height: 1.4; min-height: 96px; scroll-margin: 90px 0 140px; }
 .note.warn { border-color: var(--warn); }
 .note.gut { border-left-color: var(--good); }
+.chat.ohne-es .es { display: none; }
+.luecken-satz { font-size: 1.05rem; line-height: 2.1; overflow-wrap: anywhere; }
+.luecke-eingabe { font: inherit; padding: 2px 6px; border: 1px solid var(--line); border-bottom: 2px solid var(--accent);
+  border-radius: 4px; background: var(--surface-2); color: var(--ink); max-width: 100%; }
+.luecke-eingabe.ok { border-color: var(--good); background: var(--good-bg); }
+.luecke-eingabe.bad { border-color: var(--crit); background: var(--crit-bg); }
+.uhr { font-size: 1.3rem; font-variant-numeric: tabular-nums; margin-bottom: 8px; }
+.card.zu { opacity: .6; }
+ul.plain.echt li { padding: 10px 0; }
+ul.plain.echt .row { align-items: flex-start; gap: 10px; }
 .verdict.neutral { font-weight: 700; }
 .verdict.neutral::before { content: "🤔 "; }
 .auch { margin-top: 6px; }

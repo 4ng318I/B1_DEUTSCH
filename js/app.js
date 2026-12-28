@@ -9,16 +9,17 @@ import { anrufeView, anrufView } from './views/anrufe.js';
 import { geschichteView, kapitelView } from './views/geschichte.js';
 import { kasusView } from './views/kasus.js';
 import { themenView } from './views/themen.js';
+import { gespraecheView } from './views/gespraeche.js';
 import { einbuergerungView } from './views/einbuergerung.js';
 import { nachschlagenView } from './views/nachschlagen.js';
 import { fortschrittView } from './views/fortschritt.js';
 import { einstellungenView } from './views/einstellungen.js';
 
 const VIEWS = {
-  '': startView, ueben: sessionView, anrufe: anrufeView, anruf: anrufView, geschichte: geschichteView, kapitel: kapitelView, kasus: kasusView, einbuergerung: einbuergerungView, themen: themenView,
+  '': startView, ueben: sessionView, anrufe: anrufeView, anruf: anrufView, geschichte: geschichteView, kapitel: kapitelView, kasus: kasusView, einbuergerung: einbuergerungView, themen: themenView, gespraeche: gespraecheView,
   nachschlagen: nachschlagenView, fortschritt: fortschrittView, einstellungen: einstellungenView
 };
-const NAV = [['', 'ueben', '🎯'], ['geschichte', 'geschichte', '📖'], ['kasus', 'kasus', '🔍'], ['themen', 'themen', '🌍'], ['einbuergerung', 'einbuergerung', '🇩🇪'], ['anrufe', 'anrufe', '📞'], ['nachschlagen', 'nachschlagen', '📚'], ['fortschritt', 'fortschritt', '📈'], ['einstellungen', 'einstellungen', '⚙️']];
+const NAV = [['', 'ueben', '🎯'], ['geschichte', 'geschichte', '📖'], ['kasus', 'kasus', '🔍'], ['themen', 'themen', '🌍'], ['gespraeche', 'gespraeche', '💬'], ['einbuergerung', 'einbuergerung', '🇩🇪'], ['anrufe', 'anrufe', '📞'], ['nachschlagen', 'nachschlagen', '📚'], ['fortschritt', 'fortschritt', '📈'], ['einstellungen', 'einstellungen', '⚙️']];
 const NAV_OF = { ueben: '', anruf: 'anrufe', kapitel: 'geschichte' };
 
 const root = document.getElementById('view');
