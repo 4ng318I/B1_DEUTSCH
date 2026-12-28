@@ -54,7 +54,7 @@ python tools/make_icons.py         # icons/*.png desde icons/icon.svg
 
 ## Reglas vigentes
 **Publicar**
-- Cada push que cambie archivos servidos sube `const VERSION` en `sw.js` (hoy 31). Todo archivo de `js/`, `data/`,
+- Cada push que cambie archivos servidos sube `const VERSION` en `sw.js` (hoy 34). Todo archivo de `js/`, `data/`,
   `css/` e `icons/` debe estar en `ASSETS`; validate.py lo comprueba.
 - No se editan a mano los JSON generados: se cambia la fuente en `tools/` y se regenera.
 
@@ -91,12 +91,15 @@ python tools/make_icons.py         # icons/*.png desde icons/icon.svg
   salen del orden (`staat-g1-t01`…).
 - Cada turno mío: `es`, `modell`, `akzeptiert` (≥ 2, con el modelo, distintas tras `tools/uebnorm.py`),
   `luecken` (1–3 palabras del modelo, en su orden) y `hinweis`. La `es` no se repite en todo gespraeche.json.
+- Cada turno del interlocutor lleva también `es` (obligatorio en validate.py): se ve en la fase 1 con el mismo
+  interruptor que la mía, en las fases 2 y 3 tapada tras un toque, y en la fase 4 nunca.
 - 5–8 `ausdruecke` por conversación, cada una literal en algún modelo. staat/politik/aktuell reutilizan ≥ 4
-  palabras de `data/themen.json`; alltag/kollegen repiten ≥ 4 expresiones de conversaciones anteriores del tema.
+  palabras de `data/themen.json`; alltag/kollegen repiten ≥ 3 expresiones de conversaciones anteriores del tema (manda el sonido natural).
 - Sin partidos ni políticos reales, sin noticias concretas ni datos legales; nadie me llama Herr ni Frau.
 - Fases: 80 % a la primera abre la siguiente; la conversación siguiente se abre al superar la fase 3 de la
   anterior («Trotzdem öffnen» la fuerza). Tras la fase 4: repasos a 1, 3, 7, 14 y 30 días; bajar del 80 % en un
   repaso devuelve a la fase 3. Las dudas de alemán van a `docs/gespraeche-dudas.md`.
+- Cambiar un texto no borra el progreso: el progreso va por ID; las IDs que ya no existen se pasan por alto.
 
 **Almacenamiento** (origen compartido `4ng318i.github.io` con otras apps de Pages)
 - Claves de `localStorage` con prefijo `deutschb1:`; caché `deutschb1-vN`; el SW solo controla `/B1_DEUTSCH/`

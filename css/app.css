@@ -364,6 +364,7 @@ ul.meine .deine { color: var(--crit); } ul.meine .richtig { color: var(--good); 
 .note.warn { border-color: var(--warn); }
 .note.gut { border-left-color: var(--good); }
 .chat.ohne-es .es { display: none; }
+.bubble .cue { margin: 6px 0 0; font-size: .94em; }
 .luecken-satz { font-size: 1.05rem; line-height: 2.1; overflow-wrap: anywhere; }
 .luecke-eingabe { font: inherit; padding: 2px 6px; border: 1px solid var(--line); border-bottom: 2px solid var(--accent);
   border-radius: 4px; background: var(--surface-2); color: var(--ink); max-width: 100%; }

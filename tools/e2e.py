@@ -1312,9 +1312,11 @@ with sync_playwright() as p:
     # Phase 1: Lesen öffnet Phase 2
     g_phase(g1["id"], 1)
     page.wait_for_selector(".chat")
+    partner = [x for x in g1["turns"] if x["wer"] == "p"]
     check(page.locator(".chat .bubble.p").count() + page.locator(".chat .turn").count() == len(g1["turns"])
-          and page.locator(".chat .turn .es").count() == len(g1_meine),
-          "Gespräche Phase 1: ganzes Gespräch mit Übersetzung")
+          and page.locator(".chat .turn .es").count() == len(g1_meine)
+          and page.locator(".chat .bubble.p .es").count() == len(partner),
+          "Gespräche Phase 1: ganzes Gespräch mit Übersetzung, auch beim Partner")
     page.locator("input[type=checkbox]").first.uncheck()
     check(not page.locator(".chat .es").first.is_visible(), "Gespräche Phase 1: die Übersetzung lässt sich ausblenden")
     page.get_by_role("button", name="Gelesen – weiter zu den Lücken", exact=True).click()
@@ -1323,6 +1325,12 @@ with sync_playwright() as p:
 
     # Phase 2: ein Fehler kommt am Ende der Runde noch einmal; 75 % reichen nicht
     g_phase(g1["id"], 2)
+    es_p = page.locator(".bubble.p .es").first
+    check(es_p.count() == 1 and "veil" in (es_p.get_attribute("class") or ""),
+          "Gespräche Phase 2: die Übersetzung des Partners steht verdeckt darunter")
+    es_p.click()
+    check("veil" not in (es_p.get_attribute("class") or "") and es_p.inner_text().strip() == partner[0]["es"],
+          "Gespräche Phase 2: ein Tipp deckt sie auf")
     g_luecken(g1_meine[0], richtig=False)
     for t in g1_meine[1:]:
         g_luecken(t)
@@ -1349,6 +1357,8 @@ with sync_playwright() as p:
     page.wait_for_selector("textarea")
     check(page.locator(".task").first.inner_text().strip() == g1_meine[0]["es"],
           "Gespräche Phase 3: nur die spanische Absicht steht da")
+    check(page.locator(".bubble.p .es.veil").count() == 1,
+          "Gespräche Phase 3: die Übersetzung des Partners ist verdeckt da")
     for t in g1_meine:
         g_schreiben(t)
     page.wait_for_selector("h2")
@@ -1362,7 +1372,7 @@ with sync_playwright() as p:
     g_phase(g1["id"], 4)
     page.wait_for_selector(".uhr")
     check(page.locator(".task").count() == 0 and page.locator(".cue.es").count() == 0,
-          "Gespräche Phase 4: kein Spanisch und keine Hilfe")
+          "Gespräche Phase 4: kein Spanisch, auch nicht beim Partner, und keine Hilfe")
     g_laut(ok=False)
     for _ in g1_meine[1:]:
         g_laut()
@@ -1436,6 +1446,23 @@ with sync_playwright() as p:
     schwach.click()
     page.wait_for_selector("textarea")
     check(page.locator(".bubble.p").count() == 1, "Gespräche: Runde nur mit den schwachen Sätzen")
+
+    # Ein geänderter Text löscht den Fortschritt nicht: veraltete Satz-IDs werden nur übergangen
+    page.goto(base + "#/gespraeche")
+    page.wait_for_selector("text=Heute dran")
+    page.evaluate("""() => { const k = 'deutschb1:gespraeche', P = JSON.parse(localStorage[k]);
+        P.g['staat-g1'].pos = { ph: 3, rest: ['staat-g1-t99', 'staat-g1-t02'] };
+        P.s['staat-g1-t99'] = 2; localStorage[k] = JSON.stringify(P); }""")
+    page.goto(base + f"#/gespraeche/staat?g={g1['id']}&ph=3")
+    page.wait_for_selector("textarea")
+    z = g_stand()
+    check("Noch 1 von 1" in page.locator("main .muted.small").nth(1).inner_text()
+          and z["ph"] == 4 and z["best"]["3"] == 100,
+          f"Gespräche: ein geänderter Text löscht den Fortschritt nicht {z}")
+    page.goto(base + "#/gespraeche/staat?schwach=1")
+    page.wait_for_selector("textarea")
+    check(page.locator(".task").first.inner_text().strip() == g1_meine[1]["es"],
+          "Gespräche: eine veraltete ID stört die schwachen Sätze nicht")
 
     # Nach der letzten Wiederholung (30 Tage) sitzt das Gespräch
     page.goto(base + "#/gespraeche")   # erst die offene Runde verlassen, dann den Stand setzen

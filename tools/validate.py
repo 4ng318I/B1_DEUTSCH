@@ -478,6 +478,7 @@ errors.extend(gsp.pruefen(gsp_d))
 kas_lines.append("Gespräche: " + ", ".join(
     f"{t['id']} {len(t['gespraeche'])}×{'/'.join(str(sum(1 for x in g['turns'] if x['wer'] == 'ich')) for g in t['gespraeche'])}"
     for t in gsp_d["themen"]) + f" · {sum(1 for t in gsp_d['themen'] for g in t['gespraeche'] for x in g['turns'] if x['wer'] == 'ich')} eigene Züge"
+    + f", {sum(1 for t in gsp_d['themen'] for g in t['gespraeche'] for x in g['turns'] if x['wer'] == 'p')} Partner-Züge"
     + f", {sum(len(g['ausdruecke']) for t in gsp_d['themen'] for g in t['gespraeche'])} Ausdrücke")
 
 ui = load("ui")

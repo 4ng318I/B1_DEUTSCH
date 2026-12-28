@@ -111,7 +111,8 @@ function lesenPhase(root, g, fertig) {
     h('input', { type: 'checkbox', checked: true, onchange: e => { spanisch = e.target.checked; chat.classList.toggle('ohne-es', !spanisch); } }),
     'Spanisch zeigen');
   for (const x of g.turns) {
-    if (x.wer === 'p') chat.append(h('div', { class: 'bubble p' }, speakBtn(x.de), h('span', {}, x.de)));
+    if (x.wer === 'p') chat.append(h('div', { class: 'bubble p' }, speakBtn(x.de),
+      h('div', {}, h('span', {}, x.de), h('div', { class: 'cue es' }, x.es))));
     else chat.append(h('div', { class: 'card turn' },
       h('div', { class: 'model' }, speakBtn(x.modell), h('span', {}, x.modell)),
       h('div', { class: 'cue es' }, x.es)));
@@ -175,10 +176,22 @@ const davor = (g, turn) => {
   return null;
 };
 
+// Der Satz des Partners: in den Phasen 2 und 3 steht die Übersetzung verdeckt darunter
+// (ein Tipp deckt sie auf), in Phase 4 gar nicht.
+function partnerBlase(p, ph) {
+  const innen = h('div', {}, h('span', {}, p.de));
+  if (ph < 4) {
+    const es = h('div', { class: 'cue es veil', title: 'Tippen für die Übersetzung' }, p.es);
+    es.addEventListener('click', () => es.classList.remove('veil'));
+    innen.append(es);
+  }
+  return h('div', { class: 'bubble p' }, speakBtn(p.de), innen);
+}
+
 function zug(g, turn, ph, erst, bewerten, P) {
   const p = davor(g, turn);
   const karte = h('div', { class: 'card turn' });
-  const anlass = p ? h('div', { class: 'bubble p' }, speakBtn(p.de), h('span', {}, p.de)) : null;
+  const anlass = p ? partnerBlase(p, ph) : null;
   if (p) speak(p.de);
   if (ph === 2) return h('div', {}, anlass, luecken(turn, bewerten, karte));
   if (ph === 3) return h('div', {}, anlass, auswendig(turn, bewerten, karte, true));

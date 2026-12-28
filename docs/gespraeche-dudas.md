@@ -14,11 +14,14 @@ Los IDs salen del orden (`staat-g1-t01`…): nunca reordenar, solo añadir al fi
 | 🏠 Alltag und Nachbarschaft | alltag-g1… | 5 | 4/5/6/8/10 | vecino, médico, tienda, avería en el piso, restaurante y cine |
 | 👷 Mit den Kollegen | kollegen-g1… | 5 | 4/5/6/8/10 | lunes, pausa, un favor, malentendido, despedida |
 
-- 165 turnos míos, 172 expresiones. Cada turno: `es`, `modell`, `akzeptiert` (≥ 3, el modelo incluido),
+- 165 turnos míos, 180 del interlocutor, 170 expresiones. Cada turno: `es`, `modell`, `akzeptiert` (≥ 3, el modelo incluido),
   `luecken` (en el orden del modelo) y `hinweis`. Las frases crecen: simples → weil/dass/wenn →
   relativas, Passiv y Konjunktiv II.
+- Los 180 turnos del interlocutor llevan también `es`. Se ve en la fase 1 con el mismo interruptor que
+  la mía, en las fases 2 y 3 tapada tras un toque, y en la fase 4 nunca.
 - `staat`, `politik` y `aktuell` reutilizan al menos 4 palabras de `data/themen.json` por conversación;
-  `alltag` y `kollegen` repiten al menos 4 expresiones de conversaciones anteriores del mismo tema.
+  `alltag` y `kollegen` repiten al menos 3 expresiones de conversaciones anteriores del mismo tema
+  (antes 4: el sonido natural manda sobre la repetición).
 - Todo inventado: Lindhausen, Nordwerk, Frau Teicher, Herr Sowada, Mira, Marek, Dilara, Kerstin, Thomas…
   Sin partidos ni políticos reales, sin noticias concretas y sin datos legales (plazos, importes, requisitos).
   El interlocutor nunca me llama Herr ni Frau.
@@ -35,18 +38,24 @@ Los IDs salen del orden (`staat-g1-t01`…): nunca reordenar, solo añadir al fi
 - `staat-g4`: «weil ich dachte, dass ich alles eingereicht hätte» → «weil ich dachte, ich hätte alles
   eingereicht» (más hablado).
 
-## Dudas para un hablante nativo
+## Dudas resueltas
 
-1. **staat-g4-t16** «Dann sind wir uns einig.» en una ventanilla: ¿suena demasiado a negociación?
-   Alternativa: «Dann machen wir das so.»
-2. **politik-g5-t08** «Stell dir vor, dass zuerst dort investiert wird …»: ¿mejor con dos puntos y frase
-   principal («Stell dir vor: Zuerst wird dort investiert, wo …»)?
-3. **aktuell-g3-t02** «Haben Sie auch den Brief bekommen, wegen der Miete?»: el «wegen der Miete» va
-   detrás como en la lengua hablada. ¿Se oye así o mejor integrarlo?
-4. **aktuell-g2-t06** «dass dich das voll trifft»: ¿«voll» es demasiado coloquial para un B1 en el trabajo?
-5. **alltag-g4-t02** Llamar a la administración de fincas y decir «darf ich kurz stören»: ¿demasiado
-   humilde cuando atender es su trabajo?
-6. **alltag-g5-t16** En la misma conversación hablo de «du» a la amiga y de «Sie» a la camarera.
-   Es correcto, pero conviene confirmar que el salto no despista.
-7. **kollegen-g3-t12** «Davon gehe ich aus.» como respuesta a «verlass dich drauf»: ¿seco de más?
-8. **kollegen-g1-t08** «Dann mal los, die Arbeit wartet.»: ¿se dice así entre compañeros de turno?
+Repasadas con la corrección del 2026-12-28. Seis se cambiaron en la fuente; dos se quedan como están.
+
+1. **staat-g4-t16** «Dann sind wir uns einig.» sonaba a negociación → **«Gut, dann mache ich das so.
+   Ich wünsche Ihnen noch einen schönen Tag!»** ✔
+2. **politik-g5-t08** → **«Stell dir vor, man würde zuerst dort investieren, wo es am nötigsten ist.»**
+   (Konjunktiv II, sin el «dass» pesado). ✔
+3. **aktuell-g3-t02** el «wegen der Miete» ya no va detrás: **«Haben Sie auch den Brief wegen der Miete
+   bekommen?»** ✔
+4. **aktuell-g2-t06** fuera el «voll»: **«Ich verstehe, dass dich das besonders trifft.»** ✔
+5. **alltag-g4-t02** sin «darf ich kurz stören» al llamar a la administración; la expresión es ahora
+   **«Ich hätte eine Bitte»**. ✔
+6. **alltag-g5-16** El salto du/Sie en la misma conversación (amiga y camarera) **se queda**: es lo
+   normal en un restaurante y conviene practicarlo.
+7. **kollegen-g3-t12** «Davon gehe ich aus.» era seco → **«Mach das ruhig!»** ✔
+8. **kollegen-g1-t08** «Dann mal los, die Arbeit wartet.» **se queda**: se dice así entre turnos.
+
+## Dudas nuevas
+
+(Ninguna pendiente. Las que salgan en la próxima relectura van aquí.)
