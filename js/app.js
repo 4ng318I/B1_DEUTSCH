@@ -50,7 +50,7 @@ function route() {
   const [name, arg] = path.split('/');
   const params = Object.fromEntries(new URLSearchParams(query || ''));
   navTick();
-  const view = VIEWS[name] || startView;
+  const view = VIEWS[name] || heuteView;   // unbekannte Adresse: zurück zu „Heute“
   document.documentElement.dataset.theme = S.settings.theme;
   document.querySelector('meta[name=theme-color]').content = S.settings.theme === 'light' ? '#f9f9f7' : '#0d0d0d';
   stopSpeaking();

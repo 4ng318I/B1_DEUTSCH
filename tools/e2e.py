@@ -1763,6 +1763,13 @@ with sync_playwright() as p:
     page.wait_for_selector(".heute-kopf")
     check(page.locator(".card.schritt.fertig").count() >= 3, "Heute: erledigte Schritte sind abgehakt")
 
+    # Unbekannte Adresse: „Heute“ statt eines Fehlers
+    page.goto(base + "#/gibtsnicht")
+    page.wait_for_selector(".heute-kopf")
+    check(page.locator("h1", has_text="Heute").count() == 1
+          and page.locator("#nav a.on", has_text="Heute").count() == 1,
+          "Unbekannte Adresse zeigt Heute, ohne Fehler")
+
     for ziel in ("#/themen", "#/themen/staat", "#/themen/politik", "#/einbuergerung", "#/einbuergerung?m=test", "#/einbuergerung?m=katalog",
                  "#/gespraeche", "#/gespraeche/staat", "#/gespraeche/staat?g=staat-g1",
                  "#/gespraeche/staat?g=staat-g1&ph=1", "#/gespraeche/staat?g=staat-g1&ph=2"):

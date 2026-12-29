@@ -177,7 +177,9 @@ function zugRunde(root, g, ph, stelle, P, fertig) {
 
   function weiter() {
     clearTimeout(laufend.uhr);
-    stand.textContent = `Noch ${rest.length} von ${gesehen.size + rest.length} · richtig beim ersten Mal: ${ersteOk.size}`;
+    // Gesamtzahl der Runde: jeder Satz zählt einmal, auch wenn er nach einem Fehler wieder hinten ansteht.
+    const gesamt = new Set([...gesehen, ...rest]).size;
+    stand.textContent = `Noch ${rest.length} von ${gesamt} · richtig beim ersten Mal: ${ersteOk.size}`;
     if (!rest.length) {
       laufend = null;
       return fertig(gesehen.size ? Math.round(ersteOk.size * 100 / gesehen.size) : 100);

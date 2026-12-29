@@ -3,7 +3,7 @@
 //   #/   Heute
 // Ein Schritt ohne Inhalt (nichts fällig, noch keine Ausdrücke) zählt nicht mit und blockiert nichts.
 // Die Runden selbst liegen in den jeweiligen Ansichten; „von=heute“ bringt hinterher hierher zurück.
-import { h, add, put, pct, today, rerender } from '../dom.js';
+import { h, add, put, pct, today, rerender, navNow } from '../dom.js';
 import { S } from '../store.js';
 import { faellig } from '../auswertung.js';
 import { uebeListe } from './session.js';
@@ -88,7 +88,9 @@ function schrittKarte(s) {
 
 export function heuteView(root) {
   put(root, h('h1', {}, '☀️ Heute'), h('p', { class: 'muted' }, 'Lädt …'));
+  const nav = navNow();
   schritte().then(({ th, gs, liste }) => {
+    if (nav !== navNow()) return;   // inzwischen ist eine andere Seite offen
     const zaehlt = liste.filter(s => !s.leer);
     const getan = zaehlt.filter(s => s.fertig).length;
     const offen = liste.find(s => !s.leer && !s.fertig);
@@ -110,5 +112,5 @@ export function heuteView(root) {
       h('div', { class: 'grid klein' }, [geschichteKarte(), kasusKarte()].filter(Boolean)),
       h('p', { class: 'muted small', style: 'margin-top:18px' },
         'Alles Weitere steht unter ', h('a', { href: '#/uebungen' }, '🎯 Üben'), ' und ', h('a', { href: '#/mehr' }, '☰ Mehr'), '.'));
-  }).catch(e => put(root, h('h1', {}, '☀️ Heute'), h('p', {}, 'Die Daten für heute konnten nicht geladen werden: ' + e.message)));
+  }).catch(e => { if (nav === navNow()) put(root, h('h1', {}, '☀️ Heute'), h('p', {}, 'Die Daten für heute konnten nicht geladen werden: ' + e.message)); });
 }

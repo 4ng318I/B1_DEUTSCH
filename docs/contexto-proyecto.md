@@ -8,7 +8,7 @@ Resumen para el proyecto de Claude (29-12-2026). Las reglas de trabajo completas
 - Abrir: https://4ng318I.github.io/B1_DEUTSCH/ · Repo: `4ng318I/B1_DEUTSCH`.
 - HTML, CSS y JavaScript sin framework ni build. Datos en `data/*.json`, generados desde `tools/`.
 
-## Estado actual (VERSION 36 en `sw.js`)
+## Estado actual (VERSION 37 en `sw.js`)
 - La pantalla de inicio (`#/`) es «☀️ Heute»: los cuatro pasos del día (🔁 repasar lo que toca, 💬 Gespräche,
   🌍 Themen y 🗣️ las 3 expresiones para la vida real), progreso «2 von 4», serie compartida y un botón grande
   que abre el primer paso pendiente. Debajo, Geschichte y Kasus como «Weiterlernen». No bloquea nada.
