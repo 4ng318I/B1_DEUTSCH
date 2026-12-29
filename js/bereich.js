@@ -3,7 +3,7 @@
 // Beide Bereiche liegen getrennt vom Übungsfortschritt in eigenen localStorage-Schlüsseln
 // (siehe BEREICHE in js/store.js: Export, Import und Löschen fassen sie mit an).
 import { h, today } from './dom.js';
-import { S } from './store.js';
+import { S, dauerhaft } from './store.js';
 
 // Datum in n Tagen (n darf negativ sein) als 'YYYY-MM-DD'
 export const plus = n => {
@@ -25,7 +25,7 @@ export const bereichSchreiben = (key, P) => {
 };
 
 // Eine erledigte Aufgabe/Runde für den heutigen Tag zählen (Grundlage der Serie)
-export const tagZaehlen = P => { P.tage[today()] = (P.tage[today()] || 0) + 1; };
+export const tagZaehlen = P => { P.tage[today()] = (P.tage[today()] || 0) + 1; dauerhaft(); };
 
 // Serie: wie viele Tage in Folge (heute oder ab gestern) etwas getan wurde
 export function serieVon(P) {

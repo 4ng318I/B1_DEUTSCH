@@ -1,6 +1,6 @@
 import { h, add, put, shuffle } from '../dom.js';
 import { gramById, blockById } from '../content.js';
-import { S, record } from '../store.js';
+import { S, record, dauerhaft } from '../store.js';
 import { pick, verfuegbar } from '../scheduler.js';
 import { T, cue } from '../i18n.js';
 import { TYP_EMOJI } from './uebungen.js';
@@ -154,6 +154,7 @@ export const fehlerListe = (wrong, hint = 'Diese Aufgaben kommen in der nächste
 // zurueck: { href, text } – der Hauptknopf nach der Runde. Ohne Angabe geht es zur Übungsauswahl.
 // (Die Ansichten geben ihn mit, statt ihn hinterher im fertigen DOM auszutauschen.)
 export function roundEnd(root, results, again, titel, zurueck) {
+  dauerhaft();   // erste fertige Runde: den Speicher dauerhaft machen lassen
   const ok = results.filter(r => r.ok).length;
   const q = ok / results.length;
   const ziel = zurueck || { href: '#/uebungen', text: 'Zur Übungsauswahl' };

@@ -25,11 +25,22 @@ const j = name => fetch('data/' + name + '.json').then(r => {
 export const satzText = (s, order) =>
   cap((order ? [...order].map(d => s.chunks[+d]) : s.chunks).join(' ')) + (s.ende || '.');
 
+// Eine Anfrage, deren Antwort erst später gebraucht wird: der Fehler wird hier schon abgefangen,
+// damit der Browser ihn nicht als „unbehandelt“ meldet; beim Warten kommt er trotzdem an.
+const warten = p => { p.catch(() => {}); return p; };
+
 export async function loadContent() {
-  const [index, ui, wortschatz, redemittel, anrufe, grammatik, etiketten, satzbau, praxis] =
-    await Promise.all(['index', 'ui', 'wortschatz', 'redemittel', 'anrufe', 'grammatik', 'etiketten', 'satzbau', 'praxis'].map(j));
+  // Alles, was nicht von index.json abhängt, startet sofort und läuft nebeneinander.
+  const basis = ['index', 'ui', 'wortschatz', 'redemittel', 'anrufe', 'grammatik', 'etiketten', 'satzbau', 'praxis'].map(j);
+  const neuP = NEUE_TYPEN.map(t => warten(j('uebungen-' + t)));
+  const kasusP = warten(j('kasus'));
+  const [index, ui, wortschatz, redemittel, anrufe, grammatik, etiketten, satzbau, praxis] = await Promise.all(basis);
   Object.assign(C, { index, ui, wortschatz, redemittel, anrufe, grammatik, praxis, bloecke: index.bloecke });
-  const perBlock = await Promise.all(C.bloecke.map(b => j('saetze-' + b.id)));
+  // Sätze und Geschichte hängen an index.json und starten zusammen, sobald es da ist.
+  const saetzeP = warten(Promise.all(C.bloecke.map(b => j('saetze-' + b.id))));
+  const g = index.geschichte;
+  const kapP = warten(Promise.all((g ? g.kapitel.filter(k => k.bereit) : []).map(k => j('geschichte-' + k.id))));
+  const perBlock = await saetzeP;
   C.saetze = []; C.items = [];
   perBlock.forEach((list, i) => {
     for (const s of list) {
@@ -38,7 +49,7 @@ export async function loadContent() {
       C.items.push(...itemsOf(s));
     }
   });
-  const neu = await Promise.all(NEUE_TYPEN.map(t => j('uebungen-' + t)));
+  const neu = await Promise.all(neuP);
   NEUE_TYPEN.forEach((typ, i) => {
     for (const s of neu[i]) {
       s.gram = s.gram || [];
@@ -46,11 +57,11 @@ export async function loadContent() {
       C.items.push({ key: s.id + ':' + typ, typ, s });
     }
   });
-  await loadGeschichte();
+  await loadGeschichte(await kapP);
   // Práctica extra je Kapitel (data/praxis.json, tools/gen_praxis.py): Aufgaben der neuen Typen aus C.items
   const nachId = new Map(C.items.filter(it => NEUE_TYPEN.includes(it.typ)).map(it => [it.s.id, it]));
   for (const k of C.kapitel) k.praxis = (C.praxis[k.id] || []).map(id => nachId.get(id)).filter(Boolean);
-  await loadKasus();
+  await loadKasus(await kasusP);
   // Deklinations-Etiketten (Fall × Genus × Wortart) für Üben und Geschichte; Kasus bringt sie selbst mit
   for (const it of [...C.items, ...C.gItems]) if (etiketten[it.s.id]) it.s.tags = etiketten[it.s.id];
   // Satzbau (alle Quellen): Rollen der Satzteile, weitere und weniger übliche Reihenfolgen (tools/satzbau.py)
@@ -87,10 +98,8 @@ function itemsOf(s) {
   return out;
 }
 
-async function loadGeschichte() {
-  const g = C.index.geschichte;
-  const ids = g ? g.kapitel.filter(k => k.bereit).map(k => k.id) : [];
-  C.kapitel = await Promise.all(ids.map(id => j('geschichte-' + id)));
+function loadGeschichte(kapitel) {
+  C.kapitel = kapitel;
   C.gItems = [];
   for (const k of C.kapitel) {
     C.grammatik.push(...k.regeln);
@@ -107,8 +116,8 @@ async function loadGeschichte() {
   }
 }
 
-async function loadKasus() {
-  C.kasus = await j('kasus');
+function loadKasus(kasus) {
+  C.kasus = kasus;
   C.kItems = [];
   C.grammatik.push(...C.kasus.regeln);
   for (const st of C.kasus.stufen) {

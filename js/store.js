@@ -150,6 +150,17 @@ export function save() {
   ls.set(KEY, JSON.stringify(S));
 }
 
+// Nach der ersten fertigen Runde einmal nachfragen, ob der Browser den Speicher dauerhaft behält.
+// Ohne das darf er localStorage bei Platzmangel von selbst löschen. Fehlt die Funktion, passiert nichts.
+let gefragt = false;
+export function dauerhaft() {
+  if (gefragt) return;
+  gefragt = true;
+  const st = navigator.storage;
+  if (!st || !st.persist || !st.persisted) return;
+  st.persisted().then(ok => { if (!ok) return st.persist(); }).catch(() => {});
+}
+
 function day() {
   const d = today();
   return S.tage[d] || (S.tage[d] = {});
