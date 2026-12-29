@@ -80,13 +80,13 @@ export function startView(root) {
   // Tägliche Gesprächsrunde: Wiederholungen zuerst, danach das Gespräch, an dem gerade gearbeitet wird
   const gespraechKarte = h('div');
   gespraecheInfo().then(i => {
-    const ziel = i.aktuell;
+    const ziel = i.aktuell;   // die älteste fällige Wiederholung, sonst das aktuelle Gespräch
     put(gespraechKarte, h('div', { class: 'card c-geschichte' },
       h('h3', {}, h('span', { class: 'emo' }, '💬'), 'Gespräche heute'),
       h('div', { class: 'muted small' }, `${i.faellig} Wiederholung(en) · ${i.sitzt} von ${i.gesamt} sitzen · Serie ${i.serie} Tag(e)`),
       h('div', { class: 'row', style: 'margin-top:10px' },
         ziel ? h('a', { class: 'btn primary', href: `#/gespraeche/${ziel.thema}?g=${ziel.id}&ph=${ziel.ph}` },
-          (i.faellig ? '🔁 ' : '▶ ') + ziel.titel) : null,
+          (ziel.wdh ? '🔁 ' : '▶ ') + ziel.titel) : null,
         h('a', { class: 'btn', href: '#/gespraeche' }, 'Alle Gespräche'))));
   }).catch(() => {});
 

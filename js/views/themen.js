@@ -3,31 +3,28 @@
 //   #/themen/<id>            Thema: Grammatik, Wörter, Üben
 //   #/themen/<id>?ueben=1    Runde nur dieses Themas
 //   #/themen?heute=1         Tägliche Runde über alle Themen (Fälliges zuerst, dann Neues)
-// Fortschritt: localStorage "deutschb1:themen" = { b: { id: [Kasten, fällig] }, tage: { 'YYYY-MM-DD': Anzahl } }.
-import { h, put, shuffle, today, pct } from '../dom.js';
+// Fortschritt: localStorage "deutschb1:themen" = { b: { id: [Kasten, fällig, letzte Antwort] },
+// tage: { 'YYYY-MM-DD': Anzahl } }. Das dritte Feld entscheidet beim Import, welches Gerät recht hat.
+import { h, put, shuffle, today, pct, navNow } from '../dom.js';
 import { speakBtn, hatDeutscheStimme } from '../speech.js';
+import { plus, bereichLesen, bereichSchreiben, tagZaehlen, serieVon, esText } from '../bereich.js';
 
 const KEY = 'deutschb1:themen';
 const TAGESZIEL = 10;
 const INTERVALL = [0, 1, 2, 4, 8, 16, 32]; // Tage je Kasten
 let D = null;
 
-const lesen = () => {
-  try { const s = JSON.parse(localStorage.getItem(KEY)); if (s && typeof s === 'object') return { b: {}, tage: {}, ...s }; } catch { /* leer */ }
-  return { b: {}, tage: {} };
-};
-const schreiben = P => { try { localStorage.setItem(KEY, JSON.stringify(P)); } catch { /* voll */ } };
-const plus = n => { const d = new Date(); d.setDate(d.getDate() + n); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); };
+const frisch = () => ({ b: {}, tage: {} });
+const lesen = () => bereichLesen(KEY, frisch);
+const schreiben = P => bereichSchreiben(KEY, P);
 
-export function serie(P = lesen()) {
-  let n = 0, i = P.tage[today()] ? 0 : 1;
-  while (P.tage[plus(-i)]) { n++; i++; }
-  return n;
-}
+export const serie = (P = lesen()) => serieVon(P);
 const alle = () => D.themen.flatMap(t => t.items.map(i => ({ ...i, thema: t.id })));
 const faellig = (P, items) => items.filter(i => P.b[i.id] && P.b[i.id][1] <= today());
+const laden = () => fetch('data/themen.json').then(r => { if (!r.ok) throw new Error('themen.json: ' + r.status); return r.json(); });
+
 export const themenInfo = async () => {
-  D = D || await fetch('data/themen.json').then(r => r.json());
+  D = D || await laden();
   const P = lesen(), a = alle();
   return { faellig: faellig(P, a).length, neu: a.filter(i => !P.b[i.id]).length, heute: P.tage[today()] || 0, serie: serie(P) };
 };
@@ -35,8 +32,8 @@ export const themenInfo = async () => {
 function bewerten(P, id, richtig) {
   const [k] = P.b[id] || [0];
   const nk = richtig ? Math.min(k + 1, INTERVALL.length - 1) : 0;
-  P.b[id] = [nk, plus(richtig ? INTERVALL[nk] : 0)];
-  P.tage[today()] = (P.tage[today()] || 0) + 1;
+  P.b[id] = [nk, plus(richtig ? INTERVALL[nk] : 0), today()];
+  tagZaehlen(P);
   schreiben(P);
 }
 
@@ -47,7 +44,7 @@ function aufgabe(it, fertig) {
     const rueck = h('div');
     const zeigen = h('button', { class: 'btn primary', onclick: () => {
       zeigen.remove();
-      put(rueck, h('p', {}, h('b', {}, it.es)), h('p', { class: 'cue' }, it.bsp, ' ', speakBtn(it.bsp)), h('p', { class: 'cue' }, it.bsp_es),
+      put(rueck, h('p', {}, h('b', {}, it.es)), h('p', { class: 'cue' }, it.bsp, ' ', speakBtn(it.bsp)), esText(it.bsp_es, 'cue es'),
         h('div', { class: 'row' },
           h('button', { class: 'btn', onclick: () => { bewerten(P, it.id, true); fertig(); } }, '✅ Gewusst'),
           h('button', { class: 'btn', onclick: () => { bewerten(P, it.id, false); fertig(); } }, '🔁 Nochmal')));
@@ -60,7 +57,7 @@ function aufgabe(it, fertig) {
     box.querySelectorAll('button').forEach(b => { b.disabled = true; if (+b.dataset.i === it.ok) b.classList.add('right'); else if (+b.dataset.i === i) b.classList.add('wrong'); });
     bewerten(P, it.id, i === it.ok);
     put(fb, h('div', { class: 'fb' }, h('div', { class: 'verdict ' + (i === it.ok ? 'ok' : 'bad') }, i === it.ok ? 'Richtig' : 'Falsch'),
-      h('p', { class: 'sol' }, it.satz.replace('___', it.opt[it.ok])), h('p', { class: 'cue' }, it.es)), weiter);
+      h('p', { class: 'sol' }, it.satz.replace('___', it.opt[it.ok])), esText(it.es, 'cue es')), weiter);
   } }, it.opt[i])));
   return h('div', { class: 'ex' }, h('p', { class: 'muted small' }, 'Welche Form passt?'), h('p', { class: 'ebt-q' }, it.satz), box, fb);
 }
@@ -98,7 +95,7 @@ function uebersicht(root) {
     h('div', { class: 'grid', style: 'margin-top:14px' }, D.themen.map(t => {
       const gesehen = t.items.filter(i => P.b[i.id]).length;
       return h('a', { class: 'card', href: '#/themen/' + t.id, style: 'text-decoration:none;color:inherit' },
-        h('h3', {}, h('span', { class: 'emo' }, t.emoji), t.titel), h('div', { class: 'muted small' }, t.es),
+        h('h3', {}, h('span', { class: 'emo' }, t.emoji), t.titel), esText(t.es, 'muted small es'),
         h('div', { class: 'meter' }, h('i', { style: `width:${pct(gesehen, t.items.length)}%` })),
         h('div', { class: 'muted small' }, `${gesehen} von ${t.items.length} gesehen`));
     })));
@@ -114,13 +111,15 @@ function thema(root, t) {
     h('ul', { class: 'plain fehler' }, g.fehler.map(b => h('li', {}, b))),
     h('h2', {}, '📚 Wörter'),
     h('table', { class: 't themen-w' }, t.items.filter(i => i.typ === 'wort').map(w =>
-      h('tr', {}, h('td', {}, h('b', {}, w.de), ' ', speakBtn(w.de), h('div', { class: 'muted small' }, w.bsp)), h('td', {}, w.es)))));
+      h('tr', {}, h('td', {}, h('b', {}, w.de), ' ', speakBtn(w.de), h('div', { class: 'muted small' }, w.bsp)), h('td', {}, esText(w.es, 'es'))))));
 }
 
 export async function themenView(root, arg, params) {
   put(root, h('p', { class: 'muted' }, 'Lädt …'));
-  try { D = D || await fetch('data/themen.json').then(r => { if (!r.ok) throw new Error('themen.json'); return r.json(); }); }
+  const nav = navNow();
+  try { D = D || await laden(); }
   catch (e) { return put(root, h('p', {}, 'Die Themen konnten nicht geladen werden: ' + e.message)); }
+  if (nav !== navNow()) return;   // inzwischen ist eine andere Seite offen
   const P = lesen();
   if (params.heute) {
     const a = alle(), f = shuffle(faellig(P, a)), neu = a.filter(i => !P.b[i.id]);

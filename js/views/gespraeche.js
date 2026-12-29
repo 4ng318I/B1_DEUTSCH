@@ -1,16 +1,18 @@
 // Gespräche: gesprochene Situationen auswendig lernen – in vier Phasen, durch Wiederholen.
 //   #/gespraeche                       Übersicht: heutige Runde, „Heute im echten Leben“, Themen
-//   #/gespraeche/<thema>               Thema: fünf Gespräche, Stand, schwache Sätze
+//   #/gespraeche/<thema>               Thema: seine Gespräche, Stand, schwache Sätze
 //   #/gespraeche/<thema>?g=<id>        Ein Gespräch: die vier Phasen
 //   #/gespraeche/<thema>?g=<id>&ph=N   Phase N üben (1 Lesen, 2 Lücken, 3 Auswendig, 4 Automatisch)
 //   #/gespraeche/<thema>?schwach=1     Nur die eigenen schwachen Sätze des Themas
 // Fortschritt: localStorage "deutschb1:gespraeche" (eigener Bereich, siehe BEREICHE in js/store.js):
 //   { g: { <gid>: { ph, best: { <phase>: Quote }, wdh, due, sitzt, frei, pos } },
-//     s: { <turn-id>: offene Fehler }, tage: { 'YYYY-MM-DD': Anzahl },
+//     s: { <turn-id>: offene Fehler }, tage: { 'YYYY-MM-DD': Anzahl }, letzte: <gid zuletzt geübt>,
 //     echt: { d, ids, ok }, getan: [Ausdruck-IDs] }
-import { h, put, add, today, pct, shuffle } from '../dom.js';
-import { speak, speakBtn, stopSpeaking, hatDeutscheStimme } from '../speech.js';
+// pos (unterbrochene Runde): { ph, rest, gesehen, ersteOk }; das alte Format { ph, rest } wird mitgelesen.
+import { h, put, add, today, pct, shuffle, datum, navNow } from '../dom.js';
+import { speak, speakAll, speakBtn, stopSpeaking, hatDeutscheStimme } from '../speech.js';
 import { norm } from '../exercises/schreiben.js';
+import { plus, bereichLesen, bereichSchreiben, tagZaehlen, serieVon, esText, spanischOffen } from '../bereich.js';
 
 const KEY = 'deutschb1:gespraeche';
 const WDH = [1, 3, 7, 14, 30];        // Wiederholung der Phase 4 nach n Tagen
@@ -25,14 +27,18 @@ const PHASEN = [
 const RATE = [[2, '✅ Saß'], [1, '🤏 Fast'], [0, '🔁 Noch nicht']];
 let D = null;
 
-const frisch = () => ({ g: {}, s: {}, tage: {}, echt: null, getan: [], sek: 8 });
-const lesen = () => {
-  try { const s = JSON.parse(localStorage.getItem(KEY)); if (s && typeof s === 'object') return { ...frisch(), ...s }; }
-  catch { /* unlesbar: von vorn */ }
-  return frisch();
-};
-const schreiben = P => { try { localStorage.setItem(KEY, JSON.stringify(P)); } catch { /* voll */ } };
-const plus = n => { const d = new Date(); d.setDate(d.getDate() + n); return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0'); };
+const frisch = () => ({ g: {}, s: {}, tage: {}, echt: null, getan: [], sek: 8, letzte: '' });
+// Beim Lesen werden zwei Altlasten aufgeräumt: Stände der Runde „schwache Sätze“, die nie ein
+// Gespräch waren, und widersprüchliche Stände (sitzt gewinnt: Phase 4, keine Wiederholung offen).
+function lesen() {
+  const P = bereichLesen(KEY, frisch);
+  for (const [gid, z] of Object.entries(P.g)) {
+    if (gid.endsWith('-schwach')) { delete P.g[gid]; continue; }
+    if (z.sitzt && (z.ph !== 4 || z.due)) { z.ph = 4; z.due = ''; }
+  }
+  return P;
+}
+const schreiben = P => bereichSchreiben(KEY, P);
 
 const zFrisch = () => ({ ph: 1, best: {}, wdh: 0, due: '', sitzt: false, frei: false, pos: null });
 const zustand = (P, gid) => ({ ...zFrisch(), ...(P.g[gid] || {}) });
@@ -40,9 +46,25 @@ const setzen = (P, gid, z) => { P.g[gid] = z; schreiben(P); };
 
 const alleG = () => D.themen.flatMap(t => t.gespraeche.map(g => ({ ...g, thema: t })));
 const meine = g => g.turns.filter(x => x.wer === 'ich');
-const faellig = P => alleG().filter(g => { const z = zustand(P, g.id); return z.due && !z.sitzt && z.due <= today(); });
-// Das Gespräch, an dem gerade gearbeitet wird: das erste offene, das noch nicht sitzt.
-const aktuell = P => alleG().find(g => { const z = zustand(P, g.id); return offen(P, g) && !z.sitzt; }) || null;
+// Fällige Wiederholungen, die älteste zuerst
+const faellig = P => alleG().filter(g => { const z = zustand(P, g.id); return z.due && !z.sitzt && z.due <= today(); })
+  .sort((a, b) => (zustand(P, a.id).due < zustand(P, b.id).due ? -1 : 1));
+
+// Gespräche, an denen jetzt gearbeitet werden kann: offen, noch nicht durch und keine
+// Wiederholung, die erst in der Zukunft dran ist (die würde sonst alles Weitere verdecken).
+const dran = (P, g) => {
+  const z = zustand(P, g.id);
+  return offen(P, g) && !z.sitzt && !(z.due && z.due > today());
+};
+
+// Das Gespräch, an dem gerade gearbeitet wird: erst das nächste offene des zuletzt geübten
+// Themas, danach das erste offene der übrigen Themen.
+function aktuell(P) {
+  const kand = alleG().filter(g => dran(P, g));
+  if (!kand.length) return null;
+  const letzte = P.letzte && alleG().find(g => g.id === P.letzte);
+  return (letzte && kand.find(g => g.thema.id === letzte.thema.id)) || kand[0];
+}
 
 // Freigabe: das erste Gespräch immer, danach erst, wenn beim vorherigen Phase 3 bestanden ist.
 function offen(P, g) {
@@ -51,18 +73,18 @@ function offen(P, g) {
   return (zustand(P, vor.id).best[3] || 0) >= SCHWELLE;
 }
 
-export function serie(P = lesen()) {
-  let n = 0, i = P.tage[today()] ? 0 : 1;
-  while (P.tage[plus(-i)]) { n++; i++; }
-  return n;
-}
+export const serie = (P = lesen()) => serieVon(P);
 
+const laden = () => fetch('data/gespraeche.json').then(r => { if (!r.ok) throw new Error('gespraeche.json: ' + r.status); return r.json(); });
+
+// Für die Tageskarte: das Ziel ist die älteste fällige Wiederholung, sonst das aktuelle Gespräch.
 export const gespraecheInfo = async () => {
-  D = D || await fetch('data/gespraeche.json').then(r => r.json());
+  D = D || await laden();
   const P = lesen();
-  const a = aktuell(P);
-  return { faellig: faellig(P).length, serie: serie(P), heute: P.tage[today()] || 0,
-           aktuell: a && { id: a.id, titel: a.titel, thema: a.thema.id, ph: zustand(P, a.id).ph },
+  const f = faellig(P);
+  const a = f[0] || aktuell(P);
+  return { faellig: f.length, serie: serie(P), heute: P.tage[today()] || 0,
+           aktuell: a && { id: a.id, titel: a.titel, thema: a.thema.id, ph: zustand(P, a.id).ph, wdh: !!f.length },
            sitzt: alleG().filter(g => zustand(P, g.id).sitzt).length, gesamt: alleG().length };
 };
 
@@ -84,21 +106,25 @@ function schwach(P, id, richtig) {
   if (neu) P.s[id] = neu; else delete P.s[id];
 }
 
+// Eine Runde ist zu Ende. wdh und due bewegen sich nur beim ersten Bestehen der Phase 4 und
+// bei einer fälligen Wiederholung. Freiwilliges Üben zählt nur für die beste Quote, den Tag und
+// die schwachen Sätze: Es bringt einen weder schneller zu „Sitzt“ noch zurück in Phase 3.
 function rundeFertig(P, g, ph, quote) {
   const z = zustand(P, g.id);
   z.best[ph] = Math.max(z.best[ph] || 0, quote);
   z.pos = null;
-  if (quote >= SCHWELLE) {
-    if (ph < 4) z.ph = Math.max(z.ph, ph + 1);
-    else {
+  const pflicht = ph === 4 && !z.sitzt && (!z.wdh || (z.due && z.due <= today()));
+  if (ph < 4) {
+    if (quote >= SCHWELLE) z.ph = Math.max(z.ph, ph + 1);
+  } else if (pflicht) {
+    if (quote >= SCHWELLE) {
       z.wdh++;
       if (z.wdh <= WDH.length) z.due = plus(WDH[z.wdh - 1]);
       else { z.sitzt = true; z.due = ''; }
-    }
-  } else if (ph === 4) {   // in der Wiederholung durchgefallen: zurück in Phase 3
-    z.ph = 3; z.wdh = 0; z.due = '';
+    } else { z.ph = 3; z.wdh = 0; z.due = ''; }   // in der Wiederholung durchgefallen
   }
-  P.tage[today()] = (P.tage[today()] || 0) + 1;
+  tagZaehlen(P);
+  P.letzte = g.id;
   setzen(P, g.id, z);
   return z;
 }
@@ -106,9 +132,10 @@ function rundeFertig(P, g, ph, quote) {
 // ---------- Phase 1: Lesen ----------
 function lesenPhase(root, g, fertig) {
   const chat = h('div', { class: 'chat' });
-  let spanisch = true;
+  // Der Schalter steht da, wo die Einstellung „Spanisch: Viel“ es vorgibt.
+  let spanisch = spanischOffen();
   const schalter = h('label', { class: 'row small' },
-    h('input', { type: 'checkbox', checked: true, onchange: e => { spanisch = e.target.checked; chat.classList.toggle('ohne-es', !spanisch); } }),
+    h('input', { type: 'checkbox', checked: spanisch, onchange: e => { spanisch = e.target.checked; chat.classList.toggle('ohne-es', !spanisch); } }),
     'Spanisch zeigen');
   for (const x of g.turns) {
     if (x.wer === 'p') chat.append(h('div', { class: 'bubble p' }, speakBtn(x.de),
@@ -120,28 +147,32 @@ function lesenPhase(root, g, fertig) {
   put(root, kopf(g),
     h('p', { class: 'muted small' }, '📖 Phase 1: Lies und hör das ganze Gespräch. ' + (hatDeutscheStimme() ? 'Mit ▶ hörst du jeden Satz.' : 'Ohne deutsche Stimme liest du nur mit.')),
     schalter,
-    hatDeutscheStimme() ? h('div', { class: 'row' }, h('button', { class: 'btn', onclick: () => speak(g.turns.map(x => x.de || x.modell).join(' ')) }, '▶ Ganzes Gespräch')) : null,
+    hatDeutscheStimme() ? h('div', { class: 'row' }, h('button', { class: 'btn', onclick: () => speakAll(g.turns.map(x => x.de || x.modell)) }, '▶ Ganzes Gespräch')) : null,
     chat,
     h('div', { class: 'row', style: 'margin-top:14px' },
-      h('button', { class: 'btn primary', onclick: () => fertig(100) }, 'Gelesen – weiter zu den Lücken')));
-  if (spanisch) chat.classList.remove('ohne-es');
+      h('button', { class: 'btn primary', onclick: () => { stopSpeaking(); fertig(100); } }, 'Gelesen – weiter zu den Lücken')));
+  chat.classList.toggle('ohne-es', !spanisch);
 }
 
 const kopf = g => h('h1', {}, g.thema.emoji + ' ' + g.titel);
 
 // ---------- Runde über einzelne Züge (Phasen 2–4) ----------
 // ids: die noch offenen Züge; falsch beantwortete hängen wieder hinten an.
-function zugRunde(root, g, ph, ids, P, fertig) {
-  const rest = [...ids];
-  const ersteOk = new Set(), gesehen = new Set();
+// stelle: eine unterbrochene Runde fortsetzen ({ rest, gesehen, ersteOk }).
+function zugRunde(root, g, ph, stelle, P, fertig) {
+  const rest = [...stelle.rest];
+  const ersteOk = new Set(stelle.ersteOk || []), gesehen = new Set(stelle.gesehen || []);
   const box = h('div');
   const stand = h('div', { class: 'muted small' });
   put(root, kopf(g), h('p', { class: 'muted small' }, PHASEN[ph - 1].emo + ' Phase ' + ph + ': ' + PHASEN[ph - 1].es), stand, box);
   // Beim Verlassen nur die Stelle sichern, und zwar auf dem frischen Stand aus dem Speicher:
   // ein zwischendurch anderswo geschriebener Fortschritt soll nicht überschrieben werden.
+  // Die Runde „schwache Sätze“ ist kein Gespräch und bekommt darum keinen eigenen Stand.
   laufend = { uhr: null, merken: () => {
+    if (g.fluechtig) return;
     const akt = lesen();
-    setzen(akt, g.id, { ...zustand(akt, g.id), pos: rest.length ? { ph, rest } : null });
+    setzen(akt, g.id, { ...zustand(akt, g.id),
+      pos: rest.length ? { ph, rest, gesehen: [...gesehen], ersteOk: [...ersteOk] } : null });
   } };
 
   function weiter() {
@@ -153,9 +184,10 @@ function zugRunde(root, g, ph, ids, P, fertig) {
     }
     const id = rest[0];
     const turn = g.turns.find(x => x.id === id);
-    const erst = !gesehen.has(id);
-    gesehen.add(id);
+    const erst = !gesehen.has(id);   // beim ersten Mal gezeigt? (gezählt wird erst beim Antworten)
+    const mein = ++zugNr;
     const bewerten = ok => {
+      gesehen.add(id);
       rest.shift();
       if (ok) { if (erst) ersteOk.add(id); } else rest.push(id);
       schwach(P, id, ok);
@@ -163,7 +195,7 @@ function zugRunde(root, g, ph, ids, P, fertig) {
       laufend && laufend.merken();
       weiter();
     };
-    put(box, zug(g, turn, ph, erst, bewerten, P));
+    put(box, zug(g, turn, ph, bewerten, P, mein));
     box.firstChild && box.firstChild.scrollIntoView({ block: 'nearest' });
   }
   weiter();
@@ -180,22 +212,21 @@ const davor = (g, turn) => {
 // (ein Tipp deckt sie auf), in Phase 4 gar nicht.
 function partnerBlase(p, ph) {
   const innen = h('div', {}, h('span', {}, p.de));
-  if (ph < 4) {
-    const es = h('div', { class: 'cue es veil', title: 'Tippen für die Übersetzung' }, p.es);
-    es.addEventListener('click', () => es.classList.remove('veil'));
-    innen.append(es);
-  }
+  // In den Phasen 2 und 3 steht die Übersetzung verdeckt darunter, in Phase 4 gar nicht.
+  if (ph < 4) innen.append(h('div', { class: 'cue es veil', title: 'Tippen für die Übersetzung', onclick: e => e.target.classList.remove('veil') }, p.es));
   return h('div', { class: 'bubble p' }, speakBtn(p.de), innen);
 }
 
-function zug(g, turn, ph, erst, bewerten, P) {
+// Laufende Nummer des gezeigten Zuges: Rückrufe eines älteren Zuges tun nichts mehr.
+let zugNr = 0;
+
+function zug(g, turn, ph, bewerten, P, mein) {
   const p = davor(g, turn);
   const karte = h('div', { class: 'card turn' });
   const anlass = p ? partnerBlase(p, ph) : null;
-  if (p) speak(p.de);
-  if (ph === 2) return h('div', {}, anlass, luecken(turn, bewerten, karte));
-  if (ph === 3) return h('div', {}, anlass, auswendig(turn, bewerten, karte, true));
-  return h('div', {}, anlass, automatisch(turn, bewerten, karte, P));
+  if (ph === 2) { if (p) speak(p.de); return h('div', {}, anlass, luecken(turn, bewerten, karte)); }
+  if (ph === 3) { if (p) speak(p.de); return h('div', {}, anlass, auswendig(turn, bewerten, karte, true)); }
+  return h('div', {}, anlass, automatisch(turn, bewerten, karte, P, p, mein));
 }
 
 // Phase 2: die Wörter aus „luecken“ sind verdeckt und werden getippt.
@@ -224,7 +255,7 @@ function luecken(turn, bewerten, karte) {
       h('div', { class: 'hint' }, turn.hinweis),
       h('button', { class: 'btn primary', onclick: () => bewerten(ok) }, ok ? 'Weiter →' : 'Noch einmal später'));
   } }, 'Prüfen');
-  add(karte, h('div', { class: 'cue es' }, turn.es), zeile, pruefen, fb);
+  add(karte, h('div', { class: 'task' }, turn.es), zeile, pruefen, fb);
   felder[0] && setTimeout(() => felder[0][0].focus(), 50);
   return karte;
 }
@@ -263,7 +294,7 @@ function auswendig(turn, bewerten, karte, mitEs) {
 }
 
 // Phase 4: kein Spanisch, keine Hilfe. Nach den eingestellten Sekunden kommt das Modell.
-function automatisch(turn, bewerten, karte, P) {
+function automatisch(turn, bewerten, karte, P, p, mein) {
   const sek = SEK.includes(P.sek) ? P.sek : 8;
   const uhrText = h('div', { class: 'uhr' }, `⏱️ ${sek} s`);
   const fb = h('div');
@@ -283,7 +314,11 @@ function automatisch(turn, bewerten, karte, P) {
     uhrText.textContent = `⏱️ ${rest} s`;
     laufend.uhr = setTimeout(tick, 1000);
   };
-  laufend.uhr = setTimeout(tick, 1000);
+  // Erst sprechen lassen, dann zählen: Sonst läuft die Uhr, während der Partner noch redet.
+  const dieRunde = laufend;
+  const starten = () => { if (laufend !== dieRunde || mein !== zugNr) return; laufend.uhr = setTimeout(tick, 1000); };
+  if (p && hatDeutscheStimme()) { uhrText.textContent = '🗣️ …'; speak(p.de, null, () => { uhrText.textContent = `⏱️ ${rest} s`; starten(); }); }
+  else starten();
   add(karte, uhrText, h('div', { class: 'row' }, h('button', { class: 'btn', onclick: zeigen }, 'Modell zeigen')), fb);
   return karte;
 }
@@ -295,9 +330,10 @@ function abschluss(root, g, ph, quote, z, zurueck) {
     h('h2', {}, `${quote} % beim ersten Mal`),
     h('p', { class: 'note' + (neu ? ' gut' : '') },
       ph < 4 ? (neu ? `✅ Phase ${ph + 1} ist offen.` : `Noch einmal: Ab ${SCHWELLE} % öffnet sich Phase ${ph + 1}.`)
+      : !neu && !z.due && !z.sitzt ? 'Zurück in Phase 3 – da festigt sich der Satzbau.'
       : z.sitzt ? '🏆 Sitzt! Dieses Gespräch ist durch.'
-      : neu ? `✅ Wiederholung am ${z.due}.`
-      : 'Zurück in Phase 3 – da festigt sich der Satzbau.'),
+      : neu ? (z.due ? `✅ Wiederholung am ${datum(z.due)}.` : '✅ Geübt – die Wiederholung bleibt, wo sie war.')
+      : 'Geübt – gezählt wird nur die beste Quote.'),
     h('div', { class: 'row', style: 'margin-top:12px' },
       h('button', { class: 'btn primary', onclick: zurueck }, 'Zum Gespräch'),
       h('a', { class: 'btn', href: '#/gespraeche/' + g.thema.id }, 'Thema'),
@@ -320,16 +356,16 @@ function gespraech(root, g, P) {
           '▶ ' + (z.pos && z.pos.ph === p.n ? 'Weiter' : 'Üben'))) : h('div', { class: 'muted small' }, '🔒 Noch zu'));
   };
   put(root, h('a', { href: '#/gespraeche/' + g.thema.id, class: 'back' }, '← ' + g.thema.titel),
-    kopf(g), h('p', {}, g.es),
+    kopf(g), esText(g.es, 'cue es'),
     h('p', { class: 'muted small' }, '🗣️ Im Gespräch: ' + g.partner + ' · ' + meine(g).length + ' eigene Sätze'),
     z.sitzt ? h('p', { class: 'note gut' }, '🏆 Sitzt') : null,
-    z.due && !z.sitzt ? h('p', { class: 'muted small' }, 'Nächste Wiederholung: ' + z.due) : null,
+    z.due && !z.sitzt ? h('p', { class: 'muted small' }, 'Nächste Wiederholung: ' + datum(z.due)) : null,
     frei ? null : h('p', { class: 'note' }, '🔒 Dieses Gespräch öffnet sich, wenn beim vorherigen Phase 3 sitzt. ',
       h('a', { href: `#/gespraeche/${g.thema.id}?g=${g.id}&frei=1`, class: 'small' }, 'Trotzdem öffnen')),
     h('div', { class: 'grid', style: 'margin-top:14px' }, PHASEN.map(zeile)),
     h('h2', {}, '🗂️ Ausdrücke'),
     h('table', { class: 't themen-w' }, g.ausdruecke.map(a =>
-      h('tr', {}, h('td', {}, h('b', {}, a.de), ' ', speakBtn(a.de)), h('td', {}, a.es)))));
+      h('tr', {}, h('td', {}, h('b', {}, a.de), ' ', speakBtn(a.de)), h('td', {}, esText(a.es, 'es'))))));
 }
 
 function thema(root, t, P) {
@@ -341,7 +377,7 @@ function thema(root, t, P) {
       const g = { ...g0, thema: t }, z = zustand(P, g.id), frei = offen(P, g);
       return h('a', { class: 'card' + (frei ? '' : ' zu'), href: `#/gespraeche/${t.id}?g=${g.id}`, style: 'text-decoration:none;color:inherit' },
         h('h3', {}, h('span', { class: 'emo' }, z.sitzt ? '🏆' : frei ? PHASEN[z.ph - 1].emo : '🔒'), `${g.nr}. ${g.titel}`),
-        h('div', { class: 'muted small' }, g.es),
+        esText(g.es, 'muted small es'),
         h('div', { class: 'meter' }, h('i', { style: `width:${pct(Math.min(4, z.sitzt ? 4 : z.ph - 1), 4)}%` })),
         h('div', { class: 'muted small' }, z.sitzt ? 'Sitzt' : frei ? `Phase ${z.ph} von 4 · ${meine(g).length} Sätze` : 'Noch zu'));
     })));
@@ -394,12 +430,12 @@ function uebersicht(root, P) {
             P.echt.ids = P.echt.ids.filter(id => id !== x.id);
             schreiben(P); rerenderHash();
           } }),
-          h('span', {}, h('b', {}, x.de), ' ', speakBtn(x.de), h('div', { class: 'muted small' }, x.es + ' · ' + x.woher))));
+          h('span', {}, h('b', {}, x.de), ' ', speakBtn(x.de), esText(x.es + ' · ' + x.woher, 'muted small es'))));
       })) : h('div', { class: 'muted small', style: 'margin-top:8px' }, 'Fang ein Gespräch an, dann stehen hier Sätze für heute.')),
     h('div', { class: 'grid', style: 'margin-top:14px' }, D.themen.map(t =>
       h('a', { class: 'card', href: '#/gespraeche/' + t.id, style: 'text-decoration:none;color:inherit' },
         h('h3', {}, h('span', { class: 'emo' }, t.emoji), t.titel),
-        h('div', { class: 'muted small' }, t.es),
+        esText(t.es, 'muted small es'),
         h('div', { class: 'meter' }, h('i', { style: `width:${pct(t.gespraeche.filter(g => zustand(P, g.id).sitzt).length, t.gespraeche.length)}%` })),
         h('div', { class: 'muted small' }, `${t.gespraeche.filter(g => zustand(P, g.id).ph > 1 || zustand(P, g.id).sitzt).length} von ${t.gespraeche.length} begonnen`)))),
     h('p', { class: 'muted small', style: 'margin-top:14px' }, '⏱️ Wartezeit in Phase 4: ',
@@ -412,8 +448,10 @@ const rerenderHash = () => window.dispatchEvent(new Event('hashchange'));
 export async function gespraecheView(root, arg, params) {
   anhalten();
   put(root, h('p', { class: 'muted' }, 'Lädt …'));
-  try { D = D || await fetch('data/gespraeche.json').then(r => { if (!r.ok) throw new Error('gespraeche.json'); return r.json(); }); }
+  const nav = navNow();
+  try { D = D || await laden(); }
   catch (e) { return put(root, h('p', {}, 'Die Gespräche konnten nicht geladen werden: ' + e.message)); }
+  if (nav !== navNow()) return;   // inzwischen ist eine andere Seite offen
   const P = lesen();
   const t = D.themen.find(x => x.id === arg);
   if (!t) return uebersicht(root, P);
@@ -423,13 +461,17 @@ export async function gespraecheView(root, arg, params) {
     const ids = t.gespraeche.flatMap(g0 => meine({ ...g0, thema: t }).filter(x => P.s[x.id]).map(x => ({ g: g0, x })));
     if (!ids.length) return thema(root, t, P);
     // Alle schwachen Sätze des Themas in einer Runde, in Phase 3 (nur die Idee auf Spanisch)
-    const eins = { ...t.gespraeche[0], id: t.id + '-schwach', thema: t, titel: 'Schwache Sätze', turns: shuffle(ids).flatMap(({ g, x }) => {
-      const p = davor({ ...g, thema: t }, x);
-      return p ? [p, x] : [x];
-    }) };
-    return zugRunde(root, eins, 3, meine(eins).map(x => x.id), P,
-      () => put(root, h('a', { href: '#/gespraeche/' + t.id, class: 'back' }, '← ' + t.titel),
-        h('h2', {}, '✅ Runde fertig'), h('p', {}, 'Die Sätze, die noch wackeln, bleiben in der Liste.')));
+    const eins = { ...t.gespraeche[0], id: t.id + '-schwach', thema: t, titel: 'Schwache Sätze', fluechtig: true,
+      turns: shuffle(ids).flatMap(({ g, x }) => {
+        const p = davor({ ...g, thema: t }, x);
+        return p ? [p, x] : [x];
+      }) };
+    return zugRunde(root, eins, 3, { rest: meine(eins).map(x => x.id) }, P, () => {
+      const akt = lesen();
+      tagZaehlen(akt); schreiben(akt);
+      put(root, h('a', { href: '#/gespraeche/' + t.id, class: 'back' }, '← ' + t.titel),
+        h('h2', {}, '✅ Runde fertig'), h('p', {}, 'Die Sätze, die noch wackeln, bleiben in der Liste.'));
+    });
   }
 
   const g0 = t.gespraeche.find(x => x.id === params.g);
@@ -445,6 +487,11 @@ export async function gespraecheView(root, arg, params) {
   const fertig = quote => abschluss(root, g, ph, quote, rundeFertig(P, g, ph, quote), zurueck);
   if (ph === 1) return lesenPhase(root, g, fertig);
   const z = zustand(P, g.id);
-  const weiter = z.pos && z.pos.ph === ph ? z.pos.rest.filter(id => g.turns.some(x => x.id === id)) : null;
-  zugRunde(root, g, ph, weiter && weiter.length ? weiter : meine(g).map(x => x.id), P, fertig);
+  // Unterbrochene Runde fortsetzen – samt dem, was beim ersten Mal saß (altes Format: nur rest)
+  const pos = z.pos && z.pos.ph === ph ? z.pos : null;
+  const rest = pos ? pos.rest.filter(id => g.turns.some(x => x.id === id)) : [];
+  const stelle = rest.length
+    ? { rest, gesehen: (pos.gesehen || []).filter(id => g.turns.some(x => x.id === id)), ersteOk: (pos.ersteOk || []).filter(id => g.turns.some(x => x.id === id)) }
+    : { rest: meine(g).map(x => x.id) };
+  zugRunde(root, g, ph, stelle, P, fertig);
 }

@@ -206,7 +206,11 @@ function importBereiche(neu, ersetzen) {
   const t = neu.themen, e = neu.ebt;
   if (t) {
     const m = bereich('themen') || { b: {}, tage: {} };
-    for (const [k, v] of Object.entries(t.b || {})) if (!m.b[k] || v[1] > m.b[k][1]) m.b[k] = v;
+    // Es gewinnt die zuletzt gegebene Antwort (drittes Feld); ohne sie das spätere Fälligkeitsdatum.
+    for (const [k, v] of Object.entries(t.b || {})) {
+      const a = m.b[k];
+      if (!a || (v[2] && a[2] ? v[2] > a[2] : v[1] > a[1])) m.b[k] = v;
+    }
     for (const [d, n] of Object.entries(t.tage || {})) m.tage[d] = Math.max(m.tage[d] || 0, n);
     ls.set(P + 'themen', JSON.stringify(m));
   }
@@ -215,6 +219,7 @@ function importBereiche(neu, ersetzen) {
     const m = bereich('gespraeche') || { g: {}, s: {}, tage: {}, echt: null, getan: [], sek: 8 };
     // Pro Gespräch gewinnt der weitere Stand (Phase, dann Wiederholung, dann beste Quoten).
     for (const [k, v] of Object.entries(sp.g || {})) {
+      if (k.endsWith('-schwach')) continue;   // kein echtes Gespräch (alte Stände der Runde „schwache Sätze“)
       const a = m.g[k];
       const weiter = !a || (v.sitzt && !a.sitzt) || v.wdh > (a.wdh || 0) || (v.wdh === (a.wdh || 0) && (v.ph || 1) > (a.ph || 1));
       const best = { ...(a && a.best), ...(v.best || {}) };

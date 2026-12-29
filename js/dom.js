@@ -41,4 +41,17 @@ export function today() {
 
 export const pct = (ok, n) => (n ? Math.round((ok / n) * 100) : 0);
 
+// Datum für die Anzeige: 2026-12-30 -> „30.12.“ (nur mit Jahr, wenn es ein anderes ist)
+export function datum(iso) {
+  if (!iso || !/^\d{4}-\d{2}-\d{2}$/.test(iso)) return iso || '';
+  const [y, m, d] = iso.split('-');
+  return `${+d}.${+m}.` + (y === String(new Date().getFullYear()) ? '' : y);
+}
+
+// Zähler der Seitenwechsel: Ansichten, die nach einem await zeichnen, prüfen damit,
+// ob inzwischen eine andere Seite geöffnet wurde (sonst malen sie in die neue Seite).
+let navN = 0;
+export const navTick = () => ++navN;
+export const navNow = () => navN;
+
 export const rerender = () => window.dispatchEvent(new Event('hashchange'));

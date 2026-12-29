@@ -430,9 +430,18 @@ STIMME = r"""
   const v = (name, lang) => ({ name, lang, default: false, localService: true, voiceURI: name });
   window.__gesprochen = [];
   speechSynthesis.getVoices = () => keine ? [v('Test English', 'en-US')] : [v('Test Deutsch', 'de-DE'), v('Test English', 'en-US')];
-  speechSynthesis.speak = u => window.__gesprochen.push([u.text, u.rate]);
-  speechSynthesis.cancel = () => {};
-  window.SpeechSynthesisUtterance = class { constructor(t) { this.text = t; this.lang = ''; this.rate = 1; this.voice = null; } };
+  // Wie im Browser: „end“ kommt kurz nach dem Sprechen, cancel() verhindert es.
+  let offen = [];
+  speechSynthesis.speak = u => {
+    window.__gesprochen.push([u.text, u.rate]);
+    const t = setTimeout(() => (u.__h.end || []).forEach(f => f()), 30);
+    offen.push(t);
+  };
+  speechSynthesis.cancel = () => { offen.forEach(clearTimeout); offen = []; };
+  window.SpeechSynthesisUtterance = class {
+    constructor(t) { this.text = t; this.lang = ''; this.rate = 1; this.voice = null; this.__h = {}; }
+    addEventListener(n, f) { (this.__h[n] = this.__h[n] || []).push(f); }
+  };
 })();
 """
 
@@ -1423,7 +1432,7 @@ with sync_playwright() as p:
     check(page.locator("a.btn", has_text="▶ Weiter").count() == 1, "Gespräche: das Gespräch bietet „Weiter“ an")
     g_phase(g1["id"], 4)
     page.wait_for_selector(".uhr")
-    check("Noch 3 von 3" in page.locator("main .muted.small").nth(1).inner_text(),
+    check("Noch 3 von 4" in page.locator("main .muted.small").nth(1).inner_text(),
           "Gespräche: die Runde läuft an der gemerkten Stelle weiter")
     for _ in range(len(g1_meine) - 1):
         g_laut()
@@ -1502,6 +1511,119 @@ with sync_playwright() as p:
       const n = JSON.parse(localStorage[k]), v = JSON.parse(vorher);
       return leer && n.g['staat-g1'].wdh === v.g['staat-g1'].wdh && n.getan.length === v.getan.length;
     }"""), "Gespräche: Export, Löschen und Import")
+
+    # ---------- Korrigierte Fehler: Reihenfolge, Wiederholung, unterbrochene Runde ----------
+    def g_setzen(g, tage=None, letzte=""):
+        page.evaluate("""(s) => { localStorage['deutschb1:gespraeche'] = JSON.stringify(
+            { g: s.g, s: {}, tage: s.tage || {}, echt: null, getan: [], sek: 8, letzte: s.letzte }); }""",
+                      {"g": g, "tage": tage or {}, "letzte": letzte})
+
+    def tag(n):
+        return page.evaluate(f"() => {{ const d = new Date(); d.setDate(d.getDate() + ({n})); return d.toISOString().slice(0, 10); }}")
+
+    morgen, gestern, vorgestern = tag(1), tag(-1), tag(-2)
+    def durch(due, wdh=1, sitzt=False, ph=4):
+        return {"ph": ph, "best": {"1": 100, "2": 100, "3": 100, "4": 100}, "wdh": wdh,
+                "due": due, "sitzt": sitzt, "frei": False, "pos": None}
+
+    # 1. Eine Wiederholung in der Zukunft steht nicht unter „Heute dran“ und blockiert nichts
+    g_setzen({"staat-g1": durch(morgen)})
+    page.goto(base + "#/gespraeche")
+    page.wait_for_selector("text=Heute dran")
+    ziel = page.locator(".card.c-geschichte a.btn.primary").first
+    check(ziel.count() == 1 and "g=staat-g2" in ziel.get_attribute("href"),
+          "Gespräche: eine Wiederholung in der Zukunft verdeckt das nächste Gespräch nicht")
+    # … und das zuletzt geübte Thema kommt zuerst
+    g_setzen({"staat-g1": durch(morgen)}, letzte="politik-g1")
+    page.goto(base + "#/gespraeche/staat")
+    page.goto(base + "#/gespraeche")
+    page.wait_for_selector("text=Heute dran")
+    check("g=politik-g1" in page.locator(".card.c-geschichte a.btn.primary").first.get_attribute("href"),
+          "Gespräche: zuerst das nächste Gespräch des zuletzt geübten Themas")
+
+    # 2. Die Tageskarte verweist auf die älteste fällige Wiederholung
+    g_setzen({"staat-g1": durch(vorgestern), "politik-g1": durch(gestern)})
+    page.goto(base + "#/")
+    page.wait_for_selector("text=Gespräche heute")
+    karte = page.locator(".card", has_text="Gespräche heute").locator("a.btn.primary")
+    check("g=staat-g1" in karte.get_attribute("href") and karte.inner_text().startswith("🔁"),
+          "Gespräche: die Tageskarte führt zur ältesten fälligen Wiederholung")
+
+    # 3. Freiwilliges Üben der Phase 4 verschiebt die Wiederholung nicht
+    g_setzen({"staat-g1": durch(morgen)})
+    g_phase(g1["id"], 4)
+    page.wait_for_selector(".uhr")
+    for _ in g1_meine:
+        g_laut()
+    page.wait_for_selector("h2")
+    z = g_stand()
+    check(z["wdh"] == 1 and z["due"] == morgen and not z["sitzt"],
+          f"Gespräche: freiwilliges Üben zählt nicht als Wiederholung {z}")
+    # … und ein schlechter freiwilliger Durchgang wirft nicht in Phase 3 zurück
+    g_phase(g1["id"], 4)
+    page.wait_for_selector(".uhr")
+    for _ in g1_meine:
+        g_laut(ok=False)
+    for _ in g1_meine:
+        g_laut()
+    page.wait_for_selector("h2")
+    z = g_stand()
+    check(z["ph"] == 4 and z["wdh"] == 1 and z["due"] == morgen,
+          f"Gespräche: ein schlechter freiwilliger Durchgang ändert die Phase nicht {z}")
+
+    # 4. Widersprüchliche Stände werden beim Lesen geradegezogen (sitzt gewinnt)
+    g_setzen({"staat-g1": durch(gestern, wdh=3, sitzt=True, ph=3)})
+    page.goto(base + f"#/gespraeche/staat?g={g1['id']}")
+    page.wait_for_selector(".grid")
+    check(page.locator("text=🏆 Sitzt").count() >= 1 and page.locator("text=Nächste Wiederholung").count() == 0,
+          "Gespräche: „sitzt“ und Phase 3 gleichzeitig wird beim Lesen korrigiert")
+
+    # 5. Eine unterbrochene Runde merkt sich auch, was beim ersten Mal falsch war
+    g_setzen({"staat-g1": {"ph": 3, "best": {"1": 100, "2": 100}, "wdh": 0, "due": "", "sitzt": False, "frei": False, "pos": None}})
+    g_phase(g1["id"], 3)
+    for t in g1_meine[:2]:
+        g_schreiben(t, richtig=False)
+    page.goto(base + "#/gespraeche")
+    page.wait_for_selector("text=Heute dran")
+    pos = page.evaluate(f"() => JSON.parse({g_key}).g['staat-g1'].pos")
+    check(pos and sorted(pos["gesehen"]) == sorted(x["id"] for x in g1_meine[:2]) and pos["ersteOk"] == [],
+          f"Gespräche: die Stelle merkt sich auch die Fehler des ersten Versuchs {pos}")
+    g_phase(g1["id"], 3)
+    for t in g1_meine[2:] + g1_meine[:2]:
+        g_schreiben(t)
+    page.wait_for_selector("h2")
+    quote = page.locator("main h2").inner_text()
+    check("50 %" in quote, f"Gespräche: nach dem Fortsetzen stimmt die Quote des ersten Versuchs ({quote})")
+
+    # 6. Die Runde „schwache Sätze“ speichert keinen eigenen Stand, zählt aber den Tag
+    g_setzen({"staat-g1": durch(morgen)})
+    page.evaluate(f"""() => {{ const P = JSON.parse({g_key}); P.s = {{ '{g1_meine[0]["id"]}': 2 }}; {g_key} = JSON.stringify(P); }}""")
+    page.goto(base + "#/gespraeche/staat?schwach=1")
+    page.wait_for_selector("textarea")
+    g_schreiben(g1_meine[0])
+    page.wait_for_selector("h2")
+    P = page.evaluate(f"() => JSON.parse({g_key})")
+    check(not [k for k in P["g"] if k.endswith("-schwach")] and P["tage"],
+          f"Gespräche: die Runde „schwache Sätze“ hinterlässt keinen falschen Stand {list(P['g'])}")
+    # Alte Stände dieser Art verschwinden beim Lesen und beim Import
+    page.evaluate(f"""() => {{ const P = JSON.parse({g_key}); P.g['staat-schwach'] = {{ ph: 2 }}; {g_key} = JSON.stringify(P); }}""")
+    page.goto(base + "#/gespraeche")
+    page.wait_for_selector("text=Heute dran")
+    check(page.evaluate(f"() => Object.keys(JSON.parse({g_key}).g).filter(k => k.endsWith('-schwach')).length") == 0,
+          "Gespräche: alte Stände der schwachen Sätze werden aufgeräumt")
+
+    # Die Einstellung „Spanisch“ gilt auch in Themen und Gesprächen
+    page.evaluate("""async () => { const st = await import('./js/store.js'); st.S.settings.spanisch = 0; st.save(); }""")
+    page.goto(base + f"#/gespraeche/staat?g={g1['id']}")
+    page.wait_for_selector(".grid")
+    verdeckt = page.locator("main .cue.es").first
+    check("veil" in (verdeckt.get_attribute("class") or ""), "Gespräche: mit „Spanisch: Keine“ sind die Übersetzungen verdeckt")
+    verdeckt.click()
+    check("veil" not in (verdeckt.get_attribute("class") or ""), "Gespräche: ein Tipp deckt sie auf")
+    page.goto(base + "#/themen/staat")
+    page.wait_for_selector("table.t")
+    check(page.locator("table.t .es.veil").count() >= 1, "Themen: mit „Spanisch: Keine“ sind die Übersetzungen verdeckt")
+    page.evaluate("""async () => { const st = await import('./js/store.js'); st.S.settings.spanisch = 2; st.save(); }""")
 
     # Ohne deutsche Stimme läuft alles als Text
     page.evaluate("sessionStorage.setItem('test-stimme', 'keine')")

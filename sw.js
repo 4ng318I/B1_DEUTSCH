@@ -1,5 +1,7 @@
-// Service Worker: alles vorab cachen (offline ab dem ersten Besuch),
-// danach "stale-while-revalidate": sofort aus dem Cache, im Hintergrund aktualisieren.
+// Service Worker: alles vorab cachen (offline ab dem ersten Besuch), danach "cache-first":
+// Was im Cache dieser VERSION liegt, kommt immer von dort und wird nicht nachgeladen.
+// So mischen sich nie Dateien zweier Versionen und jeder Besuch kostet keinen neuen Download.
+// Neue Dateien erreichen die App nur über die Installation einer neuen VERSION.
 //
 // Bei jeder Veröffentlichung VERSION erhöhen: Dann installiert der Browser den neuen
 // Worker, die App zeigt „Neue Version verfügbar“ und lädt erst auf Knopfdruck neu.
@@ -7,14 +9,14 @@
 // Der Ursprung (4ng318i.github.io) wird von allen Pages-Projekten geteilt. Deshalb
 // trägt der Cache ein eigenes Präfix und es werden NUR eigene Caches gelöscht.
 const PREFIX = 'deutschb1-';
-const VERSION = 35;
+const VERSION = 36;
 const CACHE = PREFIX + 'v' + VERSION;
 const LEGACY_CACHES = []; // Cache-Namen früherer Veröffentlichungen (für B1 keine)
 const ASSETS = [
   './', 'index.html', 'manifest.webmanifest', 'css/app.css',
   'icons/icon-192.png', 'icons/icon-512.png', 'icons/icon-maskable-512.png',
   'icons/apple-touch-icon.png', 'icons/favicon-32.png', 'icons/icon.svg',
-  'js/app.js', 'js/dom.js', 'js/store.js', 'js/content.js', 'js/scheduler.js',
+  'js/app.js', 'js/dom.js', 'js/store.js', 'js/content.js', 'js/scheduler.js', 'js/bereich.js',
   'js/i18n.js', 'js/speech.js', 'js/charts.js', 'js/kapitel.js', 'js/kasus.js', 'js/auswertung.js', 'js/satzfehler.js',
   'js/exercises/choice.js', 'js/exercises/satzbau.js', 'js/exercises/konnektor.js',
   'js/exercises/luecke.js', 'js/exercises/detektiv.js',
@@ -64,12 +66,10 @@ self.addEventListener('fetch', e => {
   e.respondWith(
     caches.open(CACHE).then(async cache => {
       const cached = await cache.match(req, { ignoreSearch: true });
-      const fresh = fetch(req).then(res => {
-        if (res.ok) cache.put(req, res.clone());
-        return res;
-      }).catch(() => null);
-      if (cached) { e.waitUntil(fresh); return cached; }
-      const res = await fresh;
+      if (cached) return cached;
+      // Nicht im Cache: aus dem Netz holen, aber NICHT in den Cache dieser Version schreiben
+      // (validate.py sorgt dafür, dass alle ausgelieferten Dateien in ASSETS stehen).
+      const res = await fetch(req).catch(() => null);
       return res || new Response('Offline', { status: 503, statusText: 'Offline' });
     })
   );

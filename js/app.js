@@ -1,4 +1,4 @@
-import { h } from './dom.js';
+import { h, navTick } from './dom.js';
 import { loadContent } from './content.js';
 import { S, status } from './store.js';
 import { T } from './i18n.js';
@@ -29,6 +29,7 @@ function route() {
   const [path, query] = location.hash.replace(/^#\/?/, '').split('?');
   const [name, arg] = path.split('/');
   const params = Object.fromEntries(new URLSearchParams(query || ''));
+  navTick();
   const view = VIEWS[name] || startView;
   document.documentElement.dataset.theme = S.settings.theme;
   document.querySelector('meta[name=theme-color]').content = S.settings.theme === 'light' ? '#f9f9f7' : '#0d0d0d';

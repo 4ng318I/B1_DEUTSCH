@@ -7,7 +7,7 @@
 //   #/einbuergerung?m=land       10 Fragen des gewählten Bundeslands
 //   #/einbuergerung?m=katalog    ganzer Katalog mit Lösung und Suche
 // Fortschritt: localStorage "deutschb1:ebt" (eigener Schlüssel, unabhängig von SCHEMA).
-import { h, add, put, shuffle, pct } from '../dom.js';
+import { h, add, put, shuffle, pct, navNow } from '../dom.js';
 
 const KEY = 'deutschb1:ebt';
 const LAENDER = { BW: 'Baden-Württemberg', BY: 'Bayern', BE: 'Berlin', BB: 'Brandenburg', HB: 'Bremen', HH: 'Hamburg', HE: 'Hessen',
@@ -184,7 +184,9 @@ function start(root) {
 export async function einbuergerungView(root, _arg, params) {
   clearInterval(timer);
   put(root, h('p', { class: 'muted' }, 'Lädt …'));
+  const nav = navNow();
   try { await laden(); } catch (e) { put(root, h('p', {}, 'Die Fragen konnten nicht geladen werden: ' + e.message)); return; }
+  if (nav !== navNow()) return;   // inzwischen ist eine andere Seite offen
   E = lesen();
   const m = params.m;
   FRAGEN.forEach(q => delete q._reihe);
