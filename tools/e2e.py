@@ -1699,8 +1699,106 @@ with sync_playwright() as p:
       st.importJSON(datei, 'ersetzen');
       return leer && JSON.stringify(lies().map(JSON.parse)) === JSON.stringify(vorher.map(JSON.parse));
     }"""), "Themen und Einbürgerungstest: Export, Löschen und Import")
+    # ---------- Artikel: der, die, das ----------
+    ART = json.loads((ROOT / "data" / "artikel.json").read_text(encoding="utf-8"))
+    WORT = {w["id"]: {**w, "g": g} for g in ART["gruppen"] for w in g["woerter"]}
+    AKK = {"der": "den", "die": "die", "das": "das"}
+
+    def art_stand():
+        return page.evaluate("JSON.parse(localStorage['deutschb1:artikel'] || '{}')")
+
+    def art_antwort(richtig=True):
+        """Eine Aufgabe beantworten; gibt (Wort-ID, Typ) zurück."""
+        ex = page.locator(".ex")
+        ex.wait_for()
+        wid, typ = ex.get_attribute("data-wort"), ex.get_attribute("data-typ")
+        w = WORT[wid]
+        if typ == "schreiben":
+            page.locator(".art-eingabe").fill(f"{w['art'] if richtig else 'xx'} {w['de'].lower()}")
+            page.keyboard.press("Enter")
+        elif typ == "finde":
+            b = page.locator(f".ebt-opts button[data-id='{wid}']")
+            (b if richtig else page.locator(f".ebt-opts button:not([data-id='{wid}'])").first).click()
+        else:
+            i = ("der", "die", "das").index(w["art"])
+            page.locator(".art-drei button").nth(i if richtig else (i + 1) % 3).click()
+        page.wait_for_selector(".verdict")
+        return wid, typ
+
+    def art_weiter():
+        page.get_by_role("button", name="Weiter →", exact=True).click()
+
+    page.goto(base + "#/artikel")
+    page.wait_for_selector(".grid .card")
+    check(page.locator(".grid .card").count() == len(ART["gruppen"]), "Artikel: Übersicht mit allen Gruppen")
+    page.goto(base + "#/artikel/regeln")
+    page.wait_for_selector(".art-regel")
+    check(page.locator(".art-regel").count() == len(ART["regeln"]), "Artikel: alle Regeln stehen auf der Regelseite")
+
+    # Runde: ein falsches Wort kommt drei Aufgaben später wieder, bis es stimmt
+    page.goto(base + "#/artikel/kueche?ueben=1")
+    falsch, _ = art_antwort(False)
+    check("bad" in page.locator(".verdict").get_attribute("class"), "Artikel: falscher Artikel wird als falsch gewertet")
+    art_weiter()
+    folge = []
+    for _ in range(20):
+        folge.append(art_antwort()[0])
+        art_weiter()
+    page.wait_for_selector(".card.result")
+    check(folge[3] == falsch and "19 von 20" in page.locator(".card.result h2").inner_text(),
+          "Artikel: das falsche Wort kommt in derselben Runde wieder")
+    st_art = art_stand()
+    check(len(st_art["b"]) == 20 and st_art["b"][falsch][3] > 0 and sum(st_art["tage"].values()) == 21,
+          "Artikel: Stand, schwaches Wort und Tageszähler gespeichert")
+
+    # Sichere Wörter: alle Aufgabentypen kommen vor und nehmen die richtige Lösung an
+    kueche = [w for w in WORT if w.startswith("kueche-")]
+    typen, abgelehnt = set(), []
+    for _ in range(4):
+        page.evaluate("""ids => localStorage.setItem('deutschb1:artikel',
+          JSON.stringify({ b: Object.fromEntries(ids.map(i => [i, [3, '2020-01-01', '2020-01-01', 0]])), tage: {} }))""", kueche)
+        page.goto(base + "#/artikel")
+        page.wait_for_selector("h1")
+        page.goto(base + "#/artikel/kueche?ueben=1")
+        for _ in range(20):
+            wid, typ = art_antwort()
+            typen.add(typ)
+            if "ok" not in page.locator(".verdict").get_attribute("class"):
+                abgelehnt.append((wid, typ))
+            art_weiter()
+    check(typen == {"wahl", "satz", "finde", "schreiben"} and not abgelehnt, f"Artikel: vier Aufgabentypen {sorted(typen)} {abgelehnt}")
+
+    # Dasselbe Wort am selben Tag noch einmal: die Fälligkeit rückt nicht weiter
+    page.goto(base + "#/artikel")
+    vorher = art_stand()["b"]
+    page.goto(base + "#/artikel/kueche?ueben=1&modus=schreiben")
+    wdh = None
+    for _ in range(20):
+        wid, typ = art_antwort()
+        wdh = wid if vorher[wid][1] > "2020-01-01" and vorher[wid][0] == 4 else wdh
+        art_weiter()
+    check(wdh and art_stand()["b"][wdh][:2] == vorher[wdh][:2], "Artikel: Üben vor der Zeit verschiebt die Wiederholung nicht")
+
+    page.goto(base + "#/artikel/doppelt?ueben=1&modus=blitz")
+    page.wait_for_selector(".art-drei")
+    check(page.locator(".ex .cue.es:not(.veil)").count() == 1, "Artikel: bei zwei Bedeutungen steht Spanisch offen da")
+    page.locator(".art-drei button").first.click()
+    page.goto(base + "#/artikel")
+    page.wait_for_selector(".grid .card")
+    check(page.evaluate("""async () => {
+      const st = await import('./js/store.js'), lies = () => localStorage['deutschb1:artikel'];
+      const a = JSON.parse(lies()); a.blitz = 7; localStorage['deutschb1:artikel'] = JSON.stringify(a);
+      const datei = st.exportJSON();
+      st.importJSON(datei, 'zusammenfuehren');
+      const gleich = JSON.stringify(JSON.parse(lies())) === JSON.stringify(a);
+      localStorage.removeItem('deutschb1:artikel');
+      st.importJSON(datei, 'zusammenfuehren');
+      const neu = JSON.parse(lies());
+      return gleich && neu.blitz === 7 && Object.keys(neu.b).length === Object.keys(a.b).length;
+    }"""), "Artikel: Export und Import (zusammenführen)")
+
     # ---------- Menü und Heute in vier Bildschirmbreiten ----------
-    SEITEN = ("#/", "#/uebungen", "#/mehr", "#/gespraeche", "#/geschichte", "#/themen", "#/kasus",
+    SEITEN = ("#/", "#/uebungen", "#/mehr", "#/gespraeche", "#/geschichte", "#/themen", "#/kasus", "#/artikel",
               "#/einbuergerung", "#/nachschlagen", "#/fortschritt", "#/einstellungen")
     for breite in (360, 768, 1024, 1280):
         page.set_viewport_size({"width": breite, "height": 820})
@@ -1770,7 +1868,7 @@ with sync_playwright() as p:
           and page.locator("#nav a.on", has_text="Heute").count() == 1,
           "Unbekannte Adresse zeigt Heute, ohne Fehler")
 
-    for ziel in ("#/themen", "#/themen/staat", "#/themen/politik", "#/einbuergerung", "#/einbuergerung?m=test", "#/einbuergerung?m=katalog",
+    for ziel in ("#/artikel/regeln", "#/artikel/endungen", "#/artikel/doppelt", "#/artikel/kueche?ueben=1", "#/themen", "#/themen/staat", "#/themen/politik", "#/einbuergerung", "#/einbuergerung?m=test", "#/einbuergerung?m=katalog",
                  "#/gespraeche", "#/gespraeche/staat", "#/gespraeche/staat?g=staat-g1",
                  "#/gespraeche/staat?g=staat-g1&ph=1", "#/gespraeche/staat?g=staat-g1&ph=2"):
         page.goto(base + ziel)
@@ -1796,6 +1894,8 @@ with sync_playwright() as p:
     page.wait_for_selector("details")
     page.goto(base + "#/kapitel/kap02?s=1")
     page.wait_for_selector(".para")
+    page.goto(base + "#/artikel/kueche?ueben=1")
+    page.wait_for_selector(".art-drei, .art-eingabe, .ebt-opts")
     check(True, "Offline (Server gestoppt): Start, Übung, Nachschlagen und Geschichte laden aus dem Cache")
     ctx.close()
 

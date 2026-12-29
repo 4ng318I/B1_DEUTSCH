@@ -206,24 +206,27 @@ export function recordAnruf(id, turn, wert) {
   save();
 }
 
-// Eigene Bereiche mit eigenem Schlüssel (Themen, Einbürgerungstest): gehören zu Export, Import und Löschen dazu.
-const BEREICHE = ['themen', 'ebt', 'gespraeche'];
+// Eigene Bereiche mit eigenem Schlüssel (Themen, Einbürgerungstest, Gespräche, Artikel): gehören zu Export, Import und Löschen dazu.
+const BEREICHE = ['themen', 'ebt', 'gespraeche', 'artikel'];
 const bereich = n => { try { return JSON.parse(ls.get(P + n)) || null; } catch { return null; } };
 const exportBereiche = () => Object.fromEntries(BEREICHE.map(n => [n, bereich(n)]).filter(([, v]) => v));
 
 function importBereiche(neu, ersetzen) {
   if (ersetzen) BEREICHE.forEach(n => ls.del(P + n));
   if (!neu || typeof neu !== 'object') return; // Datei aus einer Version ohne diese Bereiche
-  const t = neu.themen, e = neu.ebt;
-  if (t) {
-    const m = bereich('themen') || { b: {}, tage: {} };
+  const e = neu.ebt;
+  for (const name of ['themen', 'artikel']) {   // gleiche Form: Kästen je ID und Tage
+    const t = neu[name];
+    if (!t) continue;
+    const m = bereich(name) || { b: {}, tage: {} };
     // Es gewinnt die zuletzt gegebene Antwort (drittes Feld); ohne sie das spätere Fälligkeitsdatum.
     for (const [k, v] of Object.entries(t.b || {})) {
       const a = m.b[k];
       if (!a || (v[2] && a[2] ? v[2] > a[2] : v[1] > a[1])) m.b[k] = v;
     }
     for (const [d, n] of Object.entries(t.tage || {})) m.tage[d] = Math.max(m.tage[d] || 0, n);
-    ls.set(P + 'themen', JSON.stringify(m));
+    if (t.blitz) m.blitz = Math.max(m.blitz || 0, t.blitz);   // Rekord der Blitzrunde (nur Artikel)
+    ls.set(P + name, JSON.stringify(m));
   }
   const sp = neu.gespraeche;
   if (sp) {

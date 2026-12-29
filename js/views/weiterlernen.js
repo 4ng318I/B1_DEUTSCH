@@ -1,4 +1,4 @@
-// Kleine Einstiegskarten für Geschichte und Kasus-Training (auf der Heute-Seite unter „Weiterlernen“).
+// Kleine Einstiegskarten für Geschichte, Kasus-Training und Artikel (auf der Heute-Seite unter „Weiterlernen“).
 import { h, pct } from '../dom.js';
 import { C } from '../content.js';
 import { stufeState } from '../store.js';
@@ -17,6 +17,15 @@ export function geschichteKarte() {
       h('a', { class: 'btn primary', href: href(k, schritt) }, schrittText(k, schritt)),
       h('a', { class: 'btn', href: '#/geschichte' }, 'Alle Kapitel')));
 }
+
+// Der, die, das: a = artikelInfo()
+export const artikelKarte = a => h('div', { class: 'card c-artikel' },
+  h('h3', {}, h('span', { class: 'emo' }, '🏷️'), 'Der, die oder das?'),
+  h('div', { class: 'meter' }, h('i', { style: `width:${pct(a.gesamt - a.neu, a.gesamt)}%` })),
+  h('div', { class: 'muted small' }, `Heute ${a.heute} · ${a.faellig} fällig · ${a.neu} neu`),
+  h('div', { class: 'row', style: 'margin-top:10px' },
+    h('a', { class: 'btn primary', href: '#/artikel?ueben=1&von=heute' }, '▶ Runde'),
+    h('a', { class: 'btn', href: '#/artikel' }, 'Alle Gruppen')));
 
 // Die Stufe, an der gerade gearbeitet wird
 export function kasusKarte() {

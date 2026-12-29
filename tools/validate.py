@@ -472,6 +472,15 @@ kas_lines.append("Themen: " + ", ".join(
     + f"/{sum(1 for i in t['items'] if i['typ'] == 'luecke')} Lücken"
     + (f"/{len(t['schlagzeilen'])} Schlagzeilen" if t.get('schlagzeilen') else "")
     for t in thm_d["themen"]))
+# ---------- Artikel-Trainer (data/artikel.json, erzeugt von tools/artikel.py) ----------
+import artikel as art  # noqa: E402
+
+art_d = art.bauen()
+if not (DATA / "artikel.json").exists() or load("artikel") != art_d:
+    errors.append("data/artikel.json fehlt oder passt nicht zu tools/artikel.py – python tools/artikel.py ausführen")
+errors.extend(art.pruefen(art_d))
+kas_lines.append(f"Artikel: {sum(len(g['woerter']) for g in art_d['gruppen'])} Wörter in {len(art_d['gruppen'])} Gruppen, {len(art_d['regeln'])} Regeln")
+
 if len(load("einbuergerung")) != 460:
     errors.append("data/einbuergerung.json: erwartet 460 Fragen")
 

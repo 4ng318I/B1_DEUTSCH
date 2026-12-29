@@ -28,9 +28,9 @@ export const hatDeutscheStimme = () => hasTTS && (deVoices().length > 0 || stimm
 export const KEINE_STIMME = 'Dieses Gerät bietet keine deutsche Sprachausgabe. Das Diktat ist ausgeblendet.';
 
 // Manche Browser laden die Stimmen erst nach dem Start: Kommt eine deutsche Stimme dazu, werden die
-// Übersichten mit dem Hinweis neu gezeichnet (Start, Einstellungen, Themen), damit das Diktat und die
+// Übersichten mit dem Hinweis neu gezeichnet (Start, Einstellungen, Themen, Artikel), damit das Diktat und die
 // Hörknöpfe erscheinen. Nie während einer laufenden Runde.
-const UEBERSICHTEN = ['', '#', '#/', '#/uebungen', '#/einstellungen', '#/themen'];
+const UEBERSICHTEN = ['', '#', '#/', '#/uebungen', '#/einstellungen', '#/themen', '#/artikel'];
 if (hasTTS && speechSynthesis.addEventListener) {
   speechSynthesis.addEventListener('voiceschanged', () => {
     if (voices.length && document.querySelector('.keine-stimme') && UEBERSICHTEN.includes(location.hash)) {

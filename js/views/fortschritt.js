@@ -5,7 +5,7 @@
 //  4. Deklination im Detail: Fall × Genus und Wortart (aus den Etiketten der Aufgaben)
 //  5. Meine Fehler: letzte Fehler mit eigener Antwort, Lösung und Regel; filtern und wiederholen
 //  6. Geschichte pro Kapitel: Ergebnis und schwache Themen
-//  7. Themen und Gespräche: eigener Plan, eigene Zahlen – getrennt von den gemessenen Quoten
+//  7. Themen, Artikel und Gespräche: eigener Plan, eigene Zahlen – getrennt von den gemessenen Quoten
 //  8. Verlauf pro Übungstyp, weitere Schwachstellen, Anrufe (selbst eingeschätzt)
 import { h, pct, add, put } from '../dom.js';
 import { C, blockById, NEUE_TYPEN } from '../content.js';
@@ -14,6 +14,7 @@ import { lineChart, hbars, stack, legend } from '../charts.js';
 import { L, T } from '../i18n.js';
 import { uebeListe, hinweisBox } from './session.js';
 import { themenInfo } from './themen.js';
+import { artikelInfo } from './artikel.js';
 import { gespraecheInfo } from './gespraeche.js';
 import { kapOffen } from '../kapitel.js';
 import {
@@ -72,20 +73,25 @@ function heute(root) {
     hinweisBox()));
 }
 
-// ---------- Themen und Gespräche ----------
-// Beide haben einen eigenen Plan (Kasten bzw. Phasen) und keine gemessene Quote;
+// ---------- Themen, Artikel und Gespräche ----------
+// Sie haben einen eigenen Plan (Kasten bzw. Phasen) und keine gemessene Quote;
 // sie stehen darum in einem eigenen Abschnitt und fließen in nichts oben ein.
 function eigene(root) {
   const box = h('div', { class: 'grid' }, h('p', { class: 'muted small' }, 'Lädt …'));
-  add(root, h('h2', {}, '🌍 Themen und 💬 Gespräche'),
+  add(root, h('h2', {}, '🌍 Themen, 🏷️ Artikel und 💬 Gespräche'),
     h('p', { class: 'muted small' }, 'Eigener Plan, eigene Zahlen: Sie zählen nicht in die Quoten und Ampeln oben.'),
     box);
-  Promise.all([themenInfo(), gespraecheInfo()]).then(([t, g]) => put(box,
+  Promise.all([themenInfo(), gespraecheInfo(), artikelInfo()]).then(([t, g, a]) => put(box,
     h('div', { class: 'card' },
       h('h3', {}, h('span', { class: 'emo' }, '🌍'), 'Themen'),
       h('div', { class: 'meter' }, h('i', { style: `width:${pct(t.gesamt - t.neu, t.gesamt)}%` })),
       h('div', { class: 'muted small' }, `${t.gesamt - t.neu} von ${t.gesamt} Aufgaben gesehen · ${t.faellig} fällig · heute ${t.heute} · Serie ${t.serie} Tag(e)`),
       h('div', { class: 'row', style: 'margin-top:8px' }, h('a', { class: 'btn small', href: '#/themen' }, 'Zu den Themen'))),
+    h('div', { class: 'card' },
+      h('h3', {}, h('span', { class: 'emo' }, '🏷️'), 'Artikel'),
+      h('div', { class: 'meter' }, h('i', { style: `width:${pct(a.sitzt, a.gesamt)}%` })),
+      h('div', { class: 'muted small' }, `${a.sitzt} von ${a.gesamt} Wörtern sitzen · ${a.faellig} fällig · ${a.schwach} schwach · heute ${a.heute} · Serie ${a.serie} Tag(e)`),
+      h('div', { class: 'row', style: 'margin-top:8px' }, h('a', { class: 'btn small', href: '#/artikel' }, 'Zu den Artikeln'))),
     h('div', { class: 'card' },
       h('h3', {}, h('span', { class: 'emo' }, '💬'), 'Gespräche'),
       h('div', { class: 'meter' }, h('i', { style: `width:${pct(g.sitzt, g.gesamt)}%` })),
