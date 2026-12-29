@@ -1318,6 +1318,27 @@ with sync_playwright() as p:
     check(page.locator(".grid .card").count() >= len(GES["themen"])
           and page.locator("text=Fang ein Gespräch an").count() == 1,
           "Gespräche: Übersicht mit Themen und noch leerem „Heute im echten Leben“")
+    check(page.locator("text=Auf dem Golfplatz").count() == 1
+          and page.locator("text=Rund um den Fußball").count() == 1,
+          "Gespräche: die Themen Golf und Fußball stehen in der Übersicht")
+
+    # Themen mit mehr als fünf Gesprächen: Golf und Fußball
+    for tid, titel in (("golf", "Auf dem Golfplatz"), ("fussball", "Rund um den Fußball")):
+        t = [x for x in GES["themen"] if x["id"] == tid][0]
+        page.goto(base + "#/gespraeche/" + tid)
+        page.wait_for_selector(f"text={titel}")
+        check(page.locator(".grid a.card").count() == len(t["gespraeche"]),
+              f"Gespräche {tid}: alle {len(t['gespraeche'])} Gespräche stehen in der Liste")
+        lang = t["gespraeche"][-1]
+        mein = [x for x in lang["turns"] if x["wer"] == "ich"]
+        page.goto(base + f"#/gespraeche/{tid}?g={lang['id']}&frei=1")
+        page.goto(base + f"#/gespraeche/{tid}?g={lang['id']}&ph=1")
+        page.wait_for_selector(".chat")
+        check(page.locator(".chat .turn").count() == len(mein),
+              f"Gespräche {tid}: das längste Gespräch hat {len(mein)} eigene Züge")
+    page.evaluate("localStorage.removeItem('deutschb1:gespraeche')")
+    page.goto(base + "#/gespraeche")
+    page.wait_for_selector("text=Heute dran")
 
     # Phase 1: Lesen öffnet Phase 2
     g_phase(g1["id"], 1)

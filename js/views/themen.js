@@ -104,6 +104,18 @@ function uebersicht(root) {
     })));
 }
 
+// Wörter: bei Themen mit Gruppen je Gruppe eine Zwischenüberschrift, sonst eine Tabelle.
+const wortZeile = w => h('tr', {},
+  h('td', {}, h('b', {}, w.de), ' ', speakBtn(w.de), h('div', { class: 'muted small' }, w.bsp)),
+  h('td', {}, esText(w.es, 'es')));
+
+function woerterListe(t) {
+  const woerter = t.items.filter(i => i.typ === 'wort');
+  if (!t.gruppen) return h('table', { class: 't themen-w' }, woerter.map(wortZeile));
+  return t.gruppen.map(g => [h('h3', {}, g),
+    h('table', { class: 't themen-w' }, woerter.filter(w => w.gruppe === g).map(wortZeile))]);
+}
+
 function thema(root, t) {
   const g = t.grammatik;
   put(root, h('a', { href: '#/themen', class: 'back' }, '← Themen'),
@@ -113,8 +125,11 @@ function thema(root, t) {
     h('ul', { class: 'plain' }, g.beispiele.map(b => h('li', {}, b, ' ', speakBtn(b)))),
     h('ul', { class: 'plain fehler' }, g.fehler.map(b => h('li', {}, b))),
     h('h2', {}, '📚 Wörter'),
-    h('table', { class: 't themen-w' }, t.items.filter(i => i.typ === 'wort').map(w =>
-      h('tr', {}, h('td', {}, h('b', {}, w.de), ' ', speakBtn(w.de), h('div', { class: 'muted small' }, w.bsp)), h('td', {}, esText(w.es, 'es'))))));
+    woerterListe(t),
+    t.schlagzeilen ? [h('h2', {}, '📰 Schlagzeilen'),
+      h('p', { class: 'muted small' }, 'So schreibt die Sportpresse. Alle Vereine und Namen sind erfunden.'),
+      h('table', { class: 't themen-w' }, t.schlagzeilen.map(z =>
+        h('tr', {}, h('td', {}, h('b', {}, z.de), ' ', speakBtn(z.de)), h('td', {}, esText(z.es, 'es')))))] : null);
 }
 
 export async function themenView(root, arg, params) {

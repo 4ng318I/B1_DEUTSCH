@@ -645,6 +645,1813 @@
      "es": "El hombre al que escuché ayer en la radio es economista."
     }
    ]
+  },
+  {
+   "id": "golf",
+   "emoji": "⛳",
+   "titel": "Golf",
+   "es": "Golf: campo, reglas y swing",
+   "grammatik": {
+    "titel": "Irreale Bedingung in der Vergangenheit: hätte/wäre + Partizip II",
+    "es": "Para hablar de lo que habría pasado si hubieras jugado de otra manera. En la frase con «wenn» va al final «hätte»/«wäre» + participio; sin «wenn» empieza por «Hätte ich …».",
+    "regel": "Wenn ich das Eisen 7 genommen hätte, wäre der Ball auf dem Grün gewesen. Ohne „wenn“: Hätte ich das Eisen 7 genommen, wäre der Ball auf dem Grün. Mit Modalverb: Ich hätte früher droppen müssen.",
+    "beispiele": [
+     "Hätte ich das Eisen 7 genommen, wäre der Ball auf dem Grün.",
+     "Wenn ich den Putt gelesen hätte, wäre er gefallen.",
+     "Mit mehr Loft wäre der Ball weicher gelandet.",
+     "Ich hätte den provisorischen Ball ansagen müssen."
+    ],
+    "fehler": [
+     "❌ Wenn ich das Eisen genommen hätte, der Ball wäre auf dem Grün. → ✅ …, wäre der Ball auf dem Grün.",
+     "❌ Ich hätte früher droppen gemusst. → ✅ Ich hätte früher droppen müssen."
+    ]
+   },
+   "items": [
+    {
+     "id": "golf-w01",
+     "typ": "wort",
+     "de": "die Startzeit, die Startzeiten",
+     "es": "la hora de salida",
+     "bsp": "Unsere Startzeit ist um 9.40 Uhr am ersten Tee.",
+     "bsp_es": "Nuestra hora de salida es a las 9:40 en el tee del uno.",
+     "gruppe": "Der Platz"
+    },
+    {
+     "id": "golf-w02",
+     "typ": "wort",
+     "de": "der Abschlag, die Abschläge",
+     "es": "el golpe de salida / el tee de salida",
+     "bsp": "Mein Abschlag am ersten Loch war viel zu kurz.",
+     "bsp_es": "Mi salida en el hoyo uno fue demasiado corta.",
+     "gruppe": "Der Platz"
+    },
+    {
+     "id": "golf-w03",
+     "typ": "wort",
+     "de": "das Fairway, die Fairways",
+     "es": "la calle",
+     "bsp": "Der Ball liegt mitten auf dem Fairway.",
+     "bsp_es": "La bola está en medio de la calle.",
+     "gruppe": "Der Platz"
+    },
+    {
+     "id": "golf-w04",
+     "typ": "wort",
+     "de": "das Rough",
+     "es": "el rough / la hierba alta",
+     "bsp": "Aus dem tiefen Rough komme ich kaum heraus.",
+     "bsp_es": "Del rough alto casi no consigo salir.",
+     "gruppe": "Der Platz"
+    },
+    {
+     "id": "golf-w05",
+     "typ": "wort",
+     "de": "das Semirough",
+     "es": "el semirough",
+     "bsp": "Im Semirough liegt der Ball noch ganz gut.",
+     "bsp_es": "En el semirough la bola todavía está bastante bien.",
+     "gruppe": "Der Platz"
+    },
+    {
+     "id": "golf-w06",
+     "typ": "wort",
+     "de": "das Vorgrün, die Vorgrüns",
+     "es": "el antegreen",
+     "bsp": "Vom Vorgrün putte ich lieber, als zu chippen.",
+     "bsp_es": "Desde el antegreen prefiero patear a hacer un chip.",
+     "gruppe": "Der Platz"
+    },
+    {
+     "id": "golf-w07",
+     "typ": "wort",
+     "de": "das Grün, die Grüns",
+     "es": "el green",
+     "bsp": "Das Grün ist heute sehr schnell.",
+     "bsp_es": "El green está hoy muy rápido.",
+     "gruppe": "Der Platz"
+    },
+    {
+     "id": "golf-w08",
+     "typ": "wort",
+     "de": "der Bunker, die Bunker",
+     "es": "el búnker",
+     "bsp": "Der Sand im Bunker ist nass und schwer.",
+     "bsp_es": "La arena del búnker está mojada y pesada.",
+     "gruppe": "Der Platz"
+    },
+    {
+     "id": "golf-w09",
+     "typ": "wort",
+     "de": "die Penalty Area",
+     "es": "la zona de penalización",
+     "bsp": "Rechts vom Fairway liegt eine rote Penalty Area.",
+     "bsp_es": "A la derecha de la calle hay una zona de penalización roja.",
+     "gruppe": "Der Platz"
+    },
+    {
+     "id": "golf-w10",
+     "typ": "wort",
+     "de": "das Aus",
+     "es": "el fuera de límites",
+     "bsp": "Hinter den weißen Pfählen ist Aus.",
+     "bsp_es": "Detrás de las estacas blancas es fuera de límites.",
+     "gruppe": "Der Platz"
+    },
+    {
+     "id": "golf-w11",
+     "typ": "wort",
+     "de": "das Dogleg, die Doglegs",
+     "es": "el dogleg / la curva de la calle",
+     "bsp": "Das Dogleg nach links kann man nicht abkürzen.",
+     "bsp_es": "El dogleg a la izquierda no se puede recortar.",
+     "gruppe": "Der Platz"
+    },
+    {
+     "id": "golf-w12",
+     "typ": "wort",
+     "de": "die Fahnenposition, die Fahnenpositionen",
+     "es": "la posición de la bandera",
+     "bsp": "Die Fahnenposition steht heute ganz hinten.",
+     "bsp_es": "Hoy la bandera está muy atrás.",
+     "gruppe": "Der Platz"
+    },
+    {
+     "id": "golf-w13",
+     "typ": "wort",
+     "de": "die Drivingrange, die Drivingranges",
+     "es": "el campo de prácticas",
+     "bsp": "Vor der Runde schlage ich auf der Drivingrange ein paar Bälle.",
+     "bsp_es": "Antes de la vuelta pego unas bolas en el campo de prácticas.",
+     "gruppe": "Der Platz"
+    },
+    {
+     "id": "golf-w14",
+     "typ": "wort",
+     "de": "das Übungsgrün, die Übungsgrüns",
+     "es": "el green de prácticas",
+     "bsp": "Auf dem Übungsgrün teste ich das Tempo.",
+     "bsp_es": "En el green de prácticas pruebo la velocidad.",
+     "gruppe": "Der Platz"
+    },
+    {
+     "id": "golf-w15",
+     "typ": "wort",
+     "de": "der Flight, die Flights",
+     "es": "el grupo de juego",
+     "bsp": "Wir sind ein Flight zu dritt.",
+     "bsp_es": "Somos un grupo de tres.",
+     "gruppe": "Regeln und Zählen"
+    },
+    {
+     "id": "golf-w16",
+     "typ": "wort",
+     "de": "der Zähler, die Zähler",
+     "es": "el marcador (la persona)",
+     "bsp": "Mein Zähler schreibt meine Schläge auf.",
+     "bsp_es": "Mi marcador apunta mis golpes.",
+     "gruppe": "Regeln und Zählen"
+    },
+    {
+     "id": "golf-w17",
+     "typ": "wort",
+     "de": "die Scorekarte, die Scorekarten",
+     "es": "la tarjeta de resultados",
+     "bsp": "Nach der Runde prüfe ich die Scorekarte und unterschreibe sie.",
+     "bsp_es": "Después de la vuelta reviso la tarjeta y la firmo.",
+     "gruppe": "Regeln und Zählen"
+    },
+    {
+     "id": "golf-w18",
+     "typ": "wort",
+     "de": "das Zählspiel",
+     "es": "el stroke play / juego por golpes",
+     "bsp": "Im Zählspiel zählt jeder Schlag.",
+     "bsp_es": "En el juego por golpes cuenta cada golpe.",
+     "gruppe": "Regeln und Zählen"
+    },
+    {
+     "id": "golf-w19",
+     "typ": "wort",
+     "de": "das Lochspiel",
+     "es": "el match play / juego por hoyos",
+     "bsp": "Im Lochspiel gewinnt man Loch für Loch.",
+     "bsp_es": "En el match play se gana hoyo a hoyo.",
+     "gruppe": "Regeln und Zählen"
+    },
+    {
+     "id": "golf-w20",
+     "typ": "wort",
+     "de": "Stableford",
+     "es": "stableford (puntos)",
+     "bsp": "Nach Stableford bekomme ich für ein Par zwei Punkte.",
+     "bsp_es": "En stableford consigo dos puntos por un par.",
+     "gruppe": "Regeln und Zählen"
+    },
+    {
+     "id": "golf-w21",
+     "typ": "wort",
+     "de": "der Vierer, die Vierer",
+     "es": "el foursome (juego alterno)",
+     "bsp": "Im Vierer schlagen wir abwechselnd denselben Ball.",
+     "bsp_es": "En el foursome golpeamos la misma bola alternándonos.",
+     "gruppe": "Regeln und Zählen"
+    },
+    {
+     "id": "golf-w22",
+     "typ": "wort",
+     "de": "brutto und netto",
+     "es": "bruto y neto",
+     "bsp": "Brutto war ich Vierter, netto Zweiter.",
+     "bsp_es": "En bruto fui cuarto; en neto, segundo.",
+     "gruppe": "Regeln und Zählen"
+    },
+    {
+     "id": "golf-w23",
+     "typ": "wort",
+     "de": "der Handicap-Index",
+     "es": "el hándicap (índice)",
+     "bsp": "Mein Handicap-Index ist in diesem Jahr gesunken.",
+     "bsp_es": "Mi hándicap ha bajado este año.",
+     "gruppe": "Regeln und Zählen"
+    },
+    {
+     "id": "golf-w24",
+     "typ": "wort",
+     "de": "das Playing Handicap",
+     "es": "el hándicap de juego",
+     "bsp": "Auf diesem Platz habe ich ein Playing Handicap von 21.",
+     "bsp_es": "En este campo tengo un hándicap de juego de 21.",
+     "gruppe": "Regeln und Zählen"
+    },
+    {
+     "id": "golf-w25",
+     "typ": "wort",
+     "de": "Course Rating und Slope",
+     "es": "course rating y slope",
+     "bsp": "Course Rating und Slope sagen, wie schwer der Platz ist.",
+     "bsp_es": "El course rating y el slope dicen lo difícil que es el campo.",
+     "gruppe": "Regeln und Zählen"
+    },
+    {
+     "id": "golf-w26",
+     "typ": "wort",
+     "de": "der Strafschlag, die Strafschläge",
+     "es": "el golpe de penalización",
+     "bsp": "Für die Penalty Area nehme ich einen Strafschlag.",
+     "bsp_es": "Por la zona de penalización asumo un golpe de penalización.",
+     "gruppe": "Regeln und Zählen"
+    },
+    {
+     "id": "golf-w27",
+     "typ": "wort",
+     "de": "die straflose Erleichterung",
+     "es": "el alivio sin penalización",
+     "bsp": "Vom Sprinklerdeckel gibt es straflose Erleichterung.",
+     "bsp_es": "Del aspersor hay alivio sin penalización.",
+     "gruppe": "Regeln und Zählen"
+    },
+    {
+     "id": "golf-w28",
+     "typ": "wort",
+     "de": "der provisorische Ball",
+     "es": "la bola provisional",
+     "bsp": "Ich spiele einen provisorischen Ball, bevor ich suche.",
+     "bsp_es": "Juego una bola provisional antes de buscar.",
+     "gruppe": "Regeln und Zählen"
+    },
+    {
+     "id": "golf-w29",
+     "typ": "wort",
+     "de": "droppen",
+     "es": "dropar",
+     "bsp": "Ich droppe aus Kniehöhe in der Erleichterungszone.",
+     "bsp_es": "Dropo desde la altura de la rodilla en la zona de alivio.",
+     "gruppe": "Regeln und Zählen"
+    },
+    {
+     "id": "golf-w30",
+     "typ": "wort",
+     "de": "unspielbar",
+     "es": "injugable",
+     "bsp": "Der Ball liegt unspielbar an der Wurzel.",
+     "bsp_es": "La bola está injugable junto a la raíz.",
+     "gruppe": "Regeln und Zählen"
+    },
+    {
+     "id": "golf-w31",
+     "typ": "wort",
+     "de": "das Besserlegen",
+     "es": "mejorar la bola (regla local)",
+     "bsp": "Im Winter gilt auf dem Fairway Besserlegen.",
+     "bsp_es": "En invierno se aplica mejorar la bola en calle.",
+     "gruppe": "Regeln und Zählen"
+    },
+    {
+     "id": "golf-w32",
+     "typ": "wort",
+     "de": "durchspielen lassen",
+     "es": "dejar pasar",
+     "bsp": "Wir lassen den schnelleren Flight durchspielen.",
+     "bsp_es": "Dejamos pasar al grupo más rápido.",
+     "gruppe": "Regeln und Zählen"
+    },
+    {
+     "id": "golf-w33",
+     "typ": "wort",
+     "de": "die Pitchmarke, die Pitchmarken",
+     "es": "la piquetada / marca de bola",
+     "bsp": "Jeder bessert seine Pitchmarke auf dem Grün aus.",
+     "bsp_es": "Cada uno arregla su piquetada en el green.",
+     "gruppe": "Regeln und Zählen"
+    },
+    {
+     "id": "golf-w34",
+     "typ": "wort",
+     "de": "das Divot, die Divots",
+     "es": "la chuleta (de césped)",
+     "bsp": "Das Divot lege ich zurück und trete es fest.",
+     "bsp_es": "Vuelvo a poner la chuleta y la piso.",
+     "gruppe": "Regeln und Zählen"
+    },
+    {
+     "id": "golf-w35",
+     "typ": "wort",
+     "de": "die Platzreife",
+     "es": "la habilitación para jugar en campo",
+     "bsp": "Ohne Platzreife darf man hier nicht auf den Platz.",
+     "bsp_es": "Sin la habilitación no se puede salir al campo aquí.",
+     "gruppe": "Regeln und Zählen"
+    },
+    {
+     "id": "golf-w36",
+     "typ": "wort",
+     "de": "der Driver, die Driver",
+     "es": "el driver",
+     "bsp": "Mit dem Driver treffe ich heute kein Fairway.",
+     "bsp_es": "Con el driver hoy no encuentro ninguna calle.",
+     "gruppe": "Schläger und Schwung"
+    },
+    {
+     "id": "golf-w37",
+     "typ": "wort",
+     "de": "das Hybrid, die Hybride",
+     "es": "el híbrido",
+     "bsp": "Aus dem Semirough nehme ich lieber das Hybrid.",
+     "bsp_es": "Desde el semirough prefiero el híbrido.",
+     "gruppe": "Schläger und Schwung"
+    },
+    {
+     "id": "golf-w38",
+     "typ": "wort",
+     "de": "das Eisen, die Eisen",
+     "es": "el hierro",
+     "bsp": "Das Eisen 7 ist mein sicherster Schläger.",
+     "bsp_es": "El hierro 7 es mi palo más seguro.",
+     "gruppe": "Schläger und Schwung"
+    },
+    {
+     "id": "golf-w39",
+     "typ": "wort",
+     "de": "das Wedge, die Wedges",
+     "es": "el wedge",
+     "bsp": "Mit dem Wedge spiele ich die kurzen Schläge ans Grün.",
+     "bsp_es": "Con el wedge juego los golpes cortos al green.",
+     "gruppe": "Schläger und Schwung"
+    },
+    {
+     "id": "golf-w40",
+     "typ": "wort",
+     "de": "der Putter, die Putter",
+     "es": "el putter",
+     "bsp": "Mein Putter liegt heute richtig gut in der Hand.",
+     "bsp_es": "Hoy el putter me va muy bien en la mano.",
+     "gruppe": "Schläger und Schwung"
+    },
+    {
+     "id": "golf-w41",
+     "typ": "wort",
+     "de": "der Schaft, die Schäfte",
+     "es": "la varilla",
+     "bsp": "Der Schaft ist mir zu weich.",
+     "bsp_es": "La varilla me resulta demasiado blanda.",
+     "gruppe": "Schläger und Schwung"
+    },
+    {
+     "id": "golf-w42",
+     "typ": "wort",
+     "de": "der Loft",
+     "es": "el loft (inclinación de la cara)",
+     "bsp": "Mehr Loft heißt: der Ball fliegt höher.",
+     "bsp_es": "Más loft significa que la bola vuela más alto.",
+     "gruppe": "Schläger und Schwung"
+    },
+    {
+     "id": "golf-w43",
+     "typ": "wort",
+     "de": "der Griff, die Griffe",
+     "es": "el grip / la empuñadura",
+     "bsp": "Mein Griff ist zu stark, sagt der Trainer.",
+     "bsp_es": "Mi grip es demasiado fuerte, dice el entrenador.",
+     "gruppe": "Schläger und Schwung"
+    },
+    {
+     "id": "golf-w44",
+     "typ": "wort",
+     "de": "die Ansprechposition",
+     "es": "la posición de dirección (address)",
+     "bsp": "In der Ansprechposition stehe ich zu weit vom Ball weg.",
+     "bsp_es": "En la posición de dirección estoy demasiado lejos de la bola.",
+     "gruppe": "Schläger und Schwung"
+    },
+    {
+     "id": "golf-w45",
+     "typ": "wort",
+     "de": "der Ausholschwung",
+     "es": "el backswing",
+     "bsp": "Mein Ausholschwung ist zu schnell.",
+     "bsp_es": "Mi backswing es demasiado rápido.",
+     "gruppe": "Schläger und Schwung"
+    },
+    {
+     "id": "golf-w46",
+     "typ": "wort",
+     "de": "der Durchschwung",
+     "es": "el follow-through",
+     "bsp": "Nach dem Treffmoment fehlt mir der Durchschwung.",
+     "bsp_es": "Después del impacto me falta el acompañamiento.",
+     "gruppe": "Schläger und Schwung"
+    },
+    {
+     "id": "golf-w47",
+     "typ": "wort",
+     "de": "die Schwungebene",
+     "es": "el plano de swing",
+     "bsp": "Die Schwungebene ist zu flach.",
+     "bsp_es": "El plano de swing es demasiado plano.",
+     "gruppe": "Schläger und Schwung"
+    },
+    {
+     "id": "golf-w48",
+     "typ": "wort",
+     "de": "der Treffmoment",
+     "es": "el impacto",
+     "bsp": "Im Treffmoment ist die Schlagfläche offen.",
+     "bsp_es": "En el impacto la cara del palo está abierta.",
+     "gruppe": "Schläger und Schwung"
+    },
+    {
+     "id": "golf-w49",
+     "typ": "wort",
+     "de": "die Gewichtsverlagerung",
+     "es": "el traspaso de peso",
+     "bsp": "Ohne Gewichtsverlagerung fehlt die Länge.",
+     "bsp_es": "Sin traspaso de peso falta distancia.",
+     "gruppe": "Schläger und Schwung"
+    },
+    {
+     "id": "golf-w50",
+     "typ": "wort",
+     "de": "der Slice",
+     "es": "el slice",
+     "bsp": "Mein Slice fliegt immer nach rechts weg.",
+     "bsp_es": "Mi slice se va siempre a la derecha.",
+     "gruppe": "Schläger und Schwung"
+    },
+    {
+     "id": "golf-w51",
+     "typ": "wort",
+     "de": "der Hook",
+     "es": "el hook",
+     "bsp": "Nach der Umstellung schlage ich eher einen Hook.",
+     "bsp_es": "Después del cambio pego más bien un hook.",
+     "gruppe": "Schläger und Schwung"
+    },
+    {
+     "id": "golf-w52",
+     "typ": "wort",
+     "de": "der Draw",
+     "es": "el draw",
+     "bsp": "Ein kleiner Draw läuft auf dem Fairway weiter.",
+     "bsp_es": "Un draw suave corre más en la calle.",
+     "gruppe": "Schläger und Schwung"
+    },
+    {
+     "id": "golf-w53",
+     "typ": "wort",
+     "de": "der Fade",
+     "es": "el fade",
+     "bsp": "Bei dieser Fahnenposition spiele ich einen Fade.",
+     "bsp_es": "Con esta bandera juego un fade.",
+     "gruppe": "Schläger und Schwung"
+    },
+    {
+     "id": "golf-w54",
+     "typ": "wort",
+     "de": "toppen",
+     "es": "golpear la bola por arriba",
+     "bsp": "Wenn ich den Kopf hebe, toppe ich den Ball.",
+     "bsp_es": "Si levanto la cabeza, le doy por arriba a la bola.",
+     "gruppe": "Schläger und Schwung"
+    },
+    {
+     "id": "golf-w55",
+     "typ": "wort",
+     "de": "den Ball fett treffen",
+     "es": "golpear gordo (tocar tierra antes)",
+     "bsp": "Ich habe den Ball fett getroffen, er blieb kurz.",
+     "bsp_es": "Le di gordo y la bola se quedó corta.",
+     "gruppe": "Schläger und Schwung"
+    },
+    {
+     "id": "golf-w56",
+     "typ": "wort",
+     "de": "den Ball dünn treffen",
+     "es": "golpear fino (a media bola)",
+     "bsp": "Dünn getroffen fliegt der Ball flach über das Grün.",
+     "bsp_es": "Golpeada fina, la bola vuela baja y pasa el green.",
+     "gruppe": "Schläger und Schwung"
+    },
+    {
+     "id": "golf-w57",
+     "typ": "wort",
+     "de": "der Socket",
+     "es": "el socketazo (golpe con el cuello)",
+     "bsp": "Ein Socket geht fast rechtwinklig nach rechts.",
+     "bsp_es": "Un socketazo sale casi en ángulo recto a la derecha.",
+     "gruppe": "Schläger und Schwung"
+    },
+    {
+     "id": "golf-w58",
+     "typ": "wort",
+     "de": "der Chip, die Chips",
+     "es": "el chip",
+     "bsp": "Den Chip spiele ich mit wenig Loft und viel Rollen.",
+     "bsp_es": "El chip lo juego con poco loft y mucho rodado.",
+     "gruppe": "Schläger und Schwung"
+    },
+    {
+     "id": "golf-w59",
+     "typ": "wort",
+     "de": "der Pitch, die Pitches",
+     "es": "el pitch",
+     "bsp": "Der Pitch über den Bunker ist riskant.",
+     "bsp_es": "El pitch por encima del búnker es arriesgado.",
+     "gruppe": "Schläger und Schwung"
+    },
+    {
+     "id": "golf-w60",
+     "typ": "wort",
+     "de": "das Grün lesen",
+     "es": "leer el green",
+     "bsp": "Vor dem Putt lese ich das Grün von unten.",
+     "bsp_es": "Antes del putt leo el green desde abajo.",
+     "gruppe": "Schläger und Schwung"
+    },
+    {
+     "id": "golf-w61",
+     "typ": "wort",
+     "de": "der Break",
+     "es": "la caída (del putt)",
+     "bsp": "Der Break ist größer, als er aussieht.",
+     "bsp_es": "La caída es mayor de lo que parece.",
+     "gruppe": "Schläger und Schwung"
+    },
+    {
+     "id": "golf-w62",
+     "typ": "wort",
+     "de": "der Spin",
+     "es": "el efecto (spin)",
+     "bsp": "Mit frischen Rillen bekommt man mehr Spin.",
+     "bsp_es": "Con las ranuras nuevas se consigue más efecto.",
+     "gruppe": "Schläger und Schwung"
+    },
+    {
+     "id": "golf-w63",
+     "typ": "wort",
+     "de": "der Carry",
+     "es": "el vuelo (carry)",
+     "bsp": "Mein Carry mit dem Eisen 7 sind etwa 140 Meter.",
+     "bsp_es": "Mi vuelo con el hierro 7 son unos 140 metros.",
+     "gruppe": "Schläger und Schwung"
+    },
+    {
+     "id": "golf-w64",
+     "typ": "wort",
+     "de": "die Schlägerkopfgeschwindigkeit",
+     "es": "la velocidad de la cabeza del palo",
+     "bsp": "Mehr Schlägerkopfgeschwindigkeit bringt mehr Länge.",
+     "bsp_es": "Más velocidad de palo da más distancia.",
+     "gruppe": "Schläger und Schwung"
+    },
+    {
+     "id": "golf-w65",
+     "typ": "wort",
+     "de": "der Cut",
+     "es": "el corte",
+     "bsp": "Zwei Schläge haben ihm für den Cut gefehlt.",
+     "bsp_es": "Le faltaron dos golpes para pasar el corte.",
+     "gruppe": "Turnier und Medien"
+    },
+    {
+     "id": "golf-w66",
+     "typ": "wort",
+     "de": "das Stechen",
+     "es": "el desempate (playoff)",
+     "bsp": "Nach dem Stechen am 18. stand der Sieger fest.",
+     "bsp_es": "Tras el desempate en el 18 se decidió el ganador.",
+     "gruppe": "Turnier und Medien"
+    },
+    {
+     "id": "golf-w67",
+     "typ": "wort",
+     "de": "der Titelverteidiger, die Titelverteidiger",
+     "es": "el defensor del título",
+     "bsp": "Der Titelverteidiger spielt eine schwache Runde.",
+     "bsp_es": "El defensor del título hace una vuelta floja.",
+     "gruppe": "Turnier und Medien"
+    },
+    {
+     "id": "golf-w68",
+     "typ": "wort",
+     "de": "die Führung",
+     "es": "el liderato",
+     "bsp": "Nach neun Löchern hat sie die Führung übernommen.",
+     "bsp_es": "Tras nueve hoyos se ha puesto líder.",
+     "gruppe": "Turnier und Medien"
+    },
+    {
+     "id": "golf-w69",
+     "typ": "wort",
+     "de": "unter Par",
+     "es": "bajo par",
+     "bsp": "Er liegt vier unter Par.",
+     "bsp_es": "Está cuatro bajo par.",
+     "gruppe": "Turnier und Medien"
+    },
+    {
+     "id": "golf-w70",
+     "typ": "wort",
+     "de": "über Par",
+     "es": "sobre par",
+     "bsp": "Nach dem Bunker war ich zwei über Par.",
+     "bsp_es": "Después del búnker iba dos sobre par.",
+     "gruppe": "Turnier und Medien"
+    },
+    {
+     "id": "golf-w71",
+     "typ": "wort",
+     "de": "die Runde, die Runden",
+     "es": "la vuelta",
+     "bsp": "Meine beste Runde waren 82 Schläge.",
+     "bsp_es": "Mi mejor vuelta fueron 82 golpes.",
+     "gruppe": "Turnier und Medien"
+    },
+    {
+     "id": "golf-w72",
+     "typ": "wort",
+     "de": "das Preisgeld",
+     "es": "el premio en metálico",
+     "bsp": "Das Preisgeld teilen sich die ersten zehn.",
+     "bsp_es": "El premio se lo reparten los diez primeros.",
+     "gruppe": "Turnier und Medien"
+    },
+    {
+     "id": "golf-w73",
+     "typ": "wort",
+     "de": "der Caddie, die Caddies",
+     "es": "el caddie",
+     "bsp": "Der Caddie hat ihm zum Eisen 6 geraten.",
+     "bsp_es": "El caddie le recomendó el hierro 6.",
+     "gruppe": "Turnier und Medien"
+    },
+    {
+     "id": "golf-w74",
+     "typ": "wort",
+     "de": "das Birdie, die Birdies",
+     "es": "el birdie",
+     "bsp": "Am letzten Loch hat sie noch ein Birdie gemacht.",
+     "bsp_es": "En el último hoyo hizo un birdie.",
+     "gruppe": "Turnier und Medien"
+    },
+    {
+     "id": "golf-w75",
+     "typ": "wort",
+     "de": "der Bogey, die Bogeys",
+     "es": "el bogey",
+     "bsp": "Drei Bogeys in Folge haben die Runde gekostet.",
+     "bsp_es": "Tres bogeys seguidos le costaron la vuelta.",
+     "gruppe": "Turnier und Medien"
+    },
+    {
+     "id": "golf-w76",
+     "typ": "wort",
+     "de": "das Eagle, die Eagles",
+     "es": "el eagle",
+     "bsp": "Ein Eagle am Par 5 bringt im Stableford viele Punkte.",
+     "bsp_es": "Un eagle en el par 5 da muchos puntos en stableford.",
+     "gruppe": "Turnier und Medien"
+    },
+    {
+     "id": "golf-l01",
+     "typ": "luecke",
+     "satz": "Hätte ich das Eisen 7 genommen, ___ der Ball auf dem Grün.",
+     "opt": [
+      "wäre",
+      "würde",
+      "hätte"
+     ],
+     "ok": 0,
+     "es": "Si hubiera cogido el hierro 7, la bola estaría en el green."
+    },
+    {
+     "id": "golf-l02",
+     "typ": "luecke",
+     "satz": "Wenn ich den Putt gelesen hätte, ___ er gefallen.",
+     "opt": [
+      "wäre",
+      "hätte",
+      "würde"
+     ],
+     "ok": 0,
+     "es": "Si hubiera leído el putt, habría entrado."
+    },
+    {
+     "id": "golf-l03",
+     "typ": "luecke",
+     "satz": "Ich ___ den provisorischen Ball ansagen müssen.",
+     "opt": [
+      "hätte",
+      "wäre",
+      "würde"
+     ],
+     "ok": 0,
+     "es": "Tendría que haber anunciado la bola provisional."
+    },
+    {
+     "id": "golf-l04",
+     "typ": "luecke",
+     "satz": "Mit mehr Loft ___ der Ball weicher gelandet.",
+     "opt": [
+      "wäre",
+      "hätte",
+      "würde"
+     ],
+     "ok": 0,
+     "es": "Con más loft la bola habría aterrizado más blanda."
+    },
+    {
+     "id": "golf-l05",
+     "typ": "luecke",
+     "satz": "Wenn der Sand trocken gewesen ___, wäre der Schlag leichter gewesen.",
+     "opt": [
+      "wäre",
+      "hätte",
+      "würde"
+     ],
+     "ok": 0,
+     "es": "Si la arena hubiera estado seca, el golpe habría sido más fácil."
+    },
+    {
+     "id": "golf-l06",
+     "typ": "luecke",
+     "satz": "Ohne den Strafschlag ___ ich zwei Punkte mehr gehabt.",
+     "opt": [
+      "hätte",
+      "wäre",
+      "würde"
+     ],
+     "ok": 0,
+     "es": "Sin el golpe de penalización habría tenido dos puntos más."
+    },
+    {
+     "id": "golf-l07",
+     "typ": "luecke",
+     "satz": "Aus dem Rough ___ ich besser das Hybrid genommen.",
+     "opt": [
+      "hätte",
+      "wäre",
+      "würde"
+     ],
+     "ok": 0,
+     "es": "Desde el rough habría hecho mejor en coger el híbrido."
+    },
+    {
+     "id": "golf-l08",
+     "typ": "luecke",
+     "satz": "Wenn wir den Flight hinter uns ___ hätten, wäre es ruhiger gewesen.",
+     "opt": [
+      "durchspielen lassen",
+      "durchspielen gelassen",
+      "durchgespielt lassen"
+     ],
+     "ok": 0,
+     "es": "Si hubiéramos dejado pasar al grupo de detrás, habría sido más tranquilo."
+    },
+    {
+     "id": "golf-l09",
+     "typ": "luecke",
+     "satz": "Der Ball liegt ___ an der Wurzel.",
+     "opt": [
+      "unspielbar",
+      "unspielbare",
+      "unspielbaren"
+     ],
+     "ok": 0,
+     "es": "La bola está injugable junto a la raíz."
+    },
+    {
+     "id": "golf-l10",
+     "typ": "luecke",
+     "satz": "Vom Sprinklerdeckel gibt es ___ Erleichterung.",
+     "opt": [
+      "straflose",
+      "strafloser",
+      "straflosen"
+     ],
+     "ok": 0,
+     "es": "Del aspersor hay alivio sin penalización."
+    },
+    {
+     "id": "golf-l11",
+     "typ": "luecke",
+     "satz": "Ich droppe ___ Kniehöhe.",
+     "opt": [
+      "aus",
+      "von",
+      "ab"
+     ],
+     "ok": 0,
+     "es": "Dropo desde la altura de la rodilla."
+    },
+    {
+     "id": "golf-l12",
+     "typ": "luecke",
+     "satz": "Nach der Runde unterschreibe ich ___ Scorekarte.",
+     "opt": [
+      "die",
+      "der",
+      "den"
+     ],
+     "ok": 0,
+     "es": "Después de la vuelta firmo la tarjeta."
+    },
+    {
+     "id": "golf-l13",
+     "typ": "luecke",
+     "satz": "Im Zählspiel zählt ___ Schlag.",
+     "opt": [
+      "jeder",
+      "jedes",
+      "jeden"
+     ],
+     "ok": 0,
+     "es": "En el juego por golpes cuenta cada golpe."
+    },
+    {
+     "id": "golf-l14",
+     "typ": "luecke",
+     "satz": "Mein Zähler schreibt ___ Schläge auf.",
+     "opt": [
+      "meine",
+      "meinen",
+      "mein"
+     ],
+     "ok": 0,
+     "es": "Mi marcador apunta mis golpes."
+    },
+    {
+     "id": "golf-l15",
+     "typ": "luecke",
+     "satz": "Für ein Par bekomme ich nach Stableford zwei ___.",
+     "opt": [
+      "Punkte",
+      "Punkten",
+      "Punkt"
+     ],
+     "ok": 0,
+     "es": "Por un par consigo dos puntos en stableford."
+    },
+    {
+     "id": "golf-l16",
+     "typ": "luecke",
+     "satz": "Zwei Schläge haben ihm ___ den Cut gefehlt.",
+     "opt": [
+      "für",
+      "zu",
+      "an"
+     ],
+     "ok": 0,
+     "es": "Le faltaron dos golpes para el corte."
+    }
+   ],
+   "gruppen": [
+    "Der Platz",
+    "Regeln und Zählen",
+    "Schläger und Schwung",
+    "Turnier und Medien"
+   ]
+  },
+  {
+   "id": "fussball",
+   "emoji": "⚽",
+   "titel": "Fußball",
+   "es": "Fútbol: táctica, lesiones y fichajes",
+   "grammatik": {
+    "titel": "Passiv in Präteritum und Perfekt",
+    "es": "Así habla la prensa deportiva: lo importante es lo que pasó, no quién lo hizo. Pretérito: wurde + participio. Perfecto: ist + participio + worden (nunca «geworden»).",
+    "regel": "Präteritum: Der Trainer wurde entlassen. Perfekt: Er ist ausgewechselt worden. Plural: Die Verträge wurden aufgelöst. Mit Modalverb: Der Elfmeter musste wiederholt werden.",
+    "beispiele": [
+     "Der Trainer wurde nach dem Spiel entlassen.",
+     "Er ist in der 70. Minute ausgewechselt worden.",
+     "Die Partie wurde vom Videobeweis entschieden.",
+     "Der Vertrag ist bis 2029 verlängert worden."
+    ],
+    "fehler": [
+     "❌ Er ist ausgewechselt geworden. → ✅ Er ist ausgewechselt worden.",
+     "❌ Der Trainer wurde entlassen worden. → ✅ Der Trainer wurde entlassen."
+    ]
+   },
+   "items": [
+    {
+     "id": "fussball-w01",
+     "typ": "wort",
+     "de": "die Viererkette, die Viererketten",
+     "es": "la línea de cuatro",
+     "bsp": "Gegen tiefe Gegner spielt er lieber mit Viererkette.",
+     "bsp_es": "Contra rivales replegados prefiere jugar con línea de cuatro.",
+     "gruppe": "Taktik und Positionen"
+    },
+    {
+     "id": "fussball-w02",
+     "typ": "wort",
+     "de": "die Dreierkette, die Dreierketten",
+     "es": "la línea de tres (defensa de tres)",
+     "bsp": "Mit Dreierkette stehen wir hinten sicherer.",
+     "bsp_es": "Con línea de tres estamos más seguros atrás.",
+     "gruppe": "Taktik und Positionen"
+    },
+    {
+     "id": "fussball-w03",
+     "typ": "wort",
+     "de": "die Doppelsechs",
+     "es": "el doble pivote",
+     "bsp": "Die Doppelsechs hält den Raum vor der Abwehr zu.",
+     "bsp_es": "El doble pivote tapa el espacio delante de la defensa.",
+     "gruppe": "Taktik und Positionen"
+    },
+    {
+     "id": "fussball-w04",
+     "typ": "wort",
+     "de": "die Raute",
+     "es": "el rombo (en el medio campo)",
+     "bsp": "In der Raute spielt der Zehner ganz vorn.",
+     "bsp_es": "En el rombo el mediapunta juega arriba del todo.",
+     "gruppe": "Taktik und Positionen"
+    },
+    {
+     "id": "fussball-w05",
+     "typ": "wort",
+     "de": "die falsche Neun",
+     "es": "el falso nueve",
+     "bsp": "Ohne Mittelstürmer spielt er mit einer falschen Neun.",
+     "bsp_es": "Sin delantero centro juega con un falso nueve.",
+     "gruppe": "Taktik und Positionen"
+    },
+    {
+     "id": "fussball-w06",
+     "typ": "wort",
+     "de": "der Schienenspieler, die Schienenspieler",
+     "es": "el carrilero",
+     "bsp": "Der Schienenspieler rennt die ganze Seite rauf und runter.",
+     "bsp_es": "El carrilero sube y baja toda la banda.",
+     "gruppe": "Taktik und Positionen"
+    },
+    {
+     "id": "fussball-w07",
+     "typ": "wort",
+     "de": "der Sechser, die Sechser",
+     "es": "el pivote (mediocentro defensivo)",
+     "bsp": "Unser Sechser räumt vor der Abwehr auf.",
+     "bsp_es": "Nuestro pivote limpia delante de la defensa.",
+     "gruppe": "Taktik und Positionen"
+    },
+    {
+     "id": "fussball-w08",
+     "typ": "wort",
+     "de": "der Achter, die Achter",
+     "es": "el interior (mediocentro)",
+     "bsp": "Als Achter muss er nach vorn und nach hinten arbeiten.",
+     "bsp_es": "Como interior tiene que trabajar para arriba y para atrás.",
+     "gruppe": "Taktik und Positionen"
+    },
+    {
+     "id": "fussball-w09",
+     "typ": "wort",
+     "de": "der Zehner, die Zehner",
+     "es": "el mediapunta",
+     "bsp": "Der Zehner sucht die Lücke zwischen den Linien.",
+     "bsp_es": "El mediapunta busca el hueco entre líneas.",
+     "gruppe": "Taktik und Positionen"
+    },
+    {
+     "id": "fussball-w10",
+     "typ": "wort",
+     "de": "der Innenverteidiger, die Innenverteidiger",
+     "es": "el central",
+     "bsp": "Der junge Innenverteidiger hat gut geklärt.",
+     "bsp_es": "El central joven despejó bien.",
+     "gruppe": "Taktik und Positionen"
+    },
+    {
+     "id": "fussball-w11",
+     "typ": "wort",
+     "de": "der Außenverteidiger, die Außenverteidiger",
+     "es": "el lateral",
+     "bsp": "Unser Außenverteidiger schaltet sich oft ein.",
+     "bsp_es": "Nuestro lateral se suma muchas veces al ataque.",
+     "gruppe": "Taktik und Positionen"
+    },
+    {
+     "id": "fussball-w12",
+     "typ": "wort",
+     "de": "das Pressing",
+     "es": "la presión",
+     "bsp": "Ihr Pressing beginnt schon beim Torwart.",
+     "bsp_es": "Su presión empieza ya en el portero.",
+     "gruppe": "Taktik und Positionen"
+    },
+    {
+     "id": "fussball-w13",
+     "typ": "wort",
+     "de": "das Gegenpressing",
+     "es": "la contrapresión",
+     "bsp": "Nach dem Ballverlust funktioniert das Gegenpressing nicht.",
+     "bsp_es": "Tras perder el balón no funciona la contrapresión.",
+     "gruppe": "Taktik und Positionen"
+    },
+    {
+     "id": "fussball-w14",
+     "typ": "wort",
+     "de": "das Umschaltspiel",
+     "es": "la transición",
+     "bsp": "Im Umschaltspiel sind sie richtig gefährlich.",
+     "bsp_es": "En transición son realmente peligrosos.",
+     "gruppe": "Taktik und Positionen"
+    },
+    {
+     "id": "fussball-w15",
+     "typ": "wort",
+     "de": "der Spielaufbau",
+     "es": "la salida de balón",
+     "bsp": "Der Spielaufbau von hinten ist noch zu langsam.",
+     "bsp_es": "La salida de balón desde atrás todavía es muy lenta.",
+     "gruppe": "Taktik und Positionen"
+    },
+    {
+     "id": "fussball-w16",
+     "typ": "wort",
+     "de": "der Konter, die Konter",
+     "es": "el contragolpe",
+     "bsp": "Das 1:0 fiel nach einem schnellen Konter.",
+     "bsp_es": "El 1-0 llegó tras un contragolpe rápido.",
+     "gruppe": "Taktik und Positionen"
+    },
+    {
+     "id": "fussball-w17",
+     "typ": "wort",
+     "de": "tief stehen",
+     "es": "replegarse / estar replegado",
+     "bsp": "Wenn wir tief stehen, fehlt vorn die Anspielstation.",
+     "bsp_es": "Si nos replegamos, arriba falta a quién pasarle.",
+     "gruppe": "Taktik und Positionen"
+    },
+    {
+     "id": "fussball-w18",
+     "typ": "wort",
+     "de": "die Restverteidigung",
+     "es": "el repliegue de seguridad (resto de la defensa)",
+     "bsp": "Bei Ecken muss die Restverteidigung wach sein.",
+     "bsp_es": "En los córners el repliegue de seguridad tiene que estar atento.",
+     "gruppe": "Taktik und Positionen"
+    },
+    {
+     "id": "fussball-w19",
+     "typ": "wort",
+     "de": "der Halbraum, die Halbräume",
+     "es": "el pasillo interior",
+     "bsp": "Im linken Halbraum hat er viel Platz.",
+     "bsp_es": "En el pasillo interior izquierdo tiene mucho espacio.",
+     "gruppe": "Taktik und Positionen"
+    },
+    {
+     "id": "fussball-w20",
+     "typ": "wort",
+     "de": "die Raumdeckung",
+     "es": "la defensa en zona",
+     "bsp": "Bei Standards spielen wir Raumdeckung.",
+     "bsp_es": "En las acciones a balón parado defendemos en zona.",
+     "gruppe": "Taktik und Positionen"
+    },
+    {
+     "id": "fussball-w21",
+     "typ": "wort",
+     "de": "die Manndeckung",
+     "es": "el marcaje al hombre",
+     "bsp": "Gegen den Zehner hilft nur Manndeckung.",
+     "bsp_es": "Contra el mediapunta solo sirve el marcaje al hombre.",
+     "gruppe": "Taktik und Positionen"
+    },
+    {
+     "id": "fussball-w22",
+     "typ": "wort",
+     "de": "die Abseitsfalle",
+     "es": "la trampa del fuera de juego",
+     "bsp": "Die Abseitsfalle ist zweimal aufgegangen.",
+     "bsp_es": "La trampa del fuera de juego funcionó dos veces.",
+     "gruppe": "Taktik und Positionen"
+    },
+    {
+     "id": "fussball-w23",
+     "typ": "wort",
+     "de": "die Standardsituation, die Standardsituationen",
+     "es": "la acción a balón parado",
+     "bsp": "Aus Standardsituationen machen sie die meisten Tore.",
+     "bsp_es": "La mayoría de sus goles vienen a balón parado.",
+     "gruppe": "Taktik und Positionen"
+    },
+    {
+     "id": "fussball-w24",
+     "typ": "wort",
+     "de": "der Kreuzbandriss, die Kreuzbandrisse",
+     "es": "la rotura de ligamento cruzado",
+     "bsp": "Nach dem Kreuzbandriss fehlt er ein halbes Jahr.",
+     "bsp_es": "Tras la rotura de cruzado estará medio año fuera.",
+     "gruppe": "Verletzungen"
+    },
+    {
+     "id": "fussball-w25",
+     "typ": "wort",
+     "de": "der Muskelfaserriss, die Muskelfaserrisse",
+     "es": "la rotura de fibras",
+     "bsp": "Der Muskelfaserriss kam im Aufbautraining.",
+     "bsp_es": "La rotura de fibras llegó en la preparación.",
+     "gruppe": "Verletzungen"
+    },
+    {
+     "id": "fussball-w26",
+     "typ": "wort",
+     "de": "die Zerrung, die Zerrungen",
+     "es": "la distensión / el tirón",
+     "bsp": "Eine Zerrung ist zum Glück nicht so schlimm.",
+     "bsp_es": "Una distensión por suerte no es tan grave.",
+     "gruppe": "Verletzungen"
+    },
+    {
+     "id": "fussball-w27",
+     "typ": "wort",
+     "de": "die Adduktorenprobleme",
+     "es": "las molestias en los aductores",
+     "bsp": "Er hat seit Wochen Adduktorenprobleme.",
+     "bsp_es": "Lleva semanas con molestias en los aductores.",
+     "gruppe": "Verletzungen"
+    },
+    {
+     "id": "fussball-w28",
+     "typ": "wort",
+     "de": "der Syndesmosebandriss",
+     "es": "la rotura del ligamento sindesmal",
+     "bsp": "Beim Syndesmosebandriss dauert es besonders lange.",
+     "bsp_es": "Con la rotura del ligamento sindesmal se tarda especialmente.",
+     "gruppe": "Verletzungen"
+    },
+    {
+     "id": "fussball-w29",
+     "typ": "wort",
+     "de": "der Meniskusschaden",
+     "es": "la lesión de menisco",
+     "bsp": "Der Meniskusschaden wurde erst im MRT gesehen.",
+     "bsp_es": "La lesión de menisco se vio solo en la resonancia.",
+     "gruppe": "Verletzungen"
+    },
+    {
+     "id": "fussball-w30",
+     "typ": "wort",
+     "de": "die Gehirnerschütterung",
+     "es": "la conmoción cerebral",
+     "bsp": "Nach der Gehirnerschütterung musste er raus.",
+     "bsp_es": "Tras la conmoción cerebral tuvo que salir.",
+     "gruppe": "Verletzungen"
+    },
+    {
+     "id": "fussball-w31",
+     "typ": "wort",
+     "de": "das Sprunggelenk, die Sprunggelenke",
+     "es": "el tobillo",
+     "bsp": "Das Sprunggelenk ist noch dick.",
+     "bsp_es": "El tobillo todavía está hinchado.",
+     "gruppe": "Verletzungen"
+    },
+    {
+     "id": "fussball-w32",
+     "typ": "wort",
+     "de": "ausfallen",
+     "es": "causar baja / no poder jugar",
+     "bsp": "Er fällt für die englische Woche aus.",
+     "bsp_es": "Causa baja para la semana inglesa.",
+     "gruppe": "Verletzungen"
+    },
+    {
+     "id": "fussball-w33",
+     "typ": "wort",
+     "de": "die Reha",
+     "es": "la rehabilitación",
+     "bsp": "Die Reha läuft nach Plan.",
+     "bsp_es": "La rehabilitación va según lo previsto.",
+     "gruppe": "Verletzungen"
+    },
+    {
+     "id": "fussball-w34",
+     "typ": "wort",
+     "de": "das Aufbautraining",
+     "es": "el entrenamiento de readaptación",
+     "bsp": "Im Aufbautraining läuft er erst mal allein.",
+     "bsp_es": "En la readaptación corre primero solo.",
+     "gruppe": "Verletzungen"
+    },
+    {
+     "id": "fussball-w35",
+     "typ": "wort",
+     "de": "angeschlagen",
+     "es": "tocado (físicamente)",
+     "bsp": "Der Kapitän ist angeschlagen, spielt aber.",
+     "bsp_es": "El capitán está tocado, pero juega.",
+     "gruppe": "Verletzungen"
+    },
+    {
+     "id": "fussball-w36",
+     "typ": "wort",
+     "de": "ins Mannschaftstraining zurückkehren",
+     "es": "volver al entrenamiento con el grupo",
+     "bsp": "Nächste Woche kehrt er ins Mannschaftstraining zurück.",
+     "bsp_es": "La semana que viene vuelve al entrenamiento con el grupo.",
+     "gruppe": "Verletzungen"
+    },
+    {
+     "id": "fussball-w37",
+     "typ": "wort",
+     "de": "den Trainer entlassen",
+     "es": "destituir al entrenador",
+     "bsp": "Nach dem dritten Spiel ohne Sieg wurde der Trainer entlassen.",
+     "bsp_es": "Tras el tercer partido sin ganar destituyeron al entrenador.",
+     "gruppe": "Trainer, Vertrag, Transfer"
+    },
+    {
+     "id": "fussball-w38",
+     "typ": "wort",
+     "de": "beurlauben",
+     "es": "apartar del cargo",
+     "bsp": "Der Verein hat ihn erst einmal beurlaubt.",
+     "bsp_es": "El club lo ha apartado del cargo de momento.",
+     "gruppe": "Trainer, Vertrag, Transfer"
+    },
+    {
+     "id": "fussball-w39",
+     "typ": "wort",
+     "de": "der Interimstrainer, die Interimstrainer",
+     "es": "el entrenador interino",
+     "bsp": "Der Interimstrainer kommt aus der eigenen Jugend.",
+     "bsp_es": "El interino viene de la cantera.",
+     "gruppe": "Trainer, Vertrag, Transfer"
+    },
+    {
+     "id": "fussball-w40",
+     "typ": "wort",
+     "de": "der Nachfolger, die Nachfolger",
+     "es": "el sucesor",
+     "bsp": "Als Nachfolger wird ein Zweitligatrainer gehandelt.",
+     "bsp_es": "Como sucesor suena un entrenador de segunda.",
+     "gruppe": "Trainer, Vertrag, Transfer"
+    },
+    {
+     "id": "fussball-w41",
+     "typ": "wort",
+     "de": "der Sportdirektor, die Sportdirektoren",
+     "es": "el director deportivo",
+     "bsp": "Der Sportdirektor spricht von einem Neuanfang.",
+     "bsp_es": "El director deportivo habla de empezar de nuevo.",
+     "gruppe": "Trainer, Vertrag, Transfer"
+    },
+    {
+     "id": "fussball-w42",
+     "typ": "wort",
+     "de": "einen neuen Vertrag unterschreiben",
+     "es": "firmar un contrato nuevo",
+     "bsp": "Der Torwart hat einen neuen Vertrag unterschrieben.",
+     "bsp_es": "El portero ha firmado un contrato nuevo.",
+     "gruppe": "Trainer, Vertrag, Transfer"
+    },
+    {
+     "id": "fussball-w43",
+     "typ": "wort",
+     "de": "den Vertrag verlängern",
+     "es": "renovar el contrato",
+     "bsp": "Sie wollen den Vertrag um zwei Jahre verlängern.",
+     "bsp_es": "Quieren renovar el contrato dos años.",
+     "gruppe": "Trainer, Vertrag, Transfer"
+    },
+    {
+     "id": "fussball-w44",
+     "typ": "wort",
+     "de": "den Vertrag auflösen",
+     "es": "rescindir el contrato",
+     "bsp": "Beide Seiten haben den Vertrag aufgelöst.",
+     "bsp_es": "Ambas partes han rescindido el contrato.",
+     "gruppe": "Trainer, Vertrag, Transfer"
+    },
+    {
+     "id": "fussball-w45",
+     "typ": "wort",
+     "de": "die Vertragslaufzeit",
+     "es": "la duración del contrato",
+     "bsp": "Über die Vertragslaufzeit sagt der Verein nichts.",
+     "bsp_es": "Sobre la duración del contrato el club no dice nada.",
+     "gruppe": "Trainer, Vertrag, Transfer"
+    },
+    {
+     "id": "fussball-w46",
+     "typ": "wort",
+     "de": "die Ablösesumme, die Ablösesummen",
+     "es": "el traspaso (importe)",
+     "bsp": "Die Ablösesumme soll im Mittelfeld liegen.",
+     "bsp_es": "El importe del traspaso sería medio.",
+     "gruppe": "Trainer, Vertrag, Transfer"
+    },
+    {
+     "id": "fussball-w47",
+     "typ": "wort",
+     "de": "ablösefrei",
+     "es": "libre (sin coste de traspaso)",
+     "bsp": "Im Sommer kann er ablösefrei wechseln.",
+     "bsp_es": "En verano puede cambiar de club gratis.",
+     "gruppe": "Trainer, Vertrag, Transfer"
+    },
+    {
+     "id": "fussball-w48",
+     "typ": "wort",
+     "de": "die Leihe, die Leihen",
+     "es": "la cesión",
+     "bsp": "Für ein Jahr geht er auf Leihe in die zweite Liga.",
+     "bsp_es": "Se va cedido un año a segunda.",
+     "gruppe": "Trainer, Vertrag, Transfer"
+    },
+    {
+     "id": "fussball-w49",
+     "typ": "wort",
+     "de": "die Kaufoption, die Kaufoptionen",
+     "es": "la opción de compra",
+     "bsp": "Die Leihe enthält eine Kaufoption.",
+     "bsp_es": "La cesión incluye una opción de compra.",
+     "gruppe": "Trainer, Vertrag, Transfer"
+    },
+    {
+     "id": "fussball-w50",
+     "typ": "wort",
+     "de": "die Ausstiegsklausel, die Ausstiegsklauseln",
+     "es": "la cláusula de salida",
+     "bsp": "Seine Ausstiegsklausel gilt nur bis Ende Juni.",
+     "bsp_es": "Su cláusula de salida vale solo hasta finales de junio.",
+     "gruppe": "Trainer, Vertrag, Transfer"
+    },
+    {
+     "id": "fussball-w51",
+     "typ": "wort",
+     "de": "der Medizincheck",
+     "es": "el reconocimiento médico",
+     "bsp": "Der Medizincheck ist für Donnerstag geplant.",
+     "bsp_es": "El reconocimiento médico está previsto para el jueves.",
+     "gruppe": "Trainer, Vertrag, Transfer"
+    },
+    {
+     "id": "fussball-w52",
+     "typ": "wort",
+     "de": "der Berater, die Berater",
+     "es": "el agente / representante",
+     "bsp": "Sein Berater hat mit drei Vereinen gesprochen.",
+     "bsp_es": "Su agente ha hablado con tres clubes.",
+     "gruppe": "Trainer, Vertrag, Transfer"
+    },
+    {
+     "id": "fussball-w53",
+     "typ": "wort",
+     "de": "der Kader",
+     "es": "la plantilla",
+     "bsp": "Der Kader ist zu dünn für drei Spiele pro Woche.",
+     "bsp_es": "La plantilla es demasiado corta para tres partidos por semana.",
+     "gruppe": "Trainer, Vertrag, Transfer"
+    },
+    {
+     "id": "fussball-w54",
+     "typ": "wort",
+     "de": "das Transferfenster",
+     "es": "el mercado de fichajes",
+     "bsp": "Vor Schluss des Transferfensters wird es immer hektisch.",
+     "bsp_es": "Antes de cerrar el mercado siempre hay nervios.",
+     "gruppe": "Trainer, Vertrag, Transfer"
+    },
+    {
+     "id": "fussball-w55",
+     "typ": "wort",
+     "de": "die Startelf",
+     "es": "el once inicial",
+     "bsp": "In der Startelf stehen zwei Neue.",
+     "bsp_es": "En el once inicial hay dos fichajes.",
+     "gruppe": "Spiel, Presse und Radio"
+    },
+    {
+     "id": "fussball-w56",
+     "typ": "wort",
+     "de": "der Joker, die Joker",
+     "es": "el revulsivo (suplente que entra)",
+     "bsp": "Der Joker hat nach zehn Minuten getroffen.",
+     "bsp_es": "El revulsivo marcó a los diez minutos.",
+     "gruppe": "Spiel, Presse und Radio"
+    },
+    {
+     "id": "fussball-w57",
+     "typ": "wort",
+     "de": "die Nachspielzeit",
+     "es": "el tiempo añadido",
+     "bsp": "In der Nachspielzeit fiel noch der Ausgleich.",
+     "bsp_es": "En el añadido llegó el empate.",
+     "gruppe": "Spiel, Presse und Radio"
+    },
+    {
+     "id": "fussball-w58",
+     "typ": "wort",
+     "de": "der Videobeweis",
+     "es": "el VAR",
+     "bsp": "Der Videobeweis hat das Tor zurückgenommen.",
+     "bsp_es": "El VAR anuló el gol.",
+     "gruppe": "Spiel, Presse und Radio"
+    },
+    {
+     "id": "fussball-w59",
+     "typ": "wort",
+     "de": "das Handspiel",
+     "es": "las manos (infracción)",
+     "bsp": "Ob das Handspiel war, sieht man erst in der Zeitlupe.",
+     "bsp_es": "Si fueron manos solo se ve en la repetición.",
+     "gruppe": "Spiel, Presse und Radio"
+    },
+    {
+     "id": "fussball-w60",
+     "typ": "wort",
+     "de": "der Elfmeter, die Elfmeter",
+     "es": "el penalti",
+     "bsp": "Den Elfmeter hat der Torwart gehalten.",
+     "bsp_es": "El portero paró el penalti.",
+     "gruppe": "Spiel, Presse und Radio"
+    },
+    {
+     "id": "fussball-w61",
+     "typ": "wort",
+     "de": "die Gelb-Rote Karte",
+     "es": "la segunda amarilla (roja)",
+     "bsp": "Kurz vor der Pause gab es die Gelb-Rote Karte.",
+     "bsp_es": "Justo antes del descanso vino la segunda amarilla.",
+     "gruppe": "Spiel, Presse und Radio"
+    },
+    {
+     "id": "fussball-w62",
+     "typ": "wort",
+     "de": "die Rotsperre",
+     "es": "la sanción por roja",
+     "bsp": "Wegen der Rotsperre fehlt er zwei Spiele.",
+     "bsp_es": "Por la sanción se pierde dos partidos.",
+     "gruppe": "Spiel, Presse und Radio"
+    },
+    {
+     "id": "fussball-w63",
+     "typ": "wort",
+     "de": "der Abstiegskampf",
+     "es": "la lucha por la permanencia",
+     "bsp": "Im Abstiegskampf zählt jeder Punkt.",
+     "bsp_es": "En la lucha por la permanencia cuenta cada punto.",
+     "gruppe": "Spiel, Presse und Radio"
+    },
+    {
+     "id": "fussball-w64",
+     "typ": "wort",
+     "de": "die Relegation",
+     "es": "la promoción",
+     "bsp": "Platz 16 bedeutet Relegation.",
+     "bsp_es": "El puesto 16 significa promoción.",
+     "gruppe": "Spiel, Presse und Radio"
+    },
+    {
+     "id": "fussball-w65",
+     "typ": "wort",
+     "de": "der Tabellenführer",
+     "es": "el líder de la tabla",
+     "bsp": "Der Tabellenführer kommt am Samstag zu uns.",
+     "bsp_es": "El líder viene el sábado a nuestro campo.",
+     "gruppe": "Spiel, Presse und Radio"
+    },
+    {
+     "id": "fussball-w66",
+     "typ": "wort",
+     "de": "der Aufsteiger, die Aufsteiger",
+     "es": "el recién ascendido",
+     "bsp": "Der Aufsteiger spielt besser als erwartet.",
+     "bsp_es": "El recién ascendido juega mejor de lo esperado.",
+     "gruppe": "Spiel, Presse und Radio"
+    },
+    {
+     "id": "fussball-w67",
+     "typ": "wort",
+     "de": "die englische Woche, die englischen Wochen",
+     "es": "la semana inglesa",
+     "bsp": "In der englischen Woche rotiert er auf fünf Positionen.",
+     "bsp_es": "En la semana inglesa rota cinco posiciones.",
+     "gruppe": "Spiel, Presse und Radio"
+    },
+    {
+     "id": "fussball-w68",
+     "typ": "wort",
+     "de": "der Anschlusstreffer",
+     "es": "el gol que acorta distancias",
+     "bsp": "Der Anschlusstreffer fiel zu spät.",
+     "bsp_es": "El gol que acortaba llegó demasiado tarde.",
+     "gruppe": "Spiel, Presse und Radio"
+    },
+    {
+     "id": "fussball-w69",
+     "typ": "wort",
+     "de": "der Ausgleich",
+     "es": "el empate (gol)",
+     "bsp": "Den Ausgleich haben sie aus einer Ecke gemacht.",
+     "bsp_es": "El empate lo hicieron de córner.",
+     "gruppe": "Spiel, Presse und Radio"
+    },
+    {
+     "id": "fussball-w70",
+     "typ": "wort",
+     "de": "unter Druck stehen",
+     "es": "estar bajo presión",
+     "bsp": "Der Sportdirektor steht selbst unter Druck.",
+     "bsp_es": "El propio director deportivo está bajo presión.",
+     "gruppe": "Spiel, Presse und Radio"
+    },
+    {
+     "id": "fussball-w71",
+     "typ": "wort",
+     "de": "die Pressekonferenz, die Pressekonferenzen",
+     "es": "la rueda de prensa",
+     "bsp": "Auf der Pressekonferenz blieb er ruhig.",
+     "bsp_es": "En la rueda de prensa se mantuvo tranquilo.",
+     "gruppe": "Spiel, Presse und Radio"
+    },
+    {
+     "id": "fussball-l01",
+     "typ": "luecke",
+     "satz": "Der Trainer ___ nach dem Spiel entlassen.",
+     "opt": [
+      "wurde",
+      "wurden",
+      "worden"
+     ],
+     "ok": 0,
+     "es": "El entrenador fue destituido tras el partido."
+    },
+    {
+     "id": "fussball-l02",
+     "typ": "luecke",
+     "satz": "Er ist in der 70. Minute ausgewechselt ___.",
+     "opt": [
+      "worden",
+      "geworden",
+      "werden"
+     ],
+     "ok": 0,
+     "es": "Fue sustituido en el minuto 70."
+    },
+    {
+     "id": "fussball-l03",
+     "typ": "luecke",
+     "satz": "Die Verträge ___ im Sommer aufgelöst.",
+     "opt": [
+      "wurden",
+      "wurde",
+      "worden"
+     ],
+     "ok": 0,
+     "es": "Los contratos se rescindieron en verano."
+    },
+    {
+     "id": "fussball-l04",
+     "typ": "luecke",
+     "satz": "Der Elfmeter musste ___ werden.",
+     "opt": [
+      "wiederholt",
+      "wiederholen",
+      "wiederholte"
+     ],
+     "ok": 0,
+     "es": "El penalti tuvo que repetirse."
+    },
+    {
+     "id": "fussball-l05",
+     "typ": "luecke",
+     "satz": "Das Tor ist vom Videobeweis ___ worden.",
+     "opt": [
+      "zurückgenommen",
+      "zurückgenommt",
+      "zurücknehmen"
+     ],
+     "ok": 0,
+     "es": "El gol fue anulado por el VAR."
+    },
+    {
+     "id": "fussball-l06",
+     "typ": "luecke",
+     "satz": "Der Vertrag ___ bis 2029 verlängert worden.",
+     "opt": [
+      "ist",
+      "hat",
+      "wird"
+     ],
+     "ok": 0,
+     "es": "El contrato ha sido renovado hasta 2029."
+    },
+    {
+     "id": "fussball-l07",
+     "typ": "luecke",
+     "satz": "Von wem ___ der Ausgleich geschossen?",
+     "opt": [
+      "wurde",
+      "ist",
+      "hat"
+     ],
+     "ok": 0,
+     "es": "¿Quién marcó el empate?"
+    },
+    {
+     "id": "fussball-l08",
+     "typ": "luecke",
+     "satz": "Nach der Gehirnerschütterung ___ er sofort ausgewechselt.",
+     "opt": [
+      "wurde",
+      "wurden",
+      "worden"
+     ],
+     "ok": 0,
+     "es": "Tras la conmoción cerebral lo sustituyeron enseguida."
+    },
+    {
+     "id": "fussball-l09",
+     "typ": "luecke",
+     "satz": "Der Medizincheck ___ gestern gemacht worden.",
+     "opt": [
+      "ist",
+      "hat",
+      "wurde"
+     ],
+     "ok": 0,
+     "es": "El reconocimiento médico se hizo ayer."
+    },
+    {
+     "id": "fussball-l10",
+     "typ": "luecke",
+     "satz": "Zwei Spieler ___ für das Pokalspiel gesperrt.",
+     "opt": [
+      "sind",
+      "ist",
+      "hat"
+     ],
+     "ok": 0,
+     "es": "Dos jugadores están sancionados para el partido de copa."
+    },
+    {
+     "id": "fussball-l11",
+     "typ": "luecke",
+     "satz": "Im Abstiegskampf zählt ___ Punkt.",
+     "opt": [
+      "jeder",
+      "jedes",
+      "jeden"
+     ],
+     "ok": 0,
+     "es": "En la lucha por la permanencia cuenta cada punto."
+    },
+    {
+     "id": "fussball-l12",
+     "typ": "luecke",
+     "satz": "Wir spielen bei Standards ___ Raumdeckung.",
+     "opt": [
+      "mit",
+      "in",
+      "auf"
+     ],
+     "ok": 0,
+     "es": "A balón parado defendemos en zona."
+    },
+    {
+     "id": "fussball-l13",
+     "typ": "luecke",
+     "satz": "Er fällt ___ die englische Woche aus.",
+     "opt": [
+      "für",
+      "auf",
+      "zu"
+     ],
+     "ok": 0,
+     "es": "Causa baja para la semana inglesa."
+    },
+    {
+     "id": "fussball-l14",
+     "typ": "luecke",
+     "satz": "Nächste Woche kehrt er ___ Mannschaftstraining zurück.",
+     "opt": [
+      "ins",
+      "im",
+      "in dem"
+     ],
+     "ok": 0,
+     "es": "La semana que viene vuelve al entrenamiento con el grupo."
+    },
+    {
+     "id": "fussball-l15",
+     "typ": "luecke",
+     "satz": "Sein Berater hat ___ drei Vereinen gesprochen.",
+     "opt": [
+      "mit",
+      "zu",
+      "über"
+     ],
+     "ok": 0,
+     "es": "Su agente ha hablado con tres clubes."
+    },
+    {
+     "id": "fussball-l16",
+     "typ": "luecke",
+     "satz": "Die Leihe enthält ___ Kaufoption.",
+     "opt": [
+      "eine",
+      "einen",
+      "ein"
+     ],
+     "ok": 0,
+     "es": "La cesión incluye una opción de compra."
+    }
+   ],
+   "gruppen": [
+    "Taktik und Positionen",
+    "Verletzungen",
+    "Trainer, Vertrag, Transfer",
+    "Spiel, Presse und Radio"
+   ],
+   "schlagzeilen": [
+    {
+     "de": "Nordstern Lindhausen trennt sich vom Trainer",
+     "es": "El Nordstern Lindhausen se separa de su entrenador"
+    },
+    {
+     "de": "Kapitän fällt nach Kreuzbandriss monatelang aus",
+     "es": "El capitán causa baja meses tras romperse el cruzado"
+    },
+    {
+     "de": "Interimstrainer soll den Abstiegskampf drehen",
+     "es": "El interino debe dar la vuelta a la lucha por la permanencia"
+    },
+    {
+     "de": "Vertrag verlängert: Torwart bleibt bis 2030",
+     "es": "Contrato renovado: el portero se queda hasta 2030"
+    },
+    {
+     "de": "Ablösefrei zum Rivalen – Berater bestätigt Gespräche",
+     "es": "Libre al rival: el agente confirma las conversaciones"
+    },
+    {
+     "de": "Videobeweis nimmt Ausgleich in der Nachspielzeit zurück",
+     "es": "El VAR anula el empate en el añadido"
+    },
+    {
+     "de": "Nach Gelb-Roter Karte: Rotsperre für zwei Spiele",
+     "es": "Tras la segunda amarilla: dos partidos de sanción"
+    },
+    {
+     "de": "Medizincheck bestanden – Leihe mit Kaufoption perfekt",
+     "es": "Reconocimiento médico superado: cesión con opción de compra cerrada"
+    },
+    {
+     "de": "Sportdirektor unter Druck: „Der Kader ist zu dünn“",
+     "es": "El director deportivo, bajo presión: «La plantilla es demasiado corta»"
+    },
+    {
+     "de": "Aufsteiger schlägt Tabellenführer durch späten Konter",
+     "es": "El recién ascendido gana al líder con un contragolpe tardío"
+    }
+   ]
   }
  ]
 }

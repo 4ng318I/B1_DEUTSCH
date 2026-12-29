@@ -464,7 +464,14 @@ import themen as thm  # noqa: E402
 
 if not (DATA / "themen.json").exists() or load("themen") != thm.bauen():
     errors.append("data/themen.json fehlt oder passt nicht zu tools/themen.py – python tools/themen.py ausführen")
-errors.extend(thm.pruefen(thm.bauen()))
+thm_d = thm.bauen()
+errors.extend(thm.pruefen(thm_d))
+kas_lines.append("Themen: " + ", ".join(
+    f"{t['id']} {sum(1 for i in t['items'] if i['typ'] == 'wort')} Wörter"
+    + (f" in {len(t['gruppen'])} Gruppen" if t.get('gruppen') else "")
+    + f"/{sum(1 for i in t['items'] if i['typ'] == 'luecke')} Lücken"
+    + (f"/{len(t['schlagzeilen'])} Schlagzeilen" if t.get('schlagzeilen') else "")
+    for t in thm_d["themen"]))
 if len(load("einbuergerung")) != 460:
     errors.append("data/einbuergerung.json: erwartet 460 Fragen")
 

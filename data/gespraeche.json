@@ -1,12 +1,5 @@
 {
  "titel": "Gespräche",
- "zuege": [
-  4,
-  5,
-  6,
-  8,
-  10
- ],
  "themen": [
   {
    "id": "staat",
@@ -14,6 +7,13 @@
    "titel": "Beim Amt",
    "es": "Trámites de nacionalidad",
    "hinweis": "Pedir cita, preguntar por los papeles, entregar la solicitud y preguntar cómo va.",
+   "zuege": [
+    4,
+    5,
+    6,
+    8,
+    10
+   ],
    "gespraeche": [
     {
      "id": "staat-g1",
@@ -958,6 +958,13 @@
    "titel": "Politik und Meinungen",
    "es": "Elecciones, leyes y opiniones",
    "hinweis": "Hablar de elecciones, leyes y opiniones con vecinos y amigos, sin discutir.",
+   "zuege": [
+    4,
+    5,
+    6,
+    8,
+    10
+   ],
    "gespraeche": [
     {
      "id": "politik-g1",
@@ -1898,6 +1905,13 @@
    "titel": "Nachrichten und Preise",
    "es": "Noticias, precios y alquiler",
    "hinweis": "Comentar noticias, precios, el alquiler, huelgas y el tiempo.",
+   "zuege": [
+    4,
+    5,
+    6,
+    8,
+    10
+   ],
    "gespraeche": [
     {
      "id": "aktuell-g1",
@@ -2842,6 +2856,13 @@
    "titel": "Alltag und Nachbarschaft",
    "es": "Vecinos, médico, tiendas y ocio",
    "hinweis": "Las frases del día a día: vecino, médico, tienda, piso, restaurante y ocio. Se repiten a propósito.",
+   "zuege": [
+    4,
+    5,
+    6,
+    8,
+    10
+   ],
    "gespraeche": [
     {
      "id": "alltag-g1",
@@ -3794,6 +3815,13 @@
    "titel": "Mit den Kollegen",
    "es": "Charla con los compañeros",
    "hinweis": "Fin de semana, pausa, pedir un favor, aclarar un malentendido y despedirse.",
+   "zuege": [
+    4,
+    5,
+    6,
+    8,
+    10
+   ],
    "gespraeche": [
     {
      "id": "kollegen-g1",
@@ -4723,6 +4751,3501 @@
         "Stelle"
        ],
        "hinweis": "«Alles Gute für dich» es la despedida estándar."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "golf",
+   "emoji": "⛳",
+   "titel": "Auf dem Golfplatz",
+   "es": "Golf: reservar, jugar, reglas y torneo",
+   "hinweis": "Reservar la salida, presentarse en el flight, preguntar reglas, clase con el pro y hablar del torneo.",
+   "zuege": [
+    4,
+    5,
+    6,
+    8,
+    8,
+    10,
+    10,
+    12
+   ],
+   "gespraeche": [
+    {
+     "id": "golf-g1",
+     "nr": 1,
+     "titel": "Startzeit reservieren",
+     "es": "Llamas al club para reservar la hora de salida.",
+     "partner": "Frau Dahlmann, Sekretariat",
+     "ausdruecke": [
+      {
+       "de": "Ich würde gern",
+       "es": "Querría"
+      },
+      {
+       "de": "eine Startzeit reservieren",
+       "es": "reservar una hora de salida"
+      },
+      {
+       "de": "am liebsten vormittags",
+       "es": "preferiblemente por la mañana"
+      },
+      {
+       "de": "Das passt uns gut",
+       "es": "Nos viene bien"
+      },
+      {
+       "de": "tragen Sie uns bitte ein",
+       "es": "apúntenos, por favor"
+      },
+      {
+       "de": "am ersten Abschlag",
+       "es": "en el tee del uno"
+      }
+     ],
+     "turns": [
+      {
+       "id": "golf-g1-t01",
+       "wer": "p",
+       "de": "Golfclub Lindhausen, Sekretariat, Dahlmann. Guten Tag!",
+       "es": "Club de golf Lindhausen, secretaría, Dahlmann. ¡Buenos días!"
+      },
+      {
+       "id": "golf-g1-t02",
+       "wer": "ich",
+       "es": "Saluda y di que querrías reservar una hora de salida para el sábado.",
+       "modell": "Guten Tag, ich würde gern für Samstag eine Startzeit reservieren.",
+       "akzeptiert": [
+        "Guten Tag, ich würde gern für Samstag eine Startzeit reservieren.",
+        "Guten Tag, ich möchte für Samstag eine Startzeit reservieren.",
+        "Guten Tag, ich hätte gern für Samstag eine Startzeit."
+       ],
+       "luecken": [
+        "würde",
+        "Startzeit"
+       ],
+       "hinweis": "En el club se dice «eine Startzeit reservieren»; «Termin» suena a médico."
+      },
+      {
+       "id": "golf-g1-t03",
+       "wer": "p",
+       "de": "Gern. Für wie viele Personen, und eher vormittags oder nachmittags?",
+       "es": "Con mucho gusto. ¿Para cuántas personas, y más bien por la mañana o por la tarde?"
+      },
+      {
+       "id": "golf-g1-t04",
+       "wer": "ich",
+       "es": "Di que sois dos y que preferís por la mañana.",
+       "modell": "Wir sind zu zweit, am liebsten vormittags.",
+       "akzeptiert": [
+        "Wir sind zu zweit, am liebsten vormittags.",
+        "Zu zweit, und am liebsten vormittags.",
+        "Wir kommen zu zweit und möchten lieber vormittags spielen."
+       ],
+       "luecken": [
+        "zweit",
+        "liebsten"
+       ],
+       "hinweis": "«zu zweit» = entre dos. «Am liebsten» dice lo que más te gusta."
+      },
+      {
+       "id": "golf-g1-t05",
+       "wer": "p",
+       "de": "Um 9.40 Uhr hätte ich noch zwei Plätze frei, davor ist alles voll.",
+       "es": "A las 9:40 me quedan dos sitios libres; antes está todo lleno."
+      },
+      {
+       "id": "golf-g1-t06",
+       "wer": "ich",
+       "es": "Di que os viene bien y pide que os apunte.",
+       "modell": "Das passt uns gut, tragen Sie uns bitte ein.",
+       "akzeptiert": [
+        "Das passt uns gut, tragen Sie uns bitte ein.",
+        "Das passt uns gut, bitte tragen Sie uns ein.",
+        "Neun Uhr vierzig passt uns gut, tragen Sie uns bitte ein."
+       ],
+       "luecken": [
+        "passt",
+        "tragen"
+       ],
+       "hinweis": "«eintragen» = apuntar en la lista; el prefijo «ein» va al final."
+      },
+      {
+       "id": "golf-g1-t07",
+       "wer": "p",
+       "de": "Ist notiert. Damit nichts schiefgeht, wiederholen Sie bitte: Um wie viel Uhr haben Sie Ihre Startzeit?",
+       "es": "Queda anotado. Para que no haya líos, repítame: ¿a qué hora tienen su salida?"
+      },
+      {
+       "id": "golf-g1-t08",
+       "wer": "ich",
+       "es": "Repite la hora y di en qué tee salís.",
+       "modell": "Um 9.40 Uhr am ersten Abschlag.",
+       "akzeptiert": [
+        "Um 9.40 Uhr am ersten Abschlag.",
+        "Unsere Startzeit ist um 9.40 Uhr am ersten Abschlag.",
+        "Um neun Uhr vierzig am ersten Abschlag."
+       ],
+       "luecken": [
+        "9.40",
+        "Abschlag"
+       ],
+       "hinweis": "Para el hoyo 1 se dice «am ersten Abschlag»."
+      },
+      {
+       "id": "golf-g1-t09",
+       "wer": "p",
+       "de": "Genau. Dann bis Samstag und viel Spaß auf der Runde!",
+       "es": "Exacto. ¡Hasta el sábado y que disfruten de la vuelta!"
+      }
+     ]
+    },
+    {
+     "id": "golf-g2",
+     "nr": 2,
+     "titel": "Am Empfang",
+     "es": "Llegas al club: greenfee, carrito y estado del campo.",
+     "partner": "Herr Ritter, Empfang",
+     "ausdruecke": [
+      {
+       "de": "Wir haben eine Startzeit",
+       "es": "Tenemos hora de salida"
+      },
+      {
+       "de": "Was kostet das Greenfee",
+       "es": "¿Cuánto cuesta el greenfee?"
+      },
+      {
+       "de": "einen Trolley leihen",
+       "es": "alquilar un carrito"
+      },
+      {
+       "de": "einen Korb Rangebälle",
+       "es": "un cesto de bolas de prácticas"
+      },
+      {
+       "de": "zum Einschlagen",
+       "es": "para calentar"
+      },
+      {
+       "de": "Wie ist der Platz heute",
+       "es": "¿Cómo está hoy el campo?"
+      }
+     ],
+     "turns": [
+      {
+       "id": "golf-g2-t01",
+       "wer": "p",
+       "de": "Guten Morgen! Was kann ich für Sie tun?",
+       "es": "¡Buenos días! ¿Qué puedo hacer por usted?"
+      },
+      {
+       "id": "golf-g2-t02",
+       "wer": "ich",
+       "es": "Saluda y di que tenéis hora de salida a las 9:40.",
+       "modell": "Guten Morgen, wir haben eine Startzeit um 9.40 Uhr.",
+       "akzeptiert": [
+        "Guten Morgen, wir haben eine Startzeit um 9.40 Uhr.",
+        "Guten Morgen, wir haben um 9.40 Uhr eine Startzeit.",
+        "Guten Morgen, unsere Startzeit ist um 9.40 Uhr."
+       ],
+       "luecken": [
+        "Startzeit"
+       ],
+       "hinweis": "La hora va con «um»: um 9.40 Uhr."
+      },
+      {
+       "id": "golf-g2-t03",
+       "wer": "p",
+       "de": "Ich sehe Sie hier, zwei Personen. Sind Sie bei uns Mitglied?",
+       "es": "Les veo aquí, dos personas. ¿Son socios nuestros?"
+      },
+      {
+       "id": "golf-g2-t04",
+       "wer": "ich",
+       "es": "Di que sois invitados y pregunta cuánto cuesta el greenfee el fin de semana.",
+       "modell": "Nein, wir sind Gäste. Was kostet das Greenfee am Wochenende?",
+       "akzeptiert": [
+        "Nein, wir sind Gäste. Was kostet das Greenfee am Wochenende?",
+        "Nein, wir sind keine Mitglieder. Was kostet das Greenfee am Wochenende?",
+        "Wir sind Gäste. Was kostet das Greenfee am Wochenende bei Ihnen?"
+       ],
+       "luecken": [
+        "Gäste",
+        "Greenfee"
+       ],
+       "hinweis": "«das Greenfee» es la entrada al campo; se paga en recepción."
+      },
+      {
+       "id": "golf-g2-t05",
+       "wer": "p",
+       "de": "Am Wochenende ist es etwas teurer als unter der Woche. Ich drucke Ihnen die Karten aus.",
+       "es": "El fin de semana es algo más caro que entre semana. Les imprimo las tarjetas."
+      },
+      {
+       "id": "golf-g2-t06",
+       "wer": "ich",
+       "es": "Pregunta si también se puede alquilar allí un carrito.",
+       "modell": "Gut. Können wir bei Ihnen auch einen Trolley leihen?",
+       "akzeptiert": [
+        "Gut. Können wir bei Ihnen auch einen Trolley leihen?",
+        "Kann man bei Ihnen auch einen Trolley leihen?",
+        "Gibt es bei Ihnen Trolleys, die wir leihen können?"
+       ],
+       "luecken": [
+        "Trolley",
+        "leihen"
+       ],
+       "hinweis": "«leihen» con «bei» para el sitio: bei Ihnen leihen."
+      },
+      {
+       "id": "golf-g2-t07",
+       "wer": "p",
+       "de": "Klar, die Trolleys stehen hinten an der Halle. Brauchen Sie auch Rangebälle?",
+       "es": "Claro, los carritos están detrás, junto a la nave. ¿Necesitan también bolas de prácticas?"
+      },
+      {
+       "id": "golf-g2-t08",
+       "wer": "ich",
+       "es": "Pide un cesto de bolas para calentar.",
+       "modell": "Ja, bitte einen Korb Rangebälle zum Einschlagen.",
+       "akzeptiert": [
+        "Ja, bitte einen Korb Rangebälle zum Einschlagen.",
+        "Ja, einen Korb Rangebälle zum Einschlagen, bitte.",
+        "Gern, geben Sie uns einen Korb Rangebälle zum Einschlagen."
+       ],
+       "luecken": [
+        "Korb",
+        "Einschlagen"
+       ],
+       "hinweis": "«einschlagen» = calentar pegando bolas antes de salir."
+      },
+      {
+       "id": "golf-g2-t09",
+       "wer": "p",
+       "de": "Hier sind Ihre Karten und der Chip für die Maschine.",
+       "es": "Aquí tienen sus tarjetas y la ficha para la máquina."
+      },
+      {
+       "id": "golf-g2-t10",
+       "wer": "ich",
+       "es": "Da las gracias y pregunta cómo está hoy el campo, si los greens ya están cortados.",
+       "modell": "Danke. Wie ist der Platz heute, sind die Grüns schon gemäht?",
+       "akzeptiert": [
+        "Danke. Wie ist der Platz heute, sind die Grüns schon gemäht?",
+        "Danke schön. Wie ist der Platz heute, sind die Grüns gemäht?",
+        "Vielen Dank. Wie ist der Platz heute? Sind die Grüns schon gemäht?"
+       ],
+       "luecken": [
+        "Platz",
+        "Grüns"
+       ],
+       "hinweis": "«gemäht» es el participio de «mähen» (cortar el césped)."
+      },
+      {
+       "id": "golf-g2-t11",
+       "wer": "p",
+       "de": "Die Grüns sind frisch gemäht und ziemlich schnell. Auf dem Fairway gilt noch Besserlegen.",
+       "es": "Los greens están recién cortados y bastante rápidos. En la calle todavía se puede mejorar la bola."
+      }
+     ]
+    },
+    {
+     "id": "golf-g3",
+     "nr": 3,
+     "titel": "Am ersten Abschlag",
+     "es": "Te presentas al flight: forma de juego y quién es tu marcador.",
+     "partner": "Frau Wiegand, Mitspielerin",
+     "ausdruecke": [
+      {
+       "de": "Ich stelle mich kurz vor",
+       "es": "Me presento brevemente"
+      },
+      {
+       "de": "zum ersten Mal auf diesem Platz",
+       "es": "por primera vez en este campo"
+      },
+      {
+       "de": "Spielen wir nach Stableford",
+       "es": "¿Jugamos a stableford?"
+      },
+      {
+       "de": "wer ist mein Zähler",
+       "es": "¿quién es mi marcador?"
+      },
+      {
+       "de": "Ich spiele mit Handicap",
+       "es": "Juego con hándicap"
+      },
+      {
+       "de": "Dann schlage ich ab",
+       "es": "Entonces salgo yo"
+      },
+      {
+       "de": "Viel Spaß und einen guten Schlag",
+       "es": "¡Que lo pasemos bien y buen golpe!"
+      }
+     ],
+     "turns": [
+      {
+       "id": "golf-g3-t01",
+       "wer": "p",
+       "de": "Guten Morgen! Wir sind wohl zusammen eingeteilt.",
+       "es": "¡Buenos días! Parece que nos han puesto juntos."
+      },
+      {
+       "id": "golf-g3-t02",
+       "wer": "ich",
+       "es": "Saluda, preséntate y di que es tu primera vez en este campo.",
+       "modell": "Guten Morgen! Ich stelle mich kurz vor: Ich bin heute zum ersten Mal auf diesem Platz.",
+       "akzeptiert": [
+        "Guten Morgen! Ich stelle mich kurz vor: Ich bin heute zum ersten Mal auf diesem Platz.",
+        "Guten Morgen! Ich stelle mich kurz vor. Ich bin zum ersten Mal auf diesem Platz.",
+        "Guten Morgen! Ich stelle mich kurz vor: Heute spiele ich zum ersten Mal auf diesem Platz."
+       ],
+       "luecken": [
+        "stelle",
+        "ersten"
+       ],
+       "hinweis": "«sich vorstellen»: ich stelle mich vor, el prefijo al final."
+      },
+      {
+       "id": "golf-g3-t03",
+       "wer": "p",
+       "de": "Herzlich willkommen! Dann kennen Sie das Dogleg an der 3 noch nicht.",
+       "es": "¡Bienvenido! Entonces todavía no conoce el dogleg del tres."
+      },
+      {
+       "id": "golf-g3-t04",
+       "wer": "ich",
+       "es": "Pregunta si jugáis a stableford o por golpes.",
+       "modell": "Noch nicht, nein. Spielen wir nach Stableford oder im Zählspiel?",
+       "akzeptiert": [
+        "Noch nicht, nein. Spielen wir nach Stableford oder im Zählspiel?",
+        "Nein, noch nicht. Spielen wir nach Stableford oder im Zählspiel?",
+        "Das kenne ich noch nicht. Spielen wir nach Stableford oder lieber im Zählspiel?"
+       ],
+       "luecken": [
+        "Stableford",
+        "Zählspiel"
+       ],
+       "hinweis": "«nach Stableford» (por puntos) frente a «im Zählspiel» (por golpes)."
+      },
+      {
+       "id": "golf-g3-t05",
+       "wer": "p",
+       "de": "Heute ist ein Stableford-Turnier, also nach Punkten.",
+       "es": "Hoy es un torneo stableford, o sea, por puntos."
+      },
+      {
+       "id": "golf-g3-t06",
+       "wer": "ich",
+       "es": "Pregunta quién es tu marcador.",
+       "modell": "Alles klar. Und wer ist mein Zähler?",
+       "akzeptiert": [
+        "Alles klar. Und wer ist mein Zähler?",
+        "Gut zu wissen. Und wer ist mein Zähler?",
+        "Verstanden. Wer ist denn mein Zähler?"
+       ],
+       "luecken": [
+        "Zähler"
+       ],
+       "hinweis": "«der Zähler» es la persona que apunta tus golpes."
+      },
+      {
+       "id": "golf-g3-t07",
+       "wer": "p",
+       "de": "Ich schreibe für Sie, und Sie schreiben für Herrn Keppler.",
+       "es": "Yo apunto lo suyo y usted apunta lo del Sr. Keppler."
+      },
+      {
+       "id": "golf-g3-t08",
+       "wer": "ich",
+       "es": "Di con qué hándicap juegas y pregúntale el suyo.",
+       "modell": "Gut, ich spiele mit Handicap 21. Und Sie?",
+       "akzeptiert": [
+        "Gut, ich spiele mit Handicap 21. Und Sie?",
+        "In Ordnung, ich spiele mit Handicap 21. Und Sie?",
+        "Ich spiele mit Handicap 21 – und Sie?"
+       ],
+       "luecken": [
+        "Handicap"
+       ],
+       "hinweis": "Se dice «mit Handicap 21 spielen», sin artículo."
+      },
+      {
+       "id": "golf-g3-t09",
+       "wer": "p",
+       "de": "Ich habe 14, aber heute fühlt sich das nicht so an.",
+       "es": "Yo tengo 14, pero hoy no lo parece."
+      },
+      {
+       "id": "golf-g3-t10",
+       "wer": "ich",
+       "es": "Di que esperas encontrar la calle, si no será un día largo.",
+       "modell": "Hoffentlich finde ich gleich das Fairway, sonst wird es ein langer Tag.",
+       "akzeptiert": [
+        "Hoffentlich finde ich gleich das Fairway, sonst wird es ein langer Tag.",
+        "Hoffentlich treffe ich gleich das Fairway, sonst wird es ein langer Tag.",
+        "Wenn ich das Fairway nicht finde, wird es ein langer Tag."
+       ],
+       "luecken": [
+        "Fairway",
+        "langer"
+       ],
+       "hinweis": "«sonst» une la consecuencia: si no, …"
+      },
+      {
+       "id": "golf-g3-t11",
+       "wer": "p",
+       "de": "Das kenne ich. Sie haben die Ehre, bitte.",
+       "es": "Eso me suena. Tiene usted el honor, adelante."
+      },
+      {
+       "id": "golf-g3-t12",
+       "wer": "ich",
+       "es": "Da las gracias, di que sales y desea buen juego a todos.",
+       "modell": "Danke. Dann schlage ich ab. Viel Spaß und einen guten Schlag!",
+       "akzeptiert": [
+        "Danke. Dann schlage ich ab. Viel Spaß und einen guten Schlag!",
+        "Danke schön. Dann schlage ich ab. Viel Spaß und einen guten Schlag!",
+        "Gern. Dann schlage ich ab – viel Spaß und einen guten Schlag!"
+       ],
+       "luecken": [
+        "schlage",
+        "Schlag"
+       ],
+       "hinweis": "«abschlagen» = dar el golpe de salida; «einen guten Schlag» es el deseo habitual."
+      },
+      {
+       "id": "golf-g3-t13",
+       "wer": "p",
+       "de": "Ihnen auch! Dann mal los.",
+       "es": "¡Igualmente! Venga, vamos."
+      }
+     ]
+    },
+    {
+     "id": "golf-g4",
+     "nr": 4,
+     "titel": "Unterwegs auf der Runde",
+     "es": "Bola perdida, bola provisional y dejar pasar al grupo.",
+     "partner": "Frau Wiegand, Mitspielerin",
+     "ausdruecke": [
+      {
+       "de": "ins Rough gegangen",
+       "es": "se ha ido al rough"
+      },
+      {
+       "de": "einen provisorischen Ball",
+       "es": "una bola provisional"
+      },
+      {
+       "de": "Wir suchen drei Minuten",
+       "es": "Buscamos tres minutos"
+      },
+      {
+       "de": "lassen wir ihn durchspielen",
+       "es": "le dejamos pasar"
+      },
+      {
+       "de": "mein Divot zurück",
+       "es": "mi chuleta de vuelta"
+      },
+      {
+       "de": "komme ich hier besser raus",
+       "es": "salgo mejor de aquí"
+      },
+      {
+       "de": "Hätte ich das Fairway getroffen",
+       "es": "Si hubiera cogido calle"
+      }
+     ],
+     "turns": [
+      {
+       "id": "golf-g4-t01",
+       "wer": "p",
+       "de": "Oje, der ist aber weit nach rechts geflogen.",
+       "es": "Uy, esa se ha ido muy a la derecha."
+      },
+      {
+       "id": "golf-g4-t02",
+       "wer": "ich",
+       "es": "Di que tu bola se ha ido al rough de la derecha y que no la has visto.",
+       "modell": "Mein Ball ist rechts ins Rough gegangen, ich habe ihn nicht gesehen.",
+       "akzeptiert": [
+        "Mein Ball ist rechts ins Rough gegangen, ich habe ihn nicht gesehen.",
+        "Mein Ball ist nach rechts ins Rough gegangen, gesehen habe ich ihn nicht.",
+        "Der Ball ist rechts ins Rough gegangen und ich habe ihn nicht gesehen."
+       ],
+       "luecken": [
+        "Rough",
+        "gesehen"
+       ],
+       "hinweis": "«ins Rough» con acusativo: hay movimiento hacia dentro."
+      },
+      {
+       "id": "golf-g4-t03",
+       "wer": "p",
+       "de": "Da hinten ist es ziemlich tief. Suchen wir erst mal?",
+       "es": "Ahí detrás está bastante alto. ¿Buscamos primero?"
+      },
+      {
+       "id": "golf-g4-t04",
+       "wer": "ich",
+       "es": "Di que prefieres jugar una bola provisional antes de buscar.",
+       "modell": "Ich spiele lieber einen provisorischen Ball, bevor wir suchen.",
+       "akzeptiert": [
+        "Ich spiele lieber einen provisorischen Ball, bevor wir suchen.",
+        "Ich spiele lieber erst einen provisorischen Ball und dann suchen wir.",
+        "Bevor wir suchen, spiele ich lieber einen provisorischen Ball."
+       ],
+       "luecken": [
+        "provisorischen",
+        "suchen"
+       ],
+       "hinweis": "La bola provisional se anuncia antes de ir a buscar."
+      },
+      {
+       "id": "golf-g4-t05",
+       "wer": "p",
+       "de": "Gute Idee, dann müssen Sie nicht zurücklaufen.",
+       "es": "Buena idea, así no tiene que volver atrás."
+      },
+      {
+       "id": "golf-g4-t06",
+       "wer": "ich",
+       "es": "Pregúntale si ha visto más o menos dónde cayó.",
+       "modell": "Haben Sie gesehen, wo er ungefähr gelandet ist?",
+       "akzeptiert": [
+        "Haben Sie gesehen, wo er ungefähr gelandet ist?",
+        "Haben Sie ungefähr gesehen, wo er gelandet ist?",
+        "Wissen Sie, wo er ungefähr gelandet ist?"
+       ],
+       "luecken": [
+        "gesehen",
+        "gelandet"
+       ],
+       "hinweis": "Pregunta indirecta: «wo» manda el verbo al final."
+      },
+      {
+       "id": "golf-g4-t07",
+       "wer": "p",
+       "de": "Ungefähr bei dem kleinen Busch, aber sicher bin ich nicht.",
+       "es": "Más o menos junto al arbusto pequeño, pero segura no estoy."
+      },
+      {
+       "id": "golf-g4-t08",
+       "wer": "ich",
+       "es": "Di que buscáis tres minutos y que luego juegas la provisional.",
+       "modell": "Wir suchen drei Minuten, dann nehme ich den provisorischen Ball.",
+       "akzeptiert": [
+        "Wir suchen drei Minuten, dann nehme ich den provisorischen Ball.",
+        "Lass uns drei Minuten suchen, dann nehme ich den provisorischen Ball.",
+        "Drei Minuten suchen wir, danach nehme ich den provisorischen Ball."
+       ],
+       "luecken": [
+        "drei",
+        "provisorischen"
+       ],
+       "hinweis": "Tres minutos es el tiempo de búsqueda; después la bola cuenta como perdida."
+      },
+      {
+       "id": "golf-g4-t09",
+       "wer": "p",
+       "de": "Der Flight hinter uns steht schon am Abschlag.",
+       "es": "El grupo de detrás ya está en el tee."
+      },
+      {
+       "id": "golf-g4-t10",
+       "wer": "ich",
+       "es": "Propón dejar pasar al grupo de detrás.",
+       "modell": "Dann lassen wir ihn durchspielen, das ist schneller.",
+       "akzeptiert": [
+        "Dann lassen wir ihn durchspielen, das ist schneller.",
+        "Wir lassen ihn durchspielen, das geht schneller.",
+        "Lassen wir den Flight durchspielen, dann staut es sich nicht."
+       ],
+       "luecken": [
+        "durchspielen"
+       ],
+       "hinweis": "«durchspielen lassen» = dejar pasar al grupo más rápido."
+      },
+      {
+       "id": "golf-g4-t11",
+       "wer": "p",
+       "de": "So, die sind durch. Ihr Ball ist leider nicht aufgetaucht.",
+       "es": "Listo, ya han pasado. Su bola, por desgracia, no ha aparecido."
+      },
+      {
+       "id": "golf-g4-t12",
+       "wer": "ich",
+       "es": "Di que vas a reponer tu chuleta y que luego seguís.",
+       "modell": "Ich lege noch mein Divot zurück, dann gehen wir weiter.",
+       "akzeptiert": [
+        "Ich lege noch mein Divot zurück, dann gehen wir weiter.",
+        "Ich lege mein Divot noch zurück und dann gehen wir weiter.",
+        "Einen Moment, ich lege mein Divot zurück, dann weiter."
+       ],
+       "luecken": [
+        "Divot",
+        "weiter"
+       ],
+       "hinweis": "«zurücklegen»: lege … zurück, el prefijo al final."
+      },
+      {
+       "id": "golf-g4-t13",
+       "wer": "p",
+       "de": "Vom Semirough aus sind es noch gut 150 Meter.",
+       "es": "Desde el semirough quedan unos buenos 150 metros."
+      },
+      {
+       "id": "golf-g4-t14",
+       "wer": "ich",
+       "es": "Di que con el híbrido sales mejor de ahí que con el hierro 5.",
+       "modell": "Mit dem Hybrid komme ich hier besser raus als mit dem Eisen 5.",
+       "akzeptiert": [
+        "Mit dem Hybrid komme ich hier besser raus als mit dem Eisen 5.",
+        "Mit dem Hybrid komme ich hier besser raus als mit dem Eisen fünf.",
+        "Hier komme ich mit dem Hybrid besser raus als mit dem Eisen 5."
+       ],
+       "luecken": [
+        "Hybrid",
+        "besser"
+       ],
+       "hinweis": "Comparación con «als»: besser … als …"
+      },
+      {
+       "id": "golf-g4-t15",
+       "wer": "p",
+       "de": "Guter Schlag! Der liegt jetzt kurz vor dem Grün.",
+       "es": "¡Buen golpe! Ahora está justo delante del green."
+      },
+      {
+       "id": "golf-g4-t16",
+       "wer": "ich",
+       "es": "Di, en irreal, que si hubieras cogido calle ya estarías en el green.",
+       "modell": "Hätte ich das Fairway getroffen, wäre ich jetzt schon am Grün.",
+       "akzeptiert": [
+        "Hätte ich das Fairway getroffen, wäre ich jetzt schon am Grün.",
+        "Wenn ich das Fairway getroffen hätte, wäre ich jetzt schon am Grün.",
+        "Hätte ich das Fairway getroffen, wäre ich längst am Grün."
+       ],
+       "luecken": [
+        "Hätte",
+        "wäre"
+       ],
+       "hinweis": "Irreal del pasado: Hätte ich …, wäre ich … (el verbo sigue a la coma)."
+      },
+      {
+       "id": "golf-g4-t17",
+       "wer": "p",
+       "de": "Das Loch ist noch lang, da geht noch was.",
+       "es": "El hoyo todavía es largo, aún se puede hacer algo."
+      }
+     ]
+    },
+    {
+     "id": "golf-g5",
+     "nr": 5,
+     "titel": "Eine Regelfrage",
+     "es": "Preguntas al marshal por zona de penalización, injugable y dropaje.",
+     "partner": "Herr Thalmann, Marshal",
+     "ausdruecke": [
+      {
+       "de": "ich habe eine Regelfrage",
+       "es": "tengo una duda de reglas"
+      },
+      {
+       "de": "in der roten Penalty Area",
+       "es": "en la zona de penalización roja"
+      },
+      {
+       "de": "mit einem Strafschlag droppen",
+       "es": "dropar con un golpe de penalización"
+      },
+      {
+       "de": "für unspielbar",
+       "es": "como injugable"
+      },
+      {
+       "de": "straflose Erleichterung",
+       "es": "alivio sin penalización"
+      },
+      {
+       "de": "aus Kniehöhe",
+       "es": "desde la altura de la rodilla"
+      },
+      {
+       "de": "weiß ich für das nächste Loch Bescheid",
+       "es": "ya lo sé para el próximo hoyo"
+      }
+     ],
+     "turns": [
+      {
+       "id": "golf-g5-t01",
+       "wer": "p",
+       "de": "Guten Tag, alles in Ordnung bei Ihnen?",
+       "es": "Buenos días, ¿va todo bien por aquí?"
+      },
+      {
+       "id": "golf-g5-t02",
+       "wer": "ich",
+       "es": "Saluda y di que tienes una duda de reglas.",
+       "modell": "Guten Tag, ich habe eine Regelfrage.",
+       "akzeptiert": [
+        "Guten Tag, ich habe eine Regelfrage.",
+        "Guten Tag, ich hätte eine Regelfrage.",
+        "Guten Tag, ich habe da eine Regelfrage."
+       ],
+       "luecken": [
+        "Regelfrage"
+       ],
+       "hinweis": "«die Regelfrage» = duda sobre las reglas."
+      },
+      {
+       "id": "golf-g5-t03",
+       "wer": "p",
+       "de": "Immer gern, dafür bin ich da.",
+       "es": "Cuando quiera, para eso estoy."
+      },
+      {
+       "id": "golf-g5-t04",
+       "wer": "ich",
+       "es": "Di que tu bola está en la zona de penalización roja, junto al agua.",
+       "modell": "Mein Ball liegt in der roten Penalty Area, direkt am Wasser.",
+       "akzeptiert": [
+        "Mein Ball liegt in der roten Penalty Area, direkt am Wasser.",
+        "Mein Ball liegt direkt am Wasser, in der roten Penalty Area.",
+        "Der Ball liegt in der roten Penalty Area, ganz nah am Wasser."
+       ],
+       "luecken": [
+        "roten",
+        "Wasser"
+       ],
+       "hinweis": "«liegen» para una bola parada; «in der Penalty Area» con dativo."
+      },
+      {
+       "id": "golf-g5-t05",
+       "wer": "p",
+       "de": "Dann haben Sie mehrere Möglichkeiten. Spielen können Sie ihn auch, wie er liegt.",
+       "es": "Entonces tiene varias opciones. También puede jugarla tal y como está."
+      },
+      {
+       "id": "golf-g5-t06",
+       "wer": "ich",
+       "es": "Pregunta si puedes dropar con un golpe de penalización.",
+       "modell": "Und kann ich ihn stattdessen mit einem Strafschlag droppen?",
+       "akzeptiert": [
+        "Und kann ich ihn stattdessen mit einem Strafschlag droppen?",
+        "Kann ich ihn stattdessen mit einem Strafschlag droppen?",
+        "Darf ich ihn auch mit einem Strafschlag droppen?"
+       ],
+       "luecken": [
+        "Strafschlag",
+        "droppen"
+       ],
+       "hinweis": "«mit einem Strafschlag» = asumiendo un golpe de penalización."
+      },
+      {
+       "id": "golf-g5-t07",
+       "wer": "p",
+       "de": "Ja, mit einem Strafschlag dürfen Sie droppen. Bei Rot geht das auch seitlich.",
+       "es": "Sí, con un golpe de penalización puede dropar. La marca roja también permite el alivio lateral."
+      },
+      {
+       "id": "golf-g5-t08",
+       "wer": "ich",
+       "es": "Pregunta qué pasa si la bola está en el arbusto y no se puede jugar.",
+       "modell": "Und was mache ich, wenn er so im Busch liegt, dass ich ihn nicht spielen kann?",
+       "akzeptiert": [
+        "Und was mache ich, wenn er so im Busch liegt, dass ich ihn nicht spielen kann?",
+        "Was mache ich, wenn er so im Busch liegt, dass ich ihn nicht spielen kann?",
+        "Und wenn er so im Busch liegt, dass ich ihn gar nicht spielen kann?"
+       ],
+       "luecken": [
+        "Busch",
+        "spielen"
+       ],
+       "hinweis": "«so …, dass …» expresa la consecuencia; el verbo va al final."
+      },
+      {
+       "id": "golf-g5-t09",
+       "wer": "p",
+       "de": "Dann erklären Sie ihn für unspielbar. Das geht fast überall auf dem Platz.",
+       "es": "Entonces la declara injugable. Eso vale casi en todo el campo."
+      },
+      {
+       "id": "golf-g5-t10",
+       "wer": "ich",
+       "es": "Resume: lo declaras injugable y asumes también un golpe.",
+       "modell": "Also erkläre ich ihn für unspielbar und nehme auch einen Strafschlag.",
+       "akzeptiert": [
+        "Also erkläre ich ihn für unspielbar und nehme auch einen Strafschlag.",
+        "Ich erkläre ihn also für unspielbar und nehme auch einen Strafschlag.",
+        "Dann erkläre ich ihn für unspielbar und nehme einen Strafschlag."
+       ],
+       "luecken": [
+        "unspielbar",
+        "Strafschlag"
+       ],
+       "hinweis": "«für unspielbar erklären» es la fórmula fija."
+      },
+      {
+       "id": "golf-g5-t11",
+       "wer": "p",
+       "de": "Richtig. Und denken Sie daran: Nicht alles kostet einen Schlag.",
+       "es": "Correcto. Y recuerde: no todo cuesta un golpe."
+      },
+      {
+       "id": "golf-g5-t12",
+       "wer": "ich",
+       "es": "Pregunta si del aspersor hay alivio sin penalización.",
+       "modell": "Vom Sprinklerdeckel gibt es straflose Erleichterung, oder?",
+       "akzeptiert": [
+        "Vom Sprinklerdeckel gibt es straflose Erleichterung, oder?",
+        "Beim Sprinklerdeckel gibt es straflose Erleichterung, oder?",
+        "Vom Sprinklerdeckel bekomme ich straflose Erleichterung, richtig?"
+       ],
+       "luecken": [
+        "straflose",
+        "Erleichterung"
+       ],
+       "hinweis": "«oder?» al final convierte la frase en pregunta de confirmación."
+      },
+      {
+       "id": "golf-g5-t13",
+       "wer": "p",
+       "de": "Genau, der ist ein unbewegliches Hemmnis. Da nehmen Sie Erleichterung ohne Strafschlag.",
+       "es": "Exacto, es un obstáculo inamovible. Ahí toma alivio sin penalización."
+      },
+      {
+       "id": "golf-g5-t14",
+       "wer": "ich",
+       "es": "Di que entonces dropas desde la altura de la rodilla en la zona de alivio.",
+       "modell": "Dann droppe ich aus Kniehöhe in der Erleichterungszone.",
+       "akzeptiert": [
+        "Dann droppe ich aus Kniehöhe in der Erleichterungszone.",
+        "Also droppe ich aus Kniehöhe in der Erleichterungszone.",
+        "Ich droppe dann aus Kniehöhe in die Erleichterungszone."
+       ],
+       "luecken": [
+        "Kniehöhe"
+       ],
+       "hinweis": "Se dropa desde la altura de la rodilla, no desde el hombro."
+      },
+      {
+       "id": "golf-g5-t15",
+       "wer": "p",
+       "de": "So ist es. Im Zweifel fragen Sie einfach noch einmal.",
+       "es": "Así es. En caso de duda, pregunte otra vez sin más."
+      },
+      {
+       "id": "golf-g5-t16",
+       "wer": "ich",
+       "es": "Da las gracias y di que ya lo tienes claro para el próximo hoyo.",
+       "modell": "Vielen Dank, dann weiß ich für das nächste Loch Bescheid.",
+       "akzeptiert": [
+        "Vielen Dank, dann weiß ich für das nächste Loch Bescheid.",
+        "Vielen Dank, dann weiß ich beim nächsten Loch Bescheid.",
+        "Danke Ihnen, dann weiß ich für das nächste Loch Bescheid."
+       ],
+       "luecken": [
+        "nächste",
+        "Bescheid"
+       ],
+       "hinweis": "«Bescheid wissen» = estar al tanto; se escribe en dos palabras."
+      },
+      {
+       "id": "golf-g5-t17",
+       "wer": "p",
+       "de": "Viel Erfolg noch auf den letzten Löchern!",
+       "es": "¡Mucha suerte en los últimos hoyos!"
+      }
+     ]
+    },
+    {
+     "id": "golf-g6",
+     "nr": 6,
+     "titel": "Trainerstunde",
+     "es": "Clase con el profesional: tienes un slice.",
+     "partner": "Herr Lindqvist, Golflehrer",
+     "ausdruecke": [
+      {
+       "de": "einen Slice schlage",
+       "es": "pego un slice"
+      },
+      {
+       "de": "nach rechts weg",
+       "es": "se va a la derecha"
+      },
+      {
+       "de": "Mein Griff ist zu schwach",
+       "es": "Mi grip es demasiado débil"
+      },
+      {
+       "de": "die Schlagfläche offen",
+       "es": "la cara del palo abierta"
+      },
+      {
+       "de": "mit halbem Ausholschwung",
+       "es": "con medio backswing"
+      },
+      {
+       "de": "Das fühlt sich komisch an",
+       "es": "Se siente raro"
+      },
+      {
+       "de": "Hätte ich das früher gewusst",
+       "es": "Si lo hubiera sabido antes"
+      }
+     ],
+     "turns": [
+      {
+       "id": "golf-g6-t01",
+       "wer": "p",
+       "de": "Guten Tag! Schön, dass Sie da sind. Was möchten Sie heute angehen?",
+       "es": "¡Buenos días! Me alegra que esté aquí. ¿Qué quiere trabajar hoy?"
+      },
+      {
+       "id": "golf-g6-t02",
+       "wer": "ich",
+       "es": "Saluda y di que has reservado la clase porque llevas semanas pegando un slice.",
+       "modell": "Guten Tag! Ich habe eine Stunde gebucht, weil ich seit Wochen einen Slice schlage.",
+       "akzeptiert": [
+        "Guten Tag! Ich habe eine Stunde gebucht, weil ich seit Wochen einen Slice schlage.",
+        "Guten Tag! Ich bin hier, weil ich seit Wochen einen Slice schlage.",
+        "Guten Tag! Seit Wochen schlage ich einen Slice, darum habe ich eine Stunde gebucht."
+       ],
+       "luecken": [
+        "Wochen",
+        "Slice"
+       ],
+       "hinweis": "«weil» manda el verbo al final: … einen Slice schlage."
+      },
+      {
+       "id": "golf-g6-t03",
+       "wer": "p",
+       "de": "Mit welchem Schläger passiert das am meisten?",
+       "es": "¿Con qué palo le pasa más?"
+      },
+      {
+       "id": "golf-g6-t04",
+       "wer": "ich",
+       "es": "Di que con los hierros va, pero que con el driver la bola se va siempre a la derecha.",
+       "modell": "Mit den Eisen geht es, aber mit dem Driver fliegt der Ball immer nach rechts weg.",
+       "akzeptiert": [
+        "Mit den Eisen geht es, aber mit dem Driver fliegt der Ball immer nach rechts weg.",
+        "Mit den Eisen klappt es, aber mit dem Driver fliegt der Ball immer nach rechts weg.",
+        "Die Eisen sind in Ordnung, nur mit dem Driver fliegt der Ball nach rechts weg."
+       ],
+       "luecken": [
+        "Eisen",
+        "rechts"
+       ],
+       "hinweis": "«wegfliegen»: fliegt … weg, el prefijo al final de la frase."
+      },
+      {
+       "id": "golf-g6-t05",
+       "wer": "p",
+       "de": "Und was haben Sie bisher dagegen gemacht?",
+       "es": "¿Y qué ha hecho hasta ahora para evitarlo?"
+      },
+      {
+       "id": "golf-g6-t06",
+       "wer": "ich",
+       "es": "Di que has probado a apuntar más a la izquierda, pero que entonces es aún peor.",
+       "modell": "Ich habe versucht, weiter links anzuvisieren, aber dann wird es noch schlimmer.",
+       "akzeptiert": [
+        "Ich habe versucht, weiter links anzuvisieren, aber dann wird es noch schlimmer.",
+        "Ich habe probiert, weiter links anzuvisieren, aber dann wird es noch schlimmer.",
+        "Ich visiere weiter links an, aber dann wird es noch schlimmer."
+       ],
+       "luecken": [
+        "links",
+        "schlimmer"
+       ],
+       "hinweis": "«versuchen, … zu + Infinitiv»: anzuvisieren lleva «zu» dentro del verbo separable."
+      },
+      {
+       "id": "golf-g6-t07",
+       "wer": "p",
+       "de": "Das macht es tatsächlich schlimmer. Zeigen Sie mir mal Ihren Griff.",
+       "es": "Eso lo empeora, efectivamente. Enséñeme su grip."
+      },
+      {
+       "id": "golf-g6-t08",
+       "wer": "ich",
+       "es": "Pregunta si tu grip es demasiado débil y di que giras más las manos a la derecha.",
+       "modell": "Mein Griff ist zu schwach, oder? Ich drehe die Hände mehr nach rechts.",
+       "akzeptiert": [
+        "Mein Griff ist zu schwach, oder? Ich drehe die Hände mehr nach rechts.",
+        "Ist mein Griff zu schwach? Ich drehe die Hände mehr nach rechts.",
+        "Mein Griff ist wohl zu schwach. Ich drehe die Hände mehr nach rechts."
+       ],
+       "luecken": [
+        "Griff",
+        "Hände"
+       ],
+       "hinweis": "En golf «schwacher Griff» es el grip girado hacia la izquierda."
+      },
+      {
+       "id": "golf-g6-t09",
+       "wer": "p",
+       "de": "Genau so. Und jetzt schlagen Sie ein paar Bälle mit dem Eisen 7.",
+       "es": "Exactamente así. Y ahora pegue unas bolas con el hierro 7."
+      },
+      {
+       "id": "golf-g6-t10",
+       "wer": "ich",
+       "es": "Di que se siente raro, pero que la bola ahora sale más recta.",
+       "modell": "Das fühlt sich komisch an, aber der Ball startet jetzt gerader.",
+       "akzeptiert": [
+        "Das fühlt sich komisch an, aber der Ball startet jetzt gerader.",
+        "Das fühlt sich noch komisch an, aber der Ball startet gerader.",
+        "Es fühlt sich komisch an, trotzdem startet der Ball jetzt gerader."
+       ],
+       "luecken": [
+        "komisch",
+        "gerader"
+       ],
+       "hinweis": "«sich anfühlen»: das fühlt sich … an."
+      },
+      {
+       "id": "golf-g6-t11",
+       "wer": "p",
+       "de": "Sehen Sie? Dazu kommt noch Ihre Schwungebene, die ist mir zu steil.",
+       "es": "¿Lo ve? A eso se suma su plano de swing, que me parece demasiado vertical."
+      },
+      {
+       "id": "golf-g6-t12",
+       "wer": "ich",
+       "es": "Pregunta si quiere decir que tu plano de swing es demasiado vertical.",
+       "modell": "Sie meinen, meine Schwungebene ist zu steil?",
+       "akzeptiert": [
+        "Sie meinen, meine Schwungebene ist zu steil?",
+        "Sie meinen, dass meine Schwungebene zu steil ist?",
+        "Meine Schwungebene ist also zu steil?"
+       ],
+       "luecken": [
+        "Schwungebene",
+        "steil"
+       ],
+       "hinweis": "Tras «Sie meinen» puedes seguir con una frase normal (orden sujeto-verbo)."
+      },
+      {
+       "id": "golf-g6-t13",
+       "wer": "p",
+       "de": "Ja. Darum kommt der Schläger von außen, und die Fläche steht offen.",
+       "es": "Sí. Por eso el palo entra desde fuera y la cara queda abierta."
+      },
+      {
+       "id": "golf-g6-t14",
+       "wer": "ich",
+       "es": "Di que en el vídeo ves que en el impacto la cara del palo está abierta.",
+       "modell": "Im Treffmoment ist die Schlagfläche offen, das sehe ich auf dem Video.",
+       "akzeptiert": [
+        "Im Treffmoment ist die Schlagfläche offen, das sehe ich auf dem Video.",
+        "Auf dem Video sehe ich es: Im Treffmoment ist die Schlagfläche offen.",
+        "Im Treffmoment steht die Schlagfläche offen, das sehe ich auf dem Video."
+       ],
+       "luecken": [
+        "Treffmoment",
+        "offen"
+       ],
+       "hinweis": "«im Treffmoment» = en el momento del impacto."
+      },
+      {
+       "id": "golf-g6-t15",
+       "wer": "p",
+       "de": "Sie haben es selbst erkannt. Das Gewicht bleibt dabei zu lange hinten.",
+       "es": "Lo ha visto usted mismo. Además el peso se queda demasiado atrás."
+      },
+      {
+       "id": "golf-g6-t16",
+       "wer": "ich",
+       "es": "Pregunta si deberías entrenar el traspaso de peso con un ejercicio.",
+       "modell": "Soll ich die Gewichtsverlagerung mit einer Übung trainieren?",
+       "akzeptiert": [
+        "Soll ich die Gewichtsverlagerung mit einer Übung trainieren?",
+        "Soll ich die Gewichtsverlagerung mit einer Übung üben?",
+        "Kann ich die Gewichtsverlagerung mit einer Übung trainieren?"
+       ],
+       "luecken": [
+        "Gewichtsverlagerung",
+        "Übung"
+       ],
+       "hinweis": "«sollen» pregunta por una indicación: ¿debo …?"
+      },
+      {
+       "id": "golf-g6-t17",
+       "wer": "p",
+       "de": "Ja. Erst halbe Schwünge, dann bauen wir langsam auf.",
+       "es": "Sí. Primero medios swings y luego vamos construyendo poco a poco."
+      },
+      {
+       "id": "golf-g6-t18",
+       "wer": "ich",
+       "es": "Di que entonces pegas diez bolas solo con medio backswing.",
+       "modell": "Gut, dann schlage ich zehn Bälle nur mit halbem Ausholschwung.",
+       "akzeptiert": [
+        "Gut, dann schlage ich zehn Bälle nur mit halbem Ausholschwung.",
+        "In Ordnung, ich schlage zehn Bälle nur mit halbem Ausholschwung.",
+        "Dann schlage ich jetzt zehn Bälle mit halbem Ausholschwung."
+       ],
+       "luecken": [
+        "zehn",
+        "Ausholschwung"
+       ],
+       "hinweis": "«mit halbem Ausholschwung»: dativo masculino sin artículo."
+      },
+      {
+       "id": "golf-g6-t19",
+       "wer": "p",
+       "de": "Sehr gut. Üben Sie das zwei Wochen, dann sehen wir weiter.",
+       "es": "Muy bien. Practíquelo dos semanas y luego seguimos viendo."
+      },
+      {
+       "id": "golf-g6-t20",
+       "wer": "ich",
+       "es": "Di, en irreal, que si lo hubieras sabido antes te habrías ahorrado mucho enfado, y que vuelves.",
+       "modell": "Hätte ich das früher gewusst, hätte ich mir viel Ärger gespart. Nächste Woche komme ich wieder.",
+       "akzeptiert": [
+        "Hätte ich das früher gewusst, hätte ich mir viel Ärger gespart. Nächste Woche komme ich wieder.",
+        "Wenn ich das früher gewusst hätte, hätte ich mir viel Ärger gespart. Nächste Woche komme ich wieder.",
+        "Hätte ich das früher gewusst, wäre mir viel Ärger erspart geblieben. Nächste Woche komme ich wieder."
+       ],
+       "luecken": [
+        "Hätte",
+        "gespart"
+       ],
+       "hinweis": "Dos veces Konjunktiv II: Hätte ich …, hätte ich …"
+      },
+      {
+       "id": "golf-g6-t21",
+       "wer": "p",
+       "de": "Gern, ich bin fast jeden Tag auf der Drivingrange.",
+       "es": "Con gusto, estoy casi todos los días en el campo de prácticas."
+      }
+     ]
+    },
+    {
+     "id": "golf-g7",
+     "nr": 7,
+     "titel": "Turnier und Scorekarte",
+     "es": "Te inscribes en el torneo y revisas la tarjeta al final.",
+     "partner": "Frau Dahlmann, Turnierleitung",
+     "ausdruecke": [
+      {
+       "de": "für das Turnier anmelden",
+       "es": "inscribirme en el torneo"
+      },
+      {
+       "de": "Mein Handicap-Index ist",
+       "es": "Mi hándicap es"
+      },
+      {
+       "de": "Welches Playing Handicap",
+       "es": "¿Qué hándicap de juego?"
+      },
+      {
+       "de": "Punkte netto",
+       "es": "puntos netos"
+      },
+      {
+       "de": "prüfe die Löcher noch einmal",
+       "es": "reviso otra vez los hoyos"
+      },
+      {
+       "de": "dann unterschreiben wir beide",
+       "es": "y luego firmamos los dos"
+      },
+      {
+       "de": "Wann hängt das Ergebnis aus",
+       "es": "¿Cuándo se cuelga el resultado?"
+      }
+     ],
+     "turns": [
+      {
+       "id": "golf-g7-t01",
+       "wer": "p",
+       "de": "Guten Morgen! Sie wollen bestimmt zum Turnier?",
+       "es": "¡Buenos días! Seguro que viene por el torneo."
+      },
+      {
+       "id": "golf-g7-t02",
+       "wer": "ich",
+       "es": "Saluda y di que te quieres inscribir en el torneo de stableford.",
+       "modell": "Guten Morgen! Ich möchte mich für das Turnier anmelden, für das Stableford am Samstag.",
+       "akzeptiert": [
+        "Guten Morgen! Ich möchte mich für das Turnier anmelden, für das Stableford am Samstag.",
+        "Guten Morgen! Ich würde mich gern für das Turnier anmelden, für das Stableford am Samstag.",
+        "Guten Morgen! Ich melde mich gern für das Turnier an, für das Stableford am Samstag."
+       ],
+       "luecken": [
+        "anmelden",
+        "Samstag"
+       ],
+       "hinweis": "«sich anmelden für» + acusativo: für das Turnier anmelden."
+      },
+      {
+       "id": "golf-g7-t03",
+       "wer": "p",
+       "de": "Sehr gern. Wie ist Ihr Handicap-Index?",
+       "es": "Con mucho gusto. ¿Cuál es su hándicap?"
+      },
+      {
+       "id": "golf-g7-t04",
+       "wer": "ich",
+       "es": "Di tu hándicap y pregunta qué hándicap de juego tienes en este campo.",
+       "modell": "Mein Handicap-Index ist 20,4. Welches Playing Handicap habe ich auf diesem Platz?",
+       "akzeptiert": [
+        "Mein Handicap-Index ist 20,4. Welches Playing Handicap habe ich auf diesem Platz?",
+        "Mein Handicap-Index ist 20,4. Welches Playing Handicap bekomme ich auf diesem Platz?",
+        "Ich habe einen Handicap-Index von 20,4. Welches Playing Handicap habe ich hier?"
+       ],
+       "luecken": [
+        "Handicap-Index",
+        "Playing"
+       ],
+       "hinweis": "El índice es el tuyo; el «Playing Handicap» depende del campo."
+      },
+      {
+       "id": "golf-g7-t05",
+       "wer": "p",
+       "de": "Mit Course Rating und Slope kommen Sie hier auf 21 Vorgabeschläge.",
+       "es": "Con el course rating y el slope le salen aquí 21 golpes de hándicap."
+      },
+      {
+       "id": "golf-g7-t06",
+       "wer": "ich",
+       "es": "Confirma que recibes 21 golpes y pregunta dónde está la lista de salidas.",
+       "modell": "Also bekomme ich 21 Vorgabeschläge. Wo finde ich die Startliste?",
+       "akzeptiert": [
+        "Also bekomme ich 21 Vorgabeschläge. Wo finde ich die Startliste?",
+        "Ich bekomme also 21 Vorgabeschläge. Wo finde ich die Startliste?",
+        "Dann sind es 21 Vorgabeschläge. Wo hängt die Startliste?"
+       ],
+       "luecken": [
+        "21",
+        "Startliste"
+       ],
+       "hinweis": "«die Startliste» es la lista con los grupos y las horas."
+      },
+      {
+       "id": "golf-g7-t07",
+       "wer": "p",
+       "de": "Ab Freitagabend hängt sie im Eingang und steht auf der Internetseite.",
+       "es": "Desde el viernes por la tarde está en la entrada y en la página web."
+      },
+      {
+       "id": "golf-g7-t08",
+       "wer": "ich",
+       "es": "Después de la vuelta: di cuántos puntos netos has hecho y cuántos en bruto.",
+       "modell": "Ich habe 34 Punkte netto, brutto waren es 14.",
+       "akzeptiert": [
+        "Ich habe 34 Punkte netto, brutto waren es 14.",
+        "Es sind 34 Punkte netto geworden, brutto 14.",
+        "Netto habe ich 34 Punkte, brutto waren es 14."
+       ],
+       "luecken": [
+        "34",
+        "brutto"
+       ],
+       "hinweis": "«netto» con los golpes de hándicap, «brutto» sin ellos."
+      },
+      {
+       "id": "golf-g7-t09",
+       "wer": "p",
+       "de": "Das ist eine ordentliche Runde. Hat Ihr Zähler alles eingetragen?",
+       "es": "Es una vuelta correcta. ¿Su marcador lo ha apuntado todo?"
+      },
+      {
+       "id": "golf-g7-t10",
+       "wer": "ich",
+       "es": "Di que sí y que vas a revisar los hoyos otra vez.",
+       "modell": "Ja, mein Zähler hat alles eingetragen. Ich prüfe die Löcher noch einmal.",
+       "akzeptiert": [
+        "Ja, mein Zähler hat alles eingetragen. Ich prüfe die Löcher noch einmal.",
+        "Ja, er hat alles eingetragen. Ich prüfe die Löcher noch einmal.",
+        "Mein Zähler hat alles eingetragen, aber ich prüfe die Löcher noch einmal."
+       ],
+       "luecken": [
+        "eingetragen",
+        "Löcher"
+       ],
+       "hinweis": "«eintragen» en perfecto: hat … eingetragen."
+      },
+      {
+       "id": "golf-g7-t11",
+       "wer": "p",
+       "de": "Nehmen Sie sich ruhig Zeit, hier ist es ruhig.",
+       "es": "Tómese el tiempo que necesite, aquí hay tranquilidad."
+      },
+      {
+       "id": "golf-g7-t12",
+       "wer": "ich",
+       "es": "Di que en el hoyo 7 algo no cuadra: ahí tuviste un golpe de penalización más.",
+       "modell": "Bei Loch 7 stimmt etwas nicht: Da hatte ich einen Strafschlag mehr.",
+       "akzeptiert": [
+        "Bei Loch 7 stimmt etwas nicht: Da hatte ich einen Strafschlag mehr.",
+        "An Loch 7 stimmt etwas nicht: Da hatte ich einen Strafschlag mehr.",
+        "Bei Loch 7 passt etwas nicht, denn da hatte ich einen Strafschlag mehr."
+       ],
+       "luecken": [
+        "stimmt",
+        "Strafschlag"
+       ],
+       "hinweis": "«da stimmt etwas nicht» = ahí hay algo que no cuadra."
+      },
+      {
+       "id": "golf-g7-t13",
+       "wer": "p",
+       "de": "Danke, dass Sie das sagen. Dann ändern wir die Zahl und ich zeichne es ab.",
+       "es": "Gracias por decirlo. Cambiamos la cifra y yo lo visto."
+      },
+      {
+       "id": "golf-g7-t14",
+       "wer": "ich",
+       "es": "Di que lo corregís y que luego firmáis los dos.",
+       "modell": "Gut, wir korrigieren es und dann unterschreiben wir beide.",
+       "akzeptiert": [
+        "Gut, wir korrigieren es und dann unterschreiben wir beide.",
+        "Wir korrigieren es und dann unterschreiben wir beide.",
+        "Dann korrigieren wir es und unterschreiben beide."
+       ],
+       "luecken": [
+        "korrigieren",
+        "unterschreiben"
+       ],
+       "hinweis": "La tarjeta la firman el jugador y el marcador."
+      },
+      {
+       "id": "golf-g7-t15",
+       "wer": "p",
+       "de": "Perfekt, die Karte ist damit gültig.",
+       "es": "Perfecto, así la tarjeta es válida."
+      },
+      {
+       "id": "golf-g7-t16",
+       "wer": "ich",
+       "es": "Pregunta cuándo se cuelga el resultado.",
+       "modell": "Wann hängt das Ergebnis aus?",
+       "akzeptiert": [
+        "Wann hängt das Ergebnis aus?",
+        "Wann hängt denn das Ergebnis aus?",
+        "Wann wird das Ergebnis ausgehängt?"
+       ],
+       "luecken": [
+        "Ergebnis"
+       ],
+       "hinweis": "«aushängen» = colgar en público: hängt … aus."
+      },
+      {
+       "id": "golf-g7-t17",
+       "wer": "p",
+       "de": "In einer halben Stunde, wenn alle Flights zurück sind.",
+       "es": "En media hora, cuando hayan vuelto todos los grupos."
+      },
+      {
+       "id": "golf-g7-t18",
+       "wer": "ich",
+       "es": "Di, en irreal, que si hubieras embocado el putt del 18 estarías entre los tres primeros.",
+       "modell": "Hätte ich den Putt am 18. gelocht, wäre ich unter den ersten drei.",
+       "akzeptiert": [
+        "Hätte ich den Putt am 18. gelocht, wäre ich unter den ersten drei.",
+        "Wenn ich den Putt am 18. gelocht hätte, wäre ich unter den ersten drei.",
+        "Hätte ich den Putt am 18. gelocht, wäre ich jetzt unter den ersten drei."
+       ],
+       "luecken": [
+        "Putt",
+        "wäre"
+       ],
+       "hinweis": "«lochen» = embocar; «unter den ersten drei» con dativo plural."
+      },
+      {
+       "id": "golf-g7-t19",
+       "wer": "p",
+       "de": "Das sagen heute viele. Das Grün an der 18 ist sehr schnell.",
+       "es": "Eso lo dicen muchos hoy. El green del 18 está muy rápido."
+      },
+      {
+       "id": "golf-g7-t20",
+       "wer": "ich",
+       "es": "Da las gracias por la organización y di que te inscribirás la próxima vez.",
+       "modell": "Danke für die Organisation, ich melde mich nächstes Mal wieder an.",
+       "akzeptiert": [
+        "Danke für die Organisation, ich melde mich nächstes Mal wieder an.",
+        "Vielen Dank für die Organisation, nächstes Mal melde ich mich wieder an.",
+        "Danke für die Organisation. Beim nächsten Mal melde ich mich wieder an."
+       ],
+       "luecken": [
+        "Organisation",
+        "wieder"
+       ],
+       "hinweis": "«sich anmelden» otra vez: melde mich … an."
+      },
+      {
+       "id": "golf-g7-t21",
+       "wer": "p",
+       "de": "Sehr gern, Sie sind jederzeit willkommen.",
+       "es": "Encantada, es bienvenido cuando quiera."
+      }
+     ]
+    },
+    {
+     "id": "golf-g8",
+     "nr": 8,
+     "titel": "Am 19. Loch",
+     "es": "En el bar del club: tu vuelta y el torneo de la tele.",
+     "partner": "Marek, Clubfreund",
+     "ausdruecke": [
+      {
+       "de": "Was für eine Runde",
+       "es": "¡Vaya vuelta!"
+      },
+      {
+       "de": "haben alles gekostet",
+       "es": "lo han costado todo"
+      },
+      {
+       "de": "falsch gelesen",
+       "es": "lo he leído mal"
+      },
+      {
+       "de": "den Cut gerade so geschafft",
+       "es": "ha pasado el corte por los pelos"
+      },
+      {
+       "de": "die Führung übernommen",
+       "es": "se ha puesto líder"
+      },
+      {
+       "de": "gibt es am 18. ein Stechen",
+       "es": "hay un desempate en el 18"
+      },
+      {
+       "de": "erinnerst du dich",
+       "es": "¿te acuerdas?"
+      },
+      {
+       "de": "übe ich vorher das Putten",
+       "es": "practico antes el putt"
+      }
+     ],
+     "turns": [
+      {
+       "id": "golf-g8-t01",
+       "wer": "p",
+       "de": "Na, wie ist es gelaufen? Du siehst müde aus.",
+       "es": "Bueno, ¿qué tal ha ido? Pareces cansado."
+      },
+      {
+       "id": "golf-g8-t02",
+       "wer": "ich",
+       "es": "Di qué vuelta ha sido y que en los primeros nueve hoyos iba muy bien.",
+       "modell": "Was für eine Runde! Auf den ersten neun Löchern lief es richtig gut.",
+       "akzeptiert": [
+        "Was für eine Runde! Auf den ersten neun Löchern lief es richtig gut.",
+        "Was für eine Runde! Die ersten neun Löcher liefen richtig gut.",
+        "Was für eine Runde! Auf den ersten neun Löchern lief alles richtig gut."
+       ],
+       "luecken": [
+        "Runde",
+        "neun"
+       ],
+       "hinweis": "«Was für eine …!» expresa sorpresa o queja."
+      },
+      {
+       "id": "golf-g8-t03",
+       "wer": "p",
+       "de": "Und dann? Hinten raus wird der Platz ja schwerer.",
+       "es": "¿Y luego? La segunda vuelta del campo se pone más difícil."
+      },
+      {
+       "id": "golf-g8-t04",
+       "wer": "ich",
+       "es": "Di que cuatro bogeys en los últimos hoyos te lo han costado todo.",
+       "modell": "Vier Bogeys auf den letzten Löchern haben alles gekostet.",
+       "akzeptiert": [
+        "Vier Bogeys auf den letzten Löchern haben alles gekostet.",
+        "Vier Bogeys zum Schluss haben alles gekostet.",
+        "Auf den letzten Löchern hatte ich vier Bogeys, das hat alles gekostet."
+       ],
+       "luecken": [
+        "Bogeys",
+        "gekostet"
+       ],
+       "hinweis": "«kosten» aquí en sentido figurado: costar el resultado."
+      },
+      {
+       "id": "golf-g8-t05",
+       "wer": "p",
+       "de": "Wie viele Punkte sind es am Ende geworden?",
+       "es": "¿Cuántos puntos han salido al final?"
+      },
+      {
+       "id": "golf-g8-t06",
+       "wer": "ich",
+       "es": "Di que fueron 32 puntos, dos pocos para los premios.",
+       "modell": "Am Ende waren es 32 Punkte, zwei zu wenig für die Preise.",
+       "akzeptiert": [
+        "Am Ende waren es 32 Punkte, zwei zu wenig für die Preise.",
+        "Es waren 32 Punkte, zwei zu wenig für die Preise.",
+        "32 Punkte sind es geworden – zwei zu wenig für die Preise."
+       ],
+       "luecken": [
+        "32",
+        "wenig"
+       ],
+       "hinweis": "«zwei zu wenig» = dos de menos."
+      },
+      {
+       "id": "golf-g8-t07",
+       "wer": "p",
+       "de": "Woran hat es gelegen?",
+       "es": "¿A qué se ha debido?"
+      },
+      {
+       "id": "golf-g8-t08",
+       "wer": "ich",
+       "es": "Di que el problema fue el putt: leíste mal el green.",
+       "modell": "Mein Putten war das Problem: Ich habe das Grün einfach falsch gelesen.",
+       "akzeptiert": [
+        "Mein Putten war das Problem: Ich habe das Grün einfach falsch gelesen.",
+        "Das Putten war das Problem: Ich habe das Grün falsch gelesen.",
+        "Am Putten lag es: Ich habe das Grün einfach falsch gelesen."
+       ],
+       "luecken": [
+        "Putten",
+        "gelesen"
+       ],
+       "hinweis": "«das Grün lesen» = leer la caída del green."
+      },
+      {
+       "id": "golf-g8-t09",
+       "wer": "p",
+       "de": "Das geht mir bei den schnellen Grüns genauso.",
+       "es": "A mí me pasa igual con los greens rápidos."
+      },
+      {
+       "id": "golf-g8-t10",
+       "wer": "ich",
+       "es": "Pregúntale si luego ve el torneo en la tele.",
+       "modell": "Schaust du nachher noch das Turnier im Fernsehen?",
+       "akzeptiert": [
+        "Schaust du nachher noch das Turnier im Fernsehen?",
+        "Schaust du nachher das Turnier im Fernsehen?",
+        "Siehst du dir nachher noch das Turnier im Fernsehen an?"
+       ],
+       "luecken": [
+        "nachher",
+        "Fernsehen"
+       ],
+       "hinweis": "«schauen» es lo normal en el sur; «sehen» también vale."
+      },
+      {
+       "id": "golf-g8-t11",
+       "wer": "p",
+       "de": "Klar, die dritte Runde läuft schon. Weißt du, wie es steht?",
+       "es": "Claro, la tercera vuelta ya está en marcha. ¿Sabes cómo va?"
+      },
+      {
+       "id": "golf-g8-t12",
+       "wer": "ich",
+       "es": "Di que la defensora del título ha pasado el corte por los pelos.",
+       "modell": "Die Titelverteidigerin hat den Cut gerade so geschafft.",
+       "akzeptiert": [
+        "Die Titelverteidigerin hat den Cut gerade so geschafft.",
+        "Die Titelverteidigerin hat den Cut knapp geschafft.",
+        "Die Titelverteidigerin hat den Cut gerade noch geschafft."
+       ],
+       "luecken": [
+        "Titelverteidigerin",
+        "Cut"
+       ],
+       "hinweis": "«gerade so» = por los pelos."
+      },
+      {
+       "id": "golf-g8-t13",
+       "wer": "p",
+       "de": "Und wer liegt vorn?",
+       "es": "¿Y quién va primero?"
+      },
+      {
+       "id": "golf-g8-t14",
+       "wer": "ich",
+       "es": "Di que tras la tercera vuelta está cuatro bajo par y se ha puesto líder.",
+       "modell": "Nach der dritten Runde liegt sie vier unter Par und hat die Führung übernommen.",
+       "akzeptiert": [
+        "Nach der dritten Runde liegt sie vier unter Par und hat die Führung übernommen.",
+        "Nach der dritten Runde ist sie vier unter Par und hat die Führung übernommen.",
+        "Sie liegt nach der dritten Runde vier unter Par und hat die Führung übernommen."
+       ],
+       "luecken": [
+        "unter",
+        "Führung"
+       ],
+       "hinweis": "«die Führung übernehmen» = ponerse líder."
+      },
+      {
+       "id": "golf-g8-t15",
+       "wer": "p",
+       "de": "Dann wird es morgen spannend.",
+       "es": "Entonces mañana será emocionante."
+      },
+      {
+       "id": "golf-g8-t16",
+       "wer": "ich",
+       "es": "Explica que si dos acaban iguales hay un desempate en el 18.",
+       "modell": "Wenn zwei gleich sind, gibt es am 18. ein Stechen.",
+       "akzeptiert": [
+        "Wenn zwei gleich sind, gibt es am 18. ein Stechen.",
+        "Sind zwei gleich, gibt es am 18. ein Stechen.",
+        "Wenn zwei am Ende gleich sind, gibt es am 18. ein Stechen."
+       ],
+       "luecken": [
+        "gleich",
+        "Stechen"
+       ],
+       "hinweis": "«das Stechen» es el desempate hoyo a hoyo."
+      },
+      {
+       "id": "golf-g8-t17",
+       "wer": "p",
+       "de": "Stimmt, so war es letztes Jahr auch.",
+       "es": "Cierto, el año pasado fue así también."
+      },
+      {
+       "id": "golf-g8-t18",
+       "wer": "ich",
+       "es": "Di que el año pasado el desempate duró casi una hora y pregúntale si se acuerda.",
+       "modell": "Letztes Jahr hat das Stechen fast eine Stunde gedauert, erinnerst du dich?",
+       "akzeptiert": [
+        "Letztes Jahr hat das Stechen fast eine Stunde gedauert, erinnerst du dich?",
+        "Das Stechen hat letztes Jahr fast eine Stunde gedauert, erinnerst du dich?",
+        "Letztes Jahr dauerte das Stechen fast eine Stunde – erinnerst du dich?"
+       ],
+       "luecken": [
+        "Stunde",
+        "erinnerst"
+       ],
+       "hinweis": "«sich erinnern»: erinnerst du dich? (con «dich»)."
+      },
+      {
+       "id": "golf-g8-t19",
+       "wer": "p",
+       "de": "Und dann hat die Jüngere gewonnen, obwohl sie schwach angefangen hatte.",
+       "es": "Y luego ganó la más joven, aunque había empezado floja."
+      },
+      {
+       "id": "golf-g8-t20",
+       "wer": "ich",
+       "es": "Di que no habrías pensado que ganara tras un comienzo tan flojo.",
+       "modell": "Ich hätte nicht gedacht, dass sie nach dem schwachen Start noch gewinnt.",
+       "akzeptiert": [
+        "Ich hätte nicht gedacht, dass sie nach dem schwachen Start noch gewinnt.",
+        "Ich hätte nicht gedacht, dass sie nach so einem schwachen Start noch gewinnt.",
+        "Dass sie nach dem schwachen Start noch gewinnt, hätte ich nicht gedacht."
+       ],
+       "luecken": [
+        "gedacht",
+        "Start"
+       ],
+       "hinweis": "«Ich hätte nicht gedacht, dass …» con el verbo al final."
+      },
+      {
+       "id": "golf-g8-t21",
+       "wer": "p",
+       "de": "Beim Golf ist nichts vorbei, bevor der letzte Putt fällt.",
+       "es": "En golf nada se acaba hasta que cae el último putt."
+      },
+      {
+       "id": "golf-g8-t22",
+       "wer": "ich",
+       "es": "Di que la semana que viene juegas otra vez, pero que antes practicas el putt.",
+       "modell": "Nächste Woche spiele ich wieder, aber diesmal übe ich vorher das Putten.",
+       "akzeptiert": [
+        "Nächste Woche spiele ich wieder, aber diesmal übe ich vorher das Putten.",
+        "Nächste Woche spiele ich wieder, diesmal übe ich vorher das Putten.",
+        "Ich spiele nächste Woche wieder, aber vorher übe ich diesmal das Putten."
+       ],
+       "luecken": [
+        "diesmal",
+        "Putten"
+       ],
+       "hinweis": "«vorher» = antes de eso; va delante del complemento."
+      },
+      {
+       "id": "golf-g8-t23",
+       "wer": "p",
+       "de": "Gute Idee. Auf dem Übungsgrün ist abends kaum jemand.",
+       "es": "Buena idea. En el green de prácticas por la tarde casi no hay nadie."
+      },
+      {
+       "id": "golf-g8-t24",
+       "wer": "ich",
+       "es": "Di que pides algo de beber y pregúntale si él quiere también.",
+       "modell": "Ich bestelle noch etwas zu trinken. Möchtest du auch was?",
+       "akzeptiert": [
+        "Ich bestelle noch etwas zu trinken. Möchtest du auch was?",
+        "Ich bestelle mir noch etwas zu trinken. Möchtest du auch was?",
+        "Ich hole noch etwas zu trinken. Möchtest du auch was?"
+       ],
+       "luecken": [
+        "bestelle",
+        "Möchtest"
+       ],
+       "hinweis": "«etwas zu trinken» = algo de beber, con «zu» + infinitivo."
+      },
+      {
+       "id": "golf-g8-t25",
+       "wer": "p",
+       "de": "Gern, aber heute zahle ich. Du hast genug gelitten.",
+       "es": "Con gusto, pero hoy pago yo. Ya has sufrido bastante."
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fussball",
+   "emoji": "⚽",
+   "titel": "Rund um den Fußball",
+   "es": "Fútbol: partido, lesiones, fichajes y radio",
+   "hinweis": "Antes y después del partido, lesiones, el entrenador, un fichaje, táctica y una llamada a la radio.",
+   "zuege": [
+    4,
+    5,
+    6,
+    8,
+    8,
+    10,
+    10,
+    12
+   ],
+   "gespraeche": [
+    {
+     "id": "fussball-g1",
+     "nr": 1,
+     "titel": "Vor dem Spiel",
+     "es": "En la grada, antes del partido: el once y quién falta.",
+     "partner": "Tobias, Sitznachbar",
+     "ausdruecke": [
+      {
+       "de": "Steht die Startelf schon",
+       "es": "¿Ya se sabe el once?"
+      },
+      {
+       "de": "Wer fehlt denn heute",
+       "es": "¿Quién falta hoy?"
+      },
+      {
+       "de": "sitzt nur auf der Bank",
+       "es": "está solo en el banquillo"
+      },
+      {
+       "de": "Dann wird es schwer",
+       "es": "Entonces será difícil"
+      },
+      {
+       "de": "gegen den Tabellenführer",
+       "es": "contra el líder"
+      }
+     ],
+     "turns": [
+      {
+       "id": "fussball-g1-t01",
+       "wer": "p",
+       "de": "Mensch, pünktlich bist du heute! Gleich geht es los.",
+       "es": "¡Hombre, hoy sí que vienes puntual! Enseguida empieza."
+      },
+      {
+       "id": "fussball-g1-t02",
+       "wer": "ich",
+       "es": "Pregunta si ya se conoce el once inicial.",
+       "modell": "Steht die Startelf schon?",
+       "akzeptiert": [
+        "Steht die Startelf schon?",
+        "Steht die Startelf schon fest?",
+        "Weißt du schon, wie die Startelf aussieht?"
+       ],
+       "luecken": [
+        "Startelf"
+       ],
+       "hinweis": "«die Startelf» = el once inicial; «stehen» aquí = estar decidido."
+      },
+      {
+       "id": "fussball-g1-t03",
+       "wer": "p",
+       "de": "Ja, seit einer Stunde hängt sie aus. Dreierkette, wie letzte Woche.",
+       "es": "Sí, lleva una hora colgada. Línea de tres, como la semana pasada."
+      },
+      {
+       "id": "fussball-g1-t04",
+       "wer": "ich",
+       "es": "Pregunta quién falta hoy.",
+       "modell": "Und wer fehlt denn heute?",
+       "akzeptiert": [
+        "Und wer fehlt denn heute?",
+        "Wer fehlt denn heute?",
+        "Sag mal, wer fehlt heute?"
+       ],
+       "luecken": [
+        "fehlt"
+       ],
+       "hinweis": "«denn» en la pregunta suena más natural, sin traducirse."
+      },
+      {
+       "id": "fussball-g1-t05",
+       "wer": "p",
+       "de": "Der Kapitän ist angeschlagen, und unser Sechser hat eine Rotsperre.",
+       "es": "El capitán está tocado y nuestro pivote tiene sanción por roja."
+      },
+      {
+       "id": "fussball-g1-t06",
+       "wer": "ich",
+       "es": "Di que el nuevo delantero está solo en el banquillo.",
+       "modell": "Und der neue Stürmer sitzt nur auf der Bank.",
+       "akzeptiert": [
+        "Und der neue Stürmer sitzt nur auf der Bank.",
+        "Der neue Stürmer sitzt nur auf der Bank.",
+        "Dazu sitzt der neue Stürmer nur auf der Bank."
+       ],
+       "luecken": [
+        "Stürmer",
+        "Bank"
+       ],
+       "hinweis": "«auf der Bank sitzen» = estar en el banquillo."
+      },
+      {
+       "id": "fussball-g1-t07",
+       "wer": "p",
+       "de": "Der kommt sicher nach einer Stunde als Joker.",
+       "es": "Seguro que entra tras una hora como revulsivo."
+      },
+      {
+       "id": "fussball-g1-t08",
+       "wer": "ich",
+       "es": "Di que entonces será difícil contra el líder.",
+       "modell": "Dann wird es schwer gegen den Tabellenführer.",
+       "akzeptiert": [
+        "Dann wird es schwer gegen den Tabellenführer.",
+        "Gegen den Tabellenführer wird es dann schwer.",
+        "Dann wird es gegen den Tabellenführer richtig schwer."
+       ],
+       "luecken": [
+        "schwer",
+        "Tabellenführer"
+       ],
+       "hinweis": "«gegen» siempre con acusativo: gegen den Tabellenführer."
+      },
+      {
+       "id": "fussball-g1-t09",
+       "wer": "p",
+       "de": "Abwarten. Zu Hause haben wir schon ganz andere geschlagen.",
+       "es": "Habrá que ver. En casa hemos ganado a otros bastante mejores."
+      }
+     ]
+    },
+    {
+     "id": "fussball-g2",
+     "nr": 2,
+     "titel": "In der Halbzeit",
+     "es": "Descanso: qué va mal y qué cambiarías.",
+     "partner": "Tobias, Sitznachbar",
+     "ausdruecke": [
+      {
+       "de": "Das war schwach",
+       "es": "Eso ha sido flojo"
+      },
+      {
+       "de": "Wir stehen viel zu tief",
+       "es": "Estamos demasiado replegados"
+      },
+      {
+       "de": "der Spielaufbau",
+       "es": "la salida de balón"
+      },
+      {
+       "de": "Ich würde in der Pause wechseln",
+       "es": "Yo haría un cambio en el descanso"
+      },
+      {
+       "de": "in der zweiten Halbzeit",
+       "es": "en la segunda parte"
+      },
+      {
+       "de": "gegen den Tabellenführer",
+       "es": "contra el líder"
+      }
+     ],
+     "turns": [
+      {
+       "id": "fussball-g2-t01",
+       "wer": "p",
+       "de": "Also, die erste Halbzeit war nichts. Wie siehst du das?",
+       "es": "Bueno, la primera parte no ha sido nada. ¿Tú cómo lo ves?"
+      },
+      {
+       "id": "fussball-g2-t02",
+       "wer": "ich",
+       "es": "Di que ha sido flojo y que estáis demasiado replegados.",
+       "modell": "Das war schwach. Wir stehen viel zu tief.",
+       "akzeptiert": [
+        "Das war schwach. Wir stehen viel zu tief.",
+        "Das war wirklich schwach. Wir stehen viel zu tief.",
+        "Schwach war das. Wir stehen viel zu tief."
+       ],
+       "luecken": [
+        "schwach",
+        "tief"
+       ],
+       "hinweis": "«tief stehen» = estar replegado atrás."
+      },
+      {
+       "id": "fussball-g2-t03",
+       "wer": "p",
+       "de": "Stimmt, vorne ist niemand anspielbar.",
+       "es": "Cierto, arriba no hay nadie a quien pasarle."
+      },
+      {
+       "id": "fussball-g2-t04",
+       "wer": "ich",
+       "es": "Di que por eso la salida de balón no funciona.",
+       "modell": "Deshalb funktioniert der Spielaufbau nicht.",
+       "akzeptiert": [
+        "Deshalb funktioniert der Spielaufbau nicht.",
+        "Darum funktioniert der Spielaufbau nicht.",
+        "Deswegen funktioniert der Spielaufbau überhaupt nicht."
+       ],
+       "luecken": [
+        "Spielaufbau"
+       ],
+       "hinweis": "«deshalb» va delante del verbo: Deshalb funktioniert …"
+      },
+      {
+       "id": "fussball-g2-t05",
+       "wer": "p",
+       "de": "Und das Pressing kommt gar nicht erst zustande.",
+       "es": "Y la presión ni siquiera llega a producirse."
+      },
+      {
+       "id": "fussball-g2-t06",
+       "wer": "ich",
+       "es": "Di que tú harías un cambio en el descanso.",
+       "modell": "Ich würde in der Pause wechseln.",
+       "akzeptiert": [
+        "Ich würde in der Pause wechseln.",
+        "In der Pause würde ich wechseln.",
+        "Ich würde gleich in der Pause wechseln."
+       ],
+       "luecken": [
+        "würde",
+        "wechseln"
+       ],
+       "hinweis": "«würde» + infinitivo para lo que harías tú."
+      },
+      {
+       "id": "fussball-g2-t07",
+       "wer": "p",
+       "de": "Und wen würdest du bringen?",
+       "es": "¿Y a quién meterías?"
+      },
+      {
+       "id": "fussball-g2-t08",
+       "wer": "ich",
+       "es": "Di que meterías al mediapunta por el segundo pivote.",
+       "modell": "Ich würde den Zehner für die Doppelsechs bringen.",
+       "akzeptiert": [
+        "Ich würde den Zehner für die Doppelsechs bringen.",
+        "Den Zehner würde ich für die Doppelsechs bringen.",
+        "Ich würde den Zehner statt der Doppelsechs bringen."
+       ],
+       "luecken": [
+        "Zehner",
+        "Doppelsechs"
+       ],
+       "hinweis": "«bringen» = hacer entrar a un jugador."
+      },
+      {
+       "id": "fussball-g2-t09",
+       "wer": "p",
+       "de": "Das wäre mir zu riskant, hinten steht ja kaum jemand.",
+       "es": "A mí eso me parecería arriesgado; atrás casi no hay nadie."
+      },
+      {
+       "id": "fussball-g2-t10",
+       "wer": "ich",
+       "es": "Di que en la segunda parte tenéis que arriesgar más contra el líder.",
+       "modell": "In der zweiten Halbzeit müssen wir gegen den Tabellenführer mehr riskieren.",
+       "akzeptiert": [
+        "In der zweiten Halbzeit müssen wir gegen den Tabellenführer mehr riskieren.",
+        "Gegen den Tabellenführer müssen wir in der zweiten Halbzeit mehr riskieren.",
+        "In der zweiten Halbzeit müssen wir mehr riskieren, gerade gegen den Tabellenführer."
+       ],
+       "luecken": [
+        "zweiten",
+        "riskieren"
+       ],
+       "hinweis": "«müssen» manda el infinitivo al final."
+      },
+      {
+       "id": "fussball-g2-t11",
+       "wer": "p",
+       "de": "Na gut, ich hole uns noch zwei Tee. Gleich geht es weiter.",
+       "es": "Vale, voy a por dos tés. Enseguida sigue."
+      }
+     ]
+    },
+    {
+     "id": "fussball-g3",
+     "nr": 3,
+     "titel": "Nach dem Spiel",
+     "es": "Tras el partido: VAR, manos y tiempo añadido.",
+     "partner": "Tobias, Sitznachbar",
+     "ausdruecke": [
+      {
+       "de": "Der Videobeweis hat",
+       "es": "El VAR ha"
+      },
+      {
+       "de": "ob das Handspiel war",
+       "es": "si fue mano"
+      },
+      {
+       "de": "in der Nachspielzeit",
+       "es": "en el tiempo añadido"
+      },
+      {
+       "de": "war das kein Elfmeter",
+       "es": "eso no era penalti"
+      },
+      {
+       "de": "Am Ende zählt der Punkt",
+       "es": "Al final cuenta el punto"
+      },
+      {
+       "de": "in der Zeitlupe",
+       "es": "en la repetición"
+      }
+     ],
+     "turns": [
+      {
+       "id": "fussball-g3-t01",
+       "wer": "p",
+       "de": "Was für ein Ende! Ich habe gar nicht mehr hingeschaut.",
+       "es": "¡Vaya final! Ya ni miraba."
+      },
+      {
+       "id": "fussball-g3-t02",
+       "wer": "ich",
+       "es": "Di que el VAR anuló el gol.",
+       "modell": "Der Videobeweis hat das Tor zurückgenommen.",
+       "akzeptiert": [
+        "Der Videobeweis hat das Tor zurückgenommen.",
+        "Das Tor ist vom Videobeweis zurückgenommen worden.",
+        "Der Videobeweis hat das Tor wieder zurückgenommen."
+       ],
+       "luecken": [
+        "Videobeweis",
+        "zurückgenommen"
+       ],
+       "hinweis": "Pasiva con «worden» en perfecto: ist … zurückgenommen worden."
+      },
+      {
+       "id": "fussball-g3-t03",
+       "wer": "p",
+       "de": "Und das wegen einer Kleinigkeit am Arm.",
+       "es": "Y por una minucia en el brazo."
+      },
+      {
+       "id": "fussball-g3-t04",
+       "wer": "ich",
+       "es": "Di que solo en la repetición se ve si fue mano.",
+       "modell": "Nur in der Zeitlupe sieht man, ob das Handspiel war.",
+       "akzeptiert": [
+        "Nur in der Zeitlupe sieht man, ob das Handspiel war.",
+        "Erst in der Zeitlupe sieht man, ob das Handspiel war.",
+        "In der Zeitlupe sieht man überhaupt erst, ob das Handspiel war."
+       ],
+       "luecken": [
+        "Zeitlupe",
+        "Handspiel"
+       ],
+       "hinweis": "«ob» introduce la duda; el verbo va al final."
+      },
+      {
+       "id": "fussball-g3-t05",
+       "wer": "p",
+       "de": "Der Schiedsrichter hat sich die Bilder zweimal angesehen.",
+       "es": "El árbitro ha visto las imágenes dos veces."
+      },
+      {
+       "id": "fussball-g3-t06",
+       "wer": "ich",
+       "es": "Di que para ti eso no era penalti.",
+       "modell": "Für mich war das kein Elfmeter.",
+       "akzeptiert": [
+        "Für mich war das kein Elfmeter.",
+        "Das war kein Elfmeter, finde ich.",
+        "Meiner Meinung nach war das kein Elfmeter."
+       ],
+       "luecken": [
+        "Elfmeter"
+       ],
+       "hinweis": "«für mich» = en mi opinión, muy usado al hablar."
+      },
+      {
+       "id": "fussball-g3-t07",
+       "wer": "p",
+       "de": "Dafür hat er ordentlich nachspielen lassen.",
+       "es": "A cambio ha dado bastante añadido."
+      },
+      {
+       "id": "fussball-g3-t08",
+       "wer": "ich",
+       "es": "Di que el empate llegó en el añadido.",
+       "modell": "Der Ausgleich ist in der Nachspielzeit gefallen.",
+       "akzeptiert": [
+        "Der Ausgleich ist in der Nachspielzeit gefallen.",
+        "In der Nachspielzeit ist der Ausgleich gefallen.",
+        "Der Ausgleich fiel erst in der Nachspielzeit."
+       ],
+       "luecken": [
+        "Ausgleich",
+        "Nachspielzeit"
+       ],
+       "hinweis": "Para los goles se usa «fallen»: das Tor fällt."
+      },
+      {
+       "id": "fussball-g3-t09",
+       "wer": "p",
+       "de": "Ein Punkt gegen den Tabellenführer ist trotzdem okay.",
+       "es": "Un punto contra el líder está bien de todos modos."
+      },
+      {
+       "id": "fussball-g3-t10",
+       "wer": "ich",
+       "es": "Di que al final cuenta el punto en la lucha por la permanencia.",
+       "modell": "Am Ende zählt der Punkt im Abstiegskampf.",
+       "akzeptiert": [
+        "Am Ende zählt der Punkt im Abstiegskampf.",
+        "Im Abstiegskampf zählt am Ende der Punkt.",
+        "Am Ende zählt nur der Punkt im Abstiegskampf."
+       ],
+       "luecken": [
+        "zählt",
+        "Abstiegskampf"
+       ],
+       "hinweis": "«es zählt» = lo que cuenta."
+      },
+      {
+       "id": "fussball-g3-t11",
+       "wer": "p",
+       "de": "So sehe ich das auch. Nächste Woche in Birkenau brauchen wir drei.",
+       "es": "Yo lo veo igual. La semana que viene en Birkenau necesitamos tres."
+      },
+      {
+       "id": "fussball-g3-t12",
+       "wer": "ich",
+       "es": "Di que entonces también tienes que estar y pregúntale si vais juntos.",
+       "modell": "Da muss ich auch hin. Fahren wir zusammen?",
+       "akzeptiert": [
+        "Da muss ich auch hin. Fahren wir zusammen?",
+        "Da will ich auch hin. Fahren wir zusammen?",
+        "Dahin muss ich auch. Fahren wir zusammen?"
+       ],
+       "luecken": [
+        "muss",
+        "zusammen"
+       ],
+       "hinweis": "Con verbos de movimiento basta «muss ich hin», sin «fahren»."
+      },
+      {
+       "id": "fussball-g3-t13",
+       "wer": "p",
+       "de": "Klar, ich hole dich um halb zwei ab.",
+       "es": "Claro, te recojo a la una y media."
+      }
+     ]
+    },
+    {
+     "id": "fussball-g4",
+     "nr": 4,
+     "titel": "Verletzungspech",
+     "es": "En el trabajo: la lesión del capitán y cuánto estará fuera.",
+     "partner": "Svenja, Kollegin",
+     "ausdruecke": [
+      {
+       "de": "Hast du es schon gehört",
+       "es": "¿Ya te has enterado?"
+      },
+      {
+       "de": "Die Diagnose steht fest",
+       "es": "El diagnóstico está claro"
+      },
+      {
+       "de": "fällt monatelang aus",
+       "es": "estará meses de baja"
+      },
+      {
+       "de": "Die Reha dauert",
+       "es": "La rehabilitación dura"
+      },
+      {
+       "de": "ins Mannschaftstraining zurück",
+       "es": "de vuelta al entrenamiento con el grupo"
+      },
+      {
+       "de": "wer ihn ersetzt",
+       "es": "quién lo sustituye"
+      },
+      {
+       "de": "ist das bitter",
+       "es": "es duro"
+      }
+     ],
+     "turns": [
+      {
+       "id": "fussball-g4-t01",
+       "wer": "p",
+       "de": "Du schaust ja jedes Spiel. Was ist gestern mit dem Kapitän passiert?",
+       "es": "Tú ves todos los partidos. ¿Qué pasó ayer con el capitán?"
+      },
+      {
+       "id": "fussball-g4-t02",
+       "wer": "ich",
+       "es": "Pregunta si ya se ha enterado del diagnóstico.",
+       "modell": "Hast du es schon gehört? Die Diagnose steht fest.",
+       "akzeptiert": [
+        "Hast du es schon gehört? Die Diagnose steht fest.",
+        "Hast du es schon gehört? Die Diagnose ist da.",
+        "Weißt du es noch nicht? Die Diagnose steht fest."
+       ],
+       "luecken": [
+        "gehört",
+        "Diagnose"
+       ],
+       "hinweis": "«feststehen» = estar decidido: steht fest."
+      },
+      {
+       "id": "fussball-g4-t03",
+       "wer": "p",
+       "de": "Nein, erzähl! Gestern hieß es nur, er muss ins Krankenhaus.",
+       "es": "No, ¡cuenta! Ayer solo decían que tenía que ir al hospital."
+      },
+      {
+       "id": "fussball-g4-t04",
+       "wer": "ich",
+       "es": "Di que es rotura de ligamento cruzado y que estará meses de baja.",
+       "modell": "Es ist ein Kreuzbandriss, er fällt monatelang aus.",
+       "akzeptiert": [
+        "Es ist ein Kreuzbandriss, er fällt monatelang aus.",
+        "Er hat einen Kreuzbandriss und fällt monatelang aus.",
+        "Die Ärzte sagen Kreuzbandriss, er fällt monatelang aus."
+       ],
+       "luecken": [
+        "Kreuzbandriss",
+        "monatelang"
+       ],
+       "hinweis": "«ausfallen» = causar baja: fällt … aus."
+      },
+      {
+       "id": "fussball-g4-t05",
+       "wer": "p",
+       "de": "Oje. Bei meinem Bruder hat das ewig gedauert.",
+       "es": "Uy. A mi hermano eso le duró una eternidad."
+      },
+      {
+       "id": "fussball-g4-t06",
+       "wer": "ich",
+       "es": "Di que la rehabilitación suele durar medio año.",
+       "modell": "Die Reha dauert meistens ein halbes Jahr.",
+       "akzeptiert": [
+        "Die Reha dauert meistens ein halbes Jahr.",
+        "Die Reha dauert normalerweise ein halbes Jahr.",
+        "Meistens dauert die Reha ein halbes Jahr."
+       ],
+       "luecken": [
+        "Reha",
+        "halbes"
+       ],
+       "hinweis": "«ein halbes Jahr» = medio año, con «halb» declinado."
+      },
+      {
+       "id": "fussball-g4-t07",
+       "wer": "p",
+       "de": "Und danach ist man ja noch nicht sofort wieder fit.",
+       "es": "Y después todavía no se está en forma enseguida."
+      },
+      {
+       "id": "fussball-g4-t08",
+       "wer": "ich",
+       "es": "Di que primero viene la readaptación y que luego vuelve al grupo.",
+       "modell": "Erst kommt das Aufbautraining, dann kehrt er ins Mannschaftstraining zurück.",
+       "akzeptiert": [
+        "Erst kommt das Aufbautraining, dann kehrt er ins Mannschaftstraining zurück.",
+        "Zuerst kommt das Aufbautraining, danach kehrt er ins Mannschaftstraining zurück.",
+        "Nach dem Aufbautraining kehrt er ins Mannschaftstraining zurück."
+       ],
+       "luecken": [
+        "Aufbautraining",
+        "zurück"
+       ],
+       "hinweis": "«zurückkehren»: kehrt … zurück, con «in + acusativo»."
+      },
+      {
+       "id": "fussball-g4-t09",
+       "wer": "p",
+       "de": "Und wer spielt jetzt hinten in der Innenverteidigung?",
+       "es": "¿Y quién juega ahora atrás en el centro de la defensa?"
+      },
+      {
+       "id": "fussball-g4-t10",
+       "wer": "ich",
+       "es": "Di que todavía no se sabe quién lo sustituye.",
+       "modell": "Es ist noch nicht klar, wer ihn ersetzt.",
+       "akzeptiert": [
+        "Es ist noch nicht klar, wer ihn ersetzt.",
+        "Noch ist nicht klar, wer ihn ersetzt.",
+        "Man weiß noch nicht, wer ihn ersetzt."
+       ],
+       "luecken": [
+        "klar",
+        "ersetzt"
+       ],
+       "hinweis": "«ersetzen» = sustituir a una persona, con acusativo."
+      },
+      {
+       "id": "fussball-g4-t11",
+       "wer": "p",
+       "de": "Vielleicht holen sie jemanden im Transferfenster?",
+       "es": "¿A lo mejor fichan a alguien en el mercado?"
+      },
+      {
+       "id": "fussball-g4-t12",
+       "wer": "ich",
+       "es": "Di que la plantilla es demasiado corta para la semana inglesa.",
+       "modell": "Der Kader ist zu dünn für die englische Woche.",
+       "akzeptiert": [
+        "Der Kader ist zu dünn für die englische Woche.",
+        "Für die englische Woche ist der Kader zu dünn.",
+        "Der Kader ist für die englische Woche einfach zu dünn."
+       ],
+       "luecken": [
+        "Kader",
+        "englische"
+       ],
+       "hinweis": "«dünn» para una plantilla corta; «englische Woche» con tres partidos."
+      },
+      {
+       "id": "fussball-g4-t13",
+       "wer": "p",
+       "de": "Dann werden die Jungen aus der zweiten Mannschaft hochgezogen.",
+       "es": "Entonces subirán a los jóvenes del filial."
+      },
+      {
+       "id": "fussball-g4-t14",
+       "wer": "ich",
+       "es": "Di que es duro para el propio capitán, porque quería renovar.",
+       "modell": "Für den Kapitän selbst ist das bitter, weil er verlängern wollte.",
+       "akzeptiert": [
+        "Für den Kapitän selbst ist das bitter, weil er verlängern wollte.",
+        "Das ist bitter für den Kapitän selbst, weil er verlängern wollte.",
+        "Für ihn selbst ist das bitter, weil er seinen Vertrag verlängern wollte."
+       ],
+       "luecken": [
+        "bitter",
+        "verlängern"
+       ],
+       "hinweis": "«weil» con el verbo modal al final: … verlängern wollte."
+      },
+      {
+       "id": "fussball-g4-t15",
+       "wer": "p",
+       "de": "Das wird der Verein hoffentlich trotzdem machen.",
+       "es": "Espero que el club lo haga igualmente."
+      },
+      {
+       "id": "fussball-g4-t16",
+       "wer": "ich",
+       "es": "Di que si no renuevan, en verano podrá irse libre.",
+       "modell": "Wenn sie nicht verlängern, kann er im Sommer ablösefrei wechseln.",
+       "akzeptiert": [
+        "Wenn sie nicht verlängern, kann er im Sommer ablösefrei wechseln.",
+        "Verlängern sie nicht, kann er im Sommer ablösefrei wechseln.",
+        "Wenn sie nicht verlängern, darf er im Sommer ablösefrei wechseln."
+       ],
+       "luecken": [
+        "verlängern",
+        "ablösefrei"
+       ],
+       "hinweis": "«ablösefrei wechseln» = cambiar de club sin traspaso."
+      },
+      {
+       "id": "fussball-g4-t17",
+       "wer": "p",
+       "de": "Schade wäre es. Komm, die Pause ist gleich vorbei.",
+       "es": "Sería una pena. Venga, que se acaba la pausa."
+      }
+     ]
+    },
+    {
+     "id": "fussball-g5",
+     "nr": 5,
+     "titel": "Der Trainer muss gehen",
+     "es": "Con el vecino: destitución, interino y sucesor.",
+     "partner": "Herr Pohlmann, Nachbar",
+     "ausdruecke": [
+      {
+       "de": "wurde gestern Abend entlassen",
+       "es": "fue destituido ayer por la tarde"
+      },
+      {
+       "de": "Das kam nicht überraschend",
+       "es": "No fue una sorpresa"
+      },
+      {
+       "de": "steht selbst unter Druck",
+       "es": "está él mismo bajo presión"
+      },
+      {
+       "de": "übernimmt der Interimstrainer",
+       "es": "se hace cargo el interino"
+      },
+      {
+       "de": "als Nachfolger gehandelt",
+       "es": "suena como sucesor"
+      },
+      {
+       "de": "Ich hätte ihm mehr Zeit gegeben",
+       "es": "Yo le habría dado más tiempo"
+      },
+      {
+       "de": "auf der Pressekonferenz",
+       "es": "en la rueda de prensa"
+      }
+     ],
+     "turns": [
+      {
+       "id": "fussball-g5-t01",
+       "wer": "p",
+       "de": "Guten Tag! Haben Sie die Zeitung von heute schon gesehen?",
+       "es": "¡Buenos días! ¿Ha visto ya el periódico de hoy?"
+      },
+      {
+       "id": "fussball-g5-t02",
+       "wer": "ich",
+       "es": "Saluda y di que el entrenador fue destituido ayer por la tarde.",
+       "modell": "Guten Tag! Ja, der Trainer wurde gestern Abend entlassen.",
+       "akzeptiert": [
+        "Guten Tag! Ja, der Trainer wurde gestern Abend entlassen.",
+        "Guten Tag! Ja, gestern Abend wurde der Trainer entlassen.",
+        "Guten Tag! Ja, man hat den Trainer gestern Abend entlassen."
+       ],
+       "luecken": [
+        "Trainer",
+        "entlassen"
+       ],
+       "hinweis": "Pasiva en pretérito: wurde … entlassen."
+      },
+      {
+       "id": "fussball-g5-t03",
+       "wer": "p",
+       "de": "Nach drei Spielen ohne Sieg war das zu erwarten.",
+       "es": "Tras tres partidos sin ganar era de esperar."
+      },
+      {
+       "id": "fussball-g5-t04",
+       "wer": "ich",
+       "es": "Di que no fue una sorpresa, pero que la plantilla tampoco es buena.",
+       "modell": "Das kam nicht überraschend, aber der Kader ist eben auch nicht gut.",
+       "akzeptiert": [
+        "Das kam nicht überraschend, aber der Kader ist eben auch nicht gut.",
+        "Überraschend kam das nicht, aber der Kader ist auch nicht gut.",
+        "Das kam nicht überraschend, nur ist der Kader eben auch nicht gut."
+       ],
+       "luecken": [
+        "überraschend",
+        "Kader"
+       ],
+       "hinweis": "«eben» suaviza y expresa resignación."
+      },
+      {
+       "id": "fussball-g5-t05",
+       "wer": "p",
+       "de": "Da haben Sie recht. Eingekauft hat ja der Sportdirektor.",
+       "es": "En eso tiene razón. Quien fichó fue el director deportivo."
+      },
+      {
+       "id": "fussball-g5-t06",
+       "wer": "ich",
+       "es": "Di que el director deportivo está él mismo bajo presión.",
+       "modell": "Der Sportdirektor steht selbst unter Druck.",
+       "akzeptiert": [
+        "Der Sportdirektor steht selbst unter Druck.",
+        "Der Sportdirektor steht ja selbst unter Druck.",
+        "Unter Druck steht der Sportdirektor selbst."
+       ],
+       "luecken": [
+        "Sportdirektor",
+        "Druck"
+       ],
+       "hinweis": "«unter Druck stehen» = estar bajo presión."
+      },
+      {
+       "id": "fussball-g5-t07",
+       "wer": "p",
+       "de": "Und wer macht jetzt das Training?",
+       "es": "¿Y quién dirige ahora los entrenamientos?"
+      },
+      {
+       "id": "fussball-g5-t08",
+       "wer": "ich",
+       "es": "Di que hasta el parón se hace cargo el interino.",
+       "modell": "Bis zur Länderspielpause übernimmt der Interimstrainer.",
+       "akzeptiert": [
+        "Bis zur Länderspielpause übernimmt der Interimstrainer.",
+        "Der Interimstrainer übernimmt bis zur Länderspielpause.",
+        "Bis zur Länderspielpause macht es der Interimstrainer."
+       ],
+       "luecken": [
+        "Länderspielpause",
+        "Interimstrainer"
+       ],
+       "hinweis": "«übernehmen» = hacerse cargo."
+      },
+      {
+       "id": "fussball-g5-t09",
+       "wer": "p",
+       "de": "Der kommt aus der eigenen Jugend, oder?",
+       "es": "Viene de la cantera, ¿no?"
+      },
+      {
+       "id": "fussball-g5-t10",
+       "wer": "ich",
+       "es": "Confirma y di que ya ha subido al filial.",
+       "modell": "Genau, er ist mit der zweiten Mannschaft schon aufgestiegen.",
+       "akzeptiert": [
+        "Genau, er ist mit der zweiten Mannschaft schon aufgestiegen.",
+        "Ja genau, mit der zweiten Mannschaft ist er schon aufgestiegen.",
+        "Richtig, er ist mit der zweiten Mannschaft schon aufgestiegen."
+       ],
+       "luecken": [
+        "zweiten",
+        "aufgestiegen"
+       ],
+       "hinweis": "«aufsteigen» con «sein»: ist … aufgestiegen."
+      },
+      {
+       "id": "fussball-g5-t11",
+       "wer": "p",
+       "de": "Und in der Zeitung steht noch ein anderer Name.",
+       "es": "Y en el periódico sale otro nombre más."
+      },
+      {
+       "id": "fussball-g5-t12",
+       "wer": "ich",
+       "es": "Di que se habla de un entrenador de segunda como sucesor.",
+       "modell": "Ein Zweitligatrainer wird als Nachfolger gehandelt.",
+       "akzeptiert": [
+        "Ein Zweitligatrainer wird als Nachfolger gehandelt.",
+        "Als Nachfolger wird ein Zweitligatrainer gehandelt.",
+        "Man handelt einen Zweitligatrainer als Nachfolger."
+       ],
+       "luecken": [
+        "Nachfolger",
+        "gehandelt"
+       ],
+       "hinweis": "«gehandelt werden als» = sonar para un puesto."
+      },
+      {
+       "id": "fussball-g5-t13",
+       "wer": "p",
+       "de": "Mir tut der Entlassene trotzdem leid.",
+       "es": "A mí el destituido me da pena de todos modos."
+      },
+      {
+       "id": "fussball-g5-t14",
+       "wer": "ich",
+       "es": "Di que tú le habrías dado más tiempo porque los jóvenes jugaban bien.",
+       "modell": "Ich hätte ihm mehr Zeit gegeben, weil die Jungen gut gespielt haben.",
+       "akzeptiert": [
+        "Ich hätte ihm mehr Zeit gegeben, weil die Jungen gut gespielt haben.",
+        "Ich hätte ihm mehr Zeit gegeben, denn die Jungen haben gut gespielt.",
+        "Mehr Zeit hätte ich ihm gegeben, weil die Jungen gut gespielt haben."
+       ],
+       "luecken": [
+        "hätte",
+        "gespielt"
+       ],
+       "hinweis": "Konjunktiv II del pasado: hätte … gegeben."
+      },
+      {
+       "id": "fussball-g5-t15",
+       "wer": "p",
+       "de": "Was sagt der Verein denn offiziell dazu?",
+       "es": "¿Y qué dice el club oficialmente?"
+      },
+      {
+       "id": "fussball-g5-t16",
+       "wer": "ich",
+       "es": "Di que en la rueda de prensa hablaron de un nuevo comienzo.",
+       "modell": "Auf der Pressekonferenz haben sie von einem Neuanfang gesprochen.",
+       "akzeptiert": [
+        "Auf der Pressekonferenz haben sie von einem Neuanfang gesprochen.",
+        "Auf der Pressekonferenz war von einem Neuanfang die Rede.",
+        "Bei der Pressekonferenz haben sie von einem Neuanfang gesprochen."
+       ],
+       "luecken": [
+        "Pressekonferenz",
+        "Neuanfang"
+       ],
+       "hinweis": "«von etwas sprechen» = hablar de algo."
+      },
+      {
+       "id": "fussball-g5-t17",
+       "wer": "p",
+       "de": "Das sagen sie immer. Einen schönen Tag noch!",
+       "es": "Eso lo dicen siempre. ¡Que tenga buen día!"
+      }
+     ]
+    },
+    {
+     "id": "fussball-g6",
+     "nr": 6,
+     "titel": "Der Transfer",
+     "es": "En el trabajo: renovación, traspaso, cesión y cláusula.",
+     "partner": "Svenja, Kollegin",
+     "ausdruecke": [
+      {
+       "de": "den neuen Vertrag noch nicht unterschrieben",
+       "es": "todavía no ha firmado el nuevo contrato"
+      },
+      {
+       "de": "Sie streiten über die Laufzeit",
+       "es": "Discuten sobre la duración"
+      },
+      {
+       "de": "sonst gibt es keine Ablöse",
+       "es": "si no, no hay traspaso"
+      },
+      {
+       "de": "Eine Leihe mit Kaufoption",
+       "es": "Una cesión con opción de compra"
+      },
+      {
+       "de": "Mit einer Ausstiegsklausel",
+       "es": "Con una cláusula de salida"
+      },
+      {
+       "de": "Das Transferfenster schließt",
+       "es": "El mercado cierra"
+      }
+     ],
+     "turns": [
+      {
+       "id": "fussball-g6-t01",
+       "wer": "p",
+       "de": "Du, in der Zeitung steht, unser Zehner wechselt im Sommer.",
+       "es": "Oye, en el periódico dicen que nuestro mediapunta se va en verano."
+      },
+      {
+       "id": "fussball-g6-t02",
+       "wer": "ich",
+       "es": "Di que todavía no ha firmado el nuevo contrato.",
+       "modell": "Er hat den neuen Vertrag noch nicht unterschrieben.",
+       "akzeptiert": [
+        "Er hat den neuen Vertrag noch nicht unterschrieben.",
+        "Den neuen Vertrag hat er noch nicht unterschrieben.",
+        "Er hat den neuen Vertrag bis jetzt noch nicht unterschrieben."
+       ],
+       "luecken": [
+        "Vertrag",
+        "unterschrieben"
+       ],
+       "hinweis": "Perfecto con «haben»: hat … unterschrieben."
+      },
+      {
+       "id": "fussball-g6-t03",
+       "wer": "p",
+       "de": "Und woran hängt es?",
+       "es": "¿Y de qué depende?"
+      },
+      {
+       "id": "fussball-g6-t04",
+       "wer": "ich",
+       "es": "Di que discuten sobre la duración del contrato.",
+       "modell": "Sie streiten über die Laufzeit.",
+       "akzeptiert": [
+        "Sie streiten über die Laufzeit.",
+        "Über die Laufzeit streiten sie noch.",
+        "Sie streiten sich über die Laufzeit."
+       ],
+       "luecken": [
+        "Laufzeit"
+       ],
+       "hinweis": "«streiten über» + acusativo: über die Laufzeit."
+      },
+      {
+       "id": "fussball-g6-t05",
+       "wer": "p",
+       "de": "Wie lange will der Verein ihn denn binden?",
+       "es": "¿Por cuánto tiempo lo quiere atar el club?"
+      },
+      {
+       "id": "fussball-g6-t06",
+       "wer": "ich",
+       "es": "Di que el club quiere tres años y él solo dos.",
+       "modell": "Der Verein will drei Jahre, er nur zwei.",
+       "akzeptiert": [
+        "Der Verein will drei Jahre, er nur zwei.",
+        "Der Verein will drei Jahre und er nur zwei.",
+        "Drei Jahre will der Verein, er nur zwei."
+       ],
+       "luecken": [
+        "Jahre",
+        "zwei"
+       ],
+       "hinweis": "En la segunda parte se ahorra el verbo: er nur zwei."
+      },
+      {
+       "id": "fussball-g6-t07",
+       "wer": "p",
+       "de": "Und wenn er am Ende gar nicht unterschreibt?",
+       "es": "¿Y si al final no firma?"
+      },
+      {
+       "id": "fussball-g6-t08",
+       "wer": "ich",
+       "es": "Di que entonces el club tiene que venderlo ahora, porque si no no hay traspaso.",
+       "modell": "Dann muss der Verein ihn jetzt verkaufen, sonst gibt es keine Ablöse.",
+       "akzeptiert": [
+        "Dann muss der Verein ihn jetzt verkaufen, sonst gibt es keine Ablöse.",
+        "Dann muss ihn der Verein jetzt verkaufen, sonst gibt es keine Ablöse.",
+        "Dann verkauft ihn der Verein besser jetzt, sonst gibt es keine Ablöse."
+       ],
+       "luecken": [
+        "verkaufen",
+        "Ablöse"
+       ],
+       "hinweis": "«die Ablöse» = el traspaso que paga el club comprador."
+      },
+      {
+       "id": "fussball-g6-t09",
+       "wer": "p",
+       "de": "Wie hoch wäre die denn ungefähr?",
+       "es": "¿Y de cuánto sería más o menos?"
+      },
+      {
+       "id": "fussball-g6-t10",
+       "wer": "ich",
+       "es": "Di que se habla de ocho millones.",
+       "modell": "Es ist von acht Millionen die Rede.",
+       "akzeptiert": [
+        "Es ist von acht Millionen die Rede.",
+        "Man spricht von acht Millionen.",
+        "Im Gespräch sind acht Millionen."
+       ],
+       "luecken": [
+        "Millionen"
+       ],
+       "hinweis": "«es ist von … die Rede» = se habla de…"
+      },
+      {
+       "id": "fussball-g6-t11",
+       "wer": "p",
+       "de": "Für unsere Verhältnisse ist das richtig viel Geld.",
+       "es": "Para lo nuestro, eso es muchísimo dinero."
+      },
+      {
+       "id": "fussball-g6-t12",
+       "wer": "ich",
+       "es": "Di que una cesión con opción de compra sería mejor para todos.",
+       "modell": "Eine Leihe mit Kaufoption wäre für alle besser.",
+       "akzeptiert": [
+        "Eine Leihe mit Kaufoption wäre für alle besser.",
+        "Für alle wäre eine Leihe mit Kaufoption besser.",
+        "Besser wäre eine Leihe mit Kaufoption für alle."
+       ],
+       "luecken": [
+        "Leihe",
+        "Kaufoption"
+       ],
+       "hinweis": "«wäre» para lo hipotético."
+      },
+      {
+       "id": "fussball-g6-t13",
+       "wer": "p",
+       "de": "Dann spielt er aber ein Jahr lang woanders.",
+       "es": "Pero entonces juega un año en otro sitio."
+      },
+      {
+       "id": "fussball-g6-t14",
+       "wer": "ich",
+       "es": "Di que con una cláusula de salida se irá pronto de todos modos.",
+       "modell": "Mit einer Ausstiegsklausel ist er sowieso bald weg.",
+       "akzeptiert": [
+        "Mit einer Ausstiegsklausel ist er sowieso bald weg.",
+        "Mit einer Ausstiegsklausel geht er sowieso bald.",
+        "Er ist mit einer Ausstiegsklausel sowieso bald weg."
+       ],
+       "luecken": [
+        "Ausstiegsklausel",
+        "weg"
+       ],
+       "hinweis": "«weg sein» = haberse ido, muy coloquial."
+      },
+      {
+       "id": "fussball-g6-t15",
+       "wer": "p",
+       "de": "Steht so etwas denn wirklich im Vertrag?",
+       "es": "¿De verdad hay algo así en el contrato?"
+      },
+      {
+       "id": "fussball-g6-t16",
+       "wer": "ich",
+       "es": "Di que su agente la exige.",
+       "modell": "Sein Berater verlangt sie.",
+       "akzeptiert": [
+        "Sein Berater verlangt sie.",
+        "Sein Berater verlangt so eine Klausel.",
+        "Die verlangt sein Berater."
+       ],
+       "luecken": [
+        "Berater",
+        "verlangt"
+       ],
+       "hinweis": "«der Berater» = el agente del jugador."
+      },
+      {
+       "id": "fussball-g6-t17",
+       "wer": "p",
+       "de": "Typisch. Am Ende entscheidet sowieso das Geld.",
+       "es": "Típico. Al final decide el dinero de todas formas."
+      },
+      {
+       "id": "fussball-g6-t18",
+       "wer": "ich",
+       "es": "Di que a ti te gustaría más que al final se quede.",
+       "modell": "Mir wäre es am liebsten, wenn er am Ende bleibt.",
+       "akzeptiert": [
+        "Mir wäre es am liebsten, wenn er am Ende bleibt.",
+        "Am liebsten wäre es mir, wenn er am Ende bleibt.",
+        "Mir wäre es am liebsten, er bleibt am Ende."
+       ],
+       "luecken": [
+        "liebsten",
+        "bleibt"
+       ],
+       "hinweis": "«mir wäre es am liebsten» = lo que más me gustaría."
+      },
+      {
+       "id": "fussball-g6-t19",
+       "wer": "p",
+       "de": "Mal sehen, es ist ja noch nichts entschieden.",
+       "es": "Ya veremos, todavía no hay nada decidido."
+      },
+      {
+       "id": "fussball-g6-t20",
+       "wer": "ich",
+       "es": "Di que el mercado cierra el 31 de agosto y que hasta entonces habrá rumores cada día.",
+       "modell": "Das Transferfenster schließt am 31. August, bis dahin gibt es jeden Tag Gerüchte.",
+       "akzeptiert": [
+        "Das Transferfenster schließt am 31. August, bis dahin gibt es jeden Tag Gerüchte.",
+        "Am 31. August schließt das Transferfenster, bis dahin gibt es jeden Tag Gerüchte.",
+        "Das Transferfenster schließt erst am 31. August, bis dahin gibt es jeden Tag Gerüchte."
+       ],
+       "luecken": [
+        "Transferfenster",
+        "Gerüchte"
+       ],
+       "hinweis": "«bis dahin» = hasta entonces."
+      },
+      {
+       "id": "fussball-g6-t21",
+       "wer": "p",
+       "de": "Da hast du leider recht. So, ich muss weiter.",
+       "es": "En eso tienes razón, por desgracia. Bueno, tengo que seguir."
+      }
+     ]
+    },
+    {
+     "id": "fussball-g7",
+     "nr": 7,
+     "titel": "Taktik",
+     "es": "Táctica: línea de tres o de cuatro, presión y papeles en el centro.",
+     "partner": "Tobias, Sitznachbar",
+     "ausdruecke": [
+      {
+       "de": "hinten eine Überzahl",
+       "es": "superioridad atrás"
+      },
+      {
+       "de": "wäre die Viererkette besser",
+       "es": "sería mejor la línea de cuatro"
+      },
+      {
+       "de": "fehlt das Pressing vorne",
+       "es": "falta la presión arriba"
+      },
+      {
+       "de": "sichert vor der Abwehr ab",
+       "es": "cubre delante de la defensa"
+      },
+      {
+       "de": "Manndeckung über das ganze Feld",
+       "es": "marcaje al hombre por todo el campo"
+      },
+      {
+       "de": "sofort Gegenpressing",
+       "es": "contrapresión inmediata"
+      },
+      {
+       "de": "einen laufstarken Kader",
+       "es": "una plantilla con mucho fondo"
+      }
+     ],
+     "turns": [
+      {
+       "id": "fussball-g7-t01",
+       "wer": "p",
+       "de": "Sag mal, warum spielen wir eigentlich immer mit Dreierkette?",
+       "es": "Oye, ¿por qué jugamos siempre con línea de tres?"
+      },
+      {
+       "id": "fussball-g7-t02",
+       "wer": "ich",
+       "es": "Di que el entrenador quiere tener superioridad atrás.",
+       "modell": "Der Trainer will hinten eine Überzahl haben.",
+       "akzeptiert": [
+        "Der Trainer will hinten eine Überzahl haben.",
+        "Der Trainer möchte hinten eine Überzahl haben.",
+        "Hinten will der Trainer eine Überzahl haben."
+       ],
+       "luecken": [
+        "Überzahl"
+       ],
+       "hinweis": "«in Überzahl sein» o «eine Überzahl haben» = tener uno más."
+      },
+      {
+       "id": "fussball-g7-t03",
+       "wer": "p",
+       "de": "Gegen zwei Stürmer verstehe ich das ja noch.",
+       "es": "Contra dos delanteros todavía lo entiendo."
+      },
+      {
+       "id": "fussball-g7-t04",
+       "wer": "ich",
+       "es": "Di que contra un solo delantero sería mejor la línea de cuatro.",
+       "modell": "Gegen einen Stürmer wäre die Viererkette besser.",
+       "akzeptiert": [
+        "Gegen einen Stürmer wäre die Viererkette besser.",
+        "Gegen nur einen Stürmer wäre die Viererkette besser.",
+        "Bei einem Stürmer wäre die Viererkette besser."
+       ],
+       "luecken": [
+        "Stürmer",
+        "Viererkette"
+       ],
+       "hinweis": "«die Viererkette» = la línea de cuatro."
+      },
+      {
+       "id": "fussball-g7-t05",
+       "wer": "p",
+       "de": "Und was ist mit den Außenbahnen?",
+       "es": "¿Y qué pasa con las bandas?"
+      },
+      {
+       "id": "fussball-g7-t06",
+       "wer": "ich",
+       "es": "Di que los carrileros tienen que subir y bajar todo el partido.",
+       "modell": "Die Schienenspieler müssen das ganze Spiel hoch und runter.",
+       "akzeptiert": [
+        "Die Schienenspieler müssen das ganze Spiel hoch und runter.",
+        "Die Schienenspieler müssen das ganze Spiel rauf und runter.",
+        "Das ganze Spiel müssen die Schienenspieler hoch und runter."
+       ],
+       "luecken": [
+        "Schienenspieler",
+        "Spiel"
+       ],
+       "hinweis": "Con «müssen» se puede dejar el movimiento sin verbo: müssen hoch und runter."
+      },
+      {
+       "id": "fussball-g7-t07",
+       "wer": "p",
+       "de": "Deshalb sind sie nach siebzig Minuten platt.",
+       "es": "Por eso están fundidos a los setenta minutos."
+      },
+      {
+       "id": "fussball-g7-t08",
+       "wer": "ich",
+       "es": "Di que luego falta la presión arriba.",
+       "modell": "Danach fehlt das Pressing vorne.",
+       "akzeptiert": [
+        "Danach fehlt das Pressing vorne.",
+        "Dann fehlt das Pressing vorne.",
+        "Danach fehlt vorne das Pressing."
+       ],
+       "luecken": [
+        "Pressing"
+       ],
+       "hinweis": "«fehlen» = faltar, con el sujeto en nominativo."
+      },
+      {
+       "id": "fussball-g7-t09",
+       "wer": "p",
+       "de": "Mir ist auch nicht klar, wer im Mittelfeld welche Rolle hat.",
+       "es": "Tampoco tengo claro quién tiene qué papel en el centro."
+      },
+      {
+       "id": "fussball-g7-t10",
+       "wer": "ich",
+       "es": "Di que el pivote cubre delante de la defensa.",
+       "modell": "Der Sechser sichert vor der Abwehr ab.",
+       "akzeptiert": [
+        "Der Sechser sichert vor der Abwehr ab.",
+        "Vor der Abwehr sichert der Sechser ab.",
+        "Der Sechser sichert immer vor der Abwehr ab."
+       ],
+       "luecken": [
+        "Sechser",
+        "Abwehr"
+       ],
+       "hinweis": "«absichern»: sichert … ab, verbo separable."
+      },
+      {
+       "id": "fussball-g7-t11",
+       "wer": "p",
+       "de": "Und der Zweite im Mittelfeld?",
+       "es": "¿Y el segundo del centro?"
+      },
+      {
+       "id": "fussball-g7-t12",
+       "wer": "ich",
+       "es": "Di que el interior conduce el juego y busca los cambios de banda.",
+       "modell": "Der Achter treibt das Spiel und sucht die Verlagerung.",
+       "akzeptiert": [
+        "Der Achter treibt das Spiel und sucht die Verlagerung.",
+        "Der Achter treibt das Spiel und sucht immer die Verlagerung.",
+        "Das Spiel treibt der Achter und sucht die Verlagerung."
+       ],
+       "luecken": [
+        "Achter",
+        "Verlagerung"
+       ],
+       "hinweis": "«die Verlagerung» = el cambio de orientación."
+      },
+      {
+       "id": "fussball-g7-t13",
+       "wer": "p",
+       "de": "Der Zehner bleibt dann ganz vorne, oder?",
+       "es": "El mediapunta se queda arriba del todo, ¿no?"
+      },
+      {
+       "id": "fussball-g7-t14",
+       "wer": "ich",
+       "es": "Confirma y di que cierra al central que lleva el balón.",
+       "modell": "Genau, und er stellt den Innenverteidiger mit Ball zu.",
+       "akzeptiert": [
+        "Genau, und er stellt den Innenverteidiger mit Ball zu.",
+        "Genau, er stellt den Innenverteidiger mit Ball zu.",
+        "Richtig, und er stellt den Innenverteidiger mit Ball zu."
+       ],
+       "luecken": [
+        "Innenverteidiger",
+        "zu"
+       ],
+       "hinweis": "«zustellen» = cerrar el camino: stellt … zu."
+      },
+      {
+       "id": "fussball-g7-t15",
+       "wer": "p",
+       "de": "Beim Gegner läuft das alles irgendwie flüssiger.",
+       "es": "En el rival todo eso sale más fluido."
+      },
+      {
+       "id": "fussball-g7-t16",
+       "wer": "ich",
+       "es": "Di que ellos juegan con marcaje al hombre por todo el campo.",
+       "modell": "Sie spielen Manndeckung über das ganze Feld.",
+       "akzeptiert": [
+        "Sie spielen Manndeckung über das ganze Feld.",
+        "Die spielen Manndeckung über das ganze Feld.",
+        "Sie spielen eine Manndeckung über das ganze Feld."
+       ],
+       "luecken": [
+        "Manndeckung",
+        "Feld"
+       ],
+       "hinweis": "«die Manndeckung» = marcaje individual."
+      },
+      {
+       "id": "fussball-g7-t17",
+       "wer": "p",
+       "de": "Und was machen sie bei Ballverlust?",
+       "es": "¿Y qué hacen cuando pierden el balón?"
+      },
+      {
+       "id": "fussball-g7-t18",
+       "wer": "ich",
+       "es": "Di que tras perder el balón hacen contrapresión inmediata.",
+       "modell": "Nach dem Ballverlust machen sie sofort Gegenpressing.",
+       "akzeptiert": [
+        "Nach dem Ballverlust machen sie sofort Gegenpressing.",
+        "Nach Ballverlust machen sie sofort Gegenpressing.",
+        "Sie machen nach dem Ballverlust sofort Gegenpressing."
+       ],
+       "luecken": [
+        "Ballverlust",
+        "Gegenpressing"
+       ],
+       "hinweis": "«nach» siempre con dativo: nach dem Ballverlust."
+      },
+      {
+       "id": "fussball-g7-t19",
+       "wer": "p",
+       "de": "Das müssten wir auch einmal probieren.",
+       "es": "Eso deberíamos probarlo nosotros también."
+      },
+      {
+       "id": "fussball-g7-t20",
+       "wer": "ich",
+       "es": "Di que para eso hace falta una plantilla con mucho fondo físico.",
+       "modell": "Dafür braucht man einen laufstarken Kader.",
+       "akzeptiert": [
+        "Dafür braucht man einen laufstarken Kader.",
+        "Dazu braucht man einen laufstarken Kader.",
+        "Dafür braucht man aber einen laufstarken Kader."
+       ],
+       "luecken": [
+        "laufstarken",
+        "Kader"
+       ],
+       "hinweis": "«laufstark» = que corre mucho; adjetivo delante con terminación -en."
+      },
+      {
+       "id": "fussball-g7-t21",
+       "wer": "p",
+       "de": "Stimmt. Vielleicht in der nächsten Saison.",
+       "es": "Cierto. Quizá la próxima temporada."
+      }
+     ]
+    },
+    {
+     "id": "fussball-g8",
+     "nr": 8,
+     "titel": "Höreranruf im Radio",
+     "es": "Llamada a la radio: mi opinión sobre la lucha por la permanencia.",
+     "partner": "Sven Kirchner, Moderator",
+     "ausdruecke": [
+      {
+       "de": "über den Abstiegskampf sprechen",
+       "es": "hablar de la lucha por la permanencia"
+      },
+      {
+       "de": "sind viel zu wenig",
+       "es": "son demasiado pocos"
+      },
+      {
+       "de": "war die Abwehr noch gesund",
+       "es": "la defensa aún estaba sana"
+      },
+      {
+       "de": "Ich hätte einen Innenverteidiger geholt",
+       "es": "Yo habría fichado un central"
+      },
+      {
+       "de": "wurde trotzdem viel bezahlt",
+       "es": "se pagó mucho igualmente"
+      },
+      {
+       "de": "hilft niemandem",
+       "es": "no ayuda a nadie"
+      },
+      {
+       "de": "Die direkten Duelle",
+       "es": "Los duelos directos"
+      },
+      {
+       "de": "ist da etwas zu holen",
+       "es": "hay algo que rascar"
+      }
+     ],
+     "turns": [
+      {
+       "id": "fussball-g8-t01",
+       "wer": "p",
+       "de": "Guten Abend, Sie sind im Studio. Worum geht es Ihnen heute?",
+       "es": "Buenas tardes, está usted en el estudio. ¿De qué quiere hablar hoy?"
+      },
+      {
+       "id": "fussball-g8-t02",
+       "wer": "ich",
+       "es": "Saluda y di que quieres hablar de la lucha por la permanencia.",
+       "modell": "Guten Abend! Ich möchte über den Abstiegskampf sprechen.",
+       "akzeptiert": [
+        "Guten Abend! Ich möchte über den Abstiegskampf sprechen.",
+        "Guten Abend! Ich will über den Abstiegskampf sprechen.",
+        "Guten Abend! Ich möchte heute über den Abstiegskampf sprechen."
+       ],
+       "luecken": [
+        "Abstiegskampf",
+        "sprechen"
+       ],
+       "hinweis": "«über etwas sprechen» + acusativo."
+      },
+      {
+       "id": "fussball-g8-t03",
+       "wer": "p",
+       "de": "Bitte sehr. Wie sehen Sie die Lage Ihres Vereins?",
+       "es": "Adelante. ¿Cómo ve la situación de su club?"
+      },
+      {
+       "id": "fussball-g8-t04",
+       "wer": "ich",
+       "es": "Di que cuatro puntos de ventaja sobre la promoción son demasiado pocos.",
+       "modell": "Vier Punkte Vorsprung auf den Relegationsplatz sind viel zu wenig.",
+       "akzeptiert": [
+        "Vier Punkte Vorsprung auf den Relegationsplatz sind viel zu wenig.",
+        "Vier Punkte Vorsprung auf den Relegationsplatz sind einfach viel zu wenig.",
+        "Die vier Punkte Vorsprung auf den Relegationsplatz sind viel zu wenig."
+       ],
+       "luecken": [
+        "Vorsprung",
+        "wenig"
+       ],
+       "hinweis": "«der Vorsprung auf» + acusativo."
+      },
+      {
+       "id": "fussball-g8-t05",
+       "wer": "p",
+       "de": "Dabei lief die Hinrunde doch ganz ordentlich.",
+       "es": "Pues la primera vuelta fue bastante decente."
+      },
+      {
+       "id": "fussball-g8-t06",
+       "wer": "ich",
+       "es": "Di que en la primera vuelta la defensa todavía estaba sana.",
+       "modell": "In der Hinrunde war die Abwehr noch gesund.",
+       "akzeptiert": [
+        "In der Hinrunde war die Abwehr noch gesund.",
+        "In der Hinrunde war die Abwehr eben noch gesund.",
+        "Damals in der Hinrunde war die Abwehr noch gesund."
+       ],
+       "luecken": [
+        "Hinrunde",
+        "gesund"
+       ],
+       "hinweis": "«die Hinrunde» = la primera vuelta; «die Rückrunde», la segunda."
+      },
+      {
+       "id": "fussball-g8-t07",
+       "wer": "p",
+       "de": "Die vielen Verletzungen waren wirklich Pech.",
+       "es": "Las muchas lesiones fueron mala suerte de verdad."
+      },
+      {
+       "id": "fussball-g8-t08",
+       "wer": "ich",
+       "es": "Di que desde la baja del capitán falta el orden atrás.",
+       "modell": "Seit dem Ausfall des Kapitäns fehlt hinten die Ordnung.",
+       "akzeptiert": [
+        "Seit dem Ausfall des Kapitäns fehlt hinten die Ordnung.",
+        "Seit dem Ausfall des Kapitäns fehlt die Ordnung hinten.",
+        "Seit dem Ausfall des Kapitäns fehlt hinten jede Ordnung."
+       ],
+       "luecken": [
+        "Ausfall",
+        "Ordnung"
+       ],
+       "hinweis": "«seit» con dativo: seit dem Ausfall."
+      },
+      {
+       "id": "fussball-g8-t09",
+       "wer": "p",
+       "de": "Hätte der Verein im Winter nachlegen müssen?",
+       "es": "¿Debería el club haber fichado más en invierno?"
+      },
+      {
+       "id": "fussball-g8-t10",
+       "wer": "ich",
+       "es": "Di que tú habrías fichado un central.",
+       "modell": "Ich hätte einen Innenverteidiger geholt.",
+       "akzeptiert": [
+        "Ich hätte einen Innenverteidiger geholt.",
+        "Einen Innenverteidiger hätte ich geholt.",
+        "Ich hätte im Winter einen Innenverteidiger geholt."
+       ],
+       "luecken": [
+        "hätte",
+        "geholt"
+       ],
+       "hinweis": "Konjunktiv II del pasado: hätte … geholt."
+      },
+      {
+       "id": "fussball-g8-t11",
+       "wer": "p",
+       "de": "Für einen Innenverteidiger war aber kein Geld mehr da.",
+       "es": "Pero ya no quedaba dinero para un central."
+      },
+      {
+       "id": "fussball-g8-t12",
+       "wer": "ich",
+       "es": "Di que por el pivote cedido se pagó mucho de todas formas.",
+       "modell": "Für den geliehenen Sechser wurde trotzdem viel bezahlt.",
+       "akzeptiert": [
+        "Für den geliehenen Sechser wurde trotzdem viel bezahlt.",
+        "Für den geliehenen Sechser ist trotzdem viel bezahlt worden.",
+        "Für den geliehenen Sechser wurde ja trotzdem viel bezahlt."
+       ],
+       "luecken": [
+        "geliehenen",
+        "bezahlt"
+       ],
+       "hinweis": "Pasiva sin autor: wurde … bezahlt."
+      },
+      {
+       "id": "fussball-g8-t13",
+       "wer": "p",
+       "de": "Da haben Sie einen Punkt. Und wie bewerten Sie den neuen Trainer?",
+       "es": "Ahí tiene razón. ¿Y cómo valora al nuevo entrenador?"
+      },
+      {
+       "id": "fussball-g8-t14",
+       "wer": "ich",
+       "es": "Di que el interino está haciendo bien su trabajo.",
+       "modell": "Der Interimstrainer macht seine Sache ordentlich.",
+       "akzeptiert": [
+        "Der Interimstrainer macht seine Sache ordentlich.",
+        "Der Interimstrainer macht seine Sache wirklich ordentlich.",
+        "Seine Sache macht der Interimstrainer ordentlich."
+       ],
+       "luecken": [
+        "Interimstrainer",
+        "ordentlich"
+       ],
+       "hinweis": "«seine Sache gut machen» = hacerlo bien."
+      },
+      {
+       "id": "fussball-g8-t15",
+       "wer": "p",
+       "de": "Soll er die Saison zu Ende machen?",
+       "es": "¿Debería terminar la temporada?"
+      },
+      {
+       "id": "fussball-g8-t16",
+       "wer": "ich",
+       "es": "Di que sí, porque un cambio en abril no ayuda a nadie.",
+       "modell": "Ja, denn ein Wechsel im April hilft niemandem.",
+       "akzeptiert": [
+        "Ja, denn ein Wechsel im April hilft niemandem.",
+        "Ja, ein Wechsel im April hilft niemandem.",
+        "Ja, weil ein Wechsel im April niemandem hilft."
+       ],
+       "luecken": [
+        "Wechsel",
+        "niemandem"
+       ],
+       "hinweis": "«helfen» va con dativo: hilft niemandem."
+      },
+      {
+       "id": "fussball-g8-t17",
+       "wer": "p",
+       "de": "Welche Spiele entscheiden denn Ihrer Meinung nach?",
+       "es": "¿Qué partidos deciden, en su opinión?"
+      },
+      {
+       "id": "fussball-g8-t18",
+       "wer": "ich",
+       "es": "Di que los duelos directos contra los rivales de abajo.",
+       "modell": "Die direkten Duelle gegen die Konkurrenten von unten.",
+       "akzeptiert": [
+        "Die direkten Duelle gegen die Konkurrenten von unten.",
+        "Vor allem die direkten Duelle gegen die Konkurrenten von unten.",
+        "Die direkten Duelle gegen die Konkurrenten von unten entscheiden."
+       ],
+       "luecken": [
+        "Duelle",
+        "Konkurrenten"
+       ],
+       "hinweis": "Una respuesta sin verbo es normal al hablar."
+      },
+      {
+       "id": "fussball-g8-t19",
+       "wer": "p",
+       "de": "Am Samstag kommt ja gleich so ein Gegner.",
+       "es": "El sábado viene justo un rival así."
+      },
+      {
+       "id": "fussball-g8-t20",
+       "wer": "ich",
+       "es": "Di que con el estadio lleno hay algo que rascar.",
+       "modell": "Bei vollem Haus ist da etwas zu holen.",
+       "akzeptiert": [
+        "Bei vollem Haus ist da etwas zu holen.",
+        "Bei vollem Haus ist da auch etwas zu holen.",
+        "Bei vollem Haus ist für uns etwas zu holen."
+       ],
+       "luecken": [
+        "vollem",
+        "holen"
+       ],
+       "hinweis": "«sein + zu + infinitivo» = poderse: ist zu holen."
+      },
+      {
+       "id": "fussball-g8-t21",
+       "wer": "p",
+       "de": "Glauben Sie am Ende an den Klassenerhalt?",
+       "es": "¿Cree usted al final en la permanencia?"
+      },
+      {
+       "id": "fussball-g8-t22",
+       "wer": "ich",
+       "es": "Di que sí, pero solo si por fin entran los penaltis.",
+       "modell": "Ja, aber nur wenn die Elfmeter endlich reingehen.",
+       "akzeptiert": [
+        "Ja, aber nur wenn die Elfmeter endlich reingehen.",
+        "Ja, nur müssen die Elfmeter endlich reingehen.",
+        "Ja, aber nur dann, wenn die Elfmeter endlich reingehen."
+       ],
+       "luecken": [
+        "Elfmeter",
+        "reingehen"
+       ],
+       "hinweis": "«reingehen» = entrar en la portería, coloquial."
+      },
+      {
+       "id": "fussball-g8-t23",
+       "wer": "p",
+       "de": "Ein schönes Schlusswort. Danke für Ihren Anruf!",
+       "es": "Buen cierre. ¡Gracias por su llamada!"
+      },
+      {
+       "id": "fussball-g8-t24",
+       "wer": "ich",
+       "es": "Da las gracias por escucharte y desea buena tarde.",
+       "modell": "Danke fürs Zuhören und noch einen schönen Abend!",
+       "akzeptiert": [
+        "Danke fürs Zuhören und noch einen schönen Abend!",
+        "Vielen Dank fürs Zuhören und noch einen schönen Abend!",
+        "Danke fürs Zuhören und bis zum nächsten Mal!"
+       ],
+       "luecken": [
+        "Zuhören",
+        "Abend"
+       ],
+       "hinweis": "«fürs Zuhören» = für das Zuhören, con infinitivo sustantivado."
+      },
+      {
+       "id": "fussball-g8-t25",
+       "wer": "p",
+       "de": "Ihnen auch. Wir bleiben beim Thema und hören die nächste Meinung.",
+       "es": "Igualmente. Seguimos con el tema y escuchamos la siguiente opinión."
       }
      ]
     }
