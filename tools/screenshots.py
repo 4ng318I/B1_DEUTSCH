@@ -122,6 +122,14 @@ with sync_playwright() as p:
     page.locator("details").nth(3).locator("summary").click()
     shot("grammatik.png")
 
+    # Geschichte: Übersicht und ein Kapitel
+    page.goto(base + "#/geschichte")
+    page.wait_for_selector(".card")
+    shot("geschichte.png")
+    page.goto(base + "#/kapitel/kap01")
+    page.wait_for_selector(".szene, .card")
+    shot("geschichte-kapitel.png")
+
     page.set_viewport_size({"width": 800, "height": 1280})
     page.goto(base + "#/")
     page.wait_for_selector(".card")

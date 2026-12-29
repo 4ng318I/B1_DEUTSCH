@@ -30,6 +30,7 @@ cuenta. Rondas cortas de 5, 10 o 20 ejercicios: sin rachas, sin objetivos diario
 
 | | |
 |---|---|
+| ☀️ **Heute** | La pantalla de inicio: los cuatro pasos del día —repasar lo que toca, un Gespräch, una ronda de Themen y las 3 expresiones para decirle a alguien de verdad—, cada uno con ✓ o pendiente, el progreso del día y los días seguidos. Un botón grande abre el primer paso pendiente. No bloquea nada: debajo siguen Geschichte y Kasus, y el menú lleva a todo lo demás. |
 | 🧩 **Satzbau** | Ordenar las partes de una frase: verbo en posición 2, inversión, Satzklammer, TeKaMoLo y subordinadas con el verbo al final. Se aceptan todos los órdenes correctos (los menos habituales, con una nota) y, si fallas, te dice qué regla has roto. |
 | 🔗 **Konnektoren** | Una frase y cuatro conectores: weil, dass, ob, wenn, als, obwohl, damit, um … zu, deshalb, trotzdem, außerdem, denn, sondern… |
 | ✏️ **Lückentext** | La palabra que falta: preposiciones fijas, Wechselpräpositionen, pronombres relativos, terminaciones de adjetivo, Partizip II, Konjunktiv II, Passiv, zu + Infinitiv y comparativos. |
@@ -41,12 +42,13 @@ cuenta. Rondas cortas de 5, 10 o 20 ejercicios: sin rachas, sin objetivos diario
 | 🎧 **Diktat** | La tablet lee una frase y tú ordenas las piezas tal como la oíste. Botones «Wiederholen» y «Langsamer». |
 | 📖 **Geschichte** | Curso de gramática B1 contado como una novela, «Ein Jahr bei Brenner Technik»: 16 capítulos de unas 700 palabras, divididos en escenas con traducción por párrafo, ejercicios después de cada escena y un repaso al final. Con un 70 % de aciertos se abre el capítulo siguiente. |
 | 🔍 **Kasus** | Entrenamiento aparte de Nominativ, Akkusativ y Dativ, por niveles. Ejercicio detective en 2 pasos: primero el caso y el motivo, después la forma. Tablas de colores, trucos y errores típicos de hispanohablantes. Con un 80 % en una ronda se abre el nivel siguiente. |
-| 🌍 **Themen** | Temas fuera del trabajo: Staatsbürgerschaft, Politik in Deutschland y Aktuelles. Cada uno con vocabulario, una nota de gramática y ejercicios de hueco. La «Tägliche Runde» (también en la pantalla de inicio) propone 10 tareas al día, primero las que toca repasar, y cuenta los días seguidos. |
-| 💬 **Gespräche** | Situaciones habladas para memorizar a base de repetir, aparte de las llamadas: 5 temas × 5 conversaciones (165 frases mías). Cada conversación se trabaja en cuatro fases: **Lesen** (leer y escuchar), **Lücken** (escribir las palabras tapadas), **Auswendig** (solo con la idea en español) y **Automatisch** (sin ayuda y con tiempo). Con un 80 % a la primera se abre la fase siguiente; superada la 4, vuelve a los 1, 3, 7, 14 y 30 días hasta que «🏆 Sitzt». Incluye «Heute im echten Leben»: 3 expresiones para decirle hoy a una persona real. Todas las frases, también las del interlocutor, llevan traducción: en la fase 1 se enseña u oculta con un interruptor, en las fases 2 y 3 está tapada hasta que la tocas y en la fase 4 no aparece. |
+| 🌍 **Themen** | Temas fuera del trabajo: Staatsbürgerschaft, Politik in Deutschland, Aktuelles, Golf y Fußball. Cada uno con vocabulario, una nota de gramática y ejercicios de hueco; en golf y fútbol el vocabulario va en cuatro grupos y el fútbol trae además titulares de prensa deportiva. La «Tägliche Runde» (también en Heute) propone 10 tareas al día, primero las que toca repasar, y cuenta los días seguidos. |
+| 💬 **Gespräche** | Situaciones habladas para memorizar a base de repetir, aparte de las llamadas: 7 temas y 41 conversaciones (291 frases mías). Cada conversación se trabaja en cuatro fases: **Lesen** (leer y escuchar), **Lücken** (escribir las palabras tapadas), **Auswendig** (solo con la idea en español) y **Automatisch** (sin ayuda y con tiempo). Con un 80 % a la primera se abre la fase siguiente; superada la 4, vuelve a los 1, 3, 7, 14 y 30 días hasta que «🏆 Sitzt». Incluye «Heute im echten Leben»: 3 expresiones para decirle hoy a una persona real. Todas las frases, también las del interlocutor, llevan traducción: en la fase 1 se enseña u oculta con un interruptor, en las fases 2 y 3 está tapada hasta que la tocas y en la fase 4 no aparece. |
 | 🇩🇪 **Einbürgerungstest** | Catálogo del BAMF (300 preguntas generales y 10 por Bundesland, versión del 07.05.2025) con ayuda no oficial en español: Probetest de 33 preguntas y 60 minutos (se puede interrumpir y continuar), tus fallos, 10 rápidas, tu Bundesland y catálogo con buscador. |
 | 📞 **Anrufe** | Llamadas simuladas. El interlocutor habla en voz alta y tú respondes. |
 | 📚 **Nachschlagen** | Vocabulario por bloque y Abteilung, Redemittel (frases hechas) por función y gramática explicada en español. |
-| 📈 **Fortschritt** | Todo lo que practicas (Üben, Geschichte, Kasus): semáforo por regla, declinación caso × género, tus errores, repaso del día y cada capítulo. |
+| 📈 **Fortschritt** | Todo lo que practicas (Üben, Geschichte, Kasus): semáforo por regla, declinación caso × género, tus errores, repaso del día y cada capítulo. Themen y Gespräche aparecen aparte, sin mezclarse con las cuotas medidas. |
+| ☰ **Mehr** | Lo que no cabe en el menú de cinco: Themen, Kasus, Einbürgerungstest, Anrufe, Nachschlagen, Fortschritt y Einstellungen, cada uno con una línea de explicación. |
 
 Los seis bloques temáticos son 📞 Telefon, 📨 Anfrage, 📅 Termin, ✉️ E-Mail, 🏢 Abteilungen y
 🔧 Dienstleister.
@@ -97,6 +99,18 @@ anterior sin perder nada. El progreso se conserva siempre entre versiones.
 ---
 
 ## Cómo se usa
+
+Al abrir la app sale **☀️ Heute**: los pasos del día, el progreso («2 von 4»), los días seguidos y un
+botón grande, **▶ Heute starten** o **▶ Weiter**, que abre el primero que falte. Los pasos son
+🔁 **Heute wiederholen** (lo que toca repasar de todas las secciones), 💬 **Heute dran** (el Gespräch
+del día), 🌍 **Heute üben** (ronda de 10 de Themen) y 🗣️ **Heute im echten Leben** (las 3 expresiones
+para decirle hoy a una persona real). Al terminar una ronda abierta desde ahí, el botón vuelve a ser
+**☀️ Weiter mit Heute**. Nada de esto bloquea el resto: debajo están 📖 Geschichte y 🔍 Kasus.
+
+El menú tiene cinco entradas: ☀️ Heute · 🎯 Üben · 💬 Gespräche · 📖 Geschichte · ☰ Mehr. En el móvil
+es una barra fija abajo (se esconde mientras haces una ronda) y en pantallas grandes va arriba, con
+🌍 Themen y 🔍 Kasus aparte si hay sitio. En **☰ Mehr** están Themen, Kasus, Einbürgerungstest,
+Anrufe, Nachschlagen, Fortschritt y Einstellungen.
 
 ### 1. Elegir qué practicar
 
@@ -307,8 +321,8 @@ Por ahora están listos el 1 y el 2. Plan y frases dudosas en [docs/kasus-plan.m
 | Llamadas | 8 guiones completos (47 turnos propios) |
 | Geschichte | 16 capítulos (unas 700 palabras cada uno, 4 escenas, unos 34 ejercicios, 10–15 palabras nuevas; el 11 es repaso mixto y el 12 termina con un examen final de los capítulos 1–11). El segundo año empieza en el 13: Präteritum y Wechselpräpositionen (13), verbos con preposición y zu + Infinitiv (14), verbos reflexivos y lassen (15), Passiv con modal y falls, con un repaso largo y el final de la novela (16). Plan completo en [docs/geschichte-plan.md](docs/geschichte-plan.md) |
 | Kasus | Niveles 1 y 2 de 7: 83 ejercicios (58 detective, 21 Lückentext, 4 Satzbau) y 5 reglas propias |
-| Themen | 3 temas: 36 palabras con ejemplo, 3 notas de gramática y 24 huecos (`tools/themen.py`) |
-| Gespräche | 5 temas × 5 conversaciones = 25, con 165 turnos míos (4/5/6/8/10 por conversación), 180 del interlocutor (todos con traducción) y 170 expresiones (`tools/gespraeche.py`). Dudas de alemán en [docs/gespraeche-dudas.md](docs/gespraeche-dudas.md) |
+| Themen | 5 temas: 183 palabras con ejemplo, 5 notas de gramática, 56 huecos y 10 titulares inventados (`tools/themen.py`) |
+| Gespräche | 7 temas y 41 conversaciones, con 291 turnos míos (4/5/6/8/10 por conversación; 4/5/6/8/8/10/10/12 en golf y fútbol), 322 del interlocutor (todos con traducción) y 277 expresiones (`tools/gespraeche.py`). Dudas de alemán en [docs/gespraeche-dudas.md](docs/gespraeche-dudas.md) |
 | Einbürgerungstest | 460 preguntas y 55 imágenes (`data/einbuergerung.json`, `data/ebt/`) |
 | Tipos nuevos | 44 Natürlich?, 66 Fehlersuche, 60 Umformen, 51 Kurz & klar (25 sin modal, 26 partir), 17 textos con huecos (83 huecos), 57 dictados. Dudas de contenido en [docs/uebungstypen-dudas.md](docs/uebungstypen-dudas.md) |
 | Práctica extra | 16 capítulos con 12–20 ejercicios cada uno (255 en total), en [data/praxis.json](data/praxis.json), generado por `tools/gen_praxis.py` |
@@ -445,6 +459,10 @@ Todas las apps de GitHub Pages de la cuenta comparten el origen `4ng318i.github.
 - La caché del service worker se llama `deutschb1-vN`. Al actualizarse, el service worker borra
   **solo** sus propias cachés.
 - El service worker solo controla `/B1_DEUTSCH/`.
+- Lo que está en `ASSETS` se guarda al instalarse y se sirve siempre desde la caché (cache-first, sin
+  refrescar por detrás): los cambios llegan al instalarse la `VERSION` siguiente, no antes.
+- Tras la primera ronda terminada, la app pide una vez `navigator.storage.persist()` para que el
+  navegador no borre el progreso cuando le falte espacio.
 
 ### Versión de esquema y migraciones
 

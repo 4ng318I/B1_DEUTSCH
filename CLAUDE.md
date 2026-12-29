@@ -32,7 +32,7 @@ python tools/screenshots.py        # capturas de docs/img/
 python tools/gen_geschichte.py [kapXX …]  # tools/geschichte/kapXX.py → data/geschichte-kapXX.json
 python tools/gen_uebungen.py [tipo …]     # tools/uebungen/<tipo>.py → data/uebungen-<tipo>.json
 python tools/gen_praxis.py         # data/praxis.json (Práctica extra por capítulo)
-python tools/gespraeche.py         # data/gespraeche.json (Gespräche: 5 temas × 5 conversaciones)
+python tools/gespraeche.py         # data/gespraeche.json (Gespräche: 7 temas, 41 conversaciones)
 python tools/gen_kasus.py          # tools/kasus/ → data/kasus.json
 python tools/themen.py             # data/themen.json (Themen: vocabulario, gramática, huecos)
 python tools/satzbau.py            # data/satzbau.json (papeles de las piezas, órdenes extra)
@@ -42,8 +42,11 @@ python tools/make_icons.py         # icons/*.png desde icons/icon.svg
 
 ## Estructura
 - `index.html`, `sw.js` (service worker, `VERSION`, `ASSETS`), `manifest.webmanifest`, `css/`, `icons/`.
-- `js/`: `content.js` (carga de datos, `NEUE_TYPEN`), `store.js` (progreso, `SCHEMA`, migraciones),
-  `scheduler.js` (Leitner, `verfuegbar`), `kapitel.js`, `satzfehler.js`, `views/` (pantallas), `exercises/` (un tipo por archivo).
+- `js/`: `content.js` (carga de datos en paralelo, `NEUE_TYPEN`), `store.js` (progreso, `SCHEMA`, migraciones,
+  `dauerhaft()`), `scheduler.js` (Leitner, `verfuegbar`), `bereich.js` (lo común de Themen y Gespräche: leer/guardar,
+  días, serie, `esText`), `kapitel.js`, `satzfehler.js`, `views/` (pantallas), `exercises/` (un tipo por archivo).
+- Pantallas principales: `views/heute.js` (`#/`), `views/uebungen.js` (`#/uebungen`), `views/mehr.js` (`#/mehr`),
+  `views/weiterlernen.js` (tarjetas de Geschichte y Kasus).
 - `data/`: frases por bloque (`saetze-<bloque>.json`), `index.json` (bloques y capítulos, `bereit`, `schwelle`),
   `geschichte-kap01…16.json`, `uebungen-<tipo>.json`, `praxis.json`, `kasus.json`, `satzbau.json`, `etiketten.json`,
   `gespraeche.json` (Gespräche)…
@@ -54,9 +57,11 @@ python tools/make_icons.py         # icons/*.png desde icons/icon.svg
 
 ## Reglas vigentes
 **Publicar**
-- Cada push que cambie archivos servidos sube `const VERSION` en `sw.js` (hoy 35). Todo archivo de `js/`, `data/`,
+- Cada push que cambie archivos servidos sube `const VERSION` en `sw.js` (hoy 36). Todo archivo de `js/`, `data/`,
   `css/` e `icons/` debe estar en `ASSETS`; validate.py lo comprueba.
 - No se editan a mano los JSON generados: se cambia la fuente en `tools/` y se regenera.
+- El service worker guarda en caché todo lo de `ASSETS` al instalarse y sirve siempre desde ahí (cache-first, sin
+  refrescar por detrás): lo nuevo llega solo al instalarse la VERSION siguiente.
 
 **IDs y contenido**
 - Los IDs salen del orden en la fuente (`k01-07`, `kas1-07`, `nat-41`…): nunca reordenar; solo añadir al final.
@@ -71,8 +76,18 @@ python tools/make_icons.py         # icons/*.png desde icons/icon.svg
   necesita etiqueta en `tools/etiketten.py` o estar en `OHNE`.
 - Las dudas de contenido se anotan en `docs/geschichte-plan.md` o `docs/uebungstypen-dudas.md`.
 
+**Pantalla «Heute» y menú**
+- `#/` es «☀️ Heute»: los cuatro pasos del día (repasar, Gespräche, Themen, «im echten Leben»), progreso, serie
+  compartida y un botón grande que abre el primer paso pendiente. No bloquea nada; un paso sin contenido no cuenta.
+- La elección de ejercicios vive en `#/uebungen` (`#/ueben` sigue siendo la ronda) y lo demás en `#/mehr`.
+- Menú: ☀️ Heute · 🎯 Üben · 💬 Gespräche · 📖 Geschichte · ☰ Mehr; hasta 760 px barra fija abajo (se oculta
+  durante una ronda), arriba a partir de ahí, y desde 1100 px también 🌍 Themen y 🔍 Kasus.
+- Las salidas de una ronda se pasan como parámetro `zurueck` de `roundEnd()`; por defecto van a `#/uebungen`.
+
 **Themen** (`tools/themen.py`)
 - Personas y empresas siempre con nombres inventados. IDs según el orden: solo añadir al final.
+- Los temas nuevos (golf, fútbol) llevan `gruppe` en cada palabra: ≥ 4 grupos, ≥ 40 palabras (≥ 5 por grupo),
+  16 huecos y una regla de gramática que no repita las de los demás temas; validate.py lo comprueba.
 
 **Geschichte** (validate.py, solo capítulos con `bereit: true` en `index.json`)
 - 3–4 escenas de 150–250 palabras, 5–8 ejercicios por escena, Abschluss de 5–16 (examen del Kap. 12: 20–32);
@@ -87,18 +102,24 @@ python tools/make_icons.py         # icons/*.png desde icons/icon.svg
 - No cuenta para el 70 % ni cambia el estado del capítulo; sin voz alemana se quitan los Diktat.
 
 **Gespräche** (`tools/gespraeche.py`, comprobado por validate.py)
-- 5 temas × 5 conversaciones; mis turnos por conversación: 4, 5, 6, 8 y 10 (165 en total). No reordenar: los IDs
+- 7 temas, 41 conversaciones, 291 turnos míos. Los turnos van en `zuege` por tema: `[4, 5, 6, 8, 10]` en staat,
+  politik, aktuell, alltag y kollegen; `[4, 5, 6, 8, 8, 10, 10, 12]` en golf y fussball. No reordenar: los IDs
   salen del orden (`staat-g1-t01`…).
 - Cada turno mío: `es`, `modell`, `akzeptiert` (≥ 2, con el modelo, distintas tras `tools/uebnorm.py`),
   `luecken` (1–3 palabras del modelo, en su orden) y `hinweis`. La `es` no se repite en todo gespraeche.json.
 - Cada turno del interlocutor lleva también `es` (obligatorio en validate.py): se ve en la fase 1 con el mismo
   interruptor que la mía, en las fases 2 y 3 tapada tras un toque, y en la fase 4 nunca.
-- 5–8 `ausdruecke` por conversación, cada una literal en algún modelo. staat/politik/aktuell reutilizan ≥ 4
-  palabras de `data/themen.json`; alltag/kollegen repiten ≥ 3 expresiones de conversaciones anteriores del tema (manda el sonido natural).
+- 5–8 `ausdruecke` por conversación, cada una literal en algún modelo. staat/politik/aktuell/golf/fussball
+  reutilizan ≥ 4 palabras de `data/themen.json`; alltag/kollegen repiten ≥ 3 expresiones de conversaciones
+  anteriores del tema (manda el sonido natural).
 - Sin partidos ni políticos reales, sin noticias concretas ni datos legales; nadie me llama Herr ni Frau.
+  En golf y fútbol, jugadores, clubes, entrenadores, campos, torneos y emisoras también son inventados.
 - Fases: 80 % a la primera abre la siguiente; la conversación siguiente se abre al superar la fase 3 de la
   anterior («Trotzdem öffnen» la fuerza). Tras la fase 4: repasos a 1, 3, 7, 14 y 30 días; bajar del 80 % en un
   repaso devuelve a la fase 3. Las dudas de alemán van a `docs/gespraeche-dudas.md`.
+- Solo cuentan como repaso la primera pasada de la fase 4 y los repasos cuya fecha ya llegó: repetir antes de
+  tiempo o practicar lo que ya «sitzt» no cambia `wdh` ni `due` ni devuelve a la fase 3. La ronda de frases
+  flojas no guarda estado propio, pero cuenta como día practicado.
 - Cambiar un texto no borra el progreso: el progreso va por ID; las IDs que ya no existen se pasan por alto.
 
 **Almacenamiento** (origen compartido `4ng318i.github.io` con otras apps de Pages)
