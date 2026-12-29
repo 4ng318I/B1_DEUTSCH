@@ -5084,8 +5084,8 @@
        "es": "Entonces salgo yo"
       },
       {
-       "de": "Viel Spaß und einen guten Schlag",
-       "es": "¡Que lo pasemos bien y buen golpe!"
+       "de": "Schönes Spiel",
+       "es": "¡Buen juego!"
       }
      ],
      "turns": [
@@ -5207,17 +5207,17 @@
        "id": "golf-g3-t12",
        "wer": "ich",
        "es": "Da las gracias, di que sales y desea buen juego a todos.",
-       "modell": "Danke. Dann schlage ich ab. Viel Spaß und einen guten Schlag!",
+       "modell": "Danke. Dann schlage ich ab. Schönes Spiel!",
        "akzeptiert": [
-        "Danke. Dann schlage ich ab. Viel Spaß und einen guten Schlag!",
-        "Danke schön. Dann schlage ich ab. Viel Spaß und einen guten Schlag!",
-        "Gern. Dann schlage ich ab – viel Spaß und einen guten Schlag!"
+        "Danke. Dann schlage ich ab. Schönes Spiel!",
+        "Danke schön. Dann schlage ich ab. Schönes Spiel!",
+        "Gern, dann schlage ich ab. Schönes Spiel!"
        ],
        "luecken": [
         "schlage",
-        "Schlag"
+        "Spiel"
        ],
-       "hinweis": "«abschlagen» = dar el golpe de salida; «einen guten Schlag» es el deseo habitual."
+       "hinweis": "«abschlagen» = dar el golpe de salida; «Schönes Spiel!» es el deseo habitual."
       },
       {
        "id": "golf-g3-t13",
@@ -5343,7 +5343,7 @@
        "modell": "Wir suchen drei Minuten, dann nehme ich den provisorischen Ball.",
        "akzeptiert": [
         "Wir suchen drei Minuten, dann nehme ich den provisorischen Ball.",
-        "Lass uns drei Minuten suchen, dann nehme ich den provisorischen Ball.",
+        "Lassen Sie uns drei Minuten suchen, dann nehme ich den provisorischen Ball.",
         "Drei Minuten suchen wir, danach nehme ich den provisorischen Ball."
        ],
        "luecken": [
@@ -5581,11 +5581,11 @@
        "id": "golf-g5-t10",
        "wer": "ich",
        "es": "Resume: lo declaras injugable y asumes también un golpe.",
-       "modell": "Also erkläre ich ihn für unspielbar und nehme auch einen Strafschlag.",
+       "modell": "Also erkläre ich ihn für unspielbar und bekomme auch einen Strafschlag.",
        "akzeptiert": [
-        "Also erkläre ich ihn für unspielbar und nehme auch einen Strafschlag.",
-        "Ich erkläre ihn also für unspielbar und nehme auch einen Strafschlag.",
-        "Dann erkläre ich ihn für unspielbar und nehme einen Strafschlag."
+        "Also erkläre ich ihn für unspielbar und bekomme auch einen Strafschlag.",
+        "Ich erkläre ihn also für unspielbar und bekomme auch einen Strafschlag.",
+        "Dann erkläre ich ihn für unspielbar und bekomme einen Strafschlag."
        ],
        "luecken": [
         "unspielbar",
@@ -5757,17 +5757,17 @@
        "id": "golf-g6-t06",
        "wer": "ich",
        "es": "Di que has probado a apuntar más a la izquierda, pero que entonces es aún peor.",
-       "modell": "Ich habe versucht, weiter links anzuvisieren, aber dann wird es noch schlimmer.",
+       "modell": "Ich habe versucht, weiter nach links zu zielen, aber dann wird es noch schlimmer.",
        "akzeptiert": [
-        "Ich habe versucht, weiter links anzuvisieren, aber dann wird es noch schlimmer.",
-        "Ich habe probiert, weiter links anzuvisieren, aber dann wird es noch schlimmer.",
-        "Ich visiere weiter links an, aber dann wird es noch schlimmer."
+        "Ich habe versucht, weiter nach links zu zielen, aber dann wird es noch schlimmer.",
+        "Ich habe probiert, weiter nach links zu zielen, aber dann wird es noch schlimmer.",
+        "Ich ziele weiter nach links, aber dann wird es noch schlimmer."
        ],
        "luecken": [
         "links",
         "schlimmer"
        ],
-       "hinweis": "«versuchen, … zu + Infinitiv»: anzuvisieren lleva «zu» dentro del verbo separable."
+       "hinweis": "«zielen» va con «nach»: nach links zielen, dentro de «versuchen, … zu + Infinitiv»."
       },
       {
        "id": "golf-g6-t07",
@@ -5870,7 +5870,7 @@
        "modell": "Soll ich die Gewichtsverlagerung mit einer Übung trainieren?",
        "akzeptiert": [
         "Soll ich die Gewichtsverlagerung mit einer Übung trainieren?",
-        "Soll ich die Gewichtsverlagerung mit einer Übung üben?",
+        "Soll ich die Gewichtsverlagerung mit einer Übung verbessern?",
         "Kann ich die Gewichtsverlagerung mit einer Übung trainieren?"
        ],
        "luecken": [
@@ -5959,8 +5959,8 @@
        "es": "reviso otra vez los hoyos"
       },
       {
-       "de": "dann unterschreiben wir beide",
-       "es": "y luego firmamos los dos"
+       "de": "dann unterschreiben mein Zähler und ich",
+       "es": "y luego firmamos mi marcador y yo"
       },
       {
        "de": "Wann hängt das Ergebnis aus",
@@ -5977,12 +5977,12 @@
       {
        "id": "golf-g7-t02",
        "wer": "ich",
-       "es": "Saluda y di que te quieres inscribir en el torneo de stableford.",
+       "es": "Saluda y di que te quieres inscribir en el torneo de stableford del sábado.",
        "modell": "Guten Morgen! Ich möchte mich für das Turnier anmelden, für das Stableford am Samstag.",
        "akzeptiert": [
         "Guten Morgen! Ich möchte mich für das Turnier anmelden, für das Stableford am Samstag.",
         "Guten Morgen! Ich würde mich gern für das Turnier anmelden, für das Stableford am Samstag.",
-        "Guten Morgen! Ich melde mich gern für das Turnier an, für das Stableford am Samstag."
+        "Guten Morgen! Ich möchte mich gern für das Turnier anmelden, für das Stableford am Samstag."
        ],
        "luecken": [
         "anmelden",
@@ -6037,8 +6037,8 @@
       {
        "id": "golf-g7-t07",
        "wer": "p",
-       "de": "Ab Freitagabend hängt sie im Eingang und steht auf der Internetseite.",
-       "es": "Desde el viernes por la tarde está en la entrada y en la página web."
+       "de": "Ab Freitagabend hängt sie im Eingang. … So, da sind Sie ja wieder! Wie viele Punkte haben Sie?",
+       "es": "Desde el viernes por la tarde está en la entrada. … ¡Vaya, ya está de vuelta! ¿Cuántos puntos ha hecho?"
       },
       {
        "id": "golf-g7-t08",
@@ -6110,9 +6110,9 @@
        "id": "golf-g7-t14",
        "wer": "ich",
        "es": "Di que lo corregís y que luego firmáis los dos.",
-       "modell": "Gut, wir korrigieren es und dann unterschreiben wir beide.",
+       "modell": "Gut, wir korrigieren es und dann unterschreiben mein Zähler und ich.",
        "akzeptiert": [
-        "Gut, wir korrigieren es und dann unterschreiben wir beide.",
+        "Gut, wir korrigieren es und dann unterschreiben mein Zähler und ich.",
         "Wir korrigieren es und dann unterschreiben wir beide.",
         "Dann korrigieren wir es und unterschreiben beide."
        ],
@@ -6207,8 +6207,8 @@
        "es": "¡Vaya vuelta!"
       },
       {
-       "de": "haben alles gekostet",
-       "es": "lo han costado todo"
+       "de": "haben mich alles gekostet",
+       "es": "me lo han costado todo"
       },
       {
        "de": "falsch gelesen",
@@ -6267,15 +6267,15 @@
       {
        "id": "golf-g8-t04",
        "wer": "ich",
-       "es": "Di que cuatro bogeys en los últimos hoyos te lo han costado todo.",
-       "modell": "Vier Bogeys auf den letzten Löchern haben alles gekostet.",
+       "es": "Di que cuatro dobles bogeys en los últimos hoyos te lo han costado todo.",
+       "modell": "Vier Doppelbogeys auf den letzten Löchern haben mich alles gekostet.",
        "akzeptiert": [
-        "Vier Bogeys auf den letzten Löchern haben alles gekostet.",
-        "Vier Bogeys zum Schluss haben alles gekostet.",
-        "Auf den letzten Löchern hatte ich vier Bogeys, das hat alles gekostet."
+        "Vier Doppelbogeys auf den letzten Löchern haben mich alles gekostet.",
+        "Vier Doppelbogeys zum Schluss haben mich alles gekostet.",
+        "Auf den letzten Löchern hatte ich vier Doppelbogeys, das hat mich alles gekostet."
        ],
        "luecken": [
-        "Bogeys",
+        "Doppelbogeys",
         "gekostet"
        ],
        "hinweis": "«kosten» aquí en sentido figurado: costar el resultado."
@@ -6377,12 +6377,12 @@
       {
        "id": "golf-g8-t14",
        "wer": "ich",
-       "es": "Di que tras la tercera vuelta está cuatro bajo par y se ha puesto líder.",
-       "modell": "Nach der dritten Runde liegt sie vier unter Par und hat die Führung übernommen.",
+       "es": "Di que ahora mismo está cuatro bajo par y se ha puesto líder.",
+       "modell": "Im Moment liegt sie vier unter Par und hat die Führung übernommen.",
        "akzeptiert": [
-        "Nach der dritten Runde liegt sie vier unter Par und hat die Führung übernommen.",
-        "Nach der dritten Runde ist sie vier unter Par und hat die Führung übernommen.",
-        "Sie liegt nach der dritten Runde vier unter Par und hat die Führung übernommen."
+        "Im Moment liegt sie vier unter Par und hat die Führung übernommen.",
+        "Sie liegt im Moment vier unter Par und hat die Führung übernommen.",
+        "Sie ist gerade vier unter Par und hat die Führung übernommen."
        ],
        "luecken": [
         "unter",
@@ -6400,14 +6400,14 @@
        "id": "golf-g8-t16",
        "wer": "ich",
        "es": "Explica que si dos acaban iguales hay un desempate en el 18.",
-       "modell": "Wenn zwei gleich sind, gibt es am 18. ein Stechen.",
+       "modell": "Wenn am Ende zwei gleichauf liegen, gibt es am 18. ein Stechen.",
        "akzeptiert": [
-        "Wenn zwei gleich sind, gibt es am 18. ein Stechen.",
-        "Sind zwei gleich, gibt es am 18. ein Stechen.",
-        "Wenn zwei am Ende gleich sind, gibt es am 18. ein Stechen."
+        "Wenn am Ende zwei gleichauf liegen, gibt es am 18. ein Stechen.",
+        "Liegen am Ende zwei gleichauf, gibt es am 18. ein Stechen.",
+        "Wenn zwei gleichauf liegen, gibt es am 18. ein Stechen."
        ],
        "luecken": [
-        "gleich",
+        "gleichauf",
         "Stechen"
        ],
        "hinweis": "«das Stechen» es el desempate hoyo a hoyo."
@@ -6580,7 +6580,7 @@
       {
        "id": "fussball-g1-t03",
        "wer": "p",
-       "de": "Ja, seit einer Stunde hängt sie aus. Dreierkette, wie letzte Woche.",
+       "de": "Ja, seit einer Stunde ist sie raus. Dreierkette, wie letzte Woche.",
        "es": "Sí, lleva una hora colgada. Línea de tres, como la semana pasada."
       },
       {
@@ -6757,16 +6757,16 @@
       {
        "id": "fussball-g2-t08",
        "wer": "ich",
-       "es": "Di que meterías al mediapunta por el segundo pivote.",
-       "modell": "Ich würde den Zehner für die Doppelsechs bringen.",
+       "es": "Di que meterías al mediapunta por un pivote.",
+       "modell": "Ich würde den Zehner für einen Sechser bringen.",
        "akzeptiert": [
-        "Ich würde den Zehner für die Doppelsechs bringen.",
-        "Den Zehner würde ich für die Doppelsechs bringen.",
-        "Ich würde den Zehner statt der Doppelsechs bringen."
+        "Ich würde den Zehner für einen Sechser bringen.",
+        "Den Zehner würde ich für einen Sechser bringen.",
+        "Ich würde einen Sechser rausnehmen und den Zehner bringen."
        ],
        "luecken": [
         "Zehner",
-        "Doppelsechs"
+        "Sechser"
        ],
        "hinweis": "«bringen» = hacer entrar a un jugador."
       },
@@ -6808,8 +6808,8 @@
      "partner": "Tobias, Sitznachbar",
      "ausdruecke": [
       {
-       "de": "Der Videobeweis hat",
-       "es": "El VAR ha"
+       "de": "Nach dem Videobeweis",
+       "es": "tras la revisión del VAR"
       },
       {
        "de": "ob das Handspiel war",
@@ -6843,11 +6843,11 @@
        "id": "fussball-g3-t02",
        "wer": "ich",
        "es": "Di que el VAR anuló el gol.",
-       "modell": "Der Videobeweis hat das Tor zurückgenommen.",
+       "modell": "Nach dem Videobeweis wurde das Tor zurückgenommen.",
        "akzeptiert": [
-        "Der Videobeweis hat das Tor zurückgenommen.",
-        "Das Tor ist vom Videobeweis zurückgenommen worden.",
-        "Der Videobeweis hat das Tor wieder zurückgenommen."
+        "Nach dem Videobeweis wurde das Tor zurückgenommen.",
+        "Das Tor wurde nach dem Videobeweis zurückgenommen.",
+        "Nach dem Videobeweis ist das Tor zurückgenommen worden."
        ],
        "luecken": [
         "Videobeweis",
@@ -7202,7 +7202,7 @@
      "ausdruecke": [
       {
        "de": "wurde gestern Abend entlassen",
-       "es": "fue destituido ayer por la tarde"
+       "es": "fue destituido anoche"
       },
       {
        "de": "Das kam nicht überraschend",
@@ -7239,7 +7239,7 @@
       {
        "id": "fussball-g5-t02",
        "wer": "ich",
-       "es": "Saluda y di que el entrenador fue destituido ayer por la tarde.",
+       "es": "Saluda y di que el entrenador fue destituido anoche.",
        "modell": "Guten Tag! Ja, der Trainer wurde gestern Abend entlassen.",
        "akzeptiert": [
         "Guten Tag! Ja, der Trainer wurde gestern Abend entlassen.",
@@ -7327,7 +7327,7 @@
       {
        "id": "fussball-g5-t10",
        "wer": "ich",
-       "es": "Confirma y di que ya ha subido al filial.",
+       "es": "Confirma y di que ya ha ascendido con el filial.",
        "modell": "Genau, er ist mit der zweiten Mannschaft schon aufgestiegen.",
        "akzeptiert": [
         "Genau, er ist mit der zweiten Mannschaft schon aufgestiegen.",
@@ -7354,7 +7354,7 @@
        "akzeptiert": [
         "Ein Zweitligatrainer wird als Nachfolger gehandelt.",
         "Als Nachfolger wird ein Zweitligatrainer gehandelt.",
-        "Man handelt einen Zweitligatrainer als Nachfolger."
+        "Als möglicher Nachfolger wird ein Zweitligatrainer gehandelt."
        ],
        "luecken": [
         "Nachfolger",
@@ -7652,12 +7652,12 @@
       {
        "id": "fussball-g6-t20",
        "wer": "ich",
-       "es": "Di que el mercado cierra el 31 de agosto y que hasta entonces habrá rumores cada día.",
-       "modell": "Das Transferfenster schließt am 31. August, bis dahin gibt es jeden Tag Gerüchte.",
+       "es": "Di que el mercado cierra a finales de agosto y que hasta entonces habrá rumores cada día.",
+       "modell": "Das Transferfenster schließt Ende August, bis dahin gibt es jeden Tag Gerüchte.",
        "akzeptiert": [
-        "Das Transferfenster schließt am 31. August, bis dahin gibt es jeden Tag Gerüchte.",
-        "Am 31. August schließt das Transferfenster, bis dahin gibt es jeden Tag Gerüchte.",
-        "Das Transferfenster schließt erst am 31. August, bis dahin gibt es jeden Tag Gerüchte."
+        "Das Transferfenster schließt Ende August, bis dahin gibt es jeden Tag Gerüchte.",
+        "Ende August schließt das Transferfenster, bis dahin gibt es jeden Tag Gerüchte.",
+        "Das Transferfenster schließt erst Ende August, bis dahin gibt es jeden Tag Gerüchte."
        ],
        "luecken": [
         "Transferfenster",
@@ -7701,7 +7701,7 @@
        "es": "marcaje al hombre por todo el campo"
       },
       {
-       "de": "sofort Gegenpressing",
+       "de": "sofort ins Gegenpressing",
        "es": "contrapresión inmediata"
       },
       {
@@ -7828,11 +7828,11 @@
        "id": "fussball-g7-t12",
        "wer": "ich",
        "es": "Di que el interior conduce el juego y busca los cambios de banda.",
-       "modell": "Der Achter treibt das Spiel und sucht die Verlagerung.",
+       "modell": "Der Achter treibt das Spiel an und sucht die Verlagerung.",
        "akzeptiert": [
-        "Der Achter treibt das Spiel und sucht die Verlagerung.",
-        "Der Achter treibt das Spiel und sucht immer die Verlagerung.",
-        "Das Spiel treibt der Achter und sucht die Verlagerung."
+        "Der Achter treibt das Spiel an und sucht die Verlagerung.",
+        "Der Achter treibt das Spiel an und sucht immer die Verlagerung.",
+        "Das Spiel treibt der Achter an, und er sucht die Verlagerung."
        ],
        "luecken": [
         "Achter",
@@ -7849,18 +7849,18 @@
       {
        "id": "fussball-g7-t14",
        "wer": "ich",
-       "es": "Confirma y di que cierra al central que lleva el balón.",
-       "modell": "Genau, und er stellt den Innenverteidiger mit Ball zu.",
+       "es": "Confirma y di que presiona al central que lleva el balón.",
+       "modell": "Genau, und er läuft den Innenverteidiger mit Ball an.",
        "akzeptiert": [
-        "Genau, und er stellt den Innenverteidiger mit Ball zu.",
-        "Genau, er stellt den Innenverteidiger mit Ball zu.",
-        "Richtig, und er stellt den Innenverteidiger mit Ball zu."
+        "Genau, und er läuft den Innenverteidiger mit Ball an.",
+        "Genau, er läuft den Innenverteidiger mit Ball an.",
+        "Richtig, und er läuft den Innenverteidiger mit Ball an."
        ],
        "luecken": [
         "Innenverteidiger",
-        "zu"
+        "an"
        ],
-       "hinweis": "«zustellen» = cerrar el camino: stellt … zu."
+       "hinweis": "«anlaufen» = ir a presionar: läuft … an."
       },
       {
        "id": "fussball-g7-t15",
@@ -7894,11 +7894,11 @@
        "id": "fussball-g7-t18",
        "wer": "ich",
        "es": "Di que tras perder el balón hacen contrapresión inmediata.",
-       "modell": "Nach dem Ballverlust machen sie sofort Gegenpressing.",
+       "modell": "Nach dem Ballverlust gehen sie sofort ins Gegenpressing.",
        "akzeptiert": [
-        "Nach dem Ballverlust machen sie sofort Gegenpressing.",
-        "Nach Ballverlust machen sie sofort Gegenpressing.",
-        "Sie machen nach dem Ballverlust sofort Gegenpressing."
+        "Nach dem Ballverlust gehen sie sofort ins Gegenpressing.",
+        "Nach Ballverlust gehen sie sofort ins Gegenpressing.",
+        "Sie gehen nach dem Ballverlust sofort ins Gegenpressing."
        ],
        "luecken": [
         "Ballverlust",
@@ -7980,8 +7980,8 @@
       {
        "id": "fussball-g8-t01",
        "wer": "p",
-       "de": "Guten Abend, Sie sind im Studio. Worum geht es Ihnen heute?",
-       "es": "Buenas tardes, está usted en el estudio. ¿De qué quiere hablar hoy?"
+       "de": "Guten Abend, Sie sind auf Sendung. Worum geht es Ihnen heute?",
+       "es": "Buenas tardes, está usted en antena. ¿De qué quiere hablar hoy?"
       },
       {
        "id": "fussball-g8-t02",
@@ -8112,8 +8112,8 @@
       {
        "id": "fussball-g8-t13",
        "wer": "p",
-       "de": "Da haben Sie einen Punkt. Und wie bewerten Sie den neuen Trainer?",
-       "es": "Ahí tiene razón. ¿Y cómo valora al nuevo entrenador?"
+       "de": "Da ist was dran. Und wie bewerten Sie den neuen Trainer?",
+       "es": "Algo de razón tiene. ¿Y cómo valora al nuevo entrenador?"
       },
       {
        "id": "fussball-g8-t14",
@@ -8162,16 +8162,16 @@
       {
        "id": "fussball-g8-t18",
        "wer": "ich",
-       "es": "Di que los duelos directos contra los rivales de abajo.",
-       "modell": "Die direkten Duelle gegen die Konkurrenten von unten.",
+       "es": "Di que los duelos directos contra los equipos de la zona baja.",
+       "modell": "Die direkten Duelle mit den Mannschaften aus dem Tabellenkeller.",
        "akzeptiert": [
-        "Die direkten Duelle gegen die Konkurrenten von unten.",
-        "Vor allem die direkten Duelle gegen die Konkurrenten von unten.",
-        "Die direkten Duelle gegen die Konkurrenten von unten entscheiden."
+        "Die direkten Duelle mit den Mannschaften aus dem Tabellenkeller.",
+        "Vor allem die direkten Duelle mit den Mannschaften aus dem Tabellenkeller.",
+        "Die direkten Duelle mit den Mannschaften aus dem Tabellenkeller entscheiden."
        ],
        "luecken": [
         "Duelle",
-        "Konkurrenten"
+        "Tabellenkeller"
        ],
        "hinweis": "Una respuesta sin verbo es normal al hablar."
       },
@@ -8207,9 +8207,9 @@
        "id": "fussball-g8-t22",
        "wer": "ich",
        "es": "Di que sí, pero solo si por fin entran los penaltis.",
-       "modell": "Ja, aber nur wenn die Elfmeter endlich reingehen.",
+       "modell": "Ja, aber nur, wenn die Elfmeter endlich reingehen.",
        "akzeptiert": [
-        "Ja, aber nur wenn die Elfmeter endlich reingehen.",
+        "Ja, aber nur, wenn die Elfmeter endlich reingehen.",
         "Ja, nur müssen die Elfmeter endlich reingehen.",
         "Ja, aber nur dann, wenn die Elfmeter endlich reingehen."
        ],
@@ -8233,7 +8233,7 @@
        "akzeptiert": [
         "Danke fürs Zuhören und noch einen schönen Abend!",
         "Vielen Dank fürs Zuhören und noch einen schönen Abend!",
-        "Danke fürs Zuhören und bis zum nächsten Mal!"
+        "Danke fürs Zuhören und einen schönen Abend noch!"
        ],
        "luecken": [
         "Zuhören",

@@ -1365,8 +1365,8 @@ with sync_playwright() as p:
     g_luecken(g1_meine[0], richtig=False)
     for t in g1_meine[1:]:
         g_luecken(t)
-    check("Noch 1 von 5" in page.locator("main .muted.small").nth(1).inner_text(),
-          "Gespräche: der falsche Satz hängt hinten wieder an")
+    check("Noch 1 von " + str(len(g1_meine)) in page.locator("main .muted.small").nth(1).inner_text(),
+          "Gespräche: der falsche Satz hängt hinten wieder an, ohne die Gesamtzahl zu erhöhen")
     g_luecken(g1_meine[0])
     page.wait_for_selector("h2")
     z = g_stand()
@@ -1675,13 +1675,13 @@ with sync_playwright() as p:
             page.locator("button", has_text="Gewusst").click()
         else:
             page.locator(".ebt-opts button").first.click()
-            page.locator("button", has_text="Weiter").click()
+            page.get_by_role("button", name="Weiter →", exact=True).click()
     page.wait_for_selector(".card.result")
     check(page.evaluate("Object.values(JSON.parse(localStorage['deutschb1:themen']).tage)[0]") == 10, "Themen: tägliche Runde zählt 10 Aufgaben")
     page.goto(base + "#/einbuergerung?m=test")
     for _ in range(3):
         page.locator(".ebt-opts button").first.click()
-        page.locator("button", has_text="Weiter").click()
+        page.get_by_role("button", name="Weiter →", exact=True).click()
     page.goto(base + "#/themen")
     page.wait_for_selector("text=Tägliche Runde")
     page.goto(base + "#/einbuergerung?m=weiter")

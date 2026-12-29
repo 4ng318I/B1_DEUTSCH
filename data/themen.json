@@ -657,7 +657,7 @@
     "regel": "Wenn ich das Eisen 7 genommen hätte, wäre der Ball auf dem Grün gewesen. Ohne „wenn“: Hätte ich das Eisen 7 genommen, wäre der Ball auf dem Grün. Mit Modalverb: Ich hätte früher droppen müssen.",
     "beispiele": [
      "Hätte ich das Eisen 7 genommen, wäre der Ball auf dem Grün.",
-     "Wenn ich den Putt gelesen hätte, wäre er gefallen.",
+     "Wenn ich den Putt richtig gelesen hätte, wäre er gefallen.",
      "Mit mehr Loft wäre der Ball weicher gelandet.",
      "Ich hätte den provisorischen Ball ansagen müssen."
     ],
@@ -771,7 +771,7 @@
      "typ": "wort",
      "de": "die Fahnenposition, die Fahnenpositionen",
      "es": "la posición de la bandera",
-     "bsp": "Die Fahnenposition steht heute ganz hinten.",
+     "bsp": "Die Fahnenposition ist heute ganz hinten.",
      "bsp_es": "Hoy la bandera está muy atrás.",
      "gruppe": "Der Platz"
     },
@@ -897,8 +897,8 @@
      "typ": "wort",
      "de": "der Strafschlag, die Strafschläge",
      "es": "el golpe de penalización",
-     "bsp": "Für die Penalty Area nehme ich einen Strafschlag.",
-     "bsp_es": "Por la zona de penalización asumo un golpe de penalización.",
+     "bsp": "Wenn ich aus der Penalty Area droppe, bekomme ich einen Strafschlag.",
+     "bsp_es": "Si dropo fuera de la zona de penalización, tengo un golpe de penalización.",
      "gruppe": "Regeln und Zählen"
     },
     {
@@ -959,9 +959,9 @@
      "id": "golf-w33",
      "typ": "wort",
      "de": "die Pitchmarke, die Pitchmarken",
-     "es": "la piquetada / marca de bola",
+     "es": "el pique",
      "bsp": "Jeder bessert seine Pitchmarke auf dem Grün aus.",
-     "bsp_es": "Cada uno arregla su piquetada en el green.",
+     "bsp_es": "Cada uno arregla su pique en el green.",
      "gruppe": "Regeln und Zählen"
     },
     {
@@ -1185,8 +1185,8 @@
      "typ": "wort",
      "de": "der Chip, die Chips",
      "es": "el chip",
-     "bsp": "Den Chip spiele ich mit wenig Loft und viel Rollen.",
-     "bsp_es": "El chip lo juego con poco loft y mucho rodado.",
+     "bsp": "Den Chip spiele ich flach und lasse ihn lang ausrollen.",
+     "bsp_es": "El chip lo juego bajo y lo dejo rodar mucho.",
      "gruppe": "Schläger und Schwung"
     },
     {
@@ -1230,7 +1230,7 @@
      "typ": "wort",
      "de": "der Carry",
      "es": "el vuelo (carry)",
-     "bsp": "Mein Carry mit dem Eisen 7 sind etwa 140 Meter.",
+     "bsp": "Mein Carry mit dem Eisen 7 liegt bei etwa 140 Metern.",
      "bsp_es": "Mi vuelo con el hierro 7 son unos 140 metros.",
      "gruppe": "Schläger und Schwung"
     },
@@ -1336,10 +1336,10 @@
     {
      "id": "golf-w75",
      "typ": "wort",
-     "de": "der Bogey, die Bogeys",
+     "de": "das Bogey, die Bogeys",
      "es": "el bogey",
-     "bsp": "Drei Bogeys in Folge haben die Runde gekostet.",
-     "bsp_es": "Tres bogeys seguidos le costaron la vuelta.",
+     "bsp": "Drei Bogeys in Folge haben mir die Runde kaputt gemacht.",
+     "bsp_es": "Tres bogeys seguidos me estropearon la vuelta.",
      "gruppe": "Turnier und Medien"
     },
     {
@@ -1366,7 +1366,7 @@
     {
      "id": "golf-l02",
      "typ": "luecke",
-     "satz": "Wenn ich den Putt gelesen hätte, ___ er gefallen.",
+     "satz": "Wenn ich den Putt richtig gelesen hätte, ___ er gefallen.",
      "opt": [
       "wäre",
       "hätte",
@@ -1438,7 +1438,7 @@
     {
      "id": "golf-l08",
      "typ": "luecke",
-     "satz": "Wenn wir den Flight hinter uns ___ hätten, wäre es ruhiger gewesen.",
+     "satz": "Wenn wir den Flight hinter uns hätten ___, wäre es ruhiger gewesen.",
      "opt": [
       "durchspielen lassen",
       "durchspielen gelassen",
@@ -1477,8 +1477,8 @@
      "satz": "Ich droppe ___ Kniehöhe.",
      "opt": [
       "aus",
-      "von",
-      "ab"
+      "für",
+      "gegen"
      ],
      "ok": 0,
      "es": "Dropo desde la altura de la rodilla."
@@ -1563,7 +1563,7 @@
     "beispiele": [
      "Der Trainer wurde nach dem Spiel entlassen.",
      "Er ist in der 70. Minute ausgewechselt worden.",
-     "Die Partie wurde vom Videobeweis entschieden.",
+     "Die Partie wurde durch einen Elfmeter entschieden.",
      "Der Vertrag ist bis 2029 verlängert worden."
     ],
     "fehler": [
@@ -1577,7 +1577,7 @@
      "typ": "wort",
      "de": "die Viererkette, die Viererketten",
      "es": "la línea de cuatro",
-     "bsp": "Gegen tiefe Gegner spielt er lieber mit Viererkette.",
+     "bsp": "Gegen tief stehende Gegner spielt er lieber mit Viererkette.",
      "bsp_es": "Contra rivales replegados prefiere jugar con línea de cuatro.",
      "gruppe": "Taktik und Positionen"
     },
@@ -1595,7 +1595,7 @@
      "typ": "wort",
      "de": "die Doppelsechs",
      "es": "el doble pivote",
-     "bsp": "Die Doppelsechs hält den Raum vor der Abwehr zu.",
+     "bsp": "Die Doppelsechs macht den Raum vor der Abwehr dicht.",
      "bsp_es": "El doble pivote tapa el espacio delante de la defensa.",
      "gruppe": "Taktik und Positionen"
     },
@@ -1667,7 +1667,7 @@
      "typ": "wort",
      "de": "der Außenverteidiger, die Außenverteidiger",
      "es": "el lateral",
-     "bsp": "Unser Außenverteidiger schaltet sich oft ein.",
+     "bsp": "Unser Außenverteidiger schaltet sich oft in den Angriff ein.",
      "bsp_es": "Nuestro lateral se suma muchas veces al ataque.",
      "gruppe": "Taktik und Positionen"
     },
@@ -1712,8 +1712,8 @@
      "typ": "wort",
      "de": "der Konter, die Konter",
      "es": "el contragolpe",
-     "bsp": "Das 1:0 fiel nach einem schnellen Konter.",
-     "bsp_es": "El 1-0 llegó tras un contragolpe rápido.",
+     "bsp": "Der Siegtreffer fiel nach einem schnellen Konter.",
+     "bsp_es": "El gol de la victoria llegó tras un contragolpe rápido.",
      "gruppe": "Taktik und Positionen"
     },
     {
@@ -1729,9 +1729,9 @@
      "id": "fussball-w18",
      "typ": "wort",
      "de": "die Restverteidigung",
-     "es": "el repliegue de seguridad (resto de la defensa)",
+     "es": "las vigilancias (defensa preparada mientras se ataca)",
      "bsp": "Bei Ecken muss die Restverteidigung wach sein.",
-     "bsp_es": "En los córners el repliegue de seguridad tiene que estar atento.",
+     "bsp_es": "En los córners las vigilancias tienen que estar atentas.",
      "gruppe": "Taktik und Positionen"
     },
     {
@@ -1766,7 +1766,7 @@
      "typ": "wort",
      "de": "die Abseitsfalle",
      "es": "la trampa del fuera de juego",
-     "bsp": "Die Abseitsfalle ist zweimal aufgegangen.",
+     "bsp": "Die Abseitsfalle hat zweimal funktioniert.",
      "bsp_es": "La trampa del fuera de juego funcionó dos veces.",
      "gruppe": "Taktik und Positionen"
     },
@@ -1793,8 +1793,8 @@
      "typ": "wort",
      "de": "der Muskelfaserriss, die Muskelfaserrisse",
      "es": "la rotura de fibras",
-     "bsp": "Der Muskelfaserriss kam im Aufbautraining.",
-     "bsp_es": "La rotura de fibras llegó en la preparación.",
+     "bsp": "Den Muskelfaserriss hat er sich im Training zugezogen.",
+     "bsp_es": "La rotura de fibras se la hizo entrenando.",
      "gruppe": "Verletzungen"
     },
     {
@@ -1829,7 +1829,7 @@
      "typ": "wort",
      "de": "der Meniskusschaden",
      "es": "la lesión de menisco",
-     "bsp": "Der Meniskusschaden wurde erst im MRT gesehen.",
+     "bsp": "Der Meniskusschaden wurde erst im MRT entdeckt.",
      "bsp_es": "La lesión de menisco se vio solo en la resonancia.",
      "gruppe": "Verletzungen"
     },
@@ -1982,8 +1982,8 @@
      "typ": "wort",
      "de": "die Ablösesumme, die Ablösesummen",
      "es": "el traspaso (importe)",
-     "bsp": "Die Ablösesumme soll im Mittelfeld liegen.",
-     "bsp_es": "El importe del traspaso sería medio.",
+     "bsp": "Die Ablösesumme soll bei acht Millionen Euro liegen.",
+     "bsp_es": "El traspaso rondaría los ocho millones de euros.",
      "gruppe": "Trainer, Vertrag, Transfer"
     },
     {
@@ -2000,7 +2000,7 @@
      "typ": "wort",
      "de": "die Leihe, die Leihen",
      "es": "la cesión",
-     "bsp": "Für ein Jahr geht er auf Leihe in die zweite Liga.",
+     "bsp": "Er wechselt für ein Jahr auf Leihbasis in die zweite Liga.",
      "bsp_es": "Se va cedido un año a segunda.",
      "gruppe": "Trainer, Vertrag, Transfer"
     },
@@ -2064,7 +2064,7 @@
      "de": "die Startelf",
      "es": "el once inicial",
      "bsp": "In der Startelf stehen zwei Neue.",
-     "bsp_es": "En el once inicial hay dos fichajes.",
+     "bsp_es": "En el once inicial hay dos nuevos.",
      "gruppe": "Spiel, Presse und Radio"
     },
     {
@@ -2090,8 +2090,8 @@
      "typ": "wort",
      "de": "der Videobeweis",
      "es": "el VAR",
-     "bsp": "Der Videobeweis hat das Tor zurückgenommen.",
-     "bsp_es": "El VAR anuló el gol.",
+     "bsp": "Nach dem Videobeweis wurde das Tor zurückgenommen.",
+     "bsp_es": "Tras la revisión del VAR anularon el gol.",
      "gruppe": "Spiel, Presse und Radio"
     },
     {
@@ -2189,8 +2189,8 @@
      "typ": "wort",
      "de": "der Ausgleich",
      "es": "el empate (gol)",
-     "bsp": "Den Ausgleich haben sie aus einer Ecke gemacht.",
-     "bsp_es": "El empate lo hicieron de córner.",
+     "bsp": "Der Ausgleich fiel nach einer Ecke.",
+     "bsp_es": "El empate llegó tras un córner.",
      "gruppe": "Spiel, Presse und Radio"
     },
     {
@@ -2262,7 +2262,7 @@
     {
      "id": "fussball-l05",
      "typ": "luecke",
-     "satz": "Das Tor ist vom Videobeweis ___ worden.",
+     "satz": "Das Tor ist nach dem Videobeweis ___ worden.",
      "opt": [
       "zurückgenommen",
       "zurückgenommt",
@@ -2349,8 +2349,8 @@
      "satz": "Wir spielen bei Standards ___ Raumdeckung.",
      "opt": [
       "mit",
-      "in",
-      "auf"
+      "auf",
+      "an"
      ],
      "ok": 0,
      "es": "A balón parado defendemos en zona."
@@ -2385,7 +2385,7 @@
      "satz": "Sein Berater hat ___ drei Vereinen gesprochen.",
      "opt": [
       "mit",
-      "zu",
+      "für",
       "über"
      ],
      "ok": 0,
@@ -2420,7 +2420,7 @@
      "es": "El capitán causa baja meses tras romperse el cruzado"
     },
     {
-     "de": "Interimstrainer soll den Abstiegskampf drehen",
+     "de": "Interimstrainer soll die Wende im Abstiegskampf schaffen",
      "es": "El interino debe dar la vuelta a la lucha por la permanencia"
     },
     {
@@ -2432,12 +2432,12 @@
      "es": "Libre al rival: el agente confirma las conversaciones"
     },
     {
-     "de": "Videobeweis nimmt Ausgleich in der Nachspielzeit zurück",
-     "es": "El VAR anula el empate en el añadido"
+     "de": "Nach Videobeweis: Ausgleich in der Nachspielzeit zählt nicht",
+     "es": "Tras el VAR: el empate del añadido no cuenta"
     },
     {
-     "de": "Nach Gelb-Roter Karte: Rotsperre für zwei Spiele",
-     "es": "Tras la segunda amarilla: dos partidos de sanción"
+     "de": "Nach Roter Karte: Sperre für zwei Spiele",
+     "es": "Tras la roja directa: dos partidos de sanción"
     },
     {
      "de": "Medizincheck bestanden – Leihe mit Kaufoption perfekt",

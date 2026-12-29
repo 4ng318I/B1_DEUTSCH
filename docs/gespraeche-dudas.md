@@ -56,6 +56,16 @@ Repasadas con la corrección del 2026-12-28. Seis se cambiaron en la fuente; dos
 7. **kollegen-g3-t12** «Davon gehe ich aus.» era seco → **«Mach das ruhig!»** ✔
 8. **kollegen-g1-t08** «Dann mal los, die Arbeit wartet.» **se queda**: se dice así entre turnos.
 
+## Corrección del 29-12-2026 (golf y fútbol)
+
+Se aplicaron todas las correcciones de alemán pedidas. Una excepción:
+
+- `golf-g7-t14`: el modelo pasa a «… und dann unterschreiben mein Zähler und ich», así que la expresión
+  «dann unterschreiben wir beide» ya no era literal en ningún modelo (validate.py lo exige) y se cambió a
+  **«dann unterschreiben mein Zähler und ich»**. Las respuestas aceptadas sí se quedaron como estaban.
+- `golf-g8-t04` pasa de Bogeys a Doppelbogeys: con hándicap 21 un bogey no estropea la vuelta.
+- `fussball-g7-t14` usa ahora «anlaufen» en lugar de «zustellen», y la segunda palabra tapada es «an».
+
 ## Dudas nuevas
 
 (Ninguna pendiente. Las que salgan en la próxima relectura van aquí.)
