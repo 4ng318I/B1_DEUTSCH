@@ -30,7 +30,7 @@ cuenta. Rondas cortas de 5, 10 o 20 ejercicios: sin rachas, sin objetivos diario
 
 | | |
 |---|---|
-| ☀️ **Heute** | La pantalla de inicio: los cuatro pasos del día —repasar lo que toca, un Gespräch, una ronda de Themen y las 3 expresiones para decirle a alguien de verdad—, cada uno con ✓ o pendiente, el progreso del día y los días seguidos. Un botón grande abre el primer paso pendiente. No bloquea nada: debajo siguen Geschichte y Kasus, y el menú lleva a todo lo demás. |
+| ☀️ **Heute** | La pantalla de inicio: los cuatro pasos del día —repasar lo que toca, un Gespräch, una ronda de Themen y las 3 expresiones para decirle a alguien de verdad—, cada uno con ✓ o pendiente, el progreso del día y los días seguidos. Un botón grande abre el primer paso pendiente. No bloquea nada: debajo siguen Geschichte, Kasus y Artikel, y el menú lleva a todo lo demás. |
 | 🧩 **Satzbau** | Ordenar las partes de una frase: verbo en posición 2, inversión, Satzklammer, TeKaMoLo y subordinadas con el verbo al final. Se aceptan todos los órdenes correctos (los menos habituales, con una nota) y, si fallas, te dice qué regla has roto. |
 | 🔗 **Konnektoren** | Una frase y cuatro conectores: weil, dass, ob, wenn, als, obwohl, damit, um … zu, deshalb, trotzdem, außerdem, denn, sondern… |
 | ✏️ **Lückentext** | La palabra que falta: preposiciones fijas, Wechselpräpositionen, pronombres relativos, terminaciones de adjetivo, Partizip II, Konjunktiv II, Passiv, zu + Infinitiv y comparativos. |
@@ -323,7 +323,7 @@ Por ahora están listos el 1 y el 2. Plan y frases dudosas en [docs/kasus-plan.m
 | Geschichte | 16 capítulos (unas 700 palabras cada uno, 4 escenas, unos 34 ejercicios, 10–15 palabras nuevas; el 11 es repaso mixto y el 12 termina con un examen final de los capítulos 1–11). El segundo año empieza en el 13: Präteritum y Wechselpräpositionen (13), verbos con preposición y zu + Infinitiv (14), verbos reflexivos y lassen (15), Passiv con modal y falls, con un repaso largo y el final de la novela (16). Plan completo en [docs/geschichte-plan.md](docs/geschichte-plan.md) |
 | Kasus | Niveles 1 y 2 de 7: 83 ejercicios (58 detective, 21 Lückentext, 4 Satzbau) y 5 reglas propias |
 | Themen | 5 temas: 183 palabras con ejemplo, 5 notas de gramática, 56 huecos y 10 titulares inventados (`tools/themen.py`) |
-| Artikel | 701 sustantivos con plural y traducción en 19 grupos, 14 reglas (`tools/artikel.py`) |
+| Artikel | 701 sustantivos con plural y traducción en 19 grupos, 14 reglas (`tools/artikel.py`). Artículos, plurales y traducciones contrastados con datos de Wiktionary |
 | Gespräche | 7 temas y 41 conversaciones, con 291 turnos míos (4/5/6/8/10 por conversación; 4/5/6/8/8/10/10/12 en golf y fútbol), 322 del interlocutor (todos con traducción) y 277 expresiones (`tools/gespraeche.py`). Dudas de alemán en [docs/gespraeche-dudas.md](docs/gespraeche-dudas.md) |
 | Einbürgerungstest | 460 preguntas y 55 imágenes (`data/einbuergerung.json`, `data/ebt/`) |
 | Tipos nuevos | 44 Natürlich?, 66 Fehlersuche, 60 Umformen, 51 Kurz & klar (25 sin modal, 26 partir), 17 textos con huecos (83 huecos), 57 dictados. Dudas de contenido en [docs/uebungstypen-dudas.md](docs/uebungstypen-dudas.md) |

@@ -25,14 +25,14 @@
    "art": "die",
    "titel": "-ion, -tät, -ik, -ur, -enz, -anz",
    "es": "Palabras internacionales, casi todas femeninas también en español: la información, la calidad, la cultura.",
-   "ausnahmen": "das Stadion, das Abitur, der Pazifik, der Atlantik"
+   "ausnahmen": "das Stadion, das Abitur, der Pazifik, der Atlantik; también der Tanz, der Schwanz y las personas (der Spion, der Friseur)"
   },
   {
    "id": "ei",
    "art": "die",
    "titel": "-ei, -ie",
    "es": "Negocios y cosas en -ei (con el acento al final) y palabras en -ie: die Bäckerei, die Batterie.",
-   "ausnahmen": "das Ei, der Papagei, das Knie"
+   "ausnahmen": "das Ei, der Papagei, der Brei, der Schrei, das Knie"
   },
   {
    "id": "e",
@@ -53,7 +53,7 @@
    "art": "der",
    "titel": "-ling, -ismus, -or, -ig",
    "es": "Masculinos: der Schmetterling, der Tourismus, der Motor, der Honig.",
-   "ausnahmen": "das Labor, das Tor"
+   "ausnahmen": "das Labor, das Tor; las palabras inglesas en -ing son otra cosa: das Bowling"
   },
   {
    "id": "zeit",
@@ -81,14 +81,14 @@
    "art": "das",
    "titel": "-ment, -um, -ma",
    "es": "Palabras que vienen del latín o del griego: das Dokument, das Museum, das Thema.",
-   "ausnahmen": "der Reichtum, der Irrtum, die Firma; en der Raum y der Baum, -um es parte de la raíz"
+   "ausnahmen": "der Moment, der Zement, der Reichtum, der Irrtum, die Firma, die Oma; en der Raum y der Baum, -um es parte de la raíz"
   },
   {
    "id": "ge",
    "art": "das",
    "titel": "Ge-…",
-   "es": "Muchas palabras que empiezan por Ge- son neutras, sobre todo si nombran un conjunto: das Geschirr, das Gepäck, das Gemüse.",
-   "ausnahmen": "der Geschmack, die Geschichte; y si la terminación manda, gana ella: die Gesundheit"
+   "es": "Es una pista, no una regla fija: muchas palabras con el prefijo Ge- son neutras, sobre todo si nombran un conjunto: das Geschirr, das Gepäck, das Gemüse.",
+   "ausnahmen": "der Geschmack, der Geruch, der Gedanke, die Geschichte, die Gefahr, die Gemeinde; y si la terminación manda, gana ella: die Gesundheit"
   },
   {
    "id": "inf",
@@ -474,7 +474,7 @@
      "art": "die",
      "de": "Decke",
      "pl": "Decken",
-     "es": "la manta",
+     "es": "la manta, el techo (de una habitación)",
      "r": "e"
     },
     {
@@ -595,7 +595,7 @@
      "art": "die",
      "de": "Garderobe",
      "pl": "Garderoben",
-     "es": "el perchero",
+     "es": "el perchero, el guardarropa",
      "r": "e"
     },
     {
@@ -1197,7 +1197,7 @@
      "id": "essen-04",
      "art": "der",
      "de": "Käse",
-     "pl": "",
+     "pl": "Käse",
      "es": "el queso"
     },
     {
@@ -1435,7 +1435,7 @@
      "id": "essen-36",
      "art": "das",
      "de": "Salz",
-     "pl": "",
+     "pl": "Salze",
      "es": "la sal"
     },
     {
@@ -1542,7 +1542,7 @@
      "id": "restaurant-04",
      "art": "der",
      "de": "Kaffee",
-     "pl": "",
+     "pl": "Kaffees",
      "es": "el café (bebida)"
     },
     {
@@ -2318,7 +2318,7 @@
      "id": "koerper-36",
      "art": "die",
      "de": "Haut",
-     "pl": "",
+     "pl": "Häute",
      "es": "la piel"
     },
     {

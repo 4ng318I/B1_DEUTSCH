@@ -60,7 +60,7 @@ die Lampe|Lampen|la lámpara
 der Teppich|Teppiche|la alfombra
 der Vorhang|Vorhänge|la cortina
 das Kissen|Kissen|el cojín, la almohada
-die Decke|Decken|la manta
+die Decke|Decken|la manta, el techo (de una habitación)
 der Spiegel|Spiegel|el espejo
 das Bild|Bilder|el cuadro
 die Matratze|Matratzen|el colchón
@@ -75,7 +75,7 @@ das Bettlaken|Bettlaken|la sábana
 der Schreibtisch|Schreibtische|el escritorio
 der Kleiderschrank|Kleiderschränke|el armario ropero
 das Bücherregal|Bücherregale|la estantería de libros
-die Garderobe|Garderoben|el perchero
+die Garderobe|Garderoben|el perchero, el guardarropa
 der Wecker|Wecker|el despertador
 die Stehlampe|Stehlampen|la lámpara de pie
 """),
@@ -153,7 +153,7 @@ der Faden|Fäden|el hilo
 das Brot|Brote|el pan
 das Brötchen|Brötchen|el panecillo
 die Butter|-|la mantequilla
-der Käse|-|el queso
+der Käse|Käse|el queso
 die Wurst|Würste|la salchicha, el embutido
 der Schinken|Schinken|el jamón
 das Ei|Eier|el huevo
@@ -185,7 +185,7 @@ die Torte|Torten|la tarta
 das Eis|-|el helado, el hielo
 die Schokolade|Schokoladen|el chocolate
 der Zucker|-|el azúcar
-das Salz|-|la sal
+das Salz|Salze|la sal
 der Pfeffer|-|la pimienta
 der Honig|-|la miel
 die Marmelade|Marmeladen|la mermelada
@@ -199,7 +199,7 @@ der Essig|-|el vinagre
 das Getränk|Getränke|la bebida
 das Wasser|-|el agua
 das Mineralwasser|-|el agua mineral
-der Kaffee|-|el café (bebida)
+der Kaffee|Kaffees|el café (bebida)
 der Tee|Tees|el té
 der Saft|Säfte|el zumo
 der Apfelsaft|Apfelsäfte|el zumo de manzana
@@ -301,7 +301,7 @@ der Fuß|Füße|el pie
 die Zehe|Zehen|el dedo del pie
 die Ferse|Fersen|el talón
 die Hüfte|Hüften|la cadera
-die Haut|-|la piel
+die Haut|Häute|la piel
 der Knochen|Knochen|el hueso
 der Muskel|Muskeln|el músculo
 das Gelenk|Gelenke|la articulación
@@ -774,16 +774,16 @@ REGELN = [
  ("komp", "", "Zusammengesetzte Wörter", "En una palabra compuesta manda SIEMPRE la última: der Schrank → der Kühlschrank. Lo de delante no cuenta: die Küche + der Tisch = der Küchentisch. Aprendes un artículo y te sirve para muchas palabras.", "der Mittwoch (aunque sea die Woche)"),
  ("ung", "die", "-ung", "Los sustantivos en -ung que vienen de un verbo son siempre femeninos: wohnen → die Wohnung.", "der Sprung (el salto) no lleva la terminación -ung: ahí es parte de la raíz."),
  ("heit", "die", "-heit, -keit, -schaft", "Siempre femeninos. Suelen corresponder a -dad o -tad: die Freiheit, la libertad.", ""),
- ("ion", "die", "-ion, -tät, -ik, -ur, -enz, -anz", "Palabras internacionales, casi todas femeninas también en español: la información, la calidad, la cultura.", "das Stadion, das Abitur, der Pazifik, der Atlantik"),
- ("ei", "die", "-ei, -ie", "Negocios y cosas en -ei (con el acento al final) y palabras en -ie: die Bäckerei, die Batterie.", "das Ei, der Papagei, das Knie"),
+ ("ion", "die", "-ion, -tät, -ik, -ur, -enz, -anz", "Palabras internacionales, casi todas femeninas también en español: la información, la calidad, la cultura.", "das Stadion, das Abitur, der Pazifik, der Atlantik; también der Tanz, der Schwanz y las personas (der Spion, der Friseur)"),
+ ("ei", "die", "-ei, -ie", "Negocios y cosas en -ei (con el acento al final) y palabras en -ie: die Bäckerei, die Batterie.", "das Ei, der Papagei, der Brei, der Schrei, das Knie"),
  ("e", "die", "-e", "La mayoría de las cosas acabadas en -e son femeninas. Es la regla que más palabras te resuelve.", "der Käse, das Auge, das Ende (y das Wochenende), der Name; las de Ge-…-e son «das»: das Gemüse, das Gebäude"),
  ("er", "der", "-er (Geräte und Berufe)", "Aparatos y personas que hacen algo, casi siempre a partir de un verbo: drucken → der Drucker, bohren → der Bohrer, lehren → der Lehrer.", "Otras palabras en -er pueden tener cualquier artículo: das Messer, das Fenster, die Butter, die Mauer"),
- ("ling", "der", "-ling, -ismus, -or, -ig", "Masculinos: der Schmetterling, der Tourismus, der Motor, der Honig.", "das Labor, das Tor"),
+ ("ling", "der", "-ling, -ismus, -or, -ig", "Masculinos: der Schmetterling, der Tourismus, der Motor, der Honig.", "das Labor, das Tor; las palabras inglesas en -ing son otra cosa: das Bowling"),
  ("zeit", "der", "Tage, Monate, Jahreszeiten, Niederschlag", "Días, meses, estaciones y partes del día son masculinos, y también lo que cae del cielo o sopla: der Montag, der Mai, der Sommer, der Abend, der Regen, der Wind.", "die Nacht, das Jahr, die Woche, das Frühjahr, das Gewitter"),
  ("alk", "der", "Alkohol", "Las bebidas alcohólicas son masculinas: der Wein, der Schnaps, der Sekt.", "das Bier"),
  ("chen", "das", "-chen, -lein", "Los diminutivos son siempre neutros, también las personas: das Mädchen.", "der Kuchen y der Knochen no son diminutivos: el -chen es parte de la raíz."),
- ("ment", "das", "-ment, -um, -ma", "Palabras que vienen del latín o del griego: das Dokument, das Museum, das Thema.", "der Reichtum, der Irrtum, die Firma; en der Raum y der Baum, -um es parte de la raíz"),
- ("ge", "das", "Ge-…", "Muchas palabras que empiezan por Ge- son neutras, sobre todo si nombran un conjunto: das Geschirr, das Gepäck, das Gemüse.", "der Geschmack, die Geschichte; y si la terminación manda, gana ella: die Gesundheit"),
+ ("ment", "das", "-ment, -um, -ma", "Palabras que vienen del latín o del griego: das Dokument, das Museum, das Thema.", "der Moment, der Zement, der Reichtum, der Irrtum, die Firma, die Oma; en der Raum y der Baum, -um es parte de la raíz"),
+ ("ge", "das", "Ge-…", "Es una pista, no una regla fija: muchas palabras con el prefijo Ge- son neutras, sobre todo si nombran un conjunto: das Geschirr, das Gepäck, das Gemüse.", "der Geschmack, der Geruch, der Gedanke, die Geschichte, die Gefahr, die Gemeinde; y si la terminación manda, gana ella: die Gesundheit"),
  ("inf", "das", "Verb als Nomen", "Un verbo en infinitivo usado como sustantivo es siempre neutro: essen → das Essen.", ""),
 ]
 

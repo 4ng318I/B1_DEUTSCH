@@ -44,10 +44,10 @@ python tools/make_icons.py         # icons/*.png desde icons/icon.svg
 ## Estructura
 - `index.html`, `sw.js` (service worker, `VERSION`, `ASSETS`), `manifest.webmanifest`, `css/`, `icons/`.
 - `js/`: `content.js` (carga de datos en paralelo, `NEUE_TYPEN`), `store.js` (progreso, `SCHEMA`, migraciones,
-  `dauerhaft()`), `scheduler.js` (Leitner, `verfuegbar`), `bereich.js` (lo común de Themen y Gespräche: leer/guardar,
+  `dauerhaft()`), `scheduler.js` (Leitner, `verfuegbar`), `bereich.js` (lo común de Themen, Gespräche y Artikel: leer/guardar,
   días, serie, `esText`), `kapitel.js`, `satzfehler.js`, `views/` (pantallas), `exercises/` (un tipo por archivo).
 - Pantallas principales: `views/heute.js` (`#/`), `views/uebungen.js` (`#/uebungen`), `views/mehr.js` (`#/mehr`),
-  `views/weiterlernen.js` (tarjetas de Geschichte y Kasus).
+  `views/weiterlernen.js` (tarjetas de Geschichte, Kasus y Artikel).
 - `data/`: frases por bloque (`saetze-<bloque>.json`), `index.json` (bloques y capítulos, `bereit`, `schwelle`),
   `geschichte-kap01…16.json`, `uebungen-<tipo>.json`, `praxis.json`, `kasus.json`, `satzbau.json`, `etiketten.json`,
   `gespraeche.json` (Gespräche)…
@@ -95,6 +95,8 @@ python tools/make_icons.py         # icons/*.png desde icons/icon.svg
   orden dentro del grupo: solo añadir al final de cada grupo. Ninguna palabra repetida entre grupos.
 - Solo palabras con un único artículo usual en Alemania; las de dos artículos y dos significados van en `doppelt`.
   Masculinos débiles (der Name, der Löwe), nunca en grupos con frases. Cada frase debe valer para todo su grupo.
+- Contrastado el 29-12-2026 con datos de Wiktionary: artículos y plurales con el paquete de PyPI `german-nouns`;
+  traducciones con el de npm `@langle/de-es`. Lo que se añada se contrasta igual antes de publicar.
 - El consejo de cada palabra (`r`, `basis`) se calcula por la terminación: tras añadir palabras, revisar `--regeln`.
 - Acertar solo hace avanzar lo nuevo o vencido; fallar devuelve a la caja 0. No es un paso de Heute (tarjeta en
   «Weiterlernen»), pero cuenta para la serie compartida.

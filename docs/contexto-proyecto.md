@@ -24,9 +24,10 @@ Resumen para el proyecto de Claude (29-12-2026). Las reglas de trabajo completas
 - Themen (`#/themen`): 5 temas fuera del trabajo (Staatsbürgerschaft, Politik, Aktuelles, Golf, Fußball),
   183 palabras, 56 huecos, 5 notas de gramática, 10 titulares inventados de prensa deportiva y ronda diaria
   de 10 con repaso espaciado. Golf y fútbol traen el vocabulario en cuatro grupos cada uno.
-  Fortschritt ya resume Themen y Gespräche aparte de las cuotas medidas.
+  Fortschritt ya resume Themen, Artikel y Gespräche aparte de las cuotas medidas.
 - Artikel (`#/artikel`): der/die/das para memorizar; 701 sustantivos en 19 grupos, 14 reglas, cuatro tipos de
-  ejercicio, Blitz de 60 segundos y repaso espaciado. Fuente `tools/artikel.py`.
+  ejercicio, Blitz de 60 segundos y repaso espaciado. Fuente `tools/artikel.py`; artículos, plurales y
+  traducciones contrastados con datos de Wiktionary.
 - Einbürgerungstest (`#/einbuergerung`): 460 preguntas del BAMF (07.05.2025), 55 imágenes, Probetest de 33.
 - Gespräche (`#/gespraeche`): 7 temas y 41 conversaciones con 291 turnos míos, 322 del interlocutor y 277
   expresiones, en cuatro fases (Lesen, Lücken, Auswendig, Automatisch) con repaso a 1/3/7/14/30 días y
