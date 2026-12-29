@@ -79,10 +79,8 @@ function wiederholung(root) {
   }
   const items = pick({}, S.settings.runde, list);
   runRound(root, items, { tag: kapTag, exit: '#/geschichte',
-    end: results => {
-      roundEnd(root, results, () => { put(root); wiederholung(root); });
-      root.querySelector('.row a[href="#/"]').replaceWith(h('a', { class: 'btn', href: '#/geschichte' }, 'Zur Geschichte'));
-    } });
+    end: results => roundEnd(root, results, () => { put(root); wiederholung(root); }, null,
+      { href: '#/geschichte', text: 'Zur Geschichte' }) });
 }
 
 // ---------- Kapitel ----------
@@ -156,7 +154,7 @@ function praxisKnopf(k) {
   const items = (k.praxis || []).filter(verfuegbar);
   if (!items.length) return null;
   return h('div', { class: 'row praxis', style: 'margin:10px 0 4px' },
-    h('button', { class: 'btn', onclick: () => uebeListe(items, `💪 Práctica extra · Kapitel ${k.nr}`, true, '#/kapitel/' + k.id) },
+    h('button', { class: 'btn', onclick: () => uebeListe(items, `💪 Práctica extra · Kapitel ${k.nr}`, true, { href: '#/kapitel/' + k.id, text: 'Zum Kapitel' }) },
       `💪 Práctica extra (${items.length} ejercicios)`),
     h('span', { class: 'muted small' }, 'Opcional: no cuenta para el capítulo.'));
 }

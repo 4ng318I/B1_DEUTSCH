@@ -3,7 +3,7 @@ import { gramById, blockById } from '../content.js';
 import { S, record } from '../store.js';
 import { pick, verfuegbar } from '../scheduler.js';
 import { T, cue } from '../i18n.js';
-import { TYP_EMOJI } from './start.js';
+import { TYP_EMOJI } from './uebungen.js';
 import { tagesHinweis } from '../auswertung.js';
 import * as satzbau from '../exercises/satzbau.js';
 import * as konnektor from '../exercises/konnektor.js';
@@ -48,7 +48,8 @@ export const quelleTag = it => it.s.block === 'geschichte' ? h('span', { class: 
 
 // Eine Runde aus einer beliebigen Liste (Fehler wiederholen, fällige Aufgaben, ein Thema aus „Fortschritt“,
 // Práctica extra eines Kapitels). alle = true: genau diese Aufgaben (höchstens 20); sonst wählt der Leitner-Plan
-// eine Runde daraus aus. zurueck: wohin „Abbrechen“ und der Knopf nach der Runde führen (Standard: Fortschritt).
+// eine Runde daraus aus. zurueck: { href, text } – wohin „Abbrechen“ und der Hauptknopf nach der Runde führen
+// (Standard: Fortschritt bzw. die Übungsauswahl).
 let liste = null;
 export function uebeListe(items, titel, alle = false, zurueck = null) {
   liste = { items, titel, alle, zurueck };
@@ -67,11 +68,8 @@ function listeRunde(root) {
     return;
   }
   const runde = alle ? shuffle(items).slice(0, 20) : pick({}, S.settings.runde, items);
-  runRound(root, runde, { tag: quelleTag, exit: zurueck || '#/fortschritt',
-    end: results => {
-      roundEnd(root, results, () => { put(root); listeRunde(root); }, titel);
-      if (zurueck) root.querySelector('.row a[href="#/"]').replaceWith(h('a', { class: 'btn', href: zurueck }, 'Zum Kapitel'));
-    } });
+  runRound(root, runde, { tag: quelleTag, exit: (zurueck && zurueck.href) || '#/fortschritt',
+    end: results => roundEnd(root, results, () => { put(root); listeRunde(root); }, titel, zurueck) });
 }
 
 // Hinweis nach einer Runde: das Schwächste von heute und ein Knopf, um genau das zu üben
@@ -90,15 +88,15 @@ export function sessionView(root, _arg, params) {
   if (params.liste) return listeRunde(root);
   const filter = { typ: params.typ || '', block: params.block || '', gram: params.gram || '' };
   if (filter.typ === 'diktat' && !hatDeutscheStimme()) {
-    add(root, h('p', { class: 'note' }, KEINE_STIMME), h('a', { class: 'btn', href: '#/' }, 'Zur Übersicht'));
+    add(root, h('p', { class: 'note' }, KEINE_STIMME), h('a', { class: 'btn', href: '#/uebungen' }, 'Zur Übungsauswahl'));
     return;
   }
   const items = pick(filter, S.settings.runde);
   if (!items.length) {
-    add(root, h('p', {}, 'Für diese Auswahl gibt es keine Aufgaben.'), h('a', { class: 'btn', href: '#/' }, 'Zur Übersicht'));
+    add(root, h('p', {}, 'Für diese Auswahl gibt es keine Aufgaben.'), h('a', { class: 'btn', href: '#/uebungen' }, 'Zur Übungsauswahl'));
     return;
   }
-  runRound(root, items, { end: results => roundEnd(root, results, () => { put(root); sessionView(root, null, params); }) });
+  runRound(root, items, { exit: '#/uebungen', end: results => roundEnd(root, results, () => { put(root); sessionView(root, null, params); }) });
 }
 
 // Eine Runde Aufgaben nacheinander. Wird auch von der Geschichte benutzt.
@@ -153,9 +151,12 @@ export const fehlerListe = (wrong, hint = 'Diese Aufgaben kommen in der nächste
      h('p', { class: 'muted small' }, hint)]
   : h('p', {}, '🎉 Alles richtig.');
 
-export function roundEnd(root, results, again, titel) {
+// zurueck: { href, text } – der Hauptknopf nach der Runde. Ohne Angabe geht es zur Übungsauswahl.
+// (Die Ansichten geben ihn mit, statt ihn hinterher im fertigen DOM auszutauschen.)
+export function roundEnd(root, results, again, titel, zurueck) {
   const ok = results.filter(r => r.ok).length;
   const q = ok / results.length;
+  const ziel = zurueck || { href: '#/uebungen', text: 'Zur Übungsauswahl' };
   put(root,
     h('div', { class: 'result-emo' }, q >= 0.9 ? '🏆' : q >= 0.6 ? '💪' : '🔁'),
     titel ? h('div', { class: 'muted small' }, titel) : null,
@@ -164,6 +165,6 @@ export function roundEnd(root, results, again, titel) {
     fehlerListe(results.filter(r => !r.ok)),
     h('div', { class: 'row', style: 'margin-top:16px' },
       again ? h('button', { class: 'btn primary', onclick: again }, 'Noch eine Runde') : null,
-      h('a', { class: 'btn', href: '#/' }, 'Zur Übersicht'),
+      h('a', { class: 'btn', href: ziel.href }, ziel.text),
       h('a', { class: 'btn', href: '#/fortschritt' }, 'Fortschritt')));
 }

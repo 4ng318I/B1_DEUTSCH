@@ -5,13 +5,16 @@
 //  4. Deklination im Detail: Fall × Genus und Wortart (aus den Etiketten der Aufgaben)
 //  5. Meine Fehler: letzte Fehler mit eigener Antwort, Lösung und Regel; filtern und wiederholen
 //  6. Geschichte pro Kapitel: Ergebnis und schwache Themen
-//  7. Verlauf pro Übungstyp, weitere Schwachstellen, Anrufe (selbst eingeschätzt)
+//  7. Themen und Gespräche: eigener Plan, eigene Zahlen – getrennt von den gemessenen Quoten
+//  8. Verlauf pro Übungstyp, weitere Schwachstellen, Anrufe (selbst eingeschätzt)
 import { h, pct, add, put } from '../dom.js';
 import { C, blockById, NEUE_TYPEN } from '../content.js';
 import { S, kapState, removeExtra } from '../store.js';
 import { lineChart, hbars, stack, legend } from '../charts.js';
 import { L, T } from '../i18n.js';
 import { uebeListe, hinweisBox } from './session.js';
+import { themenInfo } from './themen.js';
+import { gespraecheInfo } from './gespraeche.js';
 import { kapOffen } from '../kapitel.js';
 import {
   LETZTE, WENIG, QUELLEN, FALL, GENUS, WORTART, alleItems, quelle, eintraege, kennzahl, ampel, ampelKlasse, pfeil,
@@ -46,6 +49,7 @@ export function fortschrittView(root) {
     h('p', { class: 'muted small' }, `Hier zählt alles, was du übst: Üben, Geschichte und Kasus. Ampeln und Quoten beziehen sich auf die letzten ${LETZTE} Versuche, damit du siehst, ob du besser wirst. 🔴 unter 60 % · 🟡 60–80 % · 🟢 über 80 % · ↑↓ Tendenz.`));
   heute(root);
   quellen(root, E);
+  eigene(root);
   themen(root, E);
   deklination(root, E);
   fehler(root, E);
@@ -66,6 +70,28 @@ function heute(root) {
       : 'Heute ist nichts fällig. 🎉'),
     due.length ? h('button', { class: 'btn primary', onclick: () => uebeListe(due, 'Fällige Aufgaben') }, '▶ Wiederholung starten') : null,
     hinweisBox()));
+}
+
+// ---------- Themen und Gespräche ----------
+// Beide haben einen eigenen Plan (Kasten bzw. Phasen) und keine gemessene Quote;
+// sie stehen darum in einem eigenen Abschnitt und fließen in nichts oben ein.
+function eigene(root) {
+  const box = h('div', { class: 'grid' }, h('p', { class: 'muted small' }, 'Lädt …'));
+  add(root, h('h2', {}, '🌍 Themen und 💬 Gespräche'),
+    h('p', { class: 'muted small' }, 'Eigener Plan, eigene Zahlen: Sie zählen nicht in die Quoten und Ampeln oben.'),
+    box);
+  Promise.all([themenInfo(), gespraecheInfo()]).then(([t, g]) => put(box,
+    h('div', { class: 'card' },
+      h('h3', {}, h('span', { class: 'emo' }, '🌍'), 'Themen'),
+      h('div', { class: 'meter' }, h('i', { style: `width:${pct(t.gesamt - t.neu, t.gesamt)}%` })),
+      h('div', { class: 'muted small' }, `${t.gesamt - t.neu} von ${t.gesamt} Aufgaben gesehen · ${t.faellig} fällig · heute ${t.heute} · Serie ${t.serie} Tag(e)`),
+      h('div', { class: 'row', style: 'margin-top:8px' }, h('a', { class: 'btn small', href: '#/themen' }, 'Zu den Themen'))),
+    h('div', { class: 'card' },
+      h('h3', {}, h('span', { class: 'emo' }, '💬'), 'Gespräche'),
+      h('div', { class: 'meter' }, h('i', { style: `width:${pct(g.sitzt, g.gesamt)}%` })),
+      h('div', { class: 'muted small' }, `${g.sitzt} von ${g.gesamt} Gesprächen sitzen · ${g.faellig} Wiederholung(en) fällig · heute ${g.heute} Runde(n) · Serie ${g.serie} Tag(e)`),
+      h('div', { class: 'row', style: 'margin-top:8px' }, h('a', { class: 'btn small', href: '#/gespraeche' }, 'Zu den Gesprächen')))))
+    .catch(() => put(box, h('p', { class: 'muted small' }, 'Diese Zahlen konnten nicht geladen werden.')));
 }
 
 // ---------- 2. Quellen ----------

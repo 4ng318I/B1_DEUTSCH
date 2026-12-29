@@ -469,10 +469,10 @@ with sync_playwright() as p:
     }""", b2)
 
     page.goto(base)
-    page.wait_for_selector("text=Was möchtest du üben?")
+    page.wait_for_selector("text=Weiterlernen")
     page.evaluate("navigator.serviceWorker.ready")
     page.reload()
-    page.wait_for_selector("text=Was möchtest du üben?")
+    page.wait_for_selector("text=Weiterlernen")
     check(page.evaluate("!!navigator.serviceWorker.controller"), "Service Worker kontrolliert die Seite")
     page.goto(base + "#/ueben?typ=konnektor")
     page.locator(".opts button").first.click()
@@ -625,9 +625,9 @@ with sync_playwright() as p:
         check(page.locator(".note.warn", has_text="verbo modal").is_visible() and not page.locator("button.next").is_visible(),
               "Kurz & klar: mit Modalverb kommt ein Hinweis statt einer Wertung")
     for t in rn["typen"]:
-        page.goto(base + "#/")
+        page.goto(base + "#/uebungen")
         page.wait_for_selector(".ex-grid, .card")
-        check(page.locator(f"a[href='#/ueben?typ={t}']").count() >= 1, f"Start: Knopf für {t}")
+        check(page.locator(f"a[href='#/ueben?typ={t}']").count() >= 1, f"Üben: Knopf für {t}")
         page.goto(base + f"#/ueben?typ={t}")
         page.wait_for_selector(".ex")
         cues = []
@@ -646,7 +646,7 @@ with sync_playwright() as p:
     if "diktat" in rn["typen"]:
         # Ohne deutsche Stimme: Diktat ausgeblendet, Hinweis wie bei den Anrufen
         page.evaluate("sessionStorage.setItem('test-stimme', 'keine')")
-        page.goto(base + "#/")
+        page.goto(base + "#/uebungen")
         page.reload()
         page.wait_for_selector(".card")
         ohne = page.evaluate("""async () => {
@@ -656,7 +656,7 @@ with sync_playwright() as p:
                      offen: d.some(a.offen), regel: a.itemsZuRegel(d[0].s.gram[0]).some(i => i.typ === 'diktat') }; }""")
         check(page.locator("a[href='#/ueben?typ=diktat']").count() == 0
               and page.locator(".note.keine-stimme", has_text="keine deutsche Sprachausgabe").count() == 1,
-              "Ohne deutsche Stimme: kein Diktat-Knopf, Hinweis auf der Startseite")
+              "Ohne deutsche Stimme: kein Diktat-Knopf, Hinweis unter „Üben“")
         check(not any(ohne.values()), f"Ohne deutsche Stimme: Diktat in keiner Runde (gemischt, Thema, Regel, fällig) {ohne}")
         page.goto(base + "#/ueben?typ=diktat")
         page.wait_for_selector("main .note")
@@ -691,11 +691,11 @@ with sync_playwright() as p:
               and page.locator(".note.gut", has_text="Deutsche Stimme des Systems aktiv").count() == 1
               and page.evaluate("() => localStorage.getItem('deutschb1:stimme-ok')") == "1",
               "„Ja“ setzt die Marke: Einstellungen melden die aktive Stimme statt des Hinweises")
-        page.goto(base + "#/")
+        page.goto(base + "#/uebungen")
         page.wait_for_selector(".card")
         check(page.locator(".keine-stimme").count() == 0
               and page.locator("a[href='#/ueben?typ=diktat']").count() == 1,
-              "Mit Marke: Startseite ohne Hinweis und mit Diktat-Knopf")
+              "Mit Marke: „Üben“ ohne Hinweis und mit Diktat-Knopf")
         mit = page.evaluate("""async () => {
             const sc = await import('/js/scheduler.js');
             return sc.pick({}, 500).some(i => i.typ === 'diktat'); }""")
@@ -821,8 +821,9 @@ with sync_playwright() as p:
     page.goto(base + "#/kapitel/kap01?s=2")
     page.wait_for_selector(".para")
     page.goto(base + "#/")
-    page.wait_for_selector("main h1")
-    check(page.locator(".card.c-geschichte a.btn.primary", has_text="Szene 2").count() == 1, "Lesestelle: Start zeigt „Weiterlesen: Szene 2“")
+    page.wait_for_selector("text=Weiterlernen")
+    check(page.locator(".card.c-geschichte a.btn.primary", has_text="Szene 2").count() == 1,
+          "Lesestelle: Heute zeigt unter „Weiterlernen“ „Weiterlesen: Szene 2“")
 
     # Kapitel 1 vollständig richtig → bestanden, Kapitel 2 offen
     for nr in range(2, len(k[0]["szenen"]) + 1):
@@ -1114,8 +1115,8 @@ with sync_playwright() as p:
     check(not st["bestanden"] and page.locator(".card.result", has_text="brauchst du 80 %").count() == 1,
           "Kasus: Stufe 2 unter 80 % → nicht bestanden, Hinweis auf die Schwelle")
     page.goto(base + "#/")
-    page.wait_for_selector(".card")
-    check(page.locator(".card.c-kasus", has_text="Stufe 2").count() == 1, "Start: hervorgehobene Kasus-Karte zeigt die aktuelle Stufe")
+    page.wait_for_selector("text=Weiterlernen")
+    check(page.locator(".card.c-kasus", has_text="Stufe 2").count() == 1, "Heute: die Kasus-Karte zeigt die aktuelle Stufe")
     page.goto(base + "#/kasus")
     page.wait_for_selector(".card")
     page.locator("a.btn", has_text="Wiederholen").click()
@@ -1206,7 +1207,7 @@ with sync_playwright() as p:
     # Tablet-Format
     page.set_viewport_size({"width": 800, "height": 1280})
     page.goto(base + "#/")
-    page.wait_for_selector(".card")
+    page.wait_for_selector("text=Weiterlernen")
     sw = page.evaluate("document.documentElement.scrollWidth <= window.innerWidth")
     check(sw, "Tablet hochkant: kein horizontales Scrollen")
     if SHOTS:
@@ -1415,9 +1416,9 @@ with sync_playwright() as p:
           and "1 Wiederholung" in page.locator(".card.c-geschichte .muted.small").first.inner_text(),
           "Gespräche: fällige Wiederholung steht in der Tageskarte")
     page.goto(base + "#/")
-    page.wait_for_selector("text=Gespräche heute")
-    check(page.locator(".card", has_text="Gespräche heute").locator("a.btn.primary").count() == 1,
-          "Gespräche: Tageskarte auch auf der Startseite")
+    page.wait_for_selector("#schritt-gespraeche")
+    check(page.locator("#schritt-gespraeche a.btn.primary").count() == 1,
+          "Gespräche: der Tagesschritt steht auf der Heute-Seite")
 
     # Mitten in der Runde aufhören: Stelle gemerkt, danach weiter
     g_phase(g1["id"], 4)
@@ -1544,10 +1545,10 @@ with sync_playwright() as p:
     # 2. Die Tageskarte verweist auf die älteste fällige Wiederholung
     g_setzen({"staat-g1": durch(vorgestern), "politik-g1": durch(gestern)})
     page.goto(base + "#/")
-    page.wait_for_selector("text=Gespräche heute")
-    karte = page.locator(".card", has_text="Gespräche heute").locator("a.btn.primary")
+    page.wait_for_selector("#schritt-gespraeche")
+    karte = page.locator("#schritt-gespraeche a.btn.primary")
     check("g=staat-g1" in karte.get_attribute("href") and karte.inner_text().startswith("🔁"),
-          "Gespräche: die Tageskarte führt zur ältesten fälligen Wiederholung")
+          "Gespräche: der Tagesschritt führt zur ältesten fälligen Wiederholung")
 
     # 3. Freiwilliges Üben der Phase 4 verschiebt die Wiederholung nicht
     g_setzen({"staat-g1": durch(morgen)})
@@ -1677,7 +1678,70 @@ with sync_playwright() as p:
       st.importJSON(datei, 'ersetzen');
       return leer && JSON.stringify(lies().map(JSON.parse)) === JSON.stringify(vorher.map(JSON.parse));
     }"""), "Themen und Einbürgerungstest: Export, Löschen und Import")
+    # ---------- Menü und Heute in vier Bildschirmbreiten ----------
+    SEITEN = ("#/", "#/uebungen", "#/mehr", "#/gespraeche", "#/geschichte", "#/themen", "#/kasus",
+              "#/einbuergerung", "#/nachschlagen", "#/fortschritt", "#/einstellungen")
+    for breite in (360, 768, 1024, 1280):
+        page.set_viewport_size({"width": breite, "height": 820})
+        for ziel in SEITEN:
+            page.goto(base + ziel)
+            page.wait_for_timeout(250)
+            masse = page.evaluate("""() => {
+              const n = document.getElementById('nav'), letzte = [...document.querySelectorAll('main .btn, main .card')].at(-1);
+              const r = letzte && letzte.getBoundingClientRect(), nr = n.getBoundingClientRect();
+              return { seite: document.documentElement.scrollWidth, fenster: window.innerWidth,
+                       nav: n.scrollWidth, navSicht: n.clientWidth, unten: nr.top,
+                       letzteUnten: r ? r.bottom : 0, hoehe: document.documentElement.scrollHeight,
+                       fest: getComputedStyle(n).position === 'fixed' };
+            }""")
+            check(masse["seite"] <= masse["fenster"], f"{ziel} bei {breite} px: kein horizontales Scrollen ({masse['seite']})")
+            check(masse["nav"] <= masse["navSicht"] + 1, f"{ziel} bei {breite} px: das Menü passt ohne Scrollen ({masse['nav']}/{masse['navSicht']})")
+            # Feste Leiste unten: der letzte Knopf muss darüber noch erreichbar sein
+            if masse["fest"]:
+                check(masse["hoehe"] - masse["letzteUnten"] > 20,
+                      f"{ziel} bei {breite} px: die untere Leiste verdeckt den letzten Knopf nicht")
     page.set_viewport_size({"width": 360, "height": 740})
+
+    # Heute führt durch die Schritte: erst Gespräche, dann Themen, am Ende „Für heute fertig“
+    page.evaluate("localStorage.removeItem('deutschb1:themen')")
+    g_setzen({"staat-g1": durch(gestern)})
+    page.goto(base + "#/")
+    page.wait_for_selector(".heute-kopf")
+    start = page.locator(".heute-kopf a.btn.gross, .heute-kopf button.btn.gross").first
+    check(start.count() == 1 and ("Heute starten" in start.inner_text() or "Weiter" in start.inner_text()),
+          "Heute: ein großer Knopf führt in den ersten offenen Schritt")
+    check(page.locator(".card.schritt").count() == 4 and page.locator(".card.schritt.fertig").count() >= 1,
+          "Heute: vier Schritte mit eigenem Stand")
+    page.locator("#schritt-gespraeche a.btn").first.click()
+    page.wait_for_selector(".uhr, .task, textarea")
+    check(page.locator("#nav").evaluate("n => getComputedStyle(n).display") == "none",
+          "Heute: während einer Runde ist die Menüleiste ausgeblendet")
+    for _ in g1_meine:
+        g_laut()
+    page.wait_for_selector("h2")
+    zurueck = page.locator("a.btn.primary", has_text="Weiter mit Heute")
+    check(zurueck.count() == 1, "Heute: nach der Runde führt der Hauptknopf zurück zu Heute")
+    zurueck.click()
+    page.wait_for_selector(".heute-kopf")
+    check("1 von" in page.locator(".heute-kopf .muted.small").first.inner_text()
+          or "2 von" in page.locator(".heute-kopf .muted.small").first.inner_text(),
+          "Heute: der Tagesfortschritt zählt mit")
+    page.locator("#schritt-themen a.btn").first.click()
+    for _ in range(10):
+        page.wait_for_selector(".ex")
+        if page.locator("button", has_text="Zeigen").count():
+            page.locator("button", has_text="Zeigen").click()
+            page.locator("button", has_text="✅ Gewusst").click()
+        else:
+            page.locator(".ebt-opts button").first.click()
+            page.locator("button", has_text="Weiter →").click()
+    page.wait_for_selector(".card.result")
+    check(page.locator("a.btn.primary", has_text="Weiter mit Heute").count() == 1,
+          "Themen: die Runde aus Heute führt zurück zu Heute")
+    page.goto(base + "#/")
+    page.wait_for_selector(".heute-kopf")
+    check(page.locator(".card.schritt.fertig").count() >= 3, "Heute: erledigte Schritte sind abgehakt")
+
     for ziel in ("#/themen", "#/themen/staat", "#/themen/politik", "#/einbuergerung", "#/einbuergerung?m=test", "#/einbuergerung?m=katalog",
                  "#/gespraeche", "#/gespraeche/staat", "#/gespraeche/staat?g=staat-g1",
                  "#/gespraeche/staat?g=staat-g1&ph=1", "#/gespraeche/staat?g=staat-g1&ph=2"):
@@ -1697,7 +1761,7 @@ with sync_playwright() as p:
     ctx.set_offline(True)
     page.goto(base + "#/")
     page.reload()
-    page.wait_for_selector("text=Was möchtest du üben?", timeout=8000)
+    page.wait_for_selector("text=Weiterlernen", timeout=8000)
     page.goto(base + "#/ueben?typ=satzbau")
     page.wait_for_selector(".bank button")
     page.goto(base + "#/nachschlagen/grammatik")

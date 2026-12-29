@@ -42,13 +42,31 @@ p { margin: .5em 0; }
   padding: 8px 16px; background: var(--page); border-bottom: 1px solid var(--line);
 }
 .brand { font-weight: 700; color: var(--ink); text-decoration: none; white-space: nowrap; }
-#nav { display: flex; gap: 2px; overflow-x: auto; scrollbar-width: none; }
+/* Hauptmenü: oben ab 761 px, darunter als feste Leiste unten (siehe Media Queries).
+   „xl“-Einträge (Themen, Kasus) erscheinen erst ab 1100 px; solange sie fehlen, ist „Mehr“
+   für ihre Seiten mit eingefärbt (Klasse „on-klein“). Nie mit horizontalem Scrollen. */
+#nav { display: flex; gap: 2px; flex-wrap: nowrap; }
 #nav a {
+  display: flex; align-items: center; gap: 6px;
   padding: 8px 10px; border-radius: 8px; color: var(--ink-2); text-decoration: none;
   white-space: nowrap; font-size: .95rem;
 }
 #nav a.on { background: var(--surface-2); color: var(--ink); }
+#nav a.xl { display: none; }
+@media (min-width: 1100px) { #nav a.xl { display: flex; } }
+@media (max-width: 1099px) { #nav a.on-klein { background: var(--surface-2); color: var(--ink); } }
 main { max-width: 860px; margin: 0 auto; padding: 16px 16px 80px; }
+
+/* ---------- Heute ---------- */
+.card.schritt h3 { display: flex; align-items: baseline; gap: 6px; }
+.card.schritt .stand { margin-left: auto; font-size: .8rem; font-weight: 400; color: var(--muted); }
+.card.schritt.fertig { border-left: 3px solid var(--good); }
+.card.schritt.fertig .stand { color: var(--good); }
+.card.schritt.leer { opacity: .6; }
+.btn.gross { font-size: 1.05rem; font-weight: 600; min-height: 54px; padding: 14px 22px; flex: 1 1 240px; }
+.grid.klein { grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); }
+.grid.klein .card h3 { font-size: .95rem; }
+.mehr-karte h3 { font-size: 1.05rem; }
 
 /* ---------- Bausteine ---------- */
 .btn {
@@ -322,9 +340,29 @@ ul.meine .deine { color: var(--crit); } ul.meine .richtig { color: var(--good); 
 .kzeile .chips:empty { display: none; }
 .chip { font: inherit; font-size: .8rem; padding: 3px 8px; border-radius: 12px; cursor: pointer; color: var(--ink); background: color-mix(in srgb, var(--amp) 14%, transparent); border: 1px solid color-mix(in srgb, var(--amp) 55%, transparent); }
 
-@media (max-width: 900px) {
-  #nav a { padding: 8px 8px; }
-  #nav a[href="#/einstellungen"] .lbl { display: none; }
+/* Handy und kleines Tablet: Menü als feste Leiste unten, fünf gleich breite Spalten.
+   Während einer Runde ist sie ausgeblendet – dort gibt es „Beenden“. */
+@media (max-width: 760px) {
+  :root { --navh: 56px; }
+  .top { justify-content: center; }
+  #nav {
+    position: fixed; left: 0; right: 0; bottom: 0; z-index: 20;
+    display: grid; grid-template-columns: repeat(5, 1fr); gap: 0;
+    background: var(--page); border-top: 1px solid var(--line);
+    padding-bottom: env(safe-area-inset-bottom);
+  }
+  #nav a {
+    flex-direction: column; justify-content: center; gap: 2px;
+    min-height: var(--navh); padding: 6px 2px; border-radius: 0;
+    font-size: .72rem; overflow: hidden; text-align: center;
+  }
+  #nav a .ico { font-size: 1.3rem; line-height: 1.1; }
+  #nav a .lbl { max-width: 100%; overflow: hidden; text-overflow: ellipsis; }
+  #nav a.on { background: var(--surface-2); color: var(--ink); box-shadow: inset 0 2px 0 var(--accent); }
+  main { padding-bottom: calc(var(--navh) + env(safe-area-inset-bottom) + 24px); }
+  .toast { bottom: calc(var(--navh) + env(safe-area-inset-bottom) + 12px); }
+  body.in-runde #nav { display: none; }
+  body.in-runde main { padding-bottom: 32px; }
 }
 
 @media (max-width: 520px) {

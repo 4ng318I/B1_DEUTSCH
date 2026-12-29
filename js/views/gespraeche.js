@@ -83,7 +83,7 @@ export const gespraecheInfo = async () => {
   const P = lesen();
   const f = faellig(P);
   const a = f[0] || aktuell(P);
-  return { faellig: f.length, serie: serie(P), heute: P.tage[today()] || 0,
+  return { faellig: f.length, serie: serie(P), heute: P.tage[today()] || 0, tage: P.tage,
            aktuell: a && { id: a.id, titel: a.titel, thema: a.thema.id, ph: zustand(P, a.id).ph, wdh: !!f.length },
            sitzt: alleG().filter(g => zustand(P, g.id).sitzt).length, gesamt: alleG().length };
 };
@@ -324,7 +324,7 @@ function automatisch(turn, bewerten, karte, P, p, mein) {
 }
 
 // ---------- Ansichten ----------
-function abschluss(root, g, ph, quote, z, zurueck) {
+function abschluss(root, g, ph, quote, z, zurueck, vonHeute) {
   const neu = quote >= SCHWELLE;
   put(root, kopf(g),
     h('h2', {}, `${quote} % beim ersten Mal`),
@@ -335,7 +335,8 @@ function abschluss(root, g, ph, quote, z, zurueck) {
       : neu ? (z.due ? `✅ Wiederholung am ${datum(z.due)}.` : '✅ Geübt – die Wiederholung bleibt, wo sie war.')
       : 'Geübt – gezählt wird nur die beste Quote.'),
     h('div', { class: 'row', style: 'margin-top:12px' },
-      h('button', { class: 'btn primary', onclick: zurueck }, 'Zum Gespräch'),
+      vonHeute ? h('a', { class: 'btn primary', href: '#/' }, '☀️ Weiter mit Heute') : null,
+      h('button', { class: vonHeute ? 'btn' : 'btn primary', onclick: zurueck }, 'Zum Gespräch'),
       h('a', { class: 'btn', href: '#/gespraeche/' + g.thema.id }, 'Thema'),
       h('a', { class: 'btn', href: '#/gespraeche' }, 'Übersicht')));
 }
@@ -405,6 +406,22 @@ function echtListe(P) {
   return P.echt.ids.map(id => alle.find(a => a.id === id)).filter(Boolean);
 }
 
+// „Heute im echten Leben“ für die Heute-Seite: die offenen Ausdrücke und wie viele heute schon gesagt sind
+export const echtInfo = async () => {
+  D = D || await laden();
+  const P = lesen();
+  return { liste: echtListe(P), ok: (P.echt && P.echt.ok.length) || 0 };
+};
+
+export function echtGesagt(id) {
+  const P = lesen();
+  if (!P.echt) return;
+  P.echt.ok.push(id);
+  P.getan.push(id);
+  P.echt.ids = P.echt.ids.filter(x => x !== id);
+  schreiben(P);
+}
+
 function uebersicht(root, P) {
   const f = faellig(P), a = aktuell(P);
   const heute = [...f, ...(a && !f.some(x => x.id === a.id) ? [a] : [])];
@@ -424,12 +441,7 @@ function uebersicht(root, P) {
       h('div', { class: 'muted small' }, `Sag diese Sätze heute einer echten Person. Was offen bleibt, kommt morgen wieder.${P.echt && P.echt.ok.length ? ' Heute schon gesagt: ' + P.echt.ok.length + '.' : ''}`),
       echt.length ? h('ul', { class: 'plain echt' }, echt.map(x => {
         return h('li', {}, h('label', { class: 'row' },
-          h('input', { type: 'checkbox', onchange: e => {
-            if (!e.target.checked) return;
-            P.echt.ok.push(x.id); P.getan.push(x.id);
-            P.echt.ids = P.echt.ids.filter(id => id !== x.id);
-            schreiben(P); rerenderHash();
-          } }),
+          h('input', { type: 'checkbox', onchange: e => { if (e.target.checked) { echtGesagt(x.id); rerenderHash(); } } }),
           h('span', {}, h('b', {}, x.de), ' ', speakBtn(x.de), esText(x.es + ' · ' + x.woher, 'muted small es'))));
       })) : h('div', { class: 'muted small', style: 'margin-top:8px' }, 'Fang ein Gespräch an, dann stehen hier Sätze für heute.')),
     h('div', { class: 'grid', style: 'margin-top:14px' }, D.themen.map(t =>
@@ -484,7 +496,7 @@ export async function gespraecheView(root, arg, params) {
   if (!ph || !offen(P, g) || ph > zustand(P, g.id).ph) return gespraech(root, g, P);
 
   const zurueck = () => { location.hash = `#/gespraeche/${t.id}?g=${g.id}`; };
-  const fertig = quote => abschluss(root, g, ph, quote, rundeFertig(P, g, ph, quote), zurueck);
+  const fertig = quote => abschluss(root, g, ph, quote, rundeFertig(P, g, ph, quote), zurueck, params.von === 'heute');
   if (ph === 1) return lesenPhase(root, g, fertig);
   const z = zustand(P, g.id);
   // Unterbrochene Runde fortsetzen – samt dem, was beim ersten Mal saß (altes Format: nur rest)

@@ -26,7 +26,8 @@ const laden = () => fetch('data/themen.json').then(r => { if (!r.ok) throw new E
 export const themenInfo = async () => {
   D = D || await laden();
   const P = lesen(), a = alle();
-  return { faellig: faellig(P, a).length, neu: a.filter(i => !P.b[i.id]).length, heute: P.tage[today()] || 0, serie: serie(P) };
+  return { faellig: faellig(P, a).length, neu: a.filter(i => !P.b[i.id]).length, heute: P.tage[today()] || 0,
+           serie: serie(P), tage: P.tage, gesamt: a.length };
 };
 
 function bewerten(P, id, richtig) {
@@ -62,7 +63,7 @@ function aufgabe(it, fertig) {
   return h('div', { class: 'ex' }, h('p', { class: 'muted small' }, 'Welche Form passt?'), h('p', { class: 'ebt-q' }, it.satz), box, fb);
 }
 
-function runde(root, items, titel) {
+function runde(root, items, titel, vonHeute) {
   let pos = 0;
   const zeig = () => {
     if (pos >= items.length) {
@@ -71,7 +72,9 @@ function runde(root, items, titel) {
         h('div', { class: 'card result' }, h('div', { class: 'result-emo' }, '🎉'),
           h('h2', {}, `${items.length} Aufgaben erledigt`),
           h('p', {}, `Heute insgesamt: ${P.tage[today()] || 0} · Serie: ${serie(P)} Tag(e)`),
-          h('a', { class: 'btn primary', href: '#/themen' }, 'Zurück')));
+          h('div', { class: 'row' },
+            vonHeute ? h('a', { class: 'btn primary', href: '#/' }, '☀️ Weiter mit Heute') : null,
+            h('a', { class: vonHeute ? 'btn' : 'btn primary', href: '#/themen' }, 'Zu den Themen'))));
     }
     put(root, h('a', { href: '#/themen', class: 'back' }, '← Themen'),
       h('div', { class: 'sess-head' }, h('span', { class: 'tag' }, `${titel} · ${pos + 1}/${items.length}`)),
@@ -124,7 +127,8 @@ export async function themenView(root, arg, params) {
   if (params.heute) {
     const a = alle(), f = shuffle(faellig(P, a)), neu = a.filter(i => !P.b[i.id]);
     const items = [...f, ...shuffle(neu)].slice(0, TAGESZIEL);
-    return items.length ? runde(root, items, 'Heute') : put(root, h('a', { href: '#/themen', class: 'back' }, '← Themen'), h('p', {}, '🎉 Alles erledigt.'));
+    return items.length ? runde(root, items, 'Heute', params.von === 'heute')
+      : put(root, h('a', { href: '#/themen', class: 'back' }, '← Themen'), h('p', {}, '🎉 Alles erledigt.'));
   }
   const t = D.themen.find(x => x.id === arg);
   if (!t) return uebersicht(root);
