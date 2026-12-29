@@ -23,6 +23,10 @@
   "de": "Themen",
   "es": "Temas"
  },
+ "artikel": {
+  "de": "Artikel",
+  "es": "Artículos: der, die, das"
+ },
  "gespraeche": {
   "de": "Gespräche",
   "es": "Conversaciones"

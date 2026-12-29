@@ -35,6 +35,7 @@ python tools/gen_praxis.py         # data/praxis.json (Práctica extra por capí
 python tools/gespraeche.py         # data/gespraeche.json (Gespräche: 7 temas, 41 conversaciones)
 python tools/gen_kasus.py          # tools/kasus/ → data/kasus.json
 python tools/themen.py             # data/themen.json (Themen: vocabulario, gramática, huecos)
+python tools/artikel.py            # data/artikel.json (Artikel: der/die/das; --regeln lista el consejo de cada palabra)
 python tools/satzbau.py            # data/satzbau.json (papeles de las piezas, órdenes extra)
 python tools/etiketten.py          # data/etiketten.json (caso × género × tipo de palabra)
 python tools/make_icons.py         # icons/*.png desde icons/icon.svg
@@ -50,14 +51,14 @@ python tools/make_icons.py         # icons/*.png desde icons/icon.svg
 - `data/`: frases por bloque (`saetze-<bloque>.json`), `index.json` (bloques y capítulos, `bereit`, `schwelle`),
   `geschichte-kap01…16.json`, `uebungen-<tipo>.json`, `praxis.json`, `kasus.json`, `satzbau.json`, `etiketten.json`,
   `gespraeche.json` (Gespräche)…
-- `data/themen.json` (sección Themen), `data/einbuergerung.json` y `data/ebt/` (catálogo BAMF, importado; no se genera).
+- `data/themen.json` (sección Themen), `data/artikel.json` (sección Artikel), `data/einbuergerung.json` y `data/ebt/` (catálogo BAMF, importado; no se genera).
 - `tools/`: generadores y pruebas; fuentes en `tools/geschichte/` (kap01–16), `tools/uebungen/` (6 tipos), `tools/kasus/`.
 - `docs/`: `geschichte-plan.md` (plan y dudas de la novela), `uebungstypen-dudas.md` (tipos nuevos y Práctica extra),
   `kasus-plan.md`, `gespraeche-dudas.md` (Gespräche), `img/`.
 
 ## Reglas vigentes
 **Publicar**
-- Cada push que cambie archivos servidos sube `const VERSION` en `sw.js` (hoy 37). Todo archivo de `js/`, `data/`,
+- Cada push que cambie archivos servidos sube `const VERSION` en `sw.js` (hoy 38). Todo archivo de `js/`, `data/`,
   `css/` e `icons/` debe estar en `ASSETS`; validate.py lo comprueba.
 - No se editan a mano los JSON generados: se cambia la fuente en `tools/` y se regenera.
 - El service worker guarda en caché todo lo de `ASSETS` al instalarse y sirve siempre desde ahí (cache-first, sin
@@ -88,6 +89,15 @@ python tools/make_icons.py         # icons/*.png desde icons/icon.svg
 - Personas y empresas siempre con nombres inventados. IDs según el orden: solo añadir al final.
 - Los temas nuevos (golf, fútbol) llevan `gruppe` en cada palabra: ≥ 4 grupos, ≥ 40 palabras (≥ 5 por grupo),
   16 huecos y una regla de gramática que no repita las de los demás temas; validate.py lo comprueba.
+
+**Artikel** (`tools/artikel.py`, `#/artikel`, comprobado por validate.py)
+- Género de los sustantivos, no declinación (eso es Kasus). 701 palabras en 19 grupos y 14 reglas. IDs según el
+  orden dentro del grupo: solo añadir al final de cada grupo. Ninguna palabra repetida entre grupos.
+- Solo palabras con un único artículo usual en Alemania; las de dos artículos y dos significados van en `doppelt`.
+  Masculinos débiles (der Name, der Löwe), nunca en grupos con frases. Cada frase debe valer para todo su grupo.
+- El consejo de cada palabra (`r`, `basis`) se calcula por la terminación: tras añadir palabras, revisar `--regeln`.
+- Acertar solo hace avanzar lo nuevo o vencido; fallar devuelve a la caja 0. No es un paso de Heute (tarjeta en
+  «Weiterlernen»), pero cuenta para la serie compartida.
 
 **Geschichte** (validate.py, solo capítulos con `bereit: true` en `index.json`)
 - 3–4 escenas de 150–250 palabras, 5–8 ejercicios por escena, Abschluss de 5–16 (examen del Kap. 12: 20–32);
@@ -125,8 +135,8 @@ python tools/make_icons.py         # icons/*.png desde icons/icon.svg
 **Almacenamiento** (origen compartido `4ng318i.github.io` con otras apps de Pages)
 - Claves de `localStorage` con prefijo `deutschb1:`; caché `deutschb1-vN`; el SW solo controla `/B1_DEUTSCH/`
   y solo borra sus cachés.
-- Themen, Einbürgerungstest y Gespräche guardan aparte (`deutschb1:themen`, `deutschb1:ebt`,
-  `deutschb1:gespraeche`); `BEREICHE` en `js/store.js` los incluye en exportar, importar y borrar.
+- Themen, Einbürgerungstest, Gespräche y Artikel guardan aparte (`deutschb1:themen`, `deutschb1:ebt`,
+  `deutschb1:gespraeche`, `deutschb1:artikel`); `BEREICHE` en `js/store.js` los incluye en exportar, importar y borrar.
   Al importar, Gespräche se fusiona por el estado más avanzado (sitzt, repaso, fase) y la mejor cuota.
 - `deutschb1:stimme-ok` («1») marca que el usuario confirmó oír el alemán aunque `getVoices()` no dé ninguna voz
   «de» (Android con SherpaTTS). Depende del dispositivo: va en `js/speech.js`, no en `S.settings` ni en el export.

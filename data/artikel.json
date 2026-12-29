@@ -1,0 +1,5880 @@
+{
+ "regeln": [
+  {
+   "id": "komp",
+   "art": "",
+   "titel": "Zusammengesetzte Wörter",
+   "es": "En una palabra compuesta manda SIEMPRE la última: der Schrank → der Kühlschrank. Lo de delante no cuenta: die Küche + der Tisch = der Küchentisch. Aprendes un artículo y te sirve para muchas palabras.",
+   "ausnahmen": "der Mittwoch (aunque sea die Woche)"
+  },
+  {
+   "id": "ung",
+   "art": "die",
+   "titel": "-ung",
+   "es": "Los sustantivos en -ung que vienen de un verbo son siempre femeninos: wohnen → die Wohnung.",
+   "ausnahmen": "der Sprung (el salto) no lleva la terminación -ung: ahí es parte de la raíz."
+  },
+  {
+   "id": "heit",
+   "art": "die",
+   "titel": "-heit, -keit, -schaft",
+   "es": "Siempre femeninos. Suelen corresponder a -dad o -tad: die Freiheit, la libertad."
+  },
+  {
+   "id": "ion",
+   "art": "die",
+   "titel": "-ion, -tät, -ik, -ur, -enz, -anz",
+   "es": "Palabras internacionales, casi todas femeninas también en español: la información, la calidad, la cultura.",
+   "ausnahmen": "das Stadion, das Abitur, der Pazifik, der Atlantik"
+  },
+  {
+   "id": "ei",
+   "art": "die",
+   "titel": "-ei, -ie",
+   "es": "Negocios y cosas en -ei (con el acento al final) y palabras en -ie: die Bäckerei, die Batterie.",
+   "ausnahmen": "das Ei, der Papagei, das Knie"
+  },
+  {
+   "id": "e",
+   "art": "die",
+   "titel": "-e",
+   "es": "La mayoría de las cosas acabadas en -e son femeninas. Es la regla que más palabras te resuelve.",
+   "ausnahmen": "der Käse, das Auge, das Ende (y das Wochenende), der Name; las de Ge-…-e son «das»: das Gemüse, das Gebäude"
+  },
+  {
+   "id": "er",
+   "art": "der",
+   "titel": "-er (Geräte und Berufe)",
+   "es": "Aparatos y personas que hacen algo, casi siempre a partir de un verbo: drucken → der Drucker, bohren → der Bohrer, lehren → der Lehrer.",
+   "ausnahmen": "Otras palabras en -er pueden tener cualquier artículo: das Messer, das Fenster, die Butter, die Mauer"
+  },
+  {
+   "id": "ling",
+   "art": "der",
+   "titel": "-ling, -ismus, -or, -ig",
+   "es": "Masculinos: der Schmetterling, der Tourismus, der Motor, der Honig.",
+   "ausnahmen": "das Labor, das Tor"
+  },
+  {
+   "id": "zeit",
+   "art": "der",
+   "titel": "Tage, Monate, Jahreszeiten, Niederschlag",
+   "es": "Días, meses, estaciones y partes del día son masculinos, y también lo que cae del cielo o sopla: der Montag, der Mai, der Sommer, der Abend, der Regen, der Wind.",
+   "ausnahmen": "die Nacht, das Jahr, die Woche, das Frühjahr, das Gewitter"
+  },
+  {
+   "id": "alk",
+   "art": "der",
+   "titel": "Alkohol",
+   "es": "Las bebidas alcohólicas son masculinas: der Wein, der Schnaps, der Sekt.",
+   "ausnahmen": "das Bier"
+  },
+  {
+   "id": "chen",
+   "art": "das",
+   "titel": "-chen, -lein",
+   "es": "Los diminutivos son siempre neutros, también las personas: das Mädchen.",
+   "ausnahmen": "der Kuchen y der Knochen no son diminutivos: el -chen es parte de la raíz."
+  },
+  {
+   "id": "ment",
+   "art": "das",
+   "titel": "-ment, -um, -ma",
+   "es": "Palabras que vienen del latín o del griego: das Dokument, das Museum, das Thema.",
+   "ausnahmen": "der Reichtum, der Irrtum, die Firma; en der Raum y der Baum, -um es parte de la raíz"
+  },
+  {
+   "id": "ge",
+   "art": "das",
+   "titel": "Ge-…",
+   "es": "Muchas palabras que empiezan por Ge- son neutras, sobre todo si nombran un conjunto: das Geschirr, das Gepäck, das Gemüse.",
+   "ausnahmen": "der Geschmack, die Geschichte; y si la terminación manda, gana ella: die Gesundheit"
+  },
+  {
+   "id": "inf",
+   "art": "das",
+   "titel": "Verb als Nomen",
+   "es": "Un verbo en infinitivo usado como sustantivo es siempre neutro: essen → das Essen."
+  }
+ ],
+ "gruppen": [
+  {
+   "id": "kueche",
+   "emoji": "🍴",
+   "titel": "Küche",
+   "es": "En la cocina",
+   "saetze": [
+    {
+     "fall": "N",
+     "text": "Wo ist ___ {w}?"
+    },
+    {
+     "fall": "A",
+     "text": "Ich brauche ___ {w}."
+    },
+    {
+     "fall": "A",
+     "text": "Ich suche ___ {w}."
+    }
+   ],
+   "woerter": [
+    {
+     "id": "kueche-01",
+     "art": "der",
+     "de": "Löffel",
+     "pl": "Löffel",
+     "es": "la cuchara"
+    },
+    {
+     "id": "kueche-02",
+     "art": "die",
+     "de": "Gabel",
+     "pl": "Gabeln",
+     "es": "el tenedor"
+    },
+    {
+     "id": "kueche-03",
+     "art": "das",
+     "de": "Messer",
+     "pl": "Messer",
+     "es": "el cuchillo"
+    },
+    {
+     "id": "kueche-04",
+     "art": "der",
+     "de": "Teller",
+     "pl": "Teller",
+     "es": "el plato"
+    },
+    {
+     "id": "kueche-05",
+     "art": "die",
+     "de": "Tasse",
+     "pl": "Tassen",
+     "es": "la taza",
+     "r": "e"
+    },
+    {
+     "id": "kueche-06",
+     "art": "das",
+     "de": "Glas",
+     "pl": "Gläser",
+     "es": "el vaso"
+    },
+    {
+     "id": "kueche-07",
+     "art": "der",
+     "de": "Topf",
+     "pl": "Töpfe",
+     "es": "la olla"
+    },
+    {
+     "id": "kueche-08",
+     "art": "die",
+     "de": "Pfanne",
+     "pl": "Pfannen",
+     "es": "la sartén",
+     "r": "e"
+    },
+    {
+     "id": "kueche-09",
+     "art": "der",
+     "de": "Deckel",
+     "pl": "Deckel",
+     "es": "la tapa"
+    },
+    {
+     "id": "kueche-10",
+     "art": "die",
+     "de": "Schüssel",
+     "pl": "Schüsseln",
+     "es": "el bol, la fuente"
+    },
+    {
+     "id": "kueche-11",
+     "art": "das",
+     "de": "Sieb",
+     "pl": "Siebe",
+     "es": "el colador"
+    },
+    {
+     "id": "kueche-12",
+     "art": "das",
+     "de": "Schneidebrett",
+     "pl": "Schneidebretter",
+     "es": "la tabla de cortar",
+     "r": "komp",
+     "basis": "Brett"
+    },
+    {
+     "id": "kueche-13",
+     "art": "der",
+     "de": "Kühlschrank",
+     "pl": "Kühlschränke",
+     "es": "el frigorífico",
+     "r": "komp",
+     "basis": "Schrank"
+    },
+    {
+     "id": "kueche-14",
+     "art": "der",
+     "de": "Herd",
+     "pl": "Herde",
+     "es": "la cocina (aparato), los fogones"
+    },
+    {
+     "id": "kueche-15",
+     "art": "der",
+     "de": "Backofen",
+     "pl": "Backöfen",
+     "es": "el horno",
+     "r": "komp",
+     "basis": "Ofen"
+    },
+    {
+     "id": "kueche-16",
+     "art": "die",
+     "de": "Spülmaschine",
+     "pl": "Spülmaschinen",
+     "es": "el lavavajillas",
+     "r": "komp",
+     "basis": "Maschine"
+    },
+    {
+     "id": "kueche-17",
+     "art": "die",
+     "de": "Mikrowelle",
+     "pl": "Mikrowellen",
+     "es": "el microondas",
+     "r": "komp",
+     "basis": "Welle"
+    },
+    {
+     "id": "kueche-18",
+     "art": "der",
+     "de": "Wasserkocher",
+     "pl": "Wasserkocher",
+     "es": "el hervidor de agua",
+     "r": "er"
+    },
+    {
+     "id": "kueche-19",
+     "art": "die",
+     "de": "Kaffeemaschine",
+     "pl": "Kaffeemaschinen",
+     "es": "la cafetera",
+     "r": "komp",
+     "basis": "Maschine"
+    },
+    {
+     "id": "kueche-20",
+     "art": "die",
+     "de": "Spüle",
+     "pl": "Spülen",
+     "es": "el fregadero",
+     "r": "e"
+    },
+    {
+     "id": "kueche-21",
+     "art": "der",
+     "de": "Mülleimer",
+     "pl": "Mülleimer",
+     "es": "el cubo de la basura",
+     "r": "komp",
+     "basis": "Eimer"
+    },
+    {
+     "id": "kueche-22",
+     "art": "der",
+     "de": "Schwamm",
+     "pl": "Schwämme",
+     "es": "la esponja"
+    },
+    {
+     "id": "kueche-23",
+     "art": "das",
+     "de": "Geschirrtuch",
+     "pl": "Geschirrtücher",
+     "es": "el paño de cocina",
+     "r": "komp",
+     "basis": "Tuch"
+    },
+    {
+     "id": "kueche-24",
+     "art": "die",
+     "de": "Kanne",
+     "pl": "Kannen",
+     "es": "la jarra, la cafetera (recipiente)",
+     "r": "e"
+    },
+    {
+     "id": "kueche-25",
+     "art": "die",
+     "de": "Flasche",
+     "pl": "Flaschen",
+     "es": "la botella",
+     "r": "e"
+    },
+    {
+     "id": "kueche-26",
+     "art": "der",
+     "de": "Korkenzieher",
+     "pl": "Korkenzieher",
+     "es": "el sacacorchos",
+     "r": "er"
+    },
+    {
+     "id": "kueche-27",
+     "art": "der",
+     "de": "Dosenöffner",
+     "pl": "Dosenöffner",
+     "es": "el abrelatas",
+     "r": "er"
+    },
+    {
+     "id": "kueche-28",
+     "art": "die",
+     "de": "Serviette",
+     "pl": "Servietten",
+     "es": "la servilleta",
+     "r": "e"
+    },
+    {
+     "id": "kueche-29",
+     "art": "das",
+     "de": "Tablett",
+     "pl": "Tabletts",
+     "es": "la bandeja"
+    },
+    {
+     "id": "kueche-30",
+     "art": "das",
+     "de": "Geschirr",
+     "pl": "",
+     "es": "la vajilla",
+     "r": "ge"
+    },
+    {
+     "id": "kueche-31",
+     "art": "das",
+     "de": "Besteck",
+     "pl": "",
+     "es": "los cubiertos"
+    }
+   ]
+  },
+  {
+   "id": "moebel",
+   "emoji": "🛋️",
+   "titel": "Möbel und Einrichtung",
+   "es": "Muebles y decoración",
+   "saetze": [
+    {
+     "fall": "N",
+     "text": "___ {w} ist neu."
+    },
+    {
+     "fall": "A",
+     "text": "Ich kaufe heute ___ {w}."
+    },
+    {
+     "fall": "N",
+     "text": "Wie teuer ist ___ {w}?"
+    }
+   ],
+   "woerter": [
+    {
+     "id": "moebel-01",
+     "art": "der",
+     "de": "Tisch",
+     "pl": "Tische",
+     "es": "la mesa"
+    },
+    {
+     "id": "moebel-02",
+     "art": "der",
+     "de": "Stuhl",
+     "pl": "Stühle",
+     "es": "la silla"
+    },
+    {
+     "id": "moebel-03",
+     "art": "das",
+     "de": "Sofa",
+     "pl": "Sofas",
+     "es": "el sofá"
+    },
+    {
+     "id": "moebel-04",
+     "art": "der",
+     "de": "Sessel",
+     "pl": "Sessel",
+     "es": "el sillón"
+    },
+    {
+     "id": "moebel-05",
+     "art": "das",
+     "de": "Bett",
+     "pl": "Betten",
+     "es": "la cama"
+    },
+    {
+     "id": "moebel-06",
+     "art": "der",
+     "de": "Schrank",
+     "pl": "Schränke",
+     "es": "el armario"
+    },
+    {
+     "id": "moebel-07",
+     "art": "das",
+     "de": "Regal",
+     "pl": "Regale",
+     "es": "la estantería"
+    },
+    {
+     "id": "moebel-08",
+     "art": "die",
+     "de": "Kommode",
+     "pl": "Kommoden",
+     "es": "la cómoda",
+     "r": "e"
+    },
+    {
+     "id": "moebel-09",
+     "art": "die",
+     "de": "Lampe",
+     "pl": "Lampen",
+     "es": "la lámpara",
+     "r": "e"
+    },
+    {
+     "id": "moebel-10",
+     "art": "der",
+     "de": "Teppich",
+     "pl": "Teppiche",
+     "es": "la alfombra"
+    },
+    {
+     "id": "moebel-11",
+     "art": "der",
+     "de": "Vorhang",
+     "pl": "Vorhänge",
+     "es": "la cortina"
+    },
+    {
+     "id": "moebel-12",
+     "art": "das",
+     "de": "Kissen",
+     "pl": "Kissen",
+     "es": "el cojín, la almohada"
+    },
+    {
+     "id": "moebel-13",
+     "art": "die",
+     "de": "Decke",
+     "pl": "Decken",
+     "es": "la manta",
+     "r": "e"
+    },
+    {
+     "id": "moebel-14",
+     "art": "der",
+     "de": "Spiegel",
+     "pl": "Spiegel",
+     "es": "el espejo"
+    },
+    {
+     "id": "moebel-15",
+     "art": "das",
+     "de": "Bild",
+     "pl": "Bilder",
+     "es": "el cuadro"
+    },
+    {
+     "id": "moebel-16",
+     "art": "die",
+     "de": "Matratze",
+     "pl": "Matratzen",
+     "es": "el colchón",
+     "r": "e"
+    },
+    {
+     "id": "moebel-17",
+     "art": "die",
+     "de": "Uhr",
+     "pl": "Uhren",
+     "es": "el reloj"
+    },
+    {
+     "id": "moebel-18",
+     "art": "der",
+     "de": "Fernseher",
+     "pl": "Fernseher",
+     "es": "el televisor",
+     "r": "er"
+    },
+    {
+     "id": "moebel-19",
+     "art": "die",
+     "de": "Pflanze",
+     "pl": "Pflanzen",
+     "es": "la planta",
+     "r": "e"
+    },
+    {
+     "id": "moebel-20",
+     "art": "die",
+     "de": "Vase",
+     "pl": "Vasen",
+     "es": "el jarrón",
+     "r": "e"
+    },
+    {
+     "id": "moebel-21",
+     "art": "der",
+     "de": "Hocker",
+     "pl": "Hocker",
+     "es": "el taburete"
+    },
+    {
+     "id": "moebel-22",
+     "art": "die",
+     "de": "Kerze",
+     "pl": "Kerzen",
+     "es": "la vela",
+     "r": "e"
+    },
+    {
+     "id": "moebel-23",
+     "art": "der",
+     "de": "Nachttisch",
+     "pl": "Nachttische",
+     "es": "la mesilla de noche",
+     "r": "komp",
+     "basis": "Tisch"
+    },
+    {
+     "id": "moebel-24",
+     "art": "das",
+     "de": "Bettlaken",
+     "pl": "Bettlaken",
+     "es": "la sábana",
+     "r": "komp",
+     "basis": "Laken"
+    },
+    {
+     "id": "moebel-25",
+     "art": "der",
+     "de": "Schreibtisch",
+     "pl": "Schreibtische",
+     "es": "el escritorio",
+     "r": "komp",
+     "basis": "Tisch"
+    },
+    {
+     "id": "moebel-26",
+     "art": "der",
+     "de": "Kleiderschrank",
+     "pl": "Kleiderschränke",
+     "es": "el armario ropero",
+     "r": "komp",
+     "basis": "Schrank"
+    },
+    {
+     "id": "moebel-27",
+     "art": "das",
+     "de": "Bücherregal",
+     "pl": "Bücherregale",
+     "es": "la estantería de libros",
+     "r": "komp",
+     "basis": "Regal"
+    },
+    {
+     "id": "moebel-28",
+     "art": "die",
+     "de": "Garderobe",
+     "pl": "Garderoben",
+     "es": "el perchero",
+     "r": "e"
+    },
+    {
+     "id": "moebel-29",
+     "art": "der",
+     "de": "Wecker",
+     "pl": "Wecker",
+     "es": "el despertador",
+     "r": "er"
+    },
+    {
+     "id": "moebel-30",
+     "art": "die",
+     "de": "Stehlampe",
+     "pl": "Stehlampen",
+     "es": "la lámpara de pie",
+     "r": "komp",
+     "basis": "Lampe"
+    }
+   ]
+  },
+  {
+   "id": "haus",
+   "emoji": "🏠",
+   "titel": "Haus und Wohnung",
+   "es": "La casa por dentro y por fuera",
+   "saetze": [
+    {
+     "fall": "N",
+     "text": "___ {w} ist alt."
+    },
+    {
+     "fall": "A",
+     "text": "Ich fotografiere ___ {w}."
+    }
+   ],
+   "woerter": [
+    {
+     "id": "haus-01",
+     "art": "das",
+     "de": "Haus",
+     "pl": "Häuser",
+     "es": "la casa"
+    },
+    {
+     "id": "haus-02",
+     "art": "die",
+     "de": "Wohnung",
+     "pl": "Wohnungen",
+     "es": "el piso",
+     "r": "ung"
+    },
+    {
+     "id": "haus-03",
+     "art": "das",
+     "de": "Zimmer",
+     "pl": "Zimmer",
+     "es": "la habitación"
+    },
+    {
+     "id": "haus-04",
+     "art": "die",
+     "de": "Küche",
+     "pl": "Küchen",
+     "es": "la cocina",
+     "r": "e"
+    },
+    {
+     "id": "haus-05",
+     "art": "das",
+     "de": "Bad",
+     "pl": "Bäder",
+     "es": "el baño"
+    },
+    {
+     "id": "haus-06",
+     "art": "das",
+     "de": "Wohnzimmer",
+     "pl": "Wohnzimmer",
+     "es": "el salón",
+     "r": "komp",
+     "basis": "Zimmer"
+    },
+    {
+     "id": "haus-07",
+     "art": "das",
+     "de": "Schlafzimmer",
+     "pl": "Schlafzimmer",
+     "es": "el dormitorio",
+     "r": "komp",
+     "basis": "Zimmer"
+    },
+    {
+     "id": "haus-08",
+     "art": "der",
+     "de": "Flur",
+     "pl": "Flure",
+     "es": "el pasillo"
+    },
+    {
+     "id": "haus-09",
+     "art": "der",
+     "de": "Keller",
+     "pl": "Keller",
+     "es": "el sótano"
+    },
+    {
+     "id": "haus-10",
+     "art": "der",
+     "de": "Dachboden",
+     "pl": "Dachböden",
+     "es": "el desván",
+     "r": "komp",
+     "basis": "Boden"
+    },
+    {
+     "id": "haus-11",
+     "art": "der",
+     "de": "Balkon",
+     "pl": "Balkone",
+     "es": "el balcón"
+    },
+    {
+     "id": "haus-12",
+     "art": "die",
+     "de": "Terrasse",
+     "pl": "Terrassen",
+     "es": "la terraza",
+     "r": "e"
+    },
+    {
+     "id": "haus-13",
+     "art": "der",
+     "de": "Garten",
+     "pl": "Gärten",
+     "es": "el jardín"
+    },
+    {
+     "id": "haus-14",
+     "art": "die",
+     "de": "Garage",
+     "pl": "Garagen",
+     "es": "el garaje",
+     "r": "e"
+    },
+    {
+     "id": "haus-15",
+     "art": "die",
+     "de": "Tür",
+     "pl": "Türen",
+     "es": "la puerta"
+    },
+    {
+     "id": "haus-16",
+     "art": "das",
+     "de": "Fenster",
+     "pl": "Fenster",
+     "es": "la ventana"
+    },
+    {
+     "id": "haus-17",
+     "art": "die",
+     "de": "Wand",
+     "pl": "Wände",
+     "es": "la pared"
+    },
+    {
+     "id": "haus-18",
+     "art": "der",
+     "de": "Boden",
+     "pl": "Böden",
+     "es": "el suelo"
+    },
+    {
+     "id": "haus-19",
+     "art": "das",
+     "de": "Dach",
+     "pl": "Dächer",
+     "es": "el tejado"
+    },
+    {
+     "id": "haus-20",
+     "art": "die",
+     "de": "Treppe",
+     "pl": "Treppen",
+     "es": "la escalera (de un edificio)",
+     "r": "e"
+    },
+    {
+     "id": "haus-21",
+     "art": "der",
+     "de": "Aufzug",
+     "pl": "Aufzüge",
+     "es": "el ascensor",
+     "r": "komp",
+     "basis": "Zug"
+    },
+    {
+     "id": "haus-22",
+     "art": "die",
+     "de": "Heizung",
+     "pl": "Heizungen",
+     "es": "la calefacción",
+     "r": "ung"
+    },
+    {
+     "id": "haus-23",
+     "art": "der",
+     "de": "Eingang",
+     "pl": "Eingänge",
+     "es": "la entrada",
+     "r": "komp",
+     "basis": "Gang"
+    },
+    {
+     "id": "haus-24",
+     "art": "der",
+     "de": "Ausgang",
+     "pl": "Ausgänge",
+     "es": "la salida",
+     "r": "komp",
+     "basis": "Gang"
+    },
+    {
+     "id": "haus-25",
+     "art": "der",
+     "de": "Briefkasten",
+     "pl": "Briefkästen",
+     "es": "el buzón",
+     "r": "komp",
+     "basis": "Kasten"
+    },
+    {
+     "id": "haus-26",
+     "art": "die",
+     "de": "Klingel",
+     "pl": "Klingeln",
+     "es": "el timbre"
+    },
+    {
+     "id": "haus-27",
+     "art": "die",
+     "de": "Mauer",
+     "pl": "Mauern",
+     "es": "el muro"
+    },
+    {
+     "id": "haus-28",
+     "art": "der",
+     "de": "Zaun",
+     "pl": "Zäune",
+     "es": "la valla"
+    },
+    {
+     "id": "haus-29",
+     "art": "der",
+     "de": "Schlüssel",
+     "pl": "Schlüssel",
+     "es": "la llave"
+    },
+    {
+     "id": "haus-30",
+     "art": "die",
+     "de": "Steckdose",
+     "pl": "Steckdosen",
+     "es": "el enchufe (de la pared)",
+     "r": "komp",
+     "basis": "Dose"
+    },
+    {
+     "id": "haus-31",
+     "art": "der",
+     "de": "Lichtschalter",
+     "pl": "Lichtschalter",
+     "es": "el interruptor de la luz",
+     "r": "komp",
+     "basis": "Schalter"
+    },
+    {
+     "id": "haus-32",
+     "art": "der",
+     "de": "Kamin",
+     "pl": "Kamine",
+     "es": "la chimenea"
+    }
+   ]
+  },
+  {
+   "id": "bad",
+   "emoji": "🧼",
+   "titel": "Bad und Haushalt",
+   "es": "Baño, limpieza y costura",
+   "saetze": [
+    {
+     "fall": "N",
+     "text": "Wo ist ___ {w}?"
+    },
+    {
+     "fall": "A",
+     "text": "Ich sehe ___ {w} nicht."
+    },
+    {
+     "fall": "A",
+     "text": "Ich suche ___ {w}."
+    }
+   ],
+   "woerter": [
+    {
+     "id": "bad-01",
+     "art": "die",
+     "de": "Dusche",
+     "pl": "Duschen",
+     "es": "la ducha",
+     "r": "e"
+    },
+    {
+     "id": "bad-02",
+     "art": "die",
+     "de": "Badewanne",
+     "pl": "Badewannen",
+     "es": "la bañera",
+     "r": "komp",
+     "basis": "Wanne"
+    },
+    {
+     "id": "bad-03",
+     "art": "das",
+     "de": "Waschbecken",
+     "pl": "Waschbecken",
+     "es": "el lavabo",
+     "r": "komp",
+     "basis": "Becken"
+    },
+    {
+     "id": "bad-04",
+     "art": "die",
+     "de": "Toilette",
+     "pl": "Toiletten",
+     "es": "el váter, el servicio",
+     "r": "e"
+    },
+    {
+     "id": "bad-05",
+     "art": "das",
+     "de": "Handtuch",
+     "pl": "Handtücher",
+     "es": "la toalla",
+     "r": "komp",
+     "basis": "Tuch"
+    },
+    {
+     "id": "bad-06",
+     "art": "die",
+     "de": "Seife",
+     "pl": "Seifen",
+     "es": "el jabón",
+     "r": "e"
+    },
+    {
+     "id": "bad-07",
+     "art": "das",
+     "de": "Shampoo",
+     "pl": "Shampoos",
+     "es": "el champú"
+    },
+    {
+     "id": "bad-08",
+     "art": "die",
+     "de": "Zahnbürste",
+     "pl": "Zahnbürsten",
+     "es": "el cepillo de dientes",
+     "r": "komp",
+     "basis": "Bürste"
+    },
+    {
+     "id": "bad-09",
+     "art": "die",
+     "de": "Zahnpasta",
+     "pl": "Zahnpasten",
+     "es": "la pasta de dientes"
+    },
+    {
+     "id": "bad-10",
+     "art": "der",
+     "de": "Kamm",
+     "pl": "Kämme",
+     "es": "el peine"
+    },
+    {
+     "id": "bad-11",
+     "art": "die",
+     "de": "Bürste",
+     "pl": "Bürsten",
+     "es": "el cepillo",
+     "r": "e"
+    },
+    {
+     "id": "bad-12",
+     "art": "der",
+     "de": "Föhn",
+     "pl": "Föhne",
+     "es": "el secador de pelo"
+    },
+    {
+     "id": "bad-13",
+     "art": "der",
+     "de": "Rasierer",
+     "pl": "Rasierer",
+     "es": "la maquinilla de afeitar",
+     "r": "er"
+    },
+    {
+     "id": "bad-14",
+     "art": "das",
+     "de": "Toilettenpapier",
+     "pl": "",
+     "es": "el papel higiénico",
+     "r": "komp",
+     "basis": "Papier"
+    },
+    {
+     "id": "bad-15",
+     "art": "die",
+     "de": "Creme",
+     "pl": "Cremes",
+     "es": "la crema",
+     "r": "e"
+    },
+    {
+     "id": "bad-16",
+     "art": "das",
+     "de": "Parfüm",
+     "pl": "Parfüms",
+     "es": "el perfume"
+    },
+    {
+     "id": "bad-17",
+     "art": "das",
+     "de": "Deo",
+     "pl": "Deos",
+     "es": "el desodorante"
+    },
+    {
+     "id": "bad-18",
+     "art": "die",
+     "de": "Waschmaschine",
+     "pl": "Waschmaschinen",
+     "es": "la lavadora",
+     "r": "komp",
+     "basis": "Maschine"
+    },
+    {
+     "id": "bad-19",
+     "art": "der",
+     "de": "Trockner",
+     "pl": "Trockner",
+     "es": "la secadora",
+     "r": "er"
+    },
+    {
+     "id": "bad-20",
+     "art": "das",
+     "de": "Waschmittel",
+     "pl": "Waschmittel",
+     "es": "el detergente",
+     "r": "komp",
+     "basis": "Mittel"
+    },
+    {
+     "id": "bad-21",
+     "art": "das",
+     "de": "Bügeleisen",
+     "pl": "Bügeleisen",
+     "es": "la plancha",
+     "r": "komp",
+     "basis": "Eisen"
+    },
+    {
+     "id": "bad-22",
+     "art": "das",
+     "de": "Bügelbrett",
+     "pl": "Bügelbretter",
+     "es": "la tabla de planchar",
+     "r": "komp",
+     "basis": "Brett"
+    },
+    {
+     "id": "bad-23",
+     "art": "der",
+     "de": "Staubsauger",
+     "pl": "Staubsauger",
+     "es": "la aspiradora",
+     "r": "er"
+    },
+    {
+     "id": "bad-24",
+     "art": "der",
+     "de": "Besen",
+     "pl": "Besen",
+     "es": "la escoba"
+    },
+    {
+     "id": "bad-25",
+     "art": "der",
+     "de": "Eimer",
+     "pl": "Eimer",
+     "es": "el cubo"
+    },
+    {
+     "id": "bad-26",
+     "art": "der",
+     "de": "Lappen",
+     "pl": "Lappen",
+     "es": "el trapo"
+    },
+    {
+     "id": "bad-27",
+     "art": "der",
+     "de": "Wäschekorb",
+     "pl": "Wäschekörbe",
+     "es": "el cesto de la ropa",
+     "r": "komp",
+     "basis": "Korb"
+    },
+    {
+     "id": "bad-28",
+     "art": "die",
+     "de": "Schere",
+     "pl": "Scheren",
+     "es": "las tijeras",
+     "r": "e"
+    },
+    {
+     "id": "bad-29",
+     "art": "das",
+     "de": "Pflaster",
+     "pl": "Pflaster",
+     "es": "la tirita"
+    },
+    {
+     "id": "bad-30",
+     "art": "die",
+     "de": "Nadel",
+     "pl": "Nadeln",
+     "es": "la aguja"
+    },
+    {
+     "id": "bad-31",
+     "art": "der",
+     "de": "Faden",
+     "pl": "Fäden",
+     "es": "el hilo"
+    }
+   ]
+  },
+  {
+   "id": "essen",
+   "emoji": "🍎",
+   "titel": "Lebensmittel",
+   "es": "Comida",
+   "saetze": [
+    {
+     "fall": "N",
+     "text": "Wo ist ___ {w}?"
+    },
+    {
+     "fall": "A",
+     "text": "Ich nehme ___ {w}."
+    },
+    {
+     "fall": "A",
+     "text": "Ich kaufe ___ {w}."
+    }
+   ],
+   "woerter": [
+    {
+     "id": "essen-01",
+     "art": "das",
+     "de": "Brot",
+     "pl": "Brote",
+     "es": "el pan"
+    },
+    {
+     "id": "essen-02",
+     "art": "das",
+     "de": "Brötchen",
+     "pl": "Brötchen",
+     "es": "el panecillo",
+     "r": "chen"
+    },
+    {
+     "id": "essen-03",
+     "art": "die",
+     "de": "Butter",
+     "pl": "",
+     "es": "la mantequilla"
+    },
+    {
+     "id": "essen-04",
+     "art": "der",
+     "de": "Käse",
+     "pl": "",
+     "es": "el queso"
+    },
+    {
+     "id": "essen-05",
+     "art": "die",
+     "de": "Wurst",
+     "pl": "Würste",
+     "es": "la salchicha, el embutido"
+    },
+    {
+     "id": "essen-06",
+     "art": "der",
+     "de": "Schinken",
+     "pl": "Schinken",
+     "es": "el jamón"
+    },
+    {
+     "id": "essen-07",
+     "art": "das",
+     "de": "Ei",
+     "pl": "Eier",
+     "es": "el huevo"
+    },
+    {
+     "id": "essen-08",
+     "art": "die",
+     "de": "Milch",
+     "pl": "",
+     "es": "la leche"
+    },
+    {
+     "id": "essen-09",
+     "art": "das",
+     "de": "Fleisch",
+     "pl": "",
+     "es": "la carne"
+    },
+    {
+     "id": "essen-10",
+     "art": "der",
+     "de": "Fisch",
+     "pl": "Fische",
+     "es": "el pescado, el pez"
+    },
+    {
+     "id": "essen-11",
+     "art": "das",
+     "de": "Hähnchen",
+     "pl": "Hähnchen",
+     "es": "el pollo (para comer)",
+     "r": "chen"
+    },
+    {
+     "id": "essen-12",
+     "art": "der",
+     "de": "Reis",
+     "pl": "",
+     "es": "el arroz"
+    },
+    {
+     "id": "essen-13",
+     "art": "die",
+     "de": "Nudel",
+     "pl": "Nudeln",
+     "es": "la pasta, el fideo"
+    },
+    {
+     "id": "essen-14",
+     "art": "die",
+     "de": "Kartoffel",
+     "pl": "Kartoffeln",
+     "es": "la patata"
+    },
+    {
+     "id": "essen-15",
+     "art": "die",
+     "de": "Tomate",
+     "pl": "Tomaten",
+     "es": "el tomate",
+     "r": "e"
+    },
+    {
+     "id": "essen-16",
+     "art": "die",
+     "de": "Gurke",
+     "pl": "Gurken",
+     "es": "el pepino",
+     "r": "e"
+    },
+    {
+     "id": "essen-17",
+     "art": "der",
+     "de": "Salat",
+     "pl": "Salate",
+     "es": "la ensalada, la lechuga"
+    },
+    {
+     "id": "essen-18",
+     "art": "die",
+     "de": "Zwiebel",
+     "pl": "Zwiebeln",
+     "es": "la cebolla"
+    },
+    {
+     "id": "essen-19",
+     "art": "der",
+     "de": "Knoblauch",
+     "pl": "",
+     "es": "el ajo"
+    },
+    {
+     "id": "essen-20",
+     "art": "die",
+     "de": "Karotte",
+     "pl": "Karotten",
+     "es": "la zanahoria",
+     "r": "e"
+    },
+    {
+     "id": "essen-21",
+     "art": "der",
+     "de": "Apfel",
+     "pl": "Äpfel",
+     "es": "la manzana"
+    },
+    {
+     "id": "essen-22",
+     "art": "die",
+     "de": "Birne",
+     "pl": "Birnen",
+     "es": "la pera",
+     "r": "e"
+    },
+    {
+     "id": "essen-23",
+     "art": "die",
+     "de": "Banane",
+     "pl": "Bananen",
+     "es": "el plátano",
+     "r": "e"
+    },
+    {
+     "id": "essen-24",
+     "art": "die",
+     "de": "Orange",
+     "pl": "Orangen",
+     "es": "la naranja",
+     "r": "e"
+    },
+    {
+     "id": "essen-25",
+     "art": "die",
+     "de": "Erdbeere",
+     "pl": "Erdbeeren",
+     "es": "la fresa",
+     "r": "e"
+    },
+    {
+     "id": "essen-26",
+     "art": "die",
+     "de": "Zitrone",
+     "pl": "Zitronen",
+     "es": "el limón",
+     "r": "e"
+    },
+    {
+     "id": "essen-27",
+     "art": "die",
+     "de": "Traube",
+     "pl": "Trauben",
+     "es": "la uva",
+     "r": "e"
+    },
+    {
+     "id": "essen-28",
+     "art": "die",
+     "de": "Kirsche",
+     "pl": "Kirschen",
+     "es": "la cereza",
+     "r": "e"
+    },
+    {
+     "id": "essen-29",
+     "art": "das",
+     "de": "Obst",
+     "pl": "",
+     "es": "la fruta"
+    },
+    {
+     "id": "essen-30",
+     "art": "das",
+     "de": "Gemüse",
+     "pl": "",
+     "es": "la verdura",
+     "r": "ge"
+    },
+    {
+     "id": "essen-31",
+     "art": "der",
+     "de": "Kuchen",
+     "pl": "Kuchen",
+     "es": "el pastel, el bizcocho"
+    },
+    {
+     "id": "essen-32",
+     "art": "die",
+     "de": "Torte",
+     "pl": "Torten",
+     "es": "la tarta",
+     "r": "e"
+    },
+    {
+     "id": "essen-33",
+     "art": "das",
+     "de": "Eis",
+     "pl": "",
+     "es": "el helado, el hielo"
+    },
+    {
+     "id": "essen-34",
+     "art": "die",
+     "de": "Schokolade",
+     "pl": "Schokoladen",
+     "es": "el chocolate",
+     "r": "e"
+    },
+    {
+     "id": "essen-35",
+     "art": "der",
+     "de": "Zucker",
+     "pl": "",
+     "es": "el azúcar"
+    },
+    {
+     "id": "essen-36",
+     "art": "das",
+     "de": "Salz",
+     "pl": "",
+     "es": "la sal"
+    },
+    {
+     "id": "essen-37",
+     "art": "der",
+     "de": "Pfeffer",
+     "pl": "",
+     "es": "la pimienta"
+    },
+    {
+     "id": "essen-38",
+     "art": "der",
+     "de": "Honig",
+     "pl": "",
+     "es": "la miel",
+     "r": "ling"
+    },
+    {
+     "id": "essen-39",
+     "art": "die",
+     "de": "Marmelade",
+     "pl": "Marmeladen",
+     "es": "la mermelada",
+     "r": "e"
+    },
+    {
+     "id": "essen-40",
+     "art": "die",
+     "de": "Suppe",
+     "pl": "Suppen",
+     "es": "la sopa",
+     "r": "e"
+    },
+    {
+     "id": "essen-41",
+     "art": "die",
+     "de": "Soße",
+     "pl": "Soßen",
+     "es": "la salsa",
+     "r": "e"
+    },
+    {
+     "id": "essen-42",
+     "art": "das",
+     "de": "Öl",
+     "pl": "Öle",
+     "es": "el aceite"
+    },
+    {
+     "id": "essen-43",
+     "art": "der",
+     "de": "Essig",
+     "pl": "",
+     "es": "el vinagre",
+     "r": "ling"
+    }
+   ]
+  },
+  {
+   "id": "restaurant",
+   "emoji": "🍷",
+   "titel": "Getränke und Restaurant",
+   "es": "Bebidas y restaurante",
+   "saetze": [
+    {
+     "fall": "A",
+     "text": "Ich bestelle ___ {w}."
+    },
+    {
+     "fall": "N",
+     "text": "___ {w} ist sehr gut."
+    },
+    {
+     "fall": "N",
+     "text": "Was kostet ___ {w}?"
+    }
+   ],
+   "woerter": [
+    {
+     "id": "restaurant-01",
+     "art": "das",
+     "de": "Getränk",
+     "pl": "Getränke",
+     "es": "la bebida",
+     "r": "ge"
+    },
+    {
+     "id": "restaurant-02",
+     "art": "das",
+     "de": "Wasser",
+     "pl": "",
+     "es": "el agua"
+    },
+    {
+     "id": "restaurant-03",
+     "art": "das",
+     "de": "Mineralwasser",
+     "pl": "",
+     "es": "el agua mineral",
+     "r": "komp",
+     "basis": "Wasser"
+    },
+    {
+     "id": "restaurant-04",
+     "art": "der",
+     "de": "Kaffee",
+     "pl": "",
+     "es": "el café (bebida)"
+    },
+    {
+     "id": "restaurant-05",
+     "art": "der",
+     "de": "Tee",
+     "pl": "Tees",
+     "es": "el té"
+    },
+    {
+     "id": "restaurant-06",
+     "art": "der",
+     "de": "Saft",
+     "pl": "Säfte",
+     "es": "el zumo"
+    },
+    {
+     "id": "restaurant-07",
+     "art": "der",
+     "de": "Apfelsaft",
+     "pl": "Apfelsäfte",
+     "es": "el zumo de manzana",
+     "r": "komp",
+     "basis": "Saft"
+    },
+    {
+     "id": "restaurant-08",
+     "art": "der",
+     "de": "Orangensaft",
+     "pl": "Orangensäfte",
+     "es": "el zumo de naranja",
+     "r": "komp",
+     "basis": "Saft"
+    },
+    {
+     "id": "restaurant-09",
+     "art": "das",
+     "de": "Bier",
+     "pl": "Biere",
+     "es": "la cerveza"
+    },
+    {
+     "id": "restaurant-10",
+     "art": "der",
+     "de": "Wein",
+     "pl": "Weine",
+     "es": "el vino",
+     "r": "alk"
+    },
+    {
+     "id": "restaurant-11",
+     "art": "der",
+     "de": "Rotwein",
+     "pl": "Rotweine",
+     "es": "el vino tinto",
+     "r": "komp",
+     "basis": "Wein"
+    },
+    {
+     "id": "restaurant-12",
+     "art": "der",
+     "de": "Weißwein",
+     "pl": "Weißweine",
+     "es": "el vino blanco",
+     "r": "komp",
+     "basis": "Wein"
+    },
+    {
+     "id": "restaurant-13",
+     "art": "der",
+     "de": "Sekt",
+     "pl": "",
+     "es": "el vino espumoso",
+     "r": "alk"
+    },
+    {
+     "id": "restaurant-14",
+     "art": "der",
+     "de": "Schnaps",
+     "pl": "Schnäpse",
+     "es": "el aguardiente",
+     "r": "alk"
+    },
+    {
+     "id": "restaurant-15",
+     "art": "der",
+     "de": "Likör",
+     "pl": "Liköre",
+     "es": "el licor",
+     "r": "alk"
+    },
+    {
+     "id": "restaurant-16",
+     "art": "der",
+     "de": "Cocktail",
+     "pl": "Cocktails",
+     "es": "el cóctel",
+     "r": "alk"
+    },
+    {
+     "id": "restaurant-17",
+     "art": "die",
+     "de": "Limonade",
+     "pl": "Limonaden",
+     "es": "el refresco, la limonada",
+     "r": "e"
+    },
+    {
+     "id": "restaurant-18",
+     "art": "der",
+     "de": "Kakao",
+     "pl": "",
+     "es": "el cacao"
+    },
+    {
+     "id": "restaurant-19",
+     "art": "das",
+     "de": "Frühstück",
+     "pl": "Frühstücke",
+     "es": "el desayuno"
+    },
+    {
+     "id": "restaurant-20",
+     "art": "das",
+     "de": "Mittagessen",
+     "pl": "Mittagessen",
+     "es": "la comida del mediodía",
+     "r": "komp",
+     "basis": "Essen"
+    },
+    {
+     "id": "restaurant-21",
+     "art": "das",
+     "de": "Abendessen",
+     "pl": "Abendessen",
+     "es": "la cena",
+     "r": "komp",
+     "basis": "Essen"
+    },
+    {
+     "id": "restaurant-22",
+     "art": "die",
+     "de": "Vorspeise",
+     "pl": "Vorspeisen",
+     "es": "el entrante",
+     "r": "komp",
+     "basis": "Speise"
+    },
+    {
+     "id": "restaurant-23",
+     "art": "das",
+     "de": "Hauptgericht",
+     "pl": "Hauptgerichte",
+     "es": "el plato principal",
+     "r": "komp",
+     "basis": "Gericht"
+    },
+    {
+     "id": "restaurant-24",
+     "art": "der",
+     "de": "Nachtisch",
+     "pl": "Nachtische",
+     "es": "el postre",
+     "r": "komp",
+     "basis": "Tisch"
+    },
+    {
+     "id": "restaurant-25",
+     "art": "die",
+     "de": "Beilage",
+     "pl": "Beilagen",
+     "es": "la guarnición",
+     "r": "komp",
+     "basis": "Lage"
+    },
+    {
+     "id": "restaurant-26",
+     "art": "das",
+     "de": "Menü",
+     "pl": "Menüs",
+     "es": "el menú"
+    },
+    {
+     "id": "restaurant-27",
+     "art": "die",
+     "de": "Pizza",
+     "pl": "Pizzas",
+     "es": "la pizza"
+    },
+    {
+     "id": "restaurant-28",
+     "art": "das",
+     "de": "Schnitzel",
+     "pl": "Schnitzel",
+     "es": "el escalope"
+    },
+    {
+     "id": "restaurant-29",
+     "art": "der",
+     "de": "Burger",
+     "pl": "Burger",
+     "es": "la hamburguesa"
+    },
+    {
+     "id": "restaurant-30",
+     "art": "der",
+     "de": "Döner",
+     "pl": "Döner",
+     "es": "el kebab"
+    }
+   ]
+  },
+  {
+   "id": "kleidung",
+   "emoji": "👕",
+   "titel": "Kleidung",
+   "es": "Ropa y complementos",
+   "saetze": [
+    {
+     "fall": "N",
+     "text": "___ {w} gefällt mir."
+    },
+    {
+     "fall": "A",
+     "text": "Ich nehme ___ {w}."
+    },
+    {
+     "fall": "N",
+     "text": "Was kostet ___ {w}?"
+    }
+   ],
+   "woerter": [
+    {
+     "id": "kleidung-01",
+     "art": "das",
+     "de": "Hemd",
+     "pl": "Hemden",
+     "es": "la camisa"
+    },
+    {
+     "id": "kleidung-02",
+     "art": "die",
+     "de": "Hose",
+     "pl": "Hosen",
+     "es": "el pantalón",
+     "r": "e"
+    },
+    {
+     "id": "kleidung-03",
+     "art": "der",
+     "de": "Rock",
+     "pl": "Röcke",
+     "es": "la falda"
+    },
+    {
+     "id": "kleidung-04",
+     "art": "das",
+     "de": "Kleid",
+     "pl": "Kleider",
+     "es": "el vestido"
+    },
+    {
+     "id": "kleidung-05",
+     "art": "die",
+     "de": "Jacke",
+     "pl": "Jacken",
+     "es": "la chaqueta",
+     "r": "e"
+    },
+    {
+     "id": "kleidung-06",
+     "art": "der",
+     "de": "Mantel",
+     "pl": "Mäntel",
+     "es": "el abrigo"
+    },
+    {
+     "id": "kleidung-07",
+     "art": "der",
+     "de": "Pullover",
+     "pl": "Pullover",
+     "es": "el jersey"
+    },
+    {
+     "id": "kleidung-08",
+     "art": "das",
+     "de": "T-Shirt",
+     "pl": "T-Shirts",
+     "es": "la camiseta"
+    },
+    {
+     "id": "kleidung-09",
+     "art": "die",
+     "de": "Bluse",
+     "pl": "Blusen",
+     "es": "la blusa",
+     "r": "e"
+    },
+    {
+     "id": "kleidung-10",
+     "art": "der",
+     "de": "Anzug",
+     "pl": "Anzüge",
+     "es": "el traje",
+     "r": "komp",
+     "basis": "Zug"
+    },
+    {
+     "id": "kleidung-11",
+     "art": "die",
+     "de": "Krawatte",
+     "pl": "Krawatten",
+     "es": "la corbata",
+     "r": "e"
+    },
+    {
+     "id": "kleidung-12",
+     "art": "der",
+     "de": "Gürtel",
+     "pl": "Gürtel",
+     "es": "el cinturón"
+    },
+    {
+     "id": "kleidung-13",
+     "art": "der",
+     "de": "Schuh",
+     "pl": "Schuhe",
+     "es": "el zapato"
+    },
+    {
+     "id": "kleidung-14",
+     "art": "der",
+     "de": "Stiefel",
+     "pl": "Stiefel",
+     "es": "la bota"
+    },
+    {
+     "id": "kleidung-15",
+     "art": "die",
+     "de": "Socke",
+     "pl": "Socken",
+     "es": "el calcetín",
+     "r": "e"
+    },
+    {
+     "id": "kleidung-16",
+     "art": "der",
+     "de": "Hut",
+     "pl": "Hüte",
+     "es": "el sombrero"
+    },
+    {
+     "id": "kleidung-17",
+     "art": "die",
+     "de": "Mütze",
+     "pl": "Mützen",
+     "es": "el gorro, la gorra",
+     "r": "e"
+    },
+    {
+     "id": "kleidung-18",
+     "art": "der",
+     "de": "Schal",
+     "pl": "Schals",
+     "es": "la bufanda"
+    },
+    {
+     "id": "kleidung-19",
+     "art": "der",
+     "de": "Handschuh",
+     "pl": "Handschuhe",
+     "es": "el guante",
+     "r": "komp",
+     "basis": "Schuh"
+    },
+    {
+     "id": "kleidung-20",
+     "art": "die",
+     "de": "Unterhose",
+     "pl": "Unterhosen",
+     "es": "el calzoncillo, la braga",
+     "r": "komp",
+     "basis": "Hose"
+    },
+    {
+     "id": "kleidung-21",
+     "art": "der",
+     "de": "Bikini",
+     "pl": "Bikinis",
+     "es": "el bikini"
+    },
+    {
+     "id": "kleidung-22",
+     "art": "die",
+     "de": "Badehose",
+     "pl": "Badehosen",
+     "es": "el bañador",
+     "r": "komp",
+     "basis": "Hose"
+    },
+    {
+     "id": "kleidung-23",
+     "art": "der",
+     "de": "Ring",
+     "pl": "Ringe",
+     "es": "el anillo"
+    },
+    {
+     "id": "kleidung-24",
+     "art": "die",
+     "de": "Kette",
+     "pl": "Ketten",
+     "es": "la cadena, el collar",
+     "r": "e"
+    },
+    {
+     "id": "kleidung-25",
+     "art": "der",
+     "de": "Ohrring",
+     "pl": "Ohrringe",
+     "es": "el pendiente",
+     "r": "komp",
+     "basis": "Ring"
+    },
+    {
+     "id": "kleidung-26",
+     "art": "die",
+     "de": "Brille",
+     "pl": "Brillen",
+     "es": "las gafas",
+     "r": "e"
+    },
+    {
+     "id": "kleidung-27",
+     "art": "die",
+     "de": "Sonnenbrille",
+     "pl": "Sonnenbrillen",
+     "es": "las gafas de sol",
+     "r": "komp",
+     "basis": "Brille"
+    },
+    {
+     "id": "kleidung-28",
+     "art": "die",
+     "de": "Tasche",
+     "pl": "Taschen",
+     "es": "el bolso, la bolsa",
+     "r": "e"
+    },
+    {
+     "id": "kleidung-29",
+     "art": "die",
+     "de": "Handtasche",
+     "pl": "Handtaschen",
+     "es": "el bolso de mano",
+     "r": "komp",
+     "basis": "Tasche"
+    },
+    {
+     "id": "kleidung-30",
+     "art": "der",
+     "de": "Rucksack",
+     "pl": "Rucksäcke",
+     "es": "la mochila",
+     "r": "komp",
+     "basis": "Sack"
+    },
+    {
+     "id": "kleidung-31",
+     "art": "der",
+     "de": "Regenschirm",
+     "pl": "Regenschirme",
+     "es": "el paraguas",
+     "r": "komp",
+     "basis": "Schirm"
+    },
+    {
+     "id": "kleidung-32",
+     "art": "der",
+     "de": "Knopf",
+     "pl": "Knöpfe",
+     "es": "el botón"
+    },
+    {
+     "id": "kleidung-33",
+     "art": "der",
+     "de": "Reißverschluss",
+     "pl": "Reißverschlüsse",
+     "es": "la cremallera"
+    },
+    {
+     "id": "kleidung-34",
+     "art": "das",
+     "de": "Portemonnaie",
+     "pl": "Portemonnaies",
+     "es": "el monedero, la cartera"
+    }
+   ]
+  },
+  {
+   "id": "koerper",
+   "emoji": "🫀",
+   "titel": "Körper",
+   "es": "El cuerpo",
+   "saetze": [
+    {
+     "fall": "A",
+     "text": "Die Ärztin untersucht ___ {w}."
+    },
+    {
+     "fall": "A",
+     "text": "Ich zeichne ___ {w}."
+    }
+   ],
+   "woerter": [
+    {
+     "id": "koerper-01",
+     "art": "der",
+     "de": "Kopf",
+     "pl": "Köpfe",
+     "es": "la cabeza"
+    },
+    {
+     "id": "koerper-02",
+     "art": "das",
+     "de": "Haar",
+     "pl": "Haare",
+     "es": "el pelo"
+    },
+    {
+     "id": "koerper-03",
+     "art": "das",
+     "de": "Auge",
+     "pl": "Augen",
+     "es": "el ojo"
+    },
+    {
+     "id": "koerper-04",
+     "art": "das",
+     "de": "Ohr",
+     "pl": "Ohren",
+     "es": "la oreja, el oído"
+    },
+    {
+     "id": "koerper-05",
+     "art": "die",
+     "de": "Nase",
+     "pl": "Nasen",
+     "es": "la nariz",
+     "r": "e"
+    },
+    {
+     "id": "koerper-06",
+     "art": "der",
+     "de": "Mund",
+     "pl": "Münder",
+     "es": "la boca"
+    },
+    {
+     "id": "koerper-07",
+     "art": "der",
+     "de": "Zahn",
+     "pl": "Zähne",
+     "es": "el diente"
+    },
+    {
+     "id": "koerper-08",
+     "art": "die",
+     "de": "Zunge",
+     "pl": "Zungen",
+     "es": "la lengua",
+     "r": "e"
+    },
+    {
+     "id": "koerper-09",
+     "art": "die",
+     "de": "Lippe",
+     "pl": "Lippen",
+     "es": "el labio",
+     "r": "e"
+    },
+    {
+     "id": "koerper-10",
+     "art": "das",
+     "de": "Gesicht",
+     "pl": "Gesichter",
+     "es": "la cara",
+     "r": "ge"
+    },
+    {
+     "id": "koerper-11",
+     "art": "die",
+     "de": "Stirn",
+     "pl": "Stirnen",
+     "es": "la frente"
+    },
+    {
+     "id": "koerper-12",
+     "art": "die",
+     "de": "Wange",
+     "pl": "Wangen",
+     "es": "la mejilla",
+     "r": "e"
+    },
+    {
+     "id": "koerper-13",
+     "art": "das",
+     "de": "Kinn",
+     "pl": "Kinne",
+     "es": "la barbilla"
+    },
+    {
+     "id": "koerper-14",
+     "art": "der",
+     "de": "Hals",
+     "pl": "Hälse",
+     "es": "el cuello, la garganta"
+    },
+    {
+     "id": "koerper-15",
+     "art": "die",
+     "de": "Schulter",
+     "pl": "Schultern",
+     "es": "el hombro"
+    },
+    {
+     "id": "koerper-16",
+     "art": "der",
+     "de": "Arm",
+     "pl": "Arme",
+     "es": "el brazo"
+    },
+    {
+     "id": "koerper-17",
+     "art": "der",
+     "de": "Ellenbogen",
+     "pl": "Ellenbogen",
+     "es": "el codo"
+    },
+    {
+     "id": "koerper-18",
+     "art": "die",
+     "de": "Hand",
+     "pl": "Hände",
+     "es": "la mano"
+    },
+    {
+     "id": "koerper-19",
+     "art": "der",
+     "de": "Finger",
+     "pl": "Finger",
+     "es": "el dedo (de la mano)"
+    },
+    {
+     "id": "koerper-20",
+     "art": "der",
+     "de": "Daumen",
+     "pl": "Daumen",
+     "es": "el pulgar"
+    },
+    {
+     "id": "koerper-21",
+     "art": "der",
+     "de": "Rücken",
+     "pl": "Rücken",
+     "es": "la espalda"
+    },
+    {
+     "id": "koerper-22",
+     "art": "die",
+     "de": "Brust",
+     "pl": "Brüste",
+     "es": "el pecho"
+    },
+    {
+     "id": "koerper-23",
+     "art": "der",
+     "de": "Bauch",
+     "pl": "Bäuche",
+     "es": "la barriga"
+    },
+    {
+     "id": "koerper-24",
+     "art": "der",
+     "de": "Magen",
+     "pl": "Mägen",
+     "es": "el estómago"
+    },
+    {
+     "id": "koerper-25",
+     "art": "das",
+     "de": "Herz",
+     "pl": "Herzen",
+     "es": "el corazón"
+    },
+    {
+     "id": "koerper-26",
+     "art": "die",
+     "de": "Lunge",
+     "pl": "Lungen",
+     "es": "el pulmón",
+     "r": "e"
+    },
+    {
+     "id": "koerper-27",
+     "art": "die",
+     "de": "Leber",
+     "pl": "Lebern",
+     "es": "el hígado"
+    },
+    {
+     "id": "koerper-28",
+     "art": "die",
+     "de": "Niere",
+     "pl": "Nieren",
+     "es": "el riñón",
+     "r": "e"
+    },
+    {
+     "id": "koerper-29",
+     "art": "das",
+     "de": "Gehirn",
+     "pl": "Gehirne",
+     "es": "el cerebro",
+     "r": "ge"
+    },
+    {
+     "id": "koerper-30",
+     "art": "das",
+     "de": "Bein",
+     "pl": "Beine",
+     "es": "la pierna"
+    },
+    {
+     "id": "koerper-31",
+     "art": "das",
+     "de": "Knie",
+     "pl": "Knie",
+     "es": "la rodilla"
+    },
+    {
+     "id": "koerper-32",
+     "art": "der",
+     "de": "Fuß",
+     "pl": "Füße",
+     "es": "el pie"
+    },
+    {
+     "id": "koerper-33",
+     "art": "die",
+     "de": "Zehe",
+     "pl": "Zehen",
+     "es": "el dedo del pie",
+     "r": "e"
+    },
+    {
+     "id": "koerper-34",
+     "art": "die",
+     "de": "Ferse",
+     "pl": "Fersen",
+     "es": "el talón",
+     "r": "e"
+    },
+    {
+     "id": "koerper-35",
+     "art": "die",
+     "de": "Hüfte",
+     "pl": "Hüften",
+     "es": "la cadera",
+     "r": "e"
+    },
+    {
+     "id": "koerper-36",
+     "art": "die",
+     "de": "Haut",
+     "pl": "",
+     "es": "la piel"
+    },
+    {
+     "id": "koerper-37",
+     "art": "der",
+     "de": "Knochen",
+     "pl": "Knochen",
+     "es": "el hueso"
+    },
+    {
+     "id": "koerper-38",
+     "art": "der",
+     "de": "Muskel",
+     "pl": "Muskeln",
+     "es": "el músculo"
+    },
+    {
+     "id": "koerper-39",
+     "art": "das",
+     "de": "Gelenk",
+     "pl": "Gelenke",
+     "es": "la articulación",
+     "r": "ge"
+    }
+   ]
+  },
+  {
+   "id": "stadt",
+   "emoji": "🏙️",
+   "titel": "In der Stadt",
+   "es": "Edificios y lugares",
+   "saetze": [
+    {
+     "fall": "N",
+     "text": "Wo ist ___ {w}?"
+    },
+    {
+     "fall": "A",
+     "text": "Ich suche ___ {w}."
+    },
+    {
+     "fall": "A",
+     "text": "Ich sehe ___ {w} nicht."
+    }
+   ],
+   "woerter": [
+    {
+     "id": "stadt-01",
+     "art": "die",
+     "de": "Straße",
+     "pl": "Straßen",
+     "es": "la calle",
+     "r": "e"
+    },
+    {
+     "id": "stadt-02",
+     "art": "der",
+     "de": "Platz",
+     "pl": "Plätze",
+     "es": "la plaza, el sitio"
+    },
+    {
+     "id": "stadt-03",
+     "art": "die",
+     "de": "Kreuzung",
+     "pl": "Kreuzungen",
+     "es": "el cruce",
+     "r": "ung"
+    },
+    {
+     "id": "stadt-04",
+     "art": "die",
+     "de": "Ampel",
+     "pl": "Ampeln",
+     "es": "el semáforo"
+    },
+    {
+     "id": "stadt-05",
+     "art": "die",
+     "de": "Brücke",
+     "pl": "Brücken",
+     "es": "el puente",
+     "r": "e"
+    },
+    {
+     "id": "stadt-06",
+     "art": "der",
+     "de": "Park",
+     "pl": "Parks",
+     "es": "el parque"
+    },
+    {
+     "id": "stadt-07",
+     "art": "das",
+     "de": "Rathaus",
+     "pl": "Rathäuser",
+     "es": "el ayuntamiento",
+     "r": "komp",
+     "basis": "Haus"
+    },
+    {
+     "id": "stadt-08",
+     "art": "der",
+     "de": "Bahnhof",
+     "pl": "Bahnhöfe",
+     "es": "la estación de tren",
+     "r": "komp",
+     "basis": "Hof"
+    },
+    {
+     "id": "stadt-09",
+     "art": "der",
+     "de": "Flughafen",
+     "pl": "Flughäfen",
+     "es": "el aeropuerto",
+     "r": "komp",
+     "basis": "Hafen"
+    },
+    {
+     "id": "stadt-10",
+     "art": "die",
+     "de": "Haltestelle",
+     "pl": "Haltestellen",
+     "es": "la parada",
+     "r": "komp",
+     "basis": "Stelle"
+    },
+    {
+     "id": "stadt-11",
+     "art": "das",
+     "de": "Krankenhaus",
+     "pl": "Krankenhäuser",
+     "es": "el hospital",
+     "r": "komp",
+     "basis": "Haus"
+    },
+    {
+     "id": "stadt-12",
+     "art": "die",
+     "de": "Apotheke",
+     "pl": "Apotheken",
+     "es": "la farmacia",
+     "r": "e"
+    },
+    {
+     "id": "stadt-13",
+     "art": "die",
+     "de": "Praxis",
+     "pl": "Praxen",
+     "es": "la consulta médica"
+    },
+    {
+     "id": "stadt-14",
+     "art": "die",
+     "de": "Schule",
+     "pl": "Schulen",
+     "es": "la escuela",
+     "r": "e"
+    },
+    {
+     "id": "stadt-15",
+     "art": "der",
+     "de": "Kindergarten",
+     "pl": "Kindergärten",
+     "es": "la guardería",
+     "r": "komp",
+     "basis": "Garten"
+    },
+    {
+     "id": "stadt-16",
+     "art": "die",
+     "de": "Universität",
+     "pl": "Universitäten",
+     "es": "la universidad",
+     "r": "ion"
+    },
+    {
+     "id": "stadt-17",
+     "art": "die",
+     "de": "Bibliothek",
+     "pl": "Bibliotheken",
+     "es": "la biblioteca"
+    },
+    {
+     "id": "stadt-18",
+     "art": "das",
+     "de": "Museum",
+     "pl": "Museen",
+     "es": "el museo",
+     "r": "ment"
+    },
+    {
+     "id": "stadt-19",
+     "art": "das",
+     "de": "Theater",
+     "pl": "Theater",
+     "es": "el teatro"
+    },
+    {
+     "id": "stadt-20",
+     "art": "das",
+     "de": "Kino",
+     "pl": "Kinos",
+     "es": "el cine"
+    },
+    {
+     "id": "stadt-21",
+     "art": "das",
+     "de": "Restaurant",
+     "pl": "Restaurants",
+     "es": "el restaurante"
+    },
+    {
+     "id": "stadt-22",
+     "art": "das",
+     "de": "Café",
+     "pl": "Cafés",
+     "es": "la cafetería"
+    },
+    {
+     "id": "stadt-23",
+     "art": "die",
+     "de": "Kneipe",
+     "pl": "Kneipen",
+     "es": "el bar",
+     "r": "e"
+    },
+    {
+     "id": "stadt-24",
+     "art": "das",
+     "de": "Hotel",
+     "pl": "Hotels",
+     "es": "el hotel"
+    },
+    {
+     "id": "stadt-25",
+     "art": "der",
+     "de": "Supermarkt",
+     "pl": "Supermärkte",
+     "es": "el supermercado",
+     "r": "komp",
+     "basis": "Markt"
+    },
+    {
+     "id": "stadt-26",
+     "art": "die",
+     "de": "Bäckerei",
+     "pl": "Bäckereien",
+     "es": "la panadería",
+     "r": "ei"
+    },
+    {
+     "id": "stadt-27",
+     "art": "die",
+     "de": "Metzgerei",
+     "pl": "Metzgereien",
+     "es": "la carnicería",
+     "r": "ei"
+    },
+    {
+     "id": "stadt-28",
+     "art": "der",
+     "de": "Markt",
+     "pl": "Märkte",
+     "es": "el mercado"
+    },
+    {
+     "id": "stadt-29",
+     "art": "das",
+     "de": "Einkaufszentrum",
+     "pl": "Einkaufszentren",
+     "es": "el centro comercial",
+     "r": "komp",
+     "basis": "Zentrum"
+    },
+    {
+     "id": "stadt-30",
+     "art": "das",
+     "de": "Geschäft",
+     "pl": "Geschäfte",
+     "es": "la tienda",
+     "r": "ge"
+    },
+    {
+     "id": "stadt-31",
+     "art": "die",
+     "de": "Post",
+     "pl": "",
+     "es": "la oficina de correos, el correo"
+    },
+    {
+     "id": "stadt-32",
+     "art": "die",
+     "de": "Bank",
+     "pl": "Banken",
+     "es": "el banco (de dinero)"
+    },
+    {
+     "id": "stadt-33",
+     "art": "die",
+     "de": "Polizei",
+     "pl": "",
+     "es": "la policía",
+     "r": "ei"
+    },
+    {
+     "id": "stadt-34",
+     "art": "die",
+     "de": "Feuerwehr",
+     "pl": "Feuerwehren",
+     "es": "los bomberos",
+     "r": "komp",
+     "basis": "Wehr"
+    },
+    {
+     "id": "stadt-35",
+     "art": "die",
+     "de": "Kirche",
+     "pl": "Kirchen",
+     "es": "la iglesia",
+     "r": "e"
+    },
+    {
+     "id": "stadt-36",
+     "art": "das",
+     "de": "Schwimmbad",
+     "pl": "Schwimmbäder",
+     "es": "la piscina",
+     "r": "komp",
+     "basis": "Bad"
+    },
+    {
+     "id": "stadt-37",
+     "art": "der",
+     "de": "Spielplatz",
+     "pl": "Spielplätze",
+     "es": "el parque infantil",
+     "r": "komp",
+     "basis": "Platz"
+    },
+    {
+     "id": "stadt-38",
+     "art": "der",
+     "de": "Parkplatz",
+     "pl": "Parkplätze",
+     "es": "el aparcamiento",
+     "r": "komp",
+     "basis": "Platz"
+    },
+    {
+     "id": "stadt-39",
+     "art": "die",
+     "de": "Tankstelle",
+     "pl": "Tankstellen",
+     "es": "la gasolinera",
+     "r": "komp",
+     "basis": "Stelle"
+    },
+    {
+     "id": "stadt-40",
+     "art": "das",
+     "de": "Gebäude",
+     "pl": "Gebäude",
+     "es": "el edificio",
+     "r": "ge"
+    },
+    {
+     "id": "stadt-41",
+     "art": "das",
+     "de": "Hochhaus",
+     "pl": "Hochhäuser",
+     "es": "el rascacielos",
+     "r": "komp",
+     "basis": "Haus"
+    },
+    {
+     "id": "stadt-42",
+     "art": "der",
+     "de": "Turm",
+     "pl": "Türme",
+     "es": "la torre"
+    },
+    {
+     "id": "stadt-43",
+     "art": "das",
+     "de": "Stadion",
+     "pl": "Stadien",
+     "es": "el estadio"
+    },
+    {
+     "id": "stadt-44",
+     "art": "das",
+     "de": "Amt",
+     "pl": "Ämter",
+     "es": "la oficina pública"
+    },
+    {
+     "id": "stadt-45",
+     "art": "der",
+     "de": "Brunnen",
+     "pl": "Brunnen",
+     "es": "la fuente, el pozo"
+    },
+    {
+     "id": "stadt-46",
+     "art": "der",
+     "de": "Friedhof",
+     "pl": "Friedhöfe",
+     "es": "el cementerio",
+     "r": "komp",
+     "basis": "Hof"
+    },
+    {
+     "id": "stadt-47",
+     "art": "die",
+     "de": "Fabrik",
+     "pl": "Fabriken",
+     "es": "la fábrica",
+     "r": "ion"
+    }
+   ]
+  },
+  {
+   "id": "verkehr",
+   "emoji": "✈️",
+   "titel": "Verkehr und Reise",
+   "es": "Transporte y viajes",
+   "saetze": [
+    {
+     "fall": "N",
+     "text": "Wo ist ___ {w}?"
+    },
+    {
+     "fall": "A",
+     "text": "Ich sehe ___ {w} nicht."
+    }
+   ],
+   "woerter": [
+    {
+     "id": "verkehr-01",
+     "art": "das",
+     "de": "Auto",
+     "pl": "Autos",
+     "es": "el coche"
+    },
+    {
+     "id": "verkehr-02",
+     "art": "der",
+     "de": "Bus",
+     "pl": "Busse",
+     "es": "el autobús"
+    },
+    {
+     "id": "verkehr-03",
+     "art": "der",
+     "de": "Zug",
+     "pl": "Züge",
+     "es": "el tren"
+    },
+    {
+     "id": "verkehr-04",
+     "art": "die",
+     "de": "Straßenbahn",
+     "pl": "Straßenbahnen",
+     "es": "el tranvía",
+     "r": "komp",
+     "basis": "Bahn"
+    },
+    {
+     "id": "verkehr-05",
+     "art": "die",
+     "de": "U-Bahn",
+     "pl": "U-Bahnen",
+     "es": "el metro"
+    },
+    {
+     "id": "verkehr-06",
+     "art": "das",
+     "de": "Fahrrad",
+     "pl": "Fahrräder",
+     "es": "la bicicleta",
+     "r": "komp",
+     "basis": "Rad"
+    },
+    {
+     "id": "verkehr-07",
+     "art": "das",
+     "de": "Motorrad",
+     "pl": "Motorräder",
+     "es": "la moto",
+     "r": "komp",
+     "basis": "Rad"
+    },
+    {
+     "id": "verkehr-08",
+     "art": "der",
+     "de": "Lkw",
+     "pl": "Lkws",
+     "es": "el camión"
+    },
+    {
+     "id": "verkehr-09",
+     "art": "der",
+     "de": "Lieferwagen",
+     "pl": "Lieferwagen",
+     "es": "la furgoneta",
+     "r": "komp",
+     "basis": "Wagen"
+    },
+    {
+     "id": "verkehr-10",
+     "art": "das",
+     "de": "Taxi",
+     "pl": "Taxis",
+     "es": "el taxi"
+    },
+    {
+     "id": "verkehr-11",
+     "art": "das",
+     "de": "Flugzeug",
+     "pl": "Flugzeuge",
+     "es": "el avión",
+     "r": "komp",
+     "basis": "Zeug"
+    },
+    {
+     "id": "verkehr-12",
+     "art": "das",
+     "de": "Schiff",
+     "pl": "Schiffe",
+     "es": "el barco"
+    },
+    {
+     "id": "verkehr-13",
+     "art": "das",
+     "de": "Boot",
+     "pl": "Boote",
+     "es": "la barca, el bote"
+    },
+    {
+     "id": "verkehr-14",
+     "art": "die",
+     "de": "Fähre",
+     "pl": "Fähren",
+     "es": "el ferry",
+     "r": "e"
+    },
+    {
+     "id": "verkehr-15",
+     "art": "der",
+     "de": "Roller",
+     "pl": "Roller",
+     "es": "el patinete, el escúter",
+     "r": "er"
+    },
+    {
+     "id": "verkehr-16",
+     "art": "der",
+     "de": "Kinderwagen",
+     "pl": "Kinderwagen",
+     "es": "el cochecito de bebé",
+     "r": "komp",
+     "basis": "Wagen"
+    },
+    {
+     "id": "verkehr-17",
+     "art": "der",
+     "de": "Koffer",
+     "pl": "Koffer",
+     "es": "la maleta"
+    },
+    {
+     "id": "verkehr-18",
+     "art": "das",
+     "de": "Gepäck",
+     "pl": "",
+     "es": "el equipaje",
+     "r": "ge"
+    },
+    {
+     "id": "verkehr-19",
+     "art": "der",
+     "de": "Reisepass",
+     "pl": "Reisepässe",
+     "es": "el pasaporte",
+     "r": "komp",
+     "basis": "Pass"
+    },
+    {
+     "id": "verkehr-20",
+     "art": "der",
+     "de": "Ausweis",
+     "pl": "Ausweise",
+     "es": "el carné, el documento de identidad"
+    },
+    {
+     "id": "verkehr-21",
+     "art": "die",
+     "de": "Fahrkarte",
+     "pl": "Fahrkarten",
+     "es": "el billete (de tren, de bus)",
+     "r": "komp",
+     "basis": "Karte"
+    },
+    {
+     "id": "verkehr-22",
+     "art": "das",
+     "de": "Ticket",
+     "pl": "Tickets",
+     "es": "el tique, la entrada"
+    },
+    {
+     "id": "verkehr-23",
+     "art": "der",
+     "de": "Fahrplan",
+     "pl": "Fahrpläne",
+     "es": "el horario (de trenes, de buses)",
+     "r": "komp",
+     "basis": "Plan"
+    },
+    {
+     "id": "verkehr-24",
+     "art": "das",
+     "de": "Gleis",
+     "pl": "Gleise",
+     "es": "la vía"
+    },
+    {
+     "id": "verkehr-25",
+     "art": "der",
+     "de": "Bahnsteig",
+     "pl": "Bahnsteige",
+     "es": "el andén",
+     "r": "komp",
+     "basis": "Steig"
+    },
+    {
+     "id": "verkehr-26",
+     "art": "der",
+     "de": "Sitzplatz",
+     "pl": "Sitzplätze",
+     "es": "el asiento",
+     "r": "komp",
+     "basis": "Platz"
+    },
+    {
+     "id": "verkehr-27",
+     "art": "der",
+     "de": "Schalter",
+     "pl": "Schalter",
+     "es": "la ventanilla, el interruptor",
+     "r": "er"
+    },
+    {
+     "id": "verkehr-28",
+     "art": "die",
+     "de": "Autobahn",
+     "pl": "Autobahnen",
+     "es": "la autopista",
+     "r": "komp",
+     "basis": "Bahn"
+    },
+    {
+     "id": "verkehr-29",
+     "art": "der",
+     "de": "Stau",
+     "pl": "Staus",
+     "es": "el atasco"
+    },
+    {
+     "id": "verkehr-30",
+     "art": "der",
+     "de": "Parkschein",
+     "pl": "Parkscheine",
+     "es": "el tique del aparcamiento",
+     "r": "komp",
+     "basis": "Schein"
+    },
+    {
+     "id": "verkehr-31",
+     "art": "der",
+     "de": "Führerschein",
+     "pl": "Führerscheine",
+     "es": "el carné de conducir",
+     "r": "komp",
+     "basis": "Schein"
+    },
+    {
+     "id": "verkehr-32",
+     "art": "das",
+     "de": "Lenkrad",
+     "pl": "Lenkräder",
+     "es": "el volante",
+     "r": "komp",
+     "basis": "Rad"
+    },
+    {
+     "id": "verkehr-33",
+     "art": "der",
+     "de": "Reifen",
+     "pl": "Reifen",
+     "es": "el neumático"
+    },
+    {
+     "id": "verkehr-34",
+     "art": "die",
+     "de": "Bremse",
+     "pl": "Bremsen",
+     "es": "el freno",
+     "r": "e"
+    },
+    {
+     "id": "verkehr-35",
+     "art": "der",
+     "de": "Motor",
+     "pl": "Motoren",
+     "es": "el motor",
+     "r": "ling"
+    },
+    {
+     "id": "verkehr-36",
+     "art": "das",
+     "de": "Kennzeichen",
+     "pl": "Kennzeichen",
+     "es": "la matrícula",
+     "r": "komp",
+     "basis": "Zeichen"
+    },
+    {
+     "id": "verkehr-37",
+     "art": "der",
+     "de": "Kofferraum",
+     "pl": "Kofferräume",
+     "es": "el maletero",
+     "r": "komp",
+     "basis": "Raum"
+    },
+    {
+     "id": "verkehr-38",
+     "art": "der",
+     "de": "Stadtplan",
+     "pl": "Stadtpläne",
+     "es": "el plano de la ciudad",
+     "r": "komp",
+     "basis": "Plan"
+    },
+    {
+     "id": "verkehr-39",
+     "art": "die",
+     "de": "Landkarte",
+     "pl": "Landkarten",
+     "es": "el mapa",
+     "r": "komp",
+     "basis": "Karte"
+    }
+   ]
+  },
+  {
+   "id": "buero",
+   "emoji": "🖇️",
+   "titel": "Büro",
+   "es": "La oficina",
+   "saetze": [
+    {
+     "fall": "N",
+     "text": "Wo ist ___ {w}?"
+    },
+    {
+     "fall": "A",
+     "text": "Ich brauche ___ {w}."
+    },
+    {
+     "fall": "A",
+     "text": "Ich suche ___ {w}."
+    }
+   ],
+   "woerter": [
+    {
+     "id": "buero-01",
+     "art": "der",
+     "de": "Stift",
+     "pl": "Stifte",
+     "es": "el lápiz, el boli (en general)"
+    },
+    {
+     "id": "buero-02",
+     "art": "der",
+     "de": "Kugelschreiber",
+     "pl": "Kugelschreiber",
+     "es": "el bolígrafo",
+     "r": "er"
+    },
+    {
+     "id": "buero-03",
+     "art": "der",
+     "de": "Bleistift",
+     "pl": "Bleistifte",
+     "es": "el lápiz",
+     "r": "komp",
+     "basis": "Stift"
+    },
+    {
+     "id": "buero-04",
+     "art": "der",
+     "de": "Radiergummi",
+     "pl": "Radiergummis",
+     "es": "la goma de borrar"
+    },
+    {
+     "id": "buero-05",
+     "art": "das",
+     "de": "Lineal",
+     "pl": "Lineale",
+     "es": "la regla"
+    },
+    {
+     "id": "buero-06",
+     "art": "das",
+     "de": "Papier",
+     "pl": "Papiere",
+     "es": "el papel"
+    },
+    {
+     "id": "buero-07",
+     "art": "das",
+     "de": "Blatt",
+     "pl": "Blätter",
+     "es": "la hoja"
+    },
+    {
+     "id": "buero-08",
+     "art": "das",
+     "de": "Heft",
+     "pl": "Hefte",
+     "es": "el cuaderno"
+    },
+    {
+     "id": "buero-09",
+     "art": "das",
+     "de": "Buch",
+     "pl": "Bücher",
+     "es": "el libro"
+    },
+    {
+     "id": "buero-10",
+     "art": "der",
+     "de": "Ordner",
+     "pl": "Ordner",
+     "es": "el archivador, la carpeta",
+     "r": "er"
+    },
+    {
+     "id": "buero-11",
+     "art": "die",
+     "de": "Mappe",
+     "pl": "Mappen",
+     "es": "la carpeta",
+     "r": "e"
+    },
+    {
+     "id": "buero-12",
+     "art": "der",
+     "de": "Locher",
+     "pl": "Locher",
+     "es": "la perforadora",
+     "r": "er"
+    },
+    {
+     "id": "buero-13",
+     "art": "der",
+     "de": "Tacker",
+     "pl": "Tacker",
+     "es": "la grapadora",
+     "r": "er"
+    },
+    {
+     "id": "buero-14",
+     "art": "die",
+     "de": "Büroklammer",
+     "pl": "Büroklammern",
+     "es": "el clip",
+     "r": "komp",
+     "basis": "Klammer"
+    },
+    {
+     "id": "buero-15",
+     "art": "der",
+     "de": "Klebstoff",
+     "pl": "Klebstoffe",
+     "es": "el pegamento",
+     "r": "komp",
+     "basis": "Stoff"
+    },
+    {
+     "id": "buero-16",
+     "art": "das",
+     "de": "Klebeband",
+     "pl": "Klebebänder",
+     "es": "la cinta adhesiva",
+     "r": "komp",
+     "basis": "Band"
+    },
+    {
+     "id": "buero-17",
+     "art": "der",
+     "de": "Umschlag",
+     "pl": "Umschläge",
+     "es": "el sobre"
+    },
+    {
+     "id": "buero-18",
+     "art": "die",
+     "de": "Briefmarke",
+     "pl": "Briefmarken",
+     "es": "el sello (de correos)",
+     "r": "komp",
+     "basis": "Marke"
+    },
+    {
+     "id": "buero-19",
+     "art": "der",
+     "de": "Brief",
+     "pl": "Briefe",
+     "es": "la carta"
+    },
+    {
+     "id": "buero-20",
+     "art": "das",
+     "de": "Paket",
+     "pl": "Pakete",
+     "es": "el paquete"
+    },
+    {
+     "id": "buero-21",
+     "art": "der",
+     "de": "Stempel",
+     "pl": "Stempel",
+     "es": "el sello (de tinta)"
+    },
+    {
+     "id": "buero-22",
+     "art": "der",
+     "de": "Kalender",
+     "pl": "Kalender",
+     "es": "el calendario, la agenda"
+    },
+    {
+     "id": "buero-23",
+     "art": "der",
+     "de": "Notizblock",
+     "pl": "Notizblöcke",
+     "es": "el bloc de notas",
+     "r": "komp",
+     "basis": "Block"
+    },
+    {
+     "id": "buero-24",
+     "art": "die",
+     "de": "Rechnung",
+     "pl": "Rechnungen",
+     "es": "la factura",
+     "r": "ung"
+    },
+    {
+     "id": "buero-25",
+     "art": "der",
+     "de": "Vertrag",
+     "pl": "Verträge",
+     "es": "el contrato"
+    },
+    {
+     "id": "buero-26",
+     "art": "das",
+     "de": "Formular",
+     "pl": "Formulare",
+     "es": "el formulario"
+    },
+    {
+     "id": "buero-27",
+     "art": "die",
+     "de": "Unterschrift",
+     "pl": "Unterschriften",
+     "es": "la firma",
+     "r": "komp",
+     "basis": "Schrift"
+    },
+    {
+     "id": "buero-28",
+     "art": "der",
+     "de": "Drucker",
+     "pl": "Drucker",
+     "es": "la impresora",
+     "r": "er"
+    },
+    {
+     "id": "buero-29",
+     "art": "der",
+     "de": "Taschenrechner",
+     "pl": "Taschenrechner",
+     "es": "la calculadora",
+     "r": "er"
+    },
+    {
+     "id": "buero-30",
+     "art": "der",
+     "de": "Papierkorb",
+     "pl": "Papierkörbe",
+     "es": "la papelera",
+     "r": "komp",
+     "basis": "Korb"
+    },
+    {
+     "id": "buero-31",
+     "art": "das",
+     "de": "Büro",
+     "pl": "Büros",
+     "es": "la oficina"
+    },
+    {
+     "id": "buero-32",
+     "art": "das",
+     "de": "Protokoll",
+     "pl": "Protokolle",
+     "es": "el acta"
+    },
+    {
+     "id": "buero-33",
+     "art": "die",
+     "de": "Liste",
+     "pl": "Listen",
+     "es": "la lista",
+     "r": "e"
+    },
+    {
+     "id": "buero-34",
+     "art": "die",
+     "de": "Tafel",
+     "pl": "Tafeln",
+     "es": "la pizarra"
+    },
+    {
+     "id": "buero-35",
+     "art": "das",
+     "de": "Wörterbuch",
+     "pl": "Wörterbücher",
+     "es": "el diccionario",
+     "r": "komp",
+     "basis": "Buch"
+    }
+   ]
+  },
+  {
+   "id": "technik",
+   "emoji": "💻",
+   "titel": "Computer und Technik",
+   "es": "Ordenador y aparatos",
+   "saetze": [
+    {
+     "fall": "N",
+     "text": "___ {w} funktioniert nicht."
+    },
+    {
+     "fall": "A",
+     "text": "Ich brauche ___ {w}."
+    }
+   ],
+   "woerter": [
+    {
+     "id": "technik-01",
+     "art": "der",
+     "de": "Computer",
+     "pl": "Computer",
+     "es": "el ordenador",
+     "r": "er"
+    },
+    {
+     "id": "technik-02",
+     "art": "der",
+     "de": "Bildschirm",
+     "pl": "Bildschirme",
+     "es": "la pantalla",
+     "r": "komp",
+     "basis": "Schirm"
+    },
+    {
+     "id": "technik-03",
+     "art": "die",
+     "de": "Tastatur",
+     "pl": "Tastaturen",
+     "es": "el teclado",
+     "r": "ion"
+    },
+    {
+     "id": "technik-04",
+     "art": "die",
+     "de": "Maus",
+     "pl": "Mäuse",
+     "es": "el ratón"
+    },
+    {
+     "id": "technik-05",
+     "art": "das",
+     "de": "Handy",
+     "pl": "Handys",
+     "es": "el móvil"
+    },
+    {
+     "id": "technik-06",
+     "art": "das",
+     "de": "Telefon",
+     "pl": "Telefone",
+     "es": "el teléfono"
+    },
+    {
+     "id": "technik-07",
+     "art": "das",
+     "de": "Smartphone",
+     "pl": "Smartphones",
+     "es": "el teléfono inteligente"
+    },
+    {
+     "id": "technik-08",
+     "art": "das",
+     "de": "Tablet",
+     "pl": "Tablets",
+     "es": "la tableta"
+    },
+    {
+     "id": "technik-09",
+     "art": "die",
+     "de": "Kamera",
+     "pl": "Kameras",
+     "es": "la cámara"
+    },
+    {
+     "id": "technik-10",
+     "art": "der",
+     "de": "Lautsprecher",
+     "pl": "Lautsprecher",
+     "es": "el altavoz",
+     "r": "er"
+    },
+    {
+     "id": "technik-11",
+     "art": "der",
+     "de": "Kopfhörer",
+     "pl": "Kopfhörer",
+     "es": "el auricular",
+     "r": "er"
+    },
+    {
+     "id": "technik-12",
+     "art": "das",
+     "de": "Mikrofon",
+     "pl": "Mikrofone",
+     "es": "el micrófono"
+    },
+    {
+     "id": "technik-13",
+     "art": "das",
+     "de": "Kabel",
+     "pl": "Kabel",
+     "es": "el cable"
+    },
+    {
+     "id": "technik-14",
+     "art": "der",
+     "de": "Stecker",
+     "pl": "Stecker",
+     "es": "el enchufe (del cable)",
+     "r": "er"
+    },
+    {
+     "id": "technik-15",
+     "art": "das",
+     "de": "Ladegerät",
+     "pl": "Ladegeräte",
+     "es": "el cargador",
+     "r": "komp",
+     "basis": "Gerät"
+    },
+    {
+     "id": "technik-16",
+     "art": "der",
+     "de": "Akku",
+     "pl": "Akkus",
+     "es": "la batería recargable"
+    },
+    {
+     "id": "technik-17",
+     "art": "die",
+     "de": "Batterie",
+     "pl": "Batterien",
+     "es": "la pila",
+     "r": "ei"
+    },
+    {
+     "id": "technik-18",
+     "art": "der",
+     "de": "USB-Stick",
+     "pl": "USB-Sticks",
+     "es": "la memoria USB"
+    },
+    {
+     "id": "technik-19",
+     "art": "die",
+     "de": "Festplatte",
+     "pl": "Festplatten",
+     "es": "el disco duro",
+     "r": "komp",
+     "basis": "Platte"
+    },
+    {
+     "id": "technik-20",
+     "art": "das",
+     "de": "Programm",
+     "pl": "Programme",
+     "es": "el programa"
+    },
+    {
+     "id": "technik-21",
+     "art": "die",
+     "de": "App",
+     "pl": "Apps",
+     "es": "la aplicación"
+    },
+    {
+     "id": "technik-22",
+     "art": "die",
+     "de": "Datei",
+     "pl": "Dateien",
+     "es": "el archivo",
+     "r": "ei"
+    },
+    {
+     "id": "technik-23",
+     "art": "das",
+     "de": "Passwort",
+     "pl": "Passwörter",
+     "es": "la contraseña",
+     "r": "komp",
+     "basis": "Wort"
+    },
+    {
+     "id": "technik-24",
+     "art": "das",
+     "de": "Internet",
+     "pl": "",
+     "es": "internet"
+    },
+    {
+     "id": "technik-25",
+     "art": "das",
+     "de": "Netzwerk",
+     "pl": "Netzwerke",
+     "es": "la red",
+     "r": "komp",
+     "basis": "Werk"
+    },
+    {
+     "id": "technik-26",
+     "art": "die",
+     "de": "Webseite",
+     "pl": "Webseiten",
+     "es": "la página web",
+     "r": "komp",
+     "basis": "Seite"
+    },
+    {
+     "id": "technik-27",
+     "art": "der",
+     "de": "Link",
+     "pl": "Links",
+     "es": "el enlace"
+    },
+    {
+     "id": "technik-28",
+     "art": "das",
+     "de": "Radio",
+     "pl": "Radios",
+     "es": "la radio"
+    },
+    {
+     "id": "technik-29",
+     "art": "die",
+     "de": "Fernbedienung",
+     "pl": "Fernbedienungen",
+     "es": "el mando a distancia",
+     "r": "ung"
+    },
+    {
+     "id": "technik-30",
+     "art": "der",
+     "de": "Server",
+     "pl": "Server",
+     "es": "el servidor",
+     "r": "er"
+    },
+    {
+     "id": "technik-31",
+     "art": "der",
+     "de": "Router",
+     "pl": "Router",
+     "es": "el router",
+     "r": "er"
+    },
+    {
+     "id": "technik-32",
+     "art": "der",
+     "de": "Scanner",
+     "pl": "Scanner",
+     "es": "el escáner",
+     "r": "er"
+    },
+    {
+     "id": "technik-33",
+     "art": "der",
+     "de": "Beamer",
+     "pl": "Beamer",
+     "es": "el proyector",
+     "r": "er"
+    },
+    {
+     "id": "technik-34",
+     "art": "der",
+     "de": "Roboter",
+     "pl": "Roboter",
+     "es": "el robot"
+    },
+    {
+     "id": "technik-35",
+     "art": "die",
+     "de": "Taste",
+     "pl": "Tasten",
+     "es": "la tecla",
+     "r": "e"
+    },
+    {
+     "id": "technik-36",
+     "art": "das",
+     "de": "Gerät",
+     "pl": "Geräte",
+     "es": "el aparato",
+     "r": "ge"
+    },
+    {
+     "id": "technik-37",
+     "art": "die",
+     "de": "Software",
+     "pl": "",
+     "es": "el software"
+    },
+    {
+     "id": "technik-38",
+     "art": "die",
+     "de": "Antenne",
+     "pl": "Antennen",
+     "es": "la antena",
+     "r": "e"
+    }
+   ]
+  },
+  {
+   "id": "werkzeug",
+   "emoji": "🔧",
+   "titel": "Werkzeug und Werkstatt",
+   "es": "Herramientas y taller",
+   "saetze": [
+    {
+     "fall": "N",
+     "text": "Wo ist ___ {w}?"
+    },
+    {
+     "fall": "A",
+     "text": "Wir brauchen ___ {w}."
+    },
+    {
+     "fall": "A",
+     "text": "Ich sehe ___ {w} nicht."
+    }
+   ],
+   "woerter": [
+    {
+     "id": "werkzeug-01",
+     "art": "das",
+     "de": "Werkzeug",
+     "pl": "Werkzeuge",
+     "es": "la herramienta",
+     "r": "komp",
+     "basis": "Zeug"
+    },
+    {
+     "id": "werkzeug-02",
+     "art": "der",
+     "de": "Hammer",
+     "pl": "Hämmer",
+     "es": "el martillo"
+    },
+    {
+     "id": "werkzeug-03",
+     "art": "der",
+     "de": "Schraubenzieher",
+     "pl": "Schraubenzieher",
+     "es": "el destornillador",
+     "r": "er"
+    },
+    {
+     "id": "werkzeug-04",
+     "art": "der",
+     "de": "Schraubenschlüssel",
+     "pl": "Schraubenschlüssel",
+     "es": "la llave inglesa, la llave fija",
+     "r": "komp",
+     "basis": "Schlüssel"
+    },
+    {
+     "id": "werkzeug-05",
+     "art": "die",
+     "de": "Zange",
+     "pl": "Zangen",
+     "es": "los alicates",
+     "r": "e"
+    },
+    {
+     "id": "werkzeug-06",
+     "art": "die",
+     "de": "Säge",
+     "pl": "Sägen",
+     "es": "la sierra",
+     "r": "e"
+    },
+    {
+     "id": "werkzeug-07",
+     "art": "die",
+     "de": "Bohrmaschine",
+     "pl": "Bohrmaschinen",
+     "es": "el taladro",
+     "r": "komp",
+     "basis": "Maschine"
+    },
+    {
+     "id": "werkzeug-08",
+     "art": "der",
+     "de": "Bohrer",
+     "pl": "Bohrer",
+     "es": "la broca",
+     "r": "er"
+    },
+    {
+     "id": "werkzeug-09",
+     "art": "der",
+     "de": "Nagel",
+     "pl": "Nägel",
+     "es": "el clavo"
+    },
+    {
+     "id": "werkzeug-10",
+     "art": "die",
+     "de": "Schraube",
+     "pl": "Schrauben",
+     "es": "el tornillo",
+     "r": "e"
+    },
+    {
+     "id": "werkzeug-11",
+     "art": "der",
+     "de": "Dübel",
+     "pl": "Dübel",
+     "es": "el taco"
+    },
+    {
+     "id": "werkzeug-12",
+     "art": "die",
+     "de": "Feile",
+     "pl": "Feilen",
+     "es": "la lima",
+     "r": "e"
+    },
+    {
+     "id": "werkzeug-13",
+     "art": "der",
+     "de": "Werkzeugkasten",
+     "pl": "Werkzeugkästen",
+     "es": "la caja de herramientas",
+     "r": "komp",
+     "basis": "Kasten"
+    },
+    {
+     "id": "werkzeug-14",
+     "art": "das",
+     "de": "Maßband",
+     "pl": "Maßbänder",
+     "es": "la cinta métrica",
+     "r": "komp",
+     "basis": "Band"
+    },
+    {
+     "id": "werkzeug-15",
+     "art": "die",
+     "de": "Wasserwaage",
+     "pl": "Wasserwaagen",
+     "es": "el nivel de burbuja",
+     "r": "e"
+    },
+    {
+     "id": "werkzeug-16",
+     "art": "der",
+     "de": "Pinsel",
+     "pl": "Pinsel",
+     "es": "el pincel, la brocha"
+    },
+    {
+     "id": "werkzeug-17",
+     "art": "die",
+     "de": "Farbe",
+     "pl": "Farben",
+     "es": "la pintura, el color",
+     "r": "e"
+    },
+    {
+     "id": "werkzeug-18",
+     "art": "der",
+     "de": "Lack",
+     "pl": "Lacke",
+     "es": "el barniz, el esmalte"
+    },
+    {
+     "id": "werkzeug-19",
+     "art": "der",
+     "de": "Kleber",
+     "pl": "Kleber",
+     "es": "el pegamento",
+     "r": "er"
+    },
+    {
+     "id": "werkzeug-20",
+     "art": "das",
+     "de": "Seil",
+     "pl": "Seile",
+     "es": "la cuerda"
+    },
+    {
+     "id": "werkzeug-21",
+     "art": "der",
+     "de": "Haken",
+     "pl": "Haken",
+     "es": "el gancho"
+    },
+    {
+     "id": "werkzeug-22",
+     "art": "das",
+     "de": "Rohr",
+     "pl": "Rohre",
+     "es": "el tubo"
+    },
+    {
+     "id": "werkzeug-23",
+     "art": "der",
+     "de": "Schlauch",
+     "pl": "Schläuche",
+     "es": "la manguera"
+    },
+    {
+     "id": "werkzeug-24",
+     "art": "die",
+     "de": "Dichtung",
+     "pl": "Dichtungen",
+     "es": "la junta",
+     "r": "ung"
+    },
+    {
+     "id": "werkzeug-25",
+     "art": "das",
+     "de": "Ventil",
+     "pl": "Ventile",
+     "es": "la válvula"
+    },
+    {
+     "id": "werkzeug-26",
+     "art": "die",
+     "de": "Pumpe",
+     "pl": "Pumpen",
+     "es": "la bomba (de agua, de aire)",
+     "r": "e"
+    },
+    {
+     "id": "werkzeug-27",
+     "art": "die",
+     "de": "Maschine",
+     "pl": "Maschinen",
+     "es": "la máquina",
+     "r": "e"
+    },
+    {
+     "id": "werkzeug-28",
+     "art": "das",
+     "de": "Getriebe",
+     "pl": "Getriebe",
+     "es": "la caja de cambios, el engranaje",
+     "r": "ge"
+    },
+    {
+     "id": "werkzeug-29",
+     "art": "das",
+     "de": "Ersatzteil",
+     "pl": "Ersatzteile",
+     "es": "la pieza de recambio",
+     "r": "komp",
+     "basis": "Teil"
+    },
+    {
+     "id": "werkzeug-30",
+     "art": "die",
+     "de": "Sicherung",
+     "pl": "Sicherungen",
+     "es": "el fusible",
+     "r": "ung"
+    },
+    {
+     "id": "werkzeug-31",
+     "art": "der",
+     "de": "Helm",
+     "pl": "Helme",
+     "es": "el casco"
+    },
+    {
+     "id": "werkzeug-32",
+     "art": "die",
+     "de": "Schutzbrille",
+     "pl": "Schutzbrillen",
+     "es": "las gafas de protección",
+     "r": "komp",
+     "basis": "Brille"
+    },
+    {
+     "id": "werkzeug-33",
+     "art": "die",
+     "de": "Palette",
+     "pl": "Paletten",
+     "es": "el palé",
+     "r": "e"
+    },
+    {
+     "id": "werkzeug-34",
+     "art": "der",
+     "de": "Karton",
+     "pl": "Kartons",
+     "es": "la caja de cartón"
+    },
+    {
+     "id": "werkzeug-35",
+     "art": "die",
+     "de": "Kiste",
+     "pl": "Kisten",
+     "es": "la caja, el cajón",
+     "r": "e"
+    },
+    {
+     "id": "werkzeug-36",
+     "art": "das",
+     "de": "Lager",
+     "pl": "Lager",
+     "es": "el almacén"
+    },
+    {
+     "id": "werkzeug-37",
+     "art": "die",
+     "de": "Werkstatt",
+     "pl": "Werkstätten",
+     "es": "el taller"
+    },
+    {
+     "id": "werkzeug-38",
+     "art": "der",
+     "de": "Gabelstapler",
+     "pl": "Gabelstapler",
+     "es": "la carretilla elevadora",
+     "r": "er"
+    },
+    {
+     "id": "werkzeug-39",
+     "art": "die",
+     "de": "Taschenlampe",
+     "pl": "Taschenlampen",
+     "es": "la linterna",
+     "r": "komp",
+     "basis": "Lampe"
+    },
+    {
+     "id": "werkzeug-40",
+     "art": "das",
+     "de": "Holz",
+     "pl": "Hölzer",
+     "es": "la madera"
+    },
+    {
+     "id": "werkzeug-41",
+     "art": "das",
+     "de": "Metall",
+     "pl": "Metalle",
+     "es": "el metal"
+    }
+   ]
+  },
+  {
+   "id": "natur",
+   "emoji": "🌳",
+   "titel": "Natur",
+   "es": "Naturaleza y paisaje",
+   "saetze": [
+    {
+     "fall": "A",
+     "text": "Ich fotografiere ___ {w}."
+    },
+    {
+     "fall": "N",
+     "text": "Wie schön ___ {w} ist!"
+    }
+   ],
+   "woerter": [
+    {
+     "id": "natur-01",
+     "art": "der",
+     "de": "Baum",
+     "pl": "Bäume",
+     "es": "el árbol"
+    },
+    {
+     "id": "natur-02",
+     "art": "die",
+     "de": "Blume",
+     "pl": "Blumen",
+     "es": "la flor",
+     "r": "e"
+    },
+    {
+     "id": "natur-03",
+     "art": "die",
+     "de": "Rose",
+     "pl": "Rosen",
+     "es": "la rosa",
+     "r": "e"
+    },
+    {
+     "id": "natur-04",
+     "art": "der",
+     "de": "Wald",
+     "pl": "Wälder",
+     "es": "el bosque"
+    },
+    {
+     "id": "natur-05",
+     "art": "die",
+     "de": "Wiese",
+     "pl": "Wiesen",
+     "es": "el prado",
+     "r": "e"
+    },
+    {
+     "id": "natur-06",
+     "art": "der",
+     "de": "Berg",
+     "pl": "Berge",
+     "es": "la montaña"
+    },
+    {
+     "id": "natur-07",
+     "art": "das",
+     "de": "Tal",
+     "pl": "Täler",
+     "es": "el valle"
+    },
+    {
+     "id": "natur-08",
+     "art": "der",
+     "de": "Fluss",
+     "pl": "Flüsse",
+     "es": "el río"
+    },
+    {
+     "id": "natur-09",
+     "art": "das",
+     "de": "Meer",
+     "pl": "Meere",
+     "es": "el mar"
+    },
+    {
+     "id": "natur-10",
+     "art": "der",
+     "de": "Strand",
+     "pl": "Strände",
+     "es": "la playa"
+    },
+    {
+     "id": "natur-11",
+     "art": "die",
+     "de": "Insel",
+     "pl": "Inseln",
+     "es": "la isla"
+    },
+    {
+     "id": "natur-12",
+     "art": "die",
+     "de": "Küste",
+     "pl": "Küsten",
+     "es": "la costa",
+     "r": "e"
+    },
+    {
+     "id": "natur-13",
+     "art": "der",
+     "de": "Himmel",
+     "pl": "Himmel",
+     "es": "el cielo"
+    },
+    {
+     "id": "natur-14",
+     "art": "die",
+     "de": "Sonne",
+     "pl": "Sonnen",
+     "es": "el sol",
+     "r": "e"
+    },
+    {
+     "id": "natur-15",
+     "art": "der",
+     "de": "Mond",
+     "pl": "Monde",
+     "es": "la luna"
+    },
+    {
+     "id": "natur-16",
+     "art": "der",
+     "de": "Stern",
+     "pl": "Sterne",
+     "es": "la estrella"
+    },
+    {
+     "id": "natur-17",
+     "art": "die",
+     "de": "Erde",
+     "pl": "",
+     "es": "la tierra",
+     "r": "e"
+    },
+    {
+     "id": "natur-18",
+     "art": "der",
+     "de": "Stein",
+     "pl": "Steine",
+     "es": "la piedra"
+    },
+    {
+     "id": "natur-19",
+     "art": "der",
+     "de": "Sand",
+     "pl": "",
+     "es": "la arena"
+    },
+    {
+     "id": "natur-20",
+     "art": "das",
+     "de": "Gras",
+     "pl": "Gräser",
+     "es": "la hierba"
+    },
+    {
+     "id": "natur-21",
+     "art": "der",
+     "de": "Busch",
+     "pl": "Büsche",
+     "es": "el arbusto"
+    },
+    {
+     "id": "natur-22",
+     "art": "der",
+     "de": "Ast",
+     "pl": "Äste",
+     "es": "la rama"
+    },
+    {
+     "id": "natur-23",
+     "art": "die",
+     "de": "Wurzel",
+     "pl": "Wurzeln",
+     "es": "la raíz"
+    },
+    {
+     "id": "natur-24",
+     "art": "das",
+     "de": "Feld",
+     "pl": "Felder",
+     "es": "el campo"
+    },
+    {
+     "id": "natur-25",
+     "art": "der",
+     "de": "Weg",
+     "pl": "Wege",
+     "es": "el camino"
+    },
+    {
+     "id": "natur-26",
+     "art": "der",
+     "de": "Bach",
+     "pl": "Bäche",
+     "es": "el arroyo"
+    },
+    {
+     "id": "natur-27",
+     "art": "der",
+     "de": "Wasserfall",
+     "pl": "Wasserfälle",
+     "es": "la cascada",
+     "r": "komp",
+     "basis": "Fall"
+    },
+    {
+     "id": "natur-28",
+     "art": "die",
+     "de": "Landschaft",
+     "pl": "Landschaften",
+     "es": "el paisaje",
+     "r": "heit"
+    },
+    {
+     "id": "natur-29",
+     "art": "die",
+     "de": "Welle",
+     "pl": "Wellen",
+     "es": "la ola",
+     "r": "e"
+    },
+    {
+     "id": "natur-30",
+     "art": "der",
+     "de": "Hügel",
+     "pl": "Hügel",
+     "es": "la colina"
+    },
+    {
+     "id": "natur-31",
+     "art": "die",
+     "de": "Höhle",
+     "pl": "Höhlen",
+     "es": "la cueva",
+     "r": "e"
+    },
+    {
+     "id": "natur-32",
+     "art": "das",
+     "de": "Feuer",
+     "pl": "Feuer",
+     "es": "el fuego"
+    },
+    {
+     "id": "natur-33",
+     "art": "das",
+     "de": "Gebirge",
+     "pl": "Gebirge",
+     "es": "la cordillera",
+     "r": "ge"
+    }
+   ]
+  },
+  {
+   "id": "tiere",
+   "emoji": "🐾",
+   "titel": "Tiere",
+   "es": "Animales",
+   "saetze": [
+    {
+     "fall": "N",
+     "text": "Wo ist ___ {w}?"
+    },
+    {
+     "fall": "A",
+     "text": "Ich sehe ___ {w}."
+    },
+    {
+     "fall": "A",
+     "text": "Ich fotografiere ___ {w}."
+    }
+   ],
+   "woerter": [
+    {
+     "id": "tiere-01",
+     "art": "das",
+     "de": "Tier",
+     "pl": "Tiere",
+     "es": "el animal"
+    },
+    {
+     "id": "tiere-02",
+     "art": "der",
+     "de": "Hund",
+     "pl": "Hunde",
+     "es": "el perro"
+    },
+    {
+     "id": "tiere-03",
+     "art": "die",
+     "de": "Katze",
+     "pl": "Katzen",
+     "es": "el gato",
+     "r": "e"
+    },
+    {
+     "id": "tiere-04",
+     "art": "das",
+     "de": "Pferd",
+     "pl": "Pferde",
+     "es": "el caballo"
+    },
+    {
+     "id": "tiere-05",
+     "art": "die",
+     "de": "Kuh",
+     "pl": "Kühe",
+     "es": "la vaca"
+    },
+    {
+     "id": "tiere-06",
+     "art": "das",
+     "de": "Schwein",
+     "pl": "Schweine",
+     "es": "el cerdo"
+    },
+    {
+     "id": "tiere-07",
+     "art": "das",
+     "de": "Schaf",
+     "pl": "Schafe",
+     "es": "la oveja"
+    },
+    {
+     "id": "tiere-08",
+     "art": "die",
+     "de": "Ziege",
+     "pl": "Ziegen",
+     "es": "la cabra",
+     "r": "e"
+    },
+    {
+     "id": "tiere-09",
+     "art": "das",
+     "de": "Huhn",
+     "pl": "Hühner",
+     "es": "la gallina"
+    },
+    {
+     "id": "tiere-10",
+     "art": "der",
+     "de": "Hahn",
+     "pl": "Hähne",
+     "es": "el gallo"
+    },
+    {
+     "id": "tiere-11",
+     "art": "die",
+     "de": "Ente",
+     "pl": "Enten",
+     "es": "el pato",
+     "r": "e"
+    },
+    {
+     "id": "tiere-12",
+     "art": "der",
+     "de": "Vogel",
+     "pl": "Vögel",
+     "es": "el pájaro"
+    },
+    {
+     "id": "tiere-13",
+     "art": "das",
+     "de": "Kaninchen",
+     "pl": "Kaninchen",
+     "es": "el conejo",
+     "r": "chen"
+    },
+    {
+     "id": "tiere-14",
+     "art": "der",
+     "de": "Frosch",
+     "pl": "Frösche",
+     "es": "la rana"
+    },
+    {
+     "id": "tiere-15",
+     "art": "die",
+     "de": "Schlange",
+     "pl": "Schlangen",
+     "es": "la serpiente",
+     "r": "e"
+    },
+    {
+     "id": "tiere-16",
+     "art": "die",
+     "de": "Spinne",
+     "pl": "Spinnen",
+     "es": "la araña",
+     "r": "e"
+    },
+    {
+     "id": "tiere-17",
+     "art": "die",
+     "de": "Biene",
+     "pl": "Bienen",
+     "es": "la abeja",
+     "r": "e"
+    },
+    {
+     "id": "tiere-18",
+     "art": "die",
+     "de": "Fliege",
+     "pl": "Fliegen",
+     "es": "la mosca",
+     "r": "e"
+    },
+    {
+     "id": "tiere-19",
+     "art": "die",
+     "de": "Mücke",
+     "pl": "Mücken",
+     "es": "el mosquito",
+     "r": "e"
+    },
+    {
+     "id": "tiere-20",
+     "art": "die",
+     "de": "Ameise",
+     "pl": "Ameisen",
+     "es": "la hormiga",
+     "r": "e"
+    },
+    {
+     "id": "tiere-21",
+     "art": "der",
+     "de": "Käfer",
+     "pl": "Käfer",
+     "es": "el escarabajo"
+    },
+    {
+     "id": "tiere-22",
+     "art": "der",
+     "de": "Schmetterling",
+     "pl": "Schmetterlinge",
+     "es": "la mariposa",
+     "r": "ling"
+    },
+    {
+     "id": "tiere-23",
+     "art": "der",
+     "de": "Wolf",
+     "pl": "Wölfe",
+     "es": "el lobo"
+    },
+    {
+     "id": "tiere-24",
+     "art": "der",
+     "de": "Fuchs",
+     "pl": "Füchse",
+     "es": "el zorro"
+    },
+    {
+     "id": "tiere-25",
+     "art": "der",
+     "de": "Hirsch",
+     "pl": "Hirsche",
+     "es": "el ciervo"
+    },
+    {
+     "id": "tiere-26",
+     "art": "das",
+     "de": "Reh",
+     "pl": "Rehe",
+     "es": "el corzo"
+    },
+    {
+     "id": "tiere-27",
+     "art": "der",
+     "de": "Igel",
+     "pl": "Igel",
+     "es": "el erizo"
+    },
+    {
+     "id": "tiere-28",
+     "art": "das",
+     "de": "Eichhörnchen",
+     "pl": "Eichhörnchen",
+     "es": "la ardilla",
+     "r": "chen"
+    },
+    {
+     "id": "tiere-29",
+     "art": "der",
+     "de": "Esel",
+     "pl": "Esel",
+     "es": "el burro"
+    },
+    {
+     "id": "tiere-30",
+     "art": "die",
+     "de": "Schildkröte",
+     "pl": "Schildkröten",
+     "es": "la tortuga",
+     "r": "e"
+    },
+    {
+     "id": "tiere-31",
+     "art": "das",
+     "de": "Krokodil",
+     "pl": "Krokodile",
+     "es": "el cocodrilo"
+    },
+    {
+     "id": "tiere-32",
+     "art": "der",
+     "de": "Tiger",
+     "pl": "Tiger",
+     "es": "el tigre"
+    },
+    {
+     "id": "tiere-33",
+     "art": "die",
+     "de": "Giraffe",
+     "pl": "Giraffen",
+     "es": "la jirafa",
+     "r": "e"
+    }
+   ]
+  },
+  {
+   "id": "zeit",
+   "emoji": "⛅",
+   "titel": "Zeit und Wetter",
+   "es": "Tiempo: el reloj y el cielo",
+   "saetze": [],
+   "woerter": [
+    {
+     "id": "zeit-01",
+     "art": "der",
+     "de": "Tag",
+     "pl": "Tage",
+     "es": "el día",
+     "r": "zeit"
+    },
+    {
+     "id": "zeit-02",
+     "art": "die",
+     "de": "Woche",
+     "pl": "Wochen",
+     "es": "la semana",
+     "r": "e"
+    },
+    {
+     "id": "zeit-03",
+     "art": "der",
+     "de": "Monat",
+     "pl": "Monate",
+     "es": "el mes",
+     "r": "zeit"
+    },
+    {
+     "id": "zeit-04",
+     "art": "das",
+     "de": "Jahr",
+     "pl": "Jahre",
+     "es": "el año"
+    },
+    {
+     "id": "zeit-05",
+     "art": "die",
+     "de": "Stunde",
+     "pl": "Stunden",
+     "es": "la hora",
+     "r": "e"
+    },
+    {
+     "id": "zeit-06",
+     "art": "die",
+     "de": "Minute",
+     "pl": "Minuten",
+     "es": "el minuto",
+     "r": "e"
+    },
+    {
+     "id": "zeit-07",
+     "art": "der",
+     "de": "Morgen",
+     "pl": "Morgen",
+     "es": "la mañana",
+     "r": "zeit"
+    },
+    {
+     "id": "zeit-08",
+     "art": "der",
+     "de": "Vormittag",
+     "pl": "Vormittage",
+     "es": "la mañana (hasta mediodía)",
+     "r": "zeit"
+    },
+    {
+     "id": "zeit-09",
+     "art": "der",
+     "de": "Mittag",
+     "pl": "Mittage",
+     "es": "el mediodía",
+     "r": "zeit"
+    },
+    {
+     "id": "zeit-10",
+     "art": "der",
+     "de": "Nachmittag",
+     "pl": "Nachmittage",
+     "es": "la tarde",
+     "r": "zeit"
+    },
+    {
+     "id": "zeit-11",
+     "art": "der",
+     "de": "Abend",
+     "pl": "Abende",
+     "es": "la tarde-noche",
+     "r": "zeit"
+    },
+    {
+     "id": "zeit-12",
+     "art": "die",
+     "de": "Nacht",
+     "pl": "Nächte",
+     "es": "la noche"
+    },
+    {
+     "id": "zeit-13",
+     "art": "der",
+     "de": "Montag",
+     "pl": "Montage",
+     "es": "el lunes",
+     "r": "zeit"
+    },
+    {
+     "id": "zeit-14",
+     "art": "der",
+     "de": "Freitag",
+     "pl": "Freitage",
+     "es": "el viernes",
+     "r": "zeit"
+    },
+    {
+     "id": "zeit-15",
+     "art": "der",
+     "de": "Sonntag",
+     "pl": "Sonntage",
+     "es": "el domingo",
+     "r": "zeit"
+    },
+    {
+     "id": "zeit-16",
+     "art": "das",
+     "de": "Wochenende",
+     "pl": "Wochenenden",
+     "es": "el fin de semana",
+     "r": "komp",
+     "basis": "Ende"
+    },
+    {
+     "id": "zeit-17",
+     "art": "der",
+     "de": "Feiertag",
+     "pl": "Feiertage",
+     "es": "el día festivo",
+     "r": "zeit"
+    },
+    {
+     "id": "zeit-18",
+     "art": "der",
+     "de": "Januar",
+     "pl": "",
+     "es": "enero",
+     "r": "zeit"
+    },
+    {
+     "id": "zeit-19",
+     "art": "der",
+     "de": "Mai",
+     "pl": "",
+     "es": "mayo",
+     "r": "zeit"
+    },
+    {
+     "id": "zeit-20",
+     "art": "der",
+     "de": "August",
+     "pl": "",
+     "es": "agosto",
+     "r": "zeit"
+    },
+    {
+     "id": "zeit-21",
+     "art": "der",
+     "de": "Dezember",
+     "pl": "",
+     "es": "diciembre",
+     "r": "zeit"
+    },
+    {
+     "id": "zeit-22",
+     "art": "der",
+     "de": "Frühling",
+     "pl": "Frühlinge",
+     "es": "la primavera",
+     "r": "zeit"
+    },
+    {
+     "id": "zeit-23",
+     "art": "der",
+     "de": "Sommer",
+     "pl": "Sommer",
+     "es": "el verano",
+     "r": "zeit"
+    },
+    {
+     "id": "zeit-24",
+     "art": "der",
+     "de": "Herbst",
+     "pl": "Herbste",
+     "es": "el otoño",
+     "r": "zeit"
+    },
+    {
+     "id": "zeit-25",
+     "art": "der",
+     "de": "Winter",
+     "pl": "Winter",
+     "es": "el invierno",
+     "r": "zeit"
+    },
+    {
+     "id": "zeit-26",
+     "art": "die",
+     "de": "Jahreszeit",
+     "pl": "Jahreszeiten",
+     "es": "la estación del año",
+     "r": "komp",
+     "basis": "Zeit"
+    },
+    {
+     "id": "zeit-27",
+     "art": "das",
+     "de": "Wetter",
+     "pl": "",
+     "es": "el tiempo (atmosférico)"
+    },
+    {
+     "id": "zeit-28",
+     "art": "der",
+     "de": "Regen",
+     "pl": "",
+     "es": "la lluvia",
+     "r": "zeit"
+    },
+    {
+     "id": "zeit-29",
+     "art": "der",
+     "de": "Schnee",
+     "pl": "",
+     "es": "la nieve",
+     "r": "zeit"
+    },
+    {
+     "id": "zeit-30",
+     "art": "der",
+     "de": "Wind",
+     "pl": "Winde",
+     "es": "el viento",
+     "r": "zeit"
+    },
+    {
+     "id": "zeit-31",
+     "art": "der",
+     "de": "Nebel",
+     "pl": "Nebel",
+     "es": "la niebla",
+     "r": "zeit"
+    },
+    {
+     "id": "zeit-32",
+     "art": "der",
+     "de": "Sturm",
+     "pl": "Stürme",
+     "es": "la tormenta de viento",
+     "r": "zeit"
+    },
+    {
+     "id": "zeit-33",
+     "art": "das",
+     "de": "Gewitter",
+     "pl": "Gewitter",
+     "es": "la tormenta (con rayos)",
+     "r": "ge"
+    },
+    {
+     "id": "zeit-34",
+     "art": "der",
+     "de": "Blitz",
+     "pl": "Blitze",
+     "es": "el relámpago"
+    },
+    {
+     "id": "zeit-35",
+     "art": "der",
+     "de": "Donner",
+     "pl": "Donner",
+     "es": "el trueno"
+    },
+    {
+     "id": "zeit-36",
+     "art": "die",
+     "de": "Wolke",
+     "pl": "Wolken",
+     "es": "la nube",
+     "r": "e"
+    },
+    {
+     "id": "zeit-37",
+     "art": "die",
+     "de": "Hitze",
+     "pl": "",
+     "es": "el calor",
+     "r": "e"
+    },
+    {
+     "id": "zeit-38",
+     "art": "die",
+     "de": "Kälte",
+     "pl": "",
+     "es": "el frío",
+     "r": "e"
+    },
+    {
+     "id": "zeit-39",
+     "art": "der",
+     "de": "Frost",
+     "pl": "Fröste",
+     "es": "la helada",
+     "r": "zeit"
+    },
+    {
+     "id": "zeit-40",
+     "art": "die",
+     "de": "Temperatur",
+     "pl": "Temperaturen",
+     "es": "la temperatura",
+     "r": "ion"
+    },
+    {
+     "id": "zeit-41",
+     "art": "das",
+     "de": "Klima",
+     "pl": "",
+     "es": "el clima",
+     "r": "ment"
+    },
+    {
+     "id": "zeit-42",
+     "art": "der",
+     "de": "Schatten",
+     "pl": "Schatten",
+     "es": "la sombra"
+    },
+    {
+     "id": "zeit-43",
+     "art": "das",
+     "de": "Licht",
+     "pl": "Lichter",
+     "es": "la luz"
+    }
+   ]
+  },
+  {
+   "id": "freizeit",
+   "emoji": "⚽",
+   "titel": "Freizeit und Sport",
+   "es": "Ocio y deporte",
+   "saetze": [
+    {
+     "fall": "N",
+     "text": "Wo ist ___ {w}?"
+    },
+    {
+     "fall": "A",
+     "text": "Ich suche ___ {w}."
+    },
+    {
+     "fall": "N",
+     "text": "Wie findest du ___ {w}?"
+    }
+   ],
+   "woerter": [
+    {
+     "id": "freizeit-01",
+     "art": "der",
+     "de": "Ball",
+     "pl": "Bälle",
+     "es": "el balón, la pelota"
+    },
+    {
+     "id": "freizeit-02",
+     "art": "das",
+     "de": "Spiel",
+     "pl": "Spiele",
+     "es": "el juego, el partido"
+    },
+    {
+     "id": "freizeit-03",
+     "art": "das",
+     "de": "Tor",
+     "pl": "Tore",
+     "es": "la portería, el gol"
+    },
+    {
+     "id": "freizeit-04",
+     "art": "der",
+     "de": "Schläger",
+     "pl": "Schläger",
+     "es": "la raqueta, el palo",
+     "r": "er"
+    },
+    {
+     "id": "freizeit-05",
+     "art": "das",
+     "de": "Netz",
+     "pl": "Netze",
+     "es": "la red"
+    },
+    {
+     "id": "freizeit-06",
+     "art": "das",
+     "de": "Trikot",
+     "pl": "Trikots",
+     "es": "la camiseta (de un equipo)"
+    },
+    {
+     "id": "freizeit-07",
+     "art": "der",
+     "de": "Pokal",
+     "pl": "Pokale",
+     "es": "la copa"
+    },
+    {
+     "id": "freizeit-08",
+     "art": "die",
+     "de": "Medaille",
+     "pl": "Medaillen",
+     "es": "la medalla",
+     "r": "e"
+    },
+    {
+     "id": "freizeit-09",
+     "art": "der",
+     "de": "Golfplatz",
+     "pl": "Golfplätze",
+     "es": "el campo de golf",
+     "r": "komp",
+     "basis": "Platz"
+    },
+    {
+     "id": "freizeit-10",
+     "art": "das",
+     "de": "Zelt",
+     "pl": "Zelte",
+     "es": "la tienda de campaña"
+    },
+    {
+     "id": "freizeit-11",
+     "art": "der",
+     "de": "Schlafsack",
+     "pl": "Schlafsäcke",
+     "es": "el saco de dormir",
+     "r": "komp",
+     "basis": "Sack"
+    },
+    {
+     "id": "freizeit-12",
+     "art": "das",
+     "de": "Fernglas",
+     "pl": "Ferngläser",
+     "es": "los prismáticos",
+     "r": "komp",
+     "basis": "Glas"
+    },
+    {
+     "id": "freizeit-13",
+     "art": "die",
+     "de": "Angel",
+     "pl": "Angeln",
+     "es": "la caña de pescar"
+    },
+    {
+     "id": "freizeit-14",
+     "art": "der",
+     "de": "Schlitten",
+     "pl": "Schlitten",
+     "es": "el trineo"
+    },
+    {
+     "id": "freizeit-15",
+     "art": "die",
+     "de": "Gitarre",
+     "pl": "Gitarren",
+     "es": "la guitarra",
+     "r": "e"
+    },
+    {
+     "id": "freizeit-16",
+     "art": "das",
+     "de": "Klavier",
+     "pl": "Klaviere",
+     "es": "el piano"
+    },
+    {
+     "id": "freizeit-17",
+     "art": "die",
+     "de": "Trommel",
+     "pl": "Trommeln",
+     "es": "el tambor"
+    },
+    {
+     "id": "freizeit-18",
+     "art": "die",
+     "de": "Geige",
+     "pl": "Geigen",
+     "es": "el violín",
+     "r": "e"
+    },
+    {
+     "id": "freizeit-19",
+     "art": "die",
+     "de": "Flöte",
+     "pl": "Flöten",
+     "es": "la flauta",
+     "r": "e"
+    },
+    {
+     "id": "freizeit-20",
+     "art": "die",
+     "de": "Musik",
+     "pl": "",
+     "es": "la música",
+     "r": "ion"
+    },
+    {
+     "id": "freizeit-21",
+     "art": "das",
+     "de": "Lied",
+     "pl": "Lieder",
+     "es": "la canción"
+    },
+    {
+     "id": "freizeit-22",
+     "art": "die",
+     "de": "Zeitung",
+     "pl": "Zeitungen",
+     "es": "el periódico",
+     "r": "ung"
+    },
+    {
+     "id": "freizeit-23",
+     "art": "die",
+     "de": "Zeitschrift",
+     "pl": "Zeitschriften",
+     "es": "la revista",
+     "r": "komp",
+     "basis": "Schrift"
+    },
+    {
+     "id": "freizeit-24",
+     "art": "der",
+     "de": "Roman",
+     "pl": "Romane",
+     "es": "la novela"
+    },
+    {
+     "id": "freizeit-25",
+     "art": "der",
+     "de": "Film",
+     "pl": "Filme",
+     "es": "la película"
+    },
+    {
+     "id": "freizeit-26",
+     "art": "das",
+     "de": "Foto",
+     "pl": "Fotos",
+     "es": "la foto"
+    },
+    {
+     "id": "freizeit-27",
+     "art": "das",
+     "de": "Spielzeug",
+     "pl": "Spielzeuge",
+     "es": "el juguete",
+     "r": "komp",
+     "basis": "Zeug"
+    },
+    {
+     "id": "freizeit-28",
+     "art": "die",
+     "de": "Puppe",
+     "pl": "Puppen",
+     "es": "la muñeca",
+     "r": "e"
+    },
+    {
+     "id": "freizeit-29",
+     "art": "der",
+     "de": "Würfel",
+     "pl": "Würfel",
+     "es": "el dado, el cubo"
+    },
+    {
+     "id": "freizeit-30",
+     "art": "die",
+     "de": "Karte",
+     "pl": "Karten",
+     "es": "la carta, la tarjeta, el mapa",
+     "r": "e"
+    },
+    {
+     "id": "freizeit-31",
+     "art": "das",
+     "de": "Puzzle",
+     "pl": "Puzzles",
+     "es": "el puzle"
+    },
+    {
+     "id": "freizeit-32",
+     "art": "das",
+     "de": "Geschenk",
+     "pl": "Geschenke",
+     "es": "el regalo",
+     "r": "ge"
+    },
+    {
+     "id": "freizeit-33",
+     "art": "der",
+     "de": "Luftballon",
+     "pl": "Luftballons",
+     "es": "el globo"
+    },
+    {
+     "id": "freizeit-34",
+     "art": "die",
+     "de": "Eintrittskarte",
+     "pl": "Eintrittskarten",
+     "es": "la entrada (de un espectáculo)",
+     "r": "komp",
+     "basis": "Karte"
+    },
+    {
+     "id": "freizeit-35",
+     "art": "die",
+     "de": "Pfeife",
+     "pl": "Pfeifen",
+     "es": "el silbato, la pipa",
+     "r": "e"
+    }
+   ]
+  },
+  {
+   "id": "endungen",
+   "emoji": "🧠",
+   "titel": "Wörter mit klarer Endung",
+   "es": "La terminación te dice el artículo",
+   "saetze": [],
+   "woerter": [
+    {
+     "id": "endungen-01",
+     "art": "die",
+     "de": "Freiheit",
+     "pl": "Freiheiten",
+     "es": "la libertad",
+     "r": "heit"
+    },
+    {
+     "id": "endungen-02",
+     "art": "die",
+     "de": "Gesundheit",
+     "pl": "",
+     "es": "la salud",
+     "r": "heit"
+    },
+    {
+     "id": "endungen-03",
+     "art": "die",
+     "de": "Krankheit",
+     "pl": "Krankheiten",
+     "es": "la enfermedad",
+     "r": "heit"
+    },
+    {
+     "id": "endungen-04",
+     "art": "die",
+     "de": "Sicherheit",
+     "pl": "Sicherheiten",
+     "es": "la seguridad",
+     "r": "heit"
+    },
+    {
+     "id": "endungen-05",
+     "art": "die",
+     "de": "Möglichkeit",
+     "pl": "Möglichkeiten",
+     "es": "la posibilidad",
+     "r": "heit"
+    },
+    {
+     "id": "endungen-06",
+     "art": "die",
+     "de": "Schwierigkeit",
+     "pl": "Schwierigkeiten",
+     "es": "la dificultad",
+     "r": "heit"
+    },
+    {
+     "id": "endungen-07",
+     "art": "die",
+     "de": "Geschwindigkeit",
+     "pl": "Geschwindigkeiten",
+     "es": "la velocidad",
+     "r": "heit"
+    },
+    {
+     "id": "endungen-08",
+     "art": "die",
+     "de": "Freundschaft",
+     "pl": "Freundschaften",
+     "es": "la amistad",
+     "r": "heit"
+    },
+    {
+     "id": "endungen-09",
+     "art": "die",
+     "de": "Mannschaft",
+     "pl": "Mannschaften",
+     "es": "el equipo",
+     "r": "heit"
+    },
+    {
+     "id": "endungen-10",
+     "art": "die",
+     "de": "Wirtschaft",
+     "pl": "",
+     "es": "la economía",
+     "r": "heit"
+    },
+    {
+     "id": "endungen-11",
+     "art": "die",
+     "de": "Qualität",
+     "pl": "Qualitäten",
+     "es": "la calidad",
+     "r": "ion"
+    },
+    {
+     "id": "endungen-12",
+     "art": "die",
+     "de": "Realität",
+     "pl": "Realitäten",
+     "es": "la realidad",
+     "r": "ion"
+    },
+    {
+     "id": "endungen-13",
+     "art": "die",
+     "de": "Aktivität",
+     "pl": "Aktivitäten",
+     "es": "la actividad",
+     "r": "ion"
+    },
+    {
+     "id": "endungen-14",
+     "art": "die",
+     "de": "Information",
+     "pl": "Informationen",
+     "es": "la información",
+     "r": "ion"
+    },
+    {
+     "id": "endungen-15",
+     "art": "die",
+     "de": "Station",
+     "pl": "Stationen",
+     "es": "la estación, la parada",
+     "r": "ion"
+    },
+    {
+     "id": "endungen-16",
+     "art": "die",
+     "de": "Situation",
+     "pl": "Situationen",
+     "es": "la situación",
+     "r": "ion"
+    },
+    {
+     "id": "endungen-17",
+     "art": "die",
+     "de": "Diskussion",
+     "pl": "Diskussionen",
+     "es": "la discusión, el debate",
+     "r": "ion"
+    },
+    {
+     "id": "endungen-18",
+     "art": "die",
+     "de": "Produktion",
+     "pl": "Produktionen",
+     "es": "la producción",
+     "r": "ion"
+    },
+    {
+     "id": "endungen-19",
+     "art": "die",
+     "de": "Kultur",
+     "pl": "Kulturen",
+     "es": "la cultura",
+     "r": "ion"
+    },
+    {
+     "id": "endungen-20",
+     "art": "die",
+     "de": "Natur",
+     "pl": "",
+     "es": "la naturaleza",
+     "r": "ion"
+    },
+    {
+     "id": "endungen-21",
+     "art": "die",
+     "de": "Reparatur",
+     "pl": "Reparaturen",
+     "es": "la reparación",
+     "r": "ion"
+    },
+    {
+     "id": "endungen-22",
+     "art": "die",
+     "de": "Politik",
+     "pl": "",
+     "es": "la política",
+     "r": "ion"
+    },
+    {
+     "id": "endungen-23",
+     "art": "die",
+     "de": "Technik",
+     "pl": "Techniken",
+     "es": "la técnica",
+     "r": "ion"
+    },
+    {
+     "id": "endungen-24",
+     "art": "die",
+     "de": "Grammatik",
+     "pl": "Grammatiken",
+     "es": "la gramática",
+     "r": "ion"
+    },
+    {
+     "id": "endungen-25",
+     "art": "die",
+     "de": "Ausbildung",
+     "pl": "Ausbildungen",
+     "es": "la formación profesional",
+     "r": "ung"
+    },
+    {
+     "id": "endungen-26",
+     "art": "die",
+     "de": "Bedeutung",
+     "pl": "Bedeutungen",
+     "es": "el significado",
+     "r": "ung"
+    },
+    {
+     "id": "endungen-27",
+     "art": "die",
+     "de": "Lösung",
+     "pl": "Lösungen",
+     "es": "la solución",
+     "r": "ung"
+    },
+    {
+     "id": "endungen-28",
+     "art": "die",
+     "de": "Erfahrung",
+     "pl": "Erfahrungen",
+     "es": "la experiencia",
+     "r": "ung"
+    },
+    {
+     "id": "endungen-29",
+     "art": "die",
+     "de": "Konferenz",
+     "pl": "Konferenzen",
+     "es": "la conferencia, el congreso",
+     "r": "ion"
+    },
+    {
+     "id": "endungen-30",
+     "art": "die",
+     "de": "Differenz",
+     "pl": "Differenzen",
+     "es": "la diferencia",
+     "r": "ion"
+    },
+    {
+     "id": "endungen-31",
+     "art": "die",
+     "de": "Distanz",
+     "pl": "Distanzen",
+     "es": "la distancia",
+     "r": "ion"
+    },
+    {
+     "id": "endungen-32",
+     "art": "die",
+     "de": "Toleranz",
+     "pl": "",
+     "es": "la tolerancia",
+     "r": "ion"
+    },
+    {
+     "id": "endungen-33",
+     "art": "der",
+     "de": "Tourismus",
+     "pl": "",
+     "es": "el turismo",
+     "r": "ling"
+    },
+    {
+     "id": "endungen-34",
+     "art": "der",
+     "de": "Optimismus",
+     "pl": "",
+     "es": "el optimismo",
+     "r": "ling"
+    },
+    {
+     "id": "endungen-35",
+     "art": "der",
+     "de": "Kapitalismus",
+     "pl": "",
+     "es": "el capitalismo",
+     "r": "ling"
+    },
+    {
+     "id": "endungen-36",
+     "art": "der",
+     "de": "Lehrling",
+     "pl": "Lehrlinge",
+     "es": "el aprendiz",
+     "r": "ling"
+    },
+    {
+     "id": "endungen-37",
+     "art": "der",
+     "de": "Zwilling",
+     "pl": "Zwillinge",
+     "es": "el gemelo",
+     "r": "ling"
+    },
+    {
+     "id": "endungen-38",
+     "art": "der",
+     "de": "Reaktor",
+     "pl": "Reaktoren",
+     "es": "el reactor",
+     "r": "ling"
+    },
+    {
+     "id": "endungen-39",
+     "art": "der",
+     "de": "Traktor",
+     "pl": "Traktoren",
+     "es": "el tractor",
+     "r": "ling"
+    },
+    {
+     "id": "endungen-40",
+     "art": "der",
+     "de": "Käfig",
+     "pl": "Käfige",
+     "es": "la jaula",
+     "r": "ling"
+    },
+    {
+     "id": "endungen-41",
+     "art": "das",
+     "de": "Mädchen",
+     "pl": "Mädchen",
+     "es": "la chica",
+     "r": "chen"
+    },
+    {
+     "id": "endungen-42",
+     "art": "das",
+     "de": "Märchen",
+     "pl": "Märchen",
+     "es": "el cuento",
+     "r": "chen"
+    },
+    {
+     "id": "endungen-43",
+     "art": "das",
+     "de": "Büchlein",
+     "pl": "Büchlein",
+     "es": "el librito",
+     "r": "chen"
+    },
+    {
+     "id": "endungen-44",
+     "art": "das",
+     "de": "Instrument",
+     "pl": "Instrumente",
+     "es": "el instrumento",
+     "r": "ment"
+    },
+    {
+     "id": "endungen-45",
+     "art": "das",
+     "de": "Dokument",
+     "pl": "Dokumente",
+     "es": "el documento",
+     "r": "ment"
+    },
+    {
+     "id": "endungen-46",
+     "art": "das",
+     "de": "Argument",
+     "pl": "Argumente",
+     "es": "el argumento",
+     "r": "ment"
+    },
+    {
+     "id": "endungen-47",
+     "art": "das",
+     "de": "Medikament",
+     "pl": "Medikamente",
+     "es": "el medicamento",
+     "r": "ment"
+    },
+    {
+     "id": "endungen-48",
+     "art": "das",
+     "de": "Zentrum",
+     "pl": "Zentren",
+     "es": "el centro",
+     "r": "ment"
+    },
+    {
+     "id": "endungen-49",
+     "art": "das",
+     "de": "Datum",
+     "pl": "Daten",
+     "es": "la fecha",
+     "r": "ment"
+    },
+    {
+     "id": "endungen-50",
+     "art": "das",
+     "de": "Studium",
+     "pl": "Studien",
+     "es": "los estudios universitarios",
+     "r": "ment"
+    },
+    {
+     "id": "endungen-51",
+     "art": "das",
+     "de": "Eigentum",
+     "pl": "",
+     "es": "la propiedad",
+     "r": "ment"
+    },
+    {
+     "id": "endungen-52",
+     "art": "das",
+     "de": "Wachstum",
+     "pl": "",
+     "es": "el crecimiento",
+     "r": "ment"
+    },
+    {
+     "id": "endungen-53",
+     "art": "der",
+     "de": "Reichtum",
+     "pl": "Reichtümer",
+     "es": "la riqueza"
+    },
+    {
+     "id": "endungen-54",
+     "art": "das",
+     "de": "Thema",
+     "pl": "Themen",
+     "es": "el tema",
+     "r": "ment"
+    },
+    {
+     "id": "endungen-55",
+     "art": "das",
+     "de": "Essen",
+     "pl": "",
+     "es": "la comida",
+     "r": "inf"
+    },
+    {
+     "id": "endungen-56",
+     "art": "das",
+     "de": "Leben",
+     "pl": "Leben",
+     "es": "la vida",
+     "r": "inf"
+    },
+    {
+     "id": "endungen-57",
+     "art": "das",
+     "de": "Schwimmen",
+     "pl": "",
+     "es": "la natación, el nadar",
+     "r": "inf"
+    },
+    {
+     "id": "endungen-58",
+     "art": "das",
+     "de": "Rauchen",
+     "pl": "",
+     "es": "el fumar",
+     "r": "inf"
+    },
+    {
+     "id": "endungen-59",
+     "art": "das",
+     "de": "Gespräch",
+     "pl": "Gespräche",
+     "es": "la conversación",
+     "r": "ge"
+    },
+    {
+     "id": "endungen-60",
+     "art": "das",
+     "de": "Gefühl",
+     "pl": "Gefühle",
+     "es": "el sentimiento",
+     "r": "ge"
+    },
+    {
+     "id": "endungen-61",
+     "art": "das",
+     "de": "Gesetz",
+     "pl": "Gesetze",
+     "es": "la ley",
+     "r": "ge"
+    },
+    {
+     "id": "endungen-62",
+     "art": "der",
+     "de": "Geschmack",
+     "pl": "Geschmäcker",
+     "es": "el gusto, el sabor"
+    }
+   ]
+  },
+  {
+   "id": "doppelt",
+   "emoji": "👯",
+   "titel": "Zwei Artikel, zwei Bedeutungen",
+   "es": "La misma palabra cambia de significado",
+   "saetze": [],
+   "woerter": [
+    {
+     "id": "doppelt-01",
+     "art": "der",
+     "de": "See",
+     "pl": "Seen",
+     "es": "el lago"
+    },
+    {
+     "id": "doppelt-02",
+     "art": "die",
+     "de": "See",
+     "pl": "",
+     "es": "el mar"
+    },
+    {
+     "id": "doppelt-03",
+     "art": "der",
+     "de": "Leiter",
+     "pl": "Leiter",
+     "es": "el jefe, el director"
+    },
+    {
+     "id": "doppelt-04",
+     "art": "die",
+     "de": "Leiter",
+     "pl": "Leitern",
+     "es": "la escalera de mano"
+    },
+    {
+     "id": "doppelt-05",
+     "art": "das",
+     "de": "Steuer",
+     "pl": "Steuer",
+     "es": "el volante, el timón"
+    },
+    {
+     "id": "doppelt-06",
+     "art": "die",
+     "de": "Steuer",
+     "pl": "Steuern",
+     "es": "el impuesto"
+    },
+    {
+     "id": "doppelt-07",
+     "art": "der",
+     "de": "Kiefer",
+     "pl": "Kiefer",
+     "es": "la mandíbula"
+    },
+    {
+     "id": "doppelt-08",
+     "art": "die",
+     "de": "Kiefer",
+     "pl": "Kiefern",
+     "es": "el pino"
+    },
+    {
+     "id": "doppelt-09",
+     "art": "das",
+     "de": "Gehalt",
+     "pl": "Gehälter",
+     "es": "el sueldo"
+    },
+    {
+     "id": "doppelt-10",
+     "art": "der",
+     "de": "Gehalt",
+     "pl": "Gehalte",
+     "es": "el contenido (p. ej. de azúcar)"
+    },
+    {
+     "id": "doppelt-11",
+     "art": "das",
+     "de": "Schild",
+     "pl": "Schilder",
+     "es": "el cartel, la señal"
+    },
+    {
+     "id": "doppelt-12",
+     "art": "der",
+     "de": "Schild",
+     "pl": "Schilde",
+     "es": "el escudo"
+    },
+    {
+     "id": "doppelt-13",
+     "art": "der",
+     "de": "Erbe",
+     "pl": "Erben",
+     "es": "el heredero"
+    },
+    {
+     "id": "doppelt-14",
+     "art": "das",
+     "de": "Erbe",
+     "pl": "",
+     "es": "la herencia"
+    },
+    {
+     "id": "doppelt-15",
+     "art": "der",
+     "de": "Verdienst",
+     "pl": "Verdienste",
+     "es": "las ganancias, lo que uno gana"
+    },
+    {
+     "id": "doppelt-16",
+     "art": "das",
+     "de": "Verdienst",
+     "pl": "Verdienste",
+     "es": "el mérito"
+    },
+    {
+     "id": "doppelt-17",
+     "art": "der",
+     "de": "Tau",
+     "pl": "",
+     "es": "el rocío"
+    },
+    {
+     "id": "doppelt-18",
+     "art": "das",
+     "de": "Tau",
+     "pl": "Taue",
+     "es": "la maroma, el cabo"
+    },
+    {
+     "id": "doppelt-19",
+     "art": "der",
+     "de": "Band",
+     "pl": "Bände",
+     "es": "el tomo (de un libro)"
+    },
+    {
+     "id": "doppelt-20",
+     "art": "das",
+     "de": "Band",
+     "pl": "Bänder",
+     "es": "la cinta"
+    },
+    {
+     "id": "doppelt-21",
+     "art": "die",
+     "de": "Band",
+     "pl": "Bands",
+     "es": "el grupo de música"
+    },
+    {
+     "id": "doppelt-22",
+     "art": "das",
+     "de": "Golf",
+     "pl": "",
+     "es": "el golf (deporte)"
+    },
+    {
+     "id": "doppelt-23",
+     "art": "der",
+     "de": "Golf",
+     "pl": "Golfe",
+     "es": "el golfo (de mar)"
+    },
+    {
+     "id": "doppelt-24",
+     "art": "das",
+     "de": "Pony",
+     "pl": "Ponys",
+     "es": "el poni"
+    },
+    {
+     "id": "doppelt-25",
+     "art": "der",
+     "de": "Pony",
+     "pl": "Ponys",
+     "es": "el flequillo"
+    }
+   ]
+  }
+ ]
+}

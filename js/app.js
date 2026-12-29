@@ -11,6 +11,7 @@ import { anrufeView, anrufView } from './views/anrufe.js';
 import { geschichteView, kapitelView } from './views/geschichte.js';
 import { kasusView } from './views/kasus.js';
 import { themenView } from './views/themen.js';
+import { artikelView } from './views/artikel.js';
 import { gespraecheView } from './views/gespraeche.js';
 import { einbuergerungView } from './views/einbuergerung.js';
 import { nachschlagenView } from './views/nachschlagen.js';
@@ -20,7 +21,7 @@ import { einstellungenView } from './views/einstellungen.js';
 const VIEWS = {
   '': heuteView, uebungen: uebungenView, mehr: mehrView, ueben: sessionView,
   anrufe: anrufeView, anruf: anrufView, geschichte: geschichteView, kapitel: kapitelView, kasus: kasusView,
-  einbuergerung: einbuergerungView, themen: themenView, gespraeche: gespraecheView,
+  einbuergerung: einbuergerungView, themen: themenView, artikel: artikelView, gespraeche: gespraecheView,
   nachschlagen: nachschlagenView, fortschritt: fortschrittView, einstellungen: einstellungenView
 };
 // Hauptmenü: fünf Einträge; ab 1100 px kommen Themen und Kasus dazu (Klasse „xl“, darunter ausgeblendet).
@@ -31,13 +32,14 @@ const NAV = [['', 'heute', '☀️'], ['uebungen', 'ueben', '🎯'], ['gespraech
 // Themen und Kasus färben zusätzlich ihren eigenen Eintrag (sichtbar erst ab 1100 px).
 const NAV_OF = {
   ueben: 'uebungen', anruf: 'anrufe', kapitel: 'geschichte',
-  anrufe: 'mehr', einbuergerung: 'mehr', nachschlagen: 'mehr', fortschritt: 'mehr', einstellungen: 'mehr',
+  artikel: 'mehr', anrufe: 'mehr', einbuergerung: 'mehr', nachschlagen: 'mehr', fortschritt: 'mehr', einstellungen: 'mehr',
   themen: 'themen', kasus: 'kasus'
 };
 const MEHR_AUCH = ['themen', 'kasus'];   // nur aktiv, solange der eigene Eintrag ausgeblendet ist
 // Während einer Runde verschwindet die Menüleiste: dort gibt es „Beenden“.
 const RUNDE = (name, params) => name === 'ueben'
   || (name === 'themen' && (params.heute || params.ueben))
+  || (name === 'artikel' && params.ueben)
   || (name === 'gespraeche' && (params.ph || params.schwach))
   || (name === 'kasus' && params.ueben)
   || (name === 'anruf');

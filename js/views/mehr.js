@@ -4,6 +4,7 @@ import { T } from '../i18n.js';
 
 const EINTRAEGE = [
   ['themen', '🌍', 'themen', 'Wortschatz, Grammatik und Aufgaben zu Themen außerhalb der Arbeit.'],
+  ['artikel', '🏷️', 'artikel', 'Der, die oder das? Regeln und viele kurze Runden, bis der Artikel sitzt.'],
   ['kasus', '🔍', 'kasus', 'Nominativ, Akkusativ und Dativ Stufe für Stufe.'],
   ['einbuergerung', '🇩🇪', 'einbuergerung', 'Der Fragenkatalog des BAMF mit Probetest und Erklärungen auf Spanisch.'],
   ['anrufe', '📞', 'anrufe', 'Telefonate Zug um Zug mitsprechen, mit eigener Einschätzung.'],
